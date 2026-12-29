@@ -211,10 +211,12 @@ function lay(doc: ReportDoc, ra: Raster): Paper {
     } else if (b.k === 'p') p.para(b.text, { size: 10.5, color: b.muted ? GREY : INK });
     else if (b.k === 'list')
       b.items.forEach((t, i) => {
-        if (!p.room(16)) p.newPage();
-        p.text(b.numbered ? `${i + 1}.` : '•', PAGE.x, p.y + 10.5, 10.5, false, INK);
-        p.para(t, { size: 10.5, x: PAGE.x + 18, max: INNER - 18, gap: 2 });
+        const lines = t.split('\n');
+        if (!p.room(16 * lines.length)) p.newPage(); // a question and its options stay together
+        p.text(b.numbered ? `${i + (b.start ?? 1)}.` : '•', PAGE.x, p.y + 10.5, 10.5, false, INK);
+        lines.forEach((x, n) => p.para(x, { size: 10.5, x: PAGE.x + 22, max: INNER - 22, gap: n < lines.length - 1 ? 2 : lines.length > 1 ? 9 : 2 }));
       });
+    else if (b.k === 'page') p.newPage();
     else if (b.k === 'facts') table(p, null, b.rows, [0.28, 0.72], doc, true);
     else table(p, b.head, b.rows, b.w, doc);
   }

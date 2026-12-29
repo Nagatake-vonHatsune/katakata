@@ -40,7 +40,7 @@ import { applyTeacher, ordinaryKeys, renderStrip, setTeacherMode } from './views
 import { runClass } from './views/classroom';
 import type { ClassActivity, ClassSource } from './core/classroom';
 import { loadSlots } from './core/slots';
-import { receive, renderStudents } from './views/students';
+import { receive, renderHomework, renderStudents } from './views/students';
 import { classAutoStart, loadClass } from './core/classlog';
 import { unpackRecords } from './classrecord/link';
 import { classScreen, installClassBar } from './views/classlog';
@@ -134,6 +134,9 @@ function nameTab(): void {
 }
 
 function renderRoute(): void {
+  // Homework sent by a teacher opens at once, also on a phone that has never opened the app.
+  const hw = /^#\/?homework\?d=([\w-]+)$/.exec(location.hash);
+  if (hw) return void renderHomework(root, go, hw[1]);
   // A first-run deep link (a shared #/banding/ms, a Guru drill link) waits through onboarding, then opens.
   if (!state.profile.onboarded) {
     const asked = deepLink(location.hash);

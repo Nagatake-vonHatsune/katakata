@@ -12,7 +12,10 @@ export type Block =
   | { k: 'facts'; rows: Array<[string, Cell]> }
   /** `w`: the share of the width of each column. `sheet`: in the detailed Excel file this table has a sheet of its own. */
   | { k: 'table'; head: string[]; rows: Cell[][]; w: number[]; sheet?: string }
-  | { k: 'list'; items: string[]; numbered?: boolean };
+  /** An item can have lines of its own, after a line break. `start`: the number of the first. */
+  | { k: 'list'; items: string[]; numbered?: boolean; start?: number }
+  /** What follows starts a page of its own on paper. */
+  | { k: 'page' };
 
 export interface ReportDoc {
   title: string;
@@ -140,7 +143,7 @@ export interface ProgressInput {
   /** What the app knows of the student: words known, streak … */
   facts: Array<[string, Cell]>;
   /** The student's progress by chapter or part, in the app's own columns. */
-  chapters?: { head: string[]; rows: Cell[][]; w: number[] };
+  chapters?: { title?: string; head: string[]; rows: Cell[][]; w: number[] };
   levels: LevelResult[];
   /** The student's own mistake list, from classes and practice alike. */
   mistakes: ClassMistake[];
@@ -171,9 +174,12 @@ export function progressDoc(x: ProgressInput): ReportDoc {
       },
     );
     const areas = ls[0].areas ?? [];
-    if (areas.length) blocks.push({ k: 'table', head: [tr(lang, 'r.area'), tr(lang, 'r.level_one'), tr(lang, 'r.answers')], rows: areas.map((a) => [pick(a.name, lang), a.level ?? '', `${a.right}/${a.total}`]), w: [0.5, 0.25, 0.25] });
+    if (areas.length) blocks.push({ k: 'table', head: [tr(lang, 'r.area'), tr(lang, 'r.level_one'), tr(lang, 'r.answers')], rows: areas.map((a) => [pick(a.name, lang), a.level ?? '', a.total ? `${a.right}/${a.total}` : '']), w: [0.5, 0.25, 0.25] });
   }
-  if (x.chapters?.rows.length) blocks.push({ k: 'h', text: tr(lang, 'r.by_chapter') }, { k: 'table', sheet: tr(lang, 'r.by_chapter'), ...x.chapters });
+  if (x.chapters?.rows.length) {
+    const { title = tr(lang, 'r.by_chapter'), ...table } = x.chapters;
+    blocks.push({ k: 'h', text: title }, { k: 'table', sheet: title, ...table });
+  }
   const ms = detail ? x.mistakes : x.mistakes.slice(0, BRIEF_MISTAKES);
   if (ms.length) blocks.push({ k: 'h', text: tr(lang, 'r.mistakes') }, mistakeTable(ms, lang, detail));
   blocks.push({ k: 'h', text: tr(lang, 'r.classes') });

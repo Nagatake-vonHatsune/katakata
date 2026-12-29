@@ -5,10 +5,12 @@
 import { bundle, packRecords, readBundle } from '../classrecord/link';
 import { classDoc, fmtDay, reportFilename, type ReportDoc } from '../classrecord/report';
 import { reportEl, reportFile } from '../classrecord/screen';
+import { unpackHomework } from '../classrecord/homework';
+import { homeworkEl, homeworkPanel } from '../classrecord/homeworkscreen';
 import { totals, type ClassRecord } from '../classrecord/format';
 import { pick, tr, type StringKey } from '../classrecord/strings';
 import { HANASHISHOU_URL } from '../core/bridge';
-import { addClasses, classesOf, classNow, classStart, deleteClass, dropClasses, saveClass } from '../core/classlog';
+import { addClasses, classActivity, classesOf, classNow, classStart, deleteClass, dropClasses, saveClass } from '../core/classlog';
 import { courseContent, support } from '../core/content';
 import { courseAvailable, COURSES, DEFAULT_COURSE, type Course } from '../core/course';
 import { getLang, LANGS, t, type Lang } from '../core/i18n';
@@ -18,6 +20,7 @@ import { studentProgress } from '../core/studentreport';
 import { loadCopy, makeCopy, readCopy } from '../core/studentscopy';
 import { button, confirmDialog, h, mount, sheet, toast } from '../core/ui';
 import { finishClass, studentName } from './classlog';
+import { speak } from '../core/tts';
 import { fmtDate, pickCard, plugIn, saveCard, saveReport } from './memorycard';
 import { renderStrip } from './teacher';
 import { topBar } from './widgets';
@@ -263,6 +266,7 @@ async function renderStudent(root: HTMLElement, go: Go, x: SlotMeta): Promise<vo
             }),
           )
         : h('p', { class: 'muted' }, T('c.empty')),
+      classes.some((r) => totals([r]).asked) ? homework(x, classes, new Date().toISOString()) : null,
       h('h2', null, T('r.progress')),
       reportPanel((lang, detail) => studentProgress({ state: s, name: x.name, lang, detail, classes }), (ext) => reportFilename('progress-report', safeName(x.name), new Date().toISOString(), ext)),
     ),
@@ -313,6 +317,7 @@ async function renderClassPage(root: HTMLElement, go: Go, x: SlotMeta, id: strin
       topBar(`${x.name} · ${fmtDay(r.startedAt, getLang())}`, () => go(`students/${x.id}`)),
       h('div', { class: 'card-box stack class-notes' }, area('note', 'r.note', 'c.note_ph'), area('next', 'r.next', 'c.next_ph')),
       holder,
+      totals([r]).asked ? homework(x, [r], r.startedAt) : null,
       r.app === 'katakata'
         ? h(
             'section',
@@ -329,6 +334,35 @@ async function renderClassPage(root: HTMLElement, go: Go, x: SlotMeta, id: strin
       }, 'btn btn-small btn-danger-ghost class-delete'),
     ),
   );
+}
+
+/** 📝 A homework set from the mistakes of some classes: a worksheet, or a link the student opens on their own phone. */
+function homework(x: SlotMeta, records: ClassRecord[], iso: string): HTMLElement {
+  return h(
+    'div',
+    { class: 'card-box class-homework' },
+    homeworkPanel({
+      records,
+      student: x.name,
+      ui: wanted.lang ?? getLang(),
+      base: location.origin + location.pathname,
+      file: reportFilename('homework', safeName(x.name), iso, 'pdf'),
+      deliver: (name, body, mime) => void shareOrDownload(name, body, mime),
+      open: (hash) => void (location.hash = hash),
+    }),
+  );
+}
+/** «#/homework?d=…»: a set on the student's own device. The set stays in the address, so a reload starts it again; it holds no name. */
+export async function renderHomework(root: HTMLElement, go: Go, packed: string): Promise<void> {
+  const set = await unpackHomework(packed);
+  if (!set) return void mount(root, h('div', { class: 'screen' }, topBar(T('h.title'), () => go('')), h('p', { class: 'card-box', role: 'status' }, T('h.bad'))));
+  classActivity({ kind: 'review', ref: 'homework', title: { en: tr('en', 'h.title'), ja: tr('ja', 'h.title'), ms: tr('ms', 'h.title') } });
+  const share = (text: string): void => {
+    const copy = (): void => void navigator.clipboard?.writeText(text).then(() => toast(tr(set.ui, 'h.copied_text')));
+    if (navigator.share) navigator.share({ text }).catch((e: DOMException) => e.name !== 'AbortError' && copy());
+    else copy();
+  };
+  mount(root, h('div', { class: 'screen homework' }, topBar(tr(set.ui, 'h.title'), () => go('')), homeworkEl(set, { say: (text) => void speak(text, { lang: set.lang }), share })));
 }
 
 /** A class that went to the wrong student goes to the right one, and so do the next ones from the other app. */

@@ -61,12 +61,23 @@ export function bundle(records: ClassRecord[]): ClassBundle {
   return { kind: CLASS_FILE_KIND, v: 1, records };
 }
 
-/** «z…» compressed, «j…» plain. */
-export async function packRecords(records: ClassRecord[]): Promise<string> {
-  const raw = new TextEncoder().encode(JSON.stringify(bundle(records)));
+/** Text for the address: «z…» compressed, «j…» plain. */
+export async function packText(text: string): Promise<string> {
+  const raw = new TextEncoder().encode(text);
   const z = await deflate(raw);
   return z ? 'z' + b64(z) : 'j' + b64(raw);
 }
+export async function unpackText(s: string): Promise<string | null> {
+  try {
+    const u = unb64(s.slice(1));
+    if (s[0] === 'j') return u.length > MAX_BYTES ? null : new TextDecoder().decode(u);
+    if (s[0] !== 'z' || typeof DecompressionStream === 'undefined') return null;
+    return new TextDecoder().decode(await drain(bytes(u).pipeThrough(new DecompressionStream('deflate') as unknown as TransformStream<Uint8Array, Uint8Array>), MAX_BYTES));
+  } catch {
+    return null;
+  }
+}
+export const packRecords = (records: ClassRecord[]): Promise<string> => packText(JSON.stringify(bundle(records)));
 
 export function readBundle(text: string): ClassRecord[] {
   try {
@@ -77,14 +88,4 @@ export function readBundle(text: string): ClassRecord[] {
   }
 }
 
-export async function unpackRecords(s: string): Promise<ClassRecord[]> {
-  try {
-    const u = unb64(s.slice(1));
-    if (s[0] === 'j') return u.length > MAX_BYTES ? [] : readBundle(new TextDecoder().decode(u));
-    if (s[0] !== 'z' || typeof DecompressionStream === 'undefined') return [];
-    const raw = await drain(bytes(u).pipeThrough(new DecompressionStream('deflate') as unknown as TransformStream<Uint8Array, Uint8Array>), MAX_BYTES);
-    return readBundle(new TextDecoder().decode(raw));
-  } catch {
-    return [];
-  }
-}
+export const unpackRecords = async (s: string): Promise<ClassRecord[]> => readBundle((await unpackText(s)) ?? '');

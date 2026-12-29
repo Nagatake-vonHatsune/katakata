@@ -27,11 +27,25 @@ Records live in the browser of this device. **Save a copy of all students** now 
 A class lesson or a quick class starts recording by itself when a student is in use; on the device's own profile («Me») nothing is recorded unless you press Start class.
 A class nobody ended closes itself at the last thing done in it, after 90 minutes. A class in which nothing was done is not kept.
 
+## Homework sets
+
+Sam, 29 Dec 2026: «And add homework sets».
+
+- On a class's page: a set from that class's mistakes. On the student's page: a set from the mistakes of all their classes. Mistakes put right later in the class are left out;
+  at most 12 mistakes, the most often missed first. One language to a set: the one taught last.
+- Each mistake gives up to two questions: first to recognise it (choose, fill the gap with what was said in class as the other option, or put the words in order), then to
+  produce it (write it from its meaning, or put the class's mistake right).
+- **Worksheet (PDF)**: numbered questions with lines to write on, and the answers on the last page. **Send to the student**: a link that opens the set in the app on the student's own
+  phone, also if they have never opened the app. **Do it here**: the same set on this device.
+- The student sees their score, can do the missed ones again, and can send the result to the teacher as a line of text. Nothing of it is saved or sent by itself.
+- The link holds the questions and answers after the `#`, and no name or student id. The questions are made from the class record alone (`src/classrecord/homework.ts`, drawn by
+  `homeworkscreen.ts`), so a set needs nothing of the teacher's device. Tests: `tests/unit/homework.test.ts` and the students screen test.
+
 ## How it is made
 
 - `src/classrecord/` is **the same files in both apps** (a test in each app checks nothing about the other; copy the folder whole when it changes): the record
   (`format.ts`), the link and file between the apps (`link.ts`), the words (`strings.ts`), the reports as one description (`report.ts`) drawn on screen (`screen.ts`),
-  in PDF (`pdf.ts`) and in Excel (`xlsx.ts`). No library: the files have no title, author, company or application in their properties (Sam's rule for files).
+  in PDF (`pdf.ts`) and in Excel (`xlsx.ts`), and the homework (`homework.ts`, `homeworkscreen.ts`). No library: the files have no title, author, company or application in their properties (Sam's rule for files).
   In the PDF, Japanese is drawn with the device's own font as pictures of the letters, with the text under them for search and copying.
 - Kata-Kata: `src/core/classlog.ts` (the class being taught, `classes:<slot>`), `src/views/classlog.ts` (which screen counts as what, the bar), `src/core/classitems.ts`
   (a slide's item), `src/core/studentreport.ts`, `src/core/studentscopy.ts`, `src/views/students.ts`. Students are the slots of `src/core/slots.ts`; the device's own learner is
@@ -102,12 +116,22 @@ The Japanese and Malay below are drafts until a native speaker has read them.
 | `r.minutes_week` | Minutes of practice this week | 今週の学習（分） | Minit latihan minggu ini |
 | `r.streak` | Days in a row | 連続日数 | Hari berturut-turut |
 | `r.steps_done` | Steps done | できた項目 | Langkah selesai |
+| `r.level_now` | Level now | 今のレベル | Tahap sekarang |
+| `r.talks` | Conversations finished | 終えた会話 | Perbualan selesai |
+| `r.scenes` | Scenes finished | 終えたシーン | Babak selesai |
+| `r.practice_all` | Practice so far (minutes) | これまでの学習（分） | Latihan setakat ini (minit) |
+| `r.deck` | Words collected | 集めた単語 | Perkataan dikumpul |
+| `r.by_topic` | Conversations by topic | トピックごとの会話 | Perbualan mengikut topik |
+| `r.topic` | Topic | トピック | Topik |
+| `r.tests` | Test practice | 試験練習 | Latihan ujian |
 | `n.sedia` | Finish the class preparation of chapter {n}: {a} of {b} done. | 第{n}課の予習を終える：{b}のうち{a}できました。 | Habiskan persediaan kelas bab {n}: {a} daripada {b} siap. |
 | `n.dialogue` | Play the dialogue of chapter {n} again, with {k} of {b} replies right. | 第{n}課の会話をもう一度：{b}問のうち{k}問正解をめざす。 | Ulang dialog bab {n}, dengan {k} daripada {b} jawapan betul. |
 | `n.chapter` | Learn the rest of chapter {n}: {k} words to go. | 第{n}課の残りの単語を覚える：あと{k}語。 | Pelajari baki bab {n}: {k} perkataan lagi. |
 | `n.stretch` | Try the harder part of chapter {n}: it is open. | 第{n}課の発展にちょうせんする。 | Cuba bahagian lanjutan bab {n}: sudah dibuka. |
 | `n.mistakes` | Go over the {n} mistakes. | まちがい{n}件を復習する。 | Ulang kaji {n} kesilapan. |
 | `n.due` | Do Review: {n} words are waiting. | 復習をする：{n}語が待っています。 | Buat ulang kaji: {n} perkataan sedang menunggu. |
+| `n.redo` | Do «Redo my mistakes»: {n} are waiting. | 「まちがい直し」をする：{n}件が待っています。 | Buat «Ulang kesilapan saya»: {n} sedang menunggu. |
+| `n.check` | Take the Level Check, to know where to start. | レベルチェックを受けて、始めるところを決める。 | Buat Semakan Tahap untuk tahu di mana hendak bermula. |
 | `n.daily` | Practise a few minutes every day. | 毎日数分練習する。 | Berlatih beberapa minit setiap hari. |
 | `k.words` | Words | 単語 | Perkataan |
 | `k.patterns` | Sentence patterns | 文型 | Pola ayat |
@@ -174,6 +198,42 @@ The Japanese and Malay below are drafts until a native speaker has read them.
 | `c.delete` | Delete this class | この授業を削除 | Padam kelas ini |
 | `c.delete_ask` | Delete this class record? This can’t be undone. | この授業の記録を削除しますか。元に戻せません。 | Padam rekod kelas ini? Tindakan ini tidak boleh dibuat asal. |
 | `c.empty` | No classes yet. Tap “Start class”, teach as usual, then “End class”. | まだ授業がありません。「授業を始める」を押し、いつもどおり教えて、「授業を終える」を押してください。 | Belum ada kelas. Tekan “Mulakan kelas”, ajar seperti biasa, kemudian “Tamatkan kelas”. |
+| `c.sure` | Are you sure? | よろしいですか。 | Anda pasti? |
+| `h.title` | Homework | 宿題 | Kerja rumah |
+| `h.make` | Homework from these mistakes | まちがいから作る宿題 | Kerja rumah daripada kesilapan ini |
+| `h.about` | {n} mistakes to practise. Print the sheet (its answers are on the last page), or send the link: the student opens it on their own phone. | 練習するまちがいは{n}件です。プリントを印刷するか（答えは最後のページ）、リンクを送ってください。生徒は自分のスマホで開けます。 | {n} kesilapan untuk dilatih. Cetak helaian (jawapan di halaman akhir), atau hantar pautan: pelajar membukanya di telefon sendiri. |
+| `h.sheet` | Worksheet | プリント | Helaian kerja |
+| `h.send` | Send to the student | 生徒に送る | Hantar kepada pelajar |
+| `h.try` | Do it here | ここでやってみる | Buat di sini |
+| `h.copied` | Link copied | リンクをコピーしました | Pautan disalin |
+| `h.copied_text` | Copied | コピーしました | Disalin |
+| `h.message` | Homework from our class | 授業の宿題です | Kerja rumah daripada kelas kita |
+| `h.none` | No mistakes left to practise. | 練習するまちがいはありません。 | Tiada kesilapan untuk dilatih. |
+| `h.bad` | This homework link can’t be read. Ask your teacher for a new one. | この宿題のリンクは読みこめません。先生に新しいリンクをもらってください。 | Pautan kerja rumah ini tidak dapat dibaca. Minta pautan baharu daripada guru anda. |
+| `h.part1` | Choose, or put the words in order | 選ぶ・並べかえる | Pilih, atau susun perkataan |
+| `h.part2` | Write in {lang} | {lang}で書く | Tulis dalam {lang} |
+| `h.key` | Answers | 答え | Jawapan |
+| `h.which` | Which one is right? | 正しいのはどれですか。 | Yang mana betul? |
+| `h.choose` | Choose the right one | 正しいものを選ぶ | Pilih yang betul |
+| `h.order` | Put the words in order | 言葉を並べかえる | Susun perkataan |
+| `h.write` | Write | 書く | Tulis |
+| `h.fix` | Put this right | 正しく直す | Betulkan |
+| `h.write_say` | Write it or say it in {lang}, then look | {lang}で書くか言ってから、答えを見る | Tulis atau sebut dalam {lang}, kemudian lihat |
+| `h.fix_say` | There is a mistake here. Put it right, then look | まちがいがあります。直してから、答えを見る | Ada kesilapan di sini. Betulkan, kemudian lihat |
+| `h.show` | Show the answer | 答えを見る | Tunjukkan jawapan |
+| `h.check` | Check | 確認する | Semak |
+| `h.next` | Next | 次へ | Seterusnya |
+| `h.listen` | Listen | 聞く | Dengar |
+| `h.right` | Right | 正解 | Betul |
+| `h.wrong` | Not quite | おしい | Belum tepat |
+| `h.knew` | I got it | できた | Saya dapat |
+| `h.not_yet` | Not yet | まだ | Belum lagi |
+| `h.done` | Done: {a} of {b} right | 終わり：{b}問中{a}問正解 | Siap: {a} daripada {b} betul |
+| `h.over` | To go over | 復習するもの | Untuk diulang kaji |
+| `h.again` | Do the {n} missed ones again | まちがえた{n}問をもう一度 | Buat semula {n} yang salah |
+| `h.tell` | Send my result to my teacher | 結果を先生に送る | Hantar keputusan kepada guru |
+| `h.result` | Homework of {date}: {a} of {b} right. | {date}の宿題：{b}問中{a}問正解。 | Kerja rumah {date}: {a} daripada {b} betul. |
+| `h.go_over` | To go over: {x} | 復習するもの：{x} | Untuk diulang kaji: {x} |
 | `x.send` | Add to {app} | {app}に追加 | Tambah ke {app} |
 | `x.file` | Save as a class file | 授業ファイルとして保存 | Simpan sebagai fail kelas |
 | `x.open_file` | Add a class file | 授業ファイルを追加 | Tambah fail kelas |

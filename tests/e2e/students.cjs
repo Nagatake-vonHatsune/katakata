@@ -158,6 +158,42 @@ async function add(page, name, lang, chapter) {
   const ja = await download(page, () => page.click('.report-pdf'));
   assert(fs.statSync(ja).size > 3000 && (await page.textContent('.report-view')).includes('授業'), 'the report can be in Japanese while the app is in English');
 
+  // ---- homework from the class's mistakes ----
+  const rec0 = (await readKey(page, `classes:${ids['Student A']}`))[0];
+  const wrongs = rec0.activities.reduce((n, a) => n + a.mistakes.filter((m) => !m.fixed).length, 0);
+  assert(wrongs > 0, `the class left ${wrongs} mistakes to practise`);
+  const sheetPdf = fs.readFileSync(await download(page, () => page.click('.hw-sheet'))).toString('latin1');
+  assert(sheetPdf.startsWith('%PDF-') && !/\/(Info|Producer|Creator|Author|Metadata)\b/.test(sheetPdf), 'the worksheet is saved, with empty file properties');
+  await page.waitForSelector('.hw-here:not([disabled])');
+  const student = await browser.newContext({ viewport: { width: 390, height: 844 } }); // the student's own phone: the app was never opened there
+  const phone = await student.newPage();
+  phone.on('pageerror', (e) => errors.push(e.message));
+  await page.click('.hw-here');
+  await page.waitForSelector('.homework .hw');
+  const hwUrl = page.url();
+  await phone.goto(hwUrl);
+  await phone.waitForSelector('.homework .hw');
+  assert(!decodeURIComponent(hwUrl).includes('Student A') && !(await phone.textContent('body')).includes('Student A'), 'the homework opens at once on a new phone, and holds no name');
+  await phone.screenshot({ path: path.join(OUT, '390x844-homework.png'), fullPage: true });
+  let n = 0;
+  for (; n < 30 && (await phone.$('.hw-count')); n++) {
+    if (await phone.$('.hw-option')) await phone.click('.hw-option[data-right]');
+    else if (await phone.$('.hw-check')) {
+      while (await phone.$('.hw-bank .hw-tile')) await phone.click('.hw-bank .hw-tile');
+      await phone.click('.hw-check');
+    } else {
+      await phone.click('.hw-show');
+      await phone.click('.hw-yes');
+      continue;
+    }
+    await phone.click('.hw-next');
+  }
+  assert(n > 0 && (await phone.$('.hw-score')), `the set is done to the end: ${n} questions, ${await phone.textContent('.hw-score')}`);
+  assert((await phone.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)) <= 0, 'and fits the phone');
+  await student.close();
+  await page.goBack();
+  await page.waitForSelector('.class-page');
+
   // ---- the others are unchanged ----
   assert(JSON.stringify((await readKey(page, 'slot:me')).srs) === JSON.stringify(OLD.srs), 'the device’s own learner is as the older save had it');
   assert(Object.keys((await readKey(page, `slot:${ids['Student B']}`)).srs).length === 0, 'Student B has nothing of Student A’s class');

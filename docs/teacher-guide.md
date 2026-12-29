@@ -58,6 +58,7 @@ student's phone and on your device alike.
 3. Tap **Switch** on their slot. The top bar now says **👤 Playing as …**: ordinary practice (Today's practice, Review,
    Class prep, mini-games) now counts for that student. Press **Start class** instead to keep a record of the lesson as well: what was
    covered, what they got right and wrong, and a report as PDF or Excel. See [CLASS-REPORTS.md](CLASS-REPORTS.md).
+   Under the report, **Homework from these mistakes** makes a worksheet to print, or a link the student opens on their own phone.
 
 **At the end of the lesson**
 

@@ -19,7 +19,13 @@ function block(b: Block, lang: Lang): HTMLElement {
     case 'facts':
       return el('dl', 'cr-facts', ...b.rows.map(([k, v]) => el('div', null, el('dt', null, k), el('dd', null, cellText(v, lang)))));
     case 'list':
-      return el(b.numbered ? 'ol' : 'ul', 'cr-list', ...b.items.map((x) => el('li', null, x)));
+      return el(b.numbered ? 'ol' : 'ul', 'cr-list', ...b.items.map((x, i) => {
+        const li = el('li', null, x);
+        if (b.start && !i) li.setAttribute('value', String(b.start));
+        return li;
+      }));
+    case 'page':
+      return el('hr', 'cr-page');
     case 'table': {
       const head = el('tr', null, ...b.head.map((x) => { const th = el('th', null, x); th.setAttribute('scope', 'col'); return th; }));
       const body = b.rows.map((r) => el('tr', null, ...r.map((c) => el('td', typeof c === 'number' ? 'cr-num' : null, cellText(c, lang)))));

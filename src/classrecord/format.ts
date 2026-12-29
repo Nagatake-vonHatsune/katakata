@@ -28,7 +28,7 @@ export interface Answer {
   /** The item in the language being learnt. */
   text: string;
   meaning?: L3;
-  /** What was answered; null: «I don't know». */
+  /** What was answered; null: «I don't know»; left out: not known. */
   answer?: string | null;
   /** The right answer, when it is not `text`. */
   right?: string;
@@ -152,15 +152,16 @@ export function addAnswer(r: ClassRecord, x: Answer, now = Date.now()): void {
     for (const y of r.activities) for (const m of y.mistakes) if (m.id === x.id) m.fixed = true;
     return;
   }
-  const answer = x.answer ?? null;
+  // «null» is «I don't know»; left out, what was said is not known (a sentence built from tiles, a line said aloud).
+  const answers = x.answer === undefined ? [] : [x.answer];
   const was = a.mistakes.find((m) => m.id === x.id);
   if (was) {
     was.times++;
     delete was.fixed;
-    if (!was.answers.includes(answer) && was.answers.length < MAX_ANSWERS) was.answers.push(answer);
+    for (const y of answers) if (!was.answers.includes(y) && was.answers.length < MAX_ANSWERS) was.answers.push(y);
     return;
   }
-  a.mistakes.push({ id: x.id, text: x.text, ...(x.meaning ? { meaning: x.meaning } : {}), answers: [answer], right: x.right ?? x.text, times: 1 });
+  a.mistakes.push({ id: x.id, text: x.text, ...(x.meaning ? { meaning: x.meaning } : {}), answers, right: x.right ?? x.text, times: 1 });
 }
 
 export function addCovered(r: ClassRecord, c: Covered, now = Date.now()): void {

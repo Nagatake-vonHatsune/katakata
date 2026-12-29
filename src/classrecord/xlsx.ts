@@ -120,9 +120,9 @@ export function sheets(doc: ReportDoc, detail: boolean): Sheet[] {
       front.rows.push([]);
       line(b.text, ST.h);
     } else if (b.k === 'p') for (const t of b.text.split('\n')) line(t, b.muted ? ST.muted : ST.para);
-    else if (b.k === 'list') b.items.forEach((t, n) => line(b.numbered ? `${n + 1}. ${t}` : `• ${t}`, ST.para));
+    else if (b.k === 'list') b.items.forEach((t, n) => line(b.numbered ? `${n + (b.start ?? 1)}. ${t}` : `• ${t}`, ST.para));
     else if (b.k === 'facts') for (const [k, v] of b.rows) front.rows.push([{ c: k, s: ST.label }, { c: v, s: ST.text }]);
-    else {
+    else if (b.k === 'table') {
       const rows = [b.head.map((c) => ({ c: c as Cell, s: ST.head as number })), ...b.rows.map((r) => r.map((c) => ({ c, s: ST.text as number })))];
       if (own) extra.push({ name: sheetName(b.sheet!, used), widths: b.w.map((w) => Math.max(9, Math.round(w * 110))), rows, freeze: 1, merge: [], high: {} });
       else front.rows.push(...rows);

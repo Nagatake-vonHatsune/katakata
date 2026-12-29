@@ -9,6 +9,14 @@ import { createRequire } from 'node:module';
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 
+/** A homework set of one question, packed as src/classrecord/link.ts does without compression. */
+const QS = [
+  { k: 'choose', ask: 'Dia ____ makan.', options: ['akan', 'sudah'], right: 1, whole: 'Dia sudah makan.' },
+  { k: 'order', ask: 'I drink coffee.', tiles: ['kopi.', 'Saya', 'minum'], right: 'Saya minum kopi.' },
+  { k: 'recall', how: 'fix', ask: 'Dia akan makan.', right: 'Dia sudah makan.', hint: 'sudah: done' },
+];
+const HOMEWORK = (i) => '#/homework?d=j' + Buffer.from(JSON.stringify({ kind: 'homework', v: 1, lang: 'ms', ui: 'en', made: '2026-12-26T02:00:00.000Z', qs: [QS[i]] })).toString('base64url');
+
 const require = createRequire(import.meta.url);
 const { chromium, devices } = require('playwright');
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -114,7 +122,7 @@ const CORE = [
   ['today', '#/', 'session'], ['dialogue', '#/sedia/1', 'dialogue'], ['main', '#/main'], ['cari-list', '#/main/cari'], ['cari', '#/main/cari', 'cari'], ['susun', '#/main/susun', 'susun'],
   ['jaring', '#/jaring', 'chip'], ['laju', '#/laju', 'laju'], ['bacaan', '#/bacaan/1', 'bacaan'], ['cerita', '#/cerita'], ['jaring-game', '#/jaring/main'], ['jaring-play', '#/jaring/main/5', 'jaring'], ['kedai', '#/kedai'], ['kedai-play', '#/kedai', 'kedai'], ['cakap', '#/cakap'], ['cakap-chapter', '#/cakap/3'], ['cakap-say', '#/cakap/3/ayat', 'cakap'], ['cakap-role', '#/cakap/3/bual', 'cakapRole'], ['cerita-story', '#/cerita/c05', 'cerita'], ['ujian', '#/ujian'], ['ujian-run', '#/ujian/20', 'ujian'],
   ['kaji', '#/kaji'], ['kaji-all', '#/kaji/all', 'kaji'], ['kaji-test', '#/kaji/all', 'kajiTest'],
-  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['students', '#/students'], ['student', '#/students/me'], ['class', '#/students/me/a11y-1'], ['semak', '#/semak'], ['semak-hs', '#/semak?hs=en.tenses.pp_ps,ms.ms-change.pairs&more=2'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
+  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['students', '#/students'], ['student', '#/students/me'], ['class', '#/students/me/a11y-1'], ['homework-choose', HOMEWORK(0)], ['homework-order', HOMEWORK(1)], ['homework-recall', HOMEWORK(2)], ['semak', '#/semak'], ['semak-hs', '#/semak?hs=en.tenses.pp_ps,ms.ms-change.pairs&more=2'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
   ['konsep', '#/konsep'], ['konsep-one', '#/konsep/tense-aspect'], ['flag', '#/', 'flag'], ['lang', '#/', 'lang'], ['quit', '#/', 'quit'], ['howto', '#/', 'howto'], ['course-closed', '#/ja'],
   ...TRAINERS.filter(([n]) => /^(nombor-masa|kala-sudah|kala-bila-2|banding-lebih|sambung-sebab|sifat|sifat-warna|silap-step|lanjut-majmuk-eja|tahap3-laras)$/.test(n)),
 ];
