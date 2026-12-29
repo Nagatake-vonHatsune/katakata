@@ -109,6 +109,7 @@ export function verbForms(masu, rules) {
     volitional: none ? [] : [o + 'う'],
     ba: [e + 'ば'],
     // From chapter 19 on (29 Dec 2026): the forms the reading of N3 and N2 texts needs.
+    noun: kind === 'suru' && /\p{Script=Han}|\p{Script=Katakana}/u.test(pre) ? [pre] : [], // 準備します → 準備
     easy: ['やす', 'にく'].flatMap((x) => like(stem + x)),
     zu: [(kind === 'suru' ? pre + 'せ' : nai) + 'ず', (kind === 'suru' ? pre + 'せ' : nai) + 'ずに', nai + 'なく', nai + 'なさそう'],
     further: none ? [] : [passive, potential].flatMap(further),
@@ -216,7 +217,9 @@ export class JaGate {
       return best;
     };
     // A phrase may be a particle on its own only when it is named («は», in a drill's gap or a note).
-    return go(0, 'start') ?? null;
+    // So may a prefix, on the card that teaches it (お, ご).
+    const alone = (this.starts.get(us[0]) ?? []).find((p) => p.kind === 'prefix' && p.from <= chapter && p.f.length === us.length && p.f.every((x, j) => us[j] === x));
+    return go(0, 'start') ?? (alone ? [{ text: us.join(''), kind: 'prefix', at: 0 }] : null);
   }
   unknown(text, chapter) {
     return this.read(text, chapter)

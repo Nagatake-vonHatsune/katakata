@@ -8,6 +8,7 @@ import { passageFor } from '../core/bacaan';
 import { hasWebs } from './jaring-game';
 import { hasShop } from './kedai';
 import { storyOfChapter } from '../core/cerita';
+import { blockOf } from '../core/kaji';
 import { drillPack } from '../core/latihan';
 import { checkpoints, chapterProgress, dialogueKey, dialogueReplyIds, dialogueScore, isReady, sceneProgress, stretchPack, stretchSoon, stretchUnlocked } from '../core/progress';
 import { buildCari, buildDialogue, buildKad, buildSedia, buildSusun, cariCards, type Session } from '../core/session';
@@ -66,6 +67,7 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
   const session = buildSedia(chapter);
   const scene = content.scenes.find((s) => s.id === ch.sedia_kelas.scene);
   const story = storyOfChapter(chapter);
+  const block = blockOf(chapter);
   const frames = ch.sedia_kelas.frames.map((id) => ch.frames.find((f) => f.id === id)!);
   mount(
     root,
@@ -93,6 +95,8 @@ export function renderSediaChapter(root: HTMLElement, chapter: number, nav: Mode
       // The chapter's story (src/core/cerita.ts): the same words again, in something to finish.
       story ? button(`${story.emoji} ${t('cerita.button')} · ${story.title.text}`, () => nav.go(`cerita/${story.id}`), 'btn btn-wide cerita-btn') : null,
       course === 'ms' && !drillPack(chapter) ? malayDrills(chapter, nav) : courseDrills(chapter, nav),
+      // Its three chapters are finished: go over them together.
+      block ? button('🏅 ' + t('kaji.chapter_btn', { a: block.chapters[0], b: block.chapters[block.chapters.length - 1] }), () => nav.go(`kaji/${block.id}`), 'btn btn-wide kaji-btn') : null,
       h('section', { class: 'card-box' }, h('h3', null, t('sedia.frames')), h('ul', { class: 'word-list' }, frames.map((f) => h('li', null, h('b', { lang: course }, f.frame), h('br'), course === 'ms' ? null : [h('span', { lang: course }, f.example), h('br')], h('span', { class: 'muted small' }, frameMeaning(f, lang)))))),
       scene
         ? h(

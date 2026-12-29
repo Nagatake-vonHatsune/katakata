@@ -8,15 +8,16 @@ import { dialogueKey, dialogueReplyIds, nextChapter, stretchPack } from './progr
 
 export type Step =
   | { kind: 'intro'; cardId: string }
-  | { kind: 'mc'; cardId: string; dir: 'ms2x' | 'x2ms'; retry?: boolean }
-  | { kind: 'recall'; cardId: string; retry?: boolean }
+  /** dir hear: the word is spoken and not shown. keep (revision): the word is not due yet, so a right answer leaves its date as it is. */
+  | { kind: 'mc'; cardId: string; dir: 'ms2x' | 'x2ms' | 'hear'; retry?: boolean; keep?: boolean }
+  | { kind: 'recall'; cardId: string; retry?: boolean; keep?: boolean }
   | { kind: 'susun'; frameId: string; retry?: boolean }
   /** board: a fixed set of objects (Cari Benda ⚡: six, extension and core objects mixed); otherwise the scene's drawn objects. */
   | { kind: 'cari'; sceneId: string; cardId: string; board?: string[]; retry?: boolean }
   /** Hear a dialogue line, choose the best reply of three (the reply is line `lineId`; the prompt is the line before it). */
   | { kind: 'reply'; lineId: string; retry?: boolean };
 
-export type SessionKind = 'today' | 'sedia' | 'ulang' | 'kad' | 'cari' | 'susun' | 'dialogue' | 'stretch';
+export type SessionKind = 'today' | 'sedia' | 'ulang' | 'kad' | 'cari' | 'susun' | 'dialogue' | 'stretch' | 'kaji';
 
 export interface Session {
   kind: SessionKind;
@@ -27,6 +28,8 @@ export interface Session {
    * ('c04', 'x04'). The runner scores the first try of each reply step and records the play-through at the end.
    */
   dialogue?: string;
+  /** The screen to go back to at the end, when it is not Home (the revision page). */
+  back?: string;
 }
 
 export const SECONDS_PER_STEP = 25;

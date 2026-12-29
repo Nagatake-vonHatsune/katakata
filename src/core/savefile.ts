@@ -2,7 +2,7 @@
 import { emptyRecords, mergeRecords } from './score';
 import { migrate } from './state';
 import { mergeMistakes } from './mistakes';
-import { mergeReview } from './review';
+import { mergeIdeas, mergeReview } from './review';
 import { stampCourse } from './course';
 import type { AppState, SrsState } from './types';
 
@@ -182,6 +182,8 @@ export function mergeStates(local: AppState, incoming: AppState): AppState {
     banding2: mergeBanding(local.banding2, incoming.banding2),
     ...reviewField(mergeReview(local.review, incoming.review)),
     ...storiesField(mergeStories(local.cerita, incoming.cerita)),
+    ...given('ideas', mergeIdeas(local.ideas, incoming.ideas)),
+    ...given('kaji', mergeKaji(local.kaji, incoming.kaji)),
     lastBackupAt: later(incoming.lastBackupAt, local.lastBackupAt) ? incoming.lastBackupAt : local.lastBackupAt,
   };
 }
@@ -196,6 +198,26 @@ function mergeStories(a: AppState['cerita'], b: AppState['cerita']): AppState['c
   }
   return out;
 }
+
+/** The revision tests of two copies: the better result at each level. */
+function mergeKaji(a: AppState['kaji'], b: AppState['kaji']): AppState['kaji'] {
+  if (!a || !b) return a ?? b;
+  const out = { ...a };
+  for (const [k, v] of Object.entries(b)) {
+    const m = out[k];
+    if (!m) {
+      out[k] = v;
+      continue;
+    }
+    const best = { ...m.best };
+    for (const l of [1, 2, 3] as const) if ((v.best[l] ?? -1) > (best[l] ?? -1)) best[l] = v.best[l];
+    out[k] = { best, plays: Math.max(m.plays, v.plays), last: later(v.last, m.last) ? v.last : m.last };
+  }
+  return out;
+}
+
+/** An optional field, only when there is something in it. */
+const given = <K extends 'ideas' | 'kaji'>(key: K, v: AppState[K]): Partial<AppState> => (v ? { [key]: v } : {});
 
 /** The stories read, only when there are some (as for the review field). */
 const storiesField = (c: AppState['cerita']): Pick<AppState, 'cerita'> => (c ? { cerita: c } : {});
