@@ -200,6 +200,17 @@ const fits = (page) => page.evaluate(() => document.documentElement.scrollWidth 
     await page.waitForSelector('.kaji-all');
     assert(true, 'a block that is not finished shows the list');
 
+    // The concept ladders show how it is going.
+    await page.goto(BASE + '#/konsep/greetings-self');
+    await page.waitForSelector('.konsep-block');
+    assert((await page.$$('.konsep-how')).length > 0 && (await page.$$('.konsep-block[data-lang="ms"] .konsep-progress')).length === 1, 'the ladder marks the lines that were begun and has a bar');
+    assert(await fits(page), 'the ladder is no wider than the phone');
+    await shot('ladder');
+    await page.goto(BASE + '#/konsep');
+    await page.waitForSelector('.konsep-strong');
+    assert(/\d+ of \d+ are strong/.test(await page.locator('.konsep-strong').first().textContent()), 'the list counts the strong lines');
+    await shot('ladder-list');
+
     // The other interfaces and the English course.
     for (const [lang, course] of [['ja'], ['ms'], ['ja', 'en'], ['en', 'en']]) {
       await seed(page, learner(lang, [1, 2, 3], course));

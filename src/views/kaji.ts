@@ -11,7 +11,7 @@ import {
   TEST_SIZE, unfinished, wordStats, type Idea, type KajiLevel, type Stretch,
 } from '../core/kaji';
 import { nextChapter } from '../core/progress';
-import { dueConcepts, inCourse, type IdeaLevel } from '../core/review';
+import { dueConcepts, inCourse } from '../core/review';
 import type { Session } from '../core/session';
 import { update } from '../core/state';
 import { button, h, mount, progressBar } from '../core/ui';
@@ -19,7 +19,7 @@ import { conceptLabel, conceptRoute } from './semak';
 import { sessionMeta } from './session';
 import { checkpointBar, flamesText } from './stretch';
 import { runTest } from './ujian';
-import { topBar } from './widgets';
+import { ideaText, topBar } from './widgets';
 
 export interface KajiNav {
   go(route: string): void;
@@ -171,7 +171,6 @@ function wordsBox(x: Stretch): HTMLElement | null {
   );
 }
 
-const IDEA_ICON: Record<IdeaLevel, string> = { weak: '🔁', learning: '🌱', new: '○', solid: '✅' };
 /** Ideas shown before «Show the others». */
 const SHOWN = 5;
 
@@ -185,7 +184,7 @@ function ideasBox(x: Stretch, nav: KajiNav): HTMLElement | null {
     return h(
       'li',
       { class: 'semak-item kaji-idea', 'data-concept': i.concept, 'data-level': i.level },
-      h('div', { class: 'stack' }, h('span', null, conceptLabel(i.concept)), h('span', { class: 'small muted' }, `${IDEA_ICON[i.level]} ${t('kaji.idea.' + i.level)} · ${t('common.chapter', { n: i.chapter })}`)),
+      h('div', { class: 'stack' }, h('span', null, conceptLabel(i.concept)), h('span', { class: 'small muted' }, `${ideaText(i.level)} · ${t('common.chapter', { n: i.chapter })}`)),
       at ? h('button', { class: 'btn btn-small semak-go', type: 'button', 'aria-label': `${t('semak.practise')}: ${conceptLabel(i.concept)}`, onclick: () => nav.go(at) }, t('semak.practise') + ' ›') : null,
     );
   };

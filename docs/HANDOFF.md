@@ -519,6 +519,12 @@ Sam: «From the drills to have clearer notation that they are to pick», and «a
 - `src/views/ujian.ts` has one `runTest` for Ujian and Revision; the results now offer a way to practise each idea that went wrong.
 - Tests: `tests/unit/kaji.test.ts` (stretches, sessions and tests for every stretch of every course and level, levels, merging, old copies), `tests/e2e/kaji.cjs` (screenshots `docs/kaji/`), the `kaji` screens in `tests/e2e/a11y.mjs`. Not tried on a real phone; ja and ms wording are drafts.
 
+## Mastery on the concept ladders (29 Dec 2026, a pull request)
+
+- `src/core/mastery.ts` (reads only): `pointerLevel(ptr)` gives a ladder line `solid`, `learning`, `weak`, `new`, or null when nothing is recorded for it (Hanashishou lines, Lanjutan, Tahap 3, A·B·C). Trainer and drill lines: `ideaLevel` of the ideas behind the address (`routeConcepts`; a pack of steps is strong when every step is). Sentence patterns: built right `FRAME_STRONG` 3 times. Chapter and grammar-point lines: strong when a revision test over the chapter was passed, or its words and dialogue are done. ⚡ lines: the ⚡ stamp.
+- `src/views/konsep.ts` shows a mark beside a line that was begun, a bar per language once anything was, and «N of M are strong» on the list. `src/core/konsep.ts` still knows nothing of the learner (its test scans for it). `concepts.json` is unchanged (rule 10).
+- Tests: `tests/unit/mastery.test.ts`, a check in `tests/e2e/kaji.cjs`.
+
 ## Japanese support text (22 Dec 2026, a pull request)
 
 - Dialogue lines (`ja`), their wrong replies (`choices_ja`) and card notes (`note_ja`) have a Japanese draft, shown when the interface is Japanese (`lineMeaning` in `src/core/content.ts`; English where there is none).
