@@ -6,7 +6,7 @@ import { build, COURSE_PASSAGES, passageFor, seeded, shapeProblems } from '../..
 import { activities, buildSlides } from '../../src/core/classroom';
 import { firstStepsUrl, SCENES, sceneUrl } from '../../src/core/bridge';
 import hsIndex from '../../content/concepts/hanashishou-index.json';
-import { content, contentFor, setCourse, withCourse } from '../../src/core/content';
+import { content, contentFor, courseContent, setCourse, withCourse } from '../../src/core/content';
 import { course, COURSES, courseAvailable, readRoute, routeIn, savedCourse, stampCourse } from '../../src/core/course';
 import { setLang, t } from '../../src/core/i18n';
 import { awardStamps, chapterProgress, dialogueDone, dialogueKey, dialogueScore, isReady, knownCount, nextChapter, recordDialogue } from '../../src/core/progress';
@@ -22,7 +22,7 @@ import ms from '../../i18n/ms.json';
 const DAY = 86400000;
 const known = (): SrsState => ({ ease: 2.5, interval: 20, reps: 4, due: Date.now() - DAY, lapses: 0, last: Date.now() - 21 * DAY }) as unknown as SrsState;
 const english = contentFor('en');
-const malay = contentFor('ms');
+const malay = courseContent('ms');
 
 beforeEach(async () => {
   setCourse('ms');

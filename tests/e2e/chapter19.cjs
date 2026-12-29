@@ -1,6 +1,7 @@
 // End-to-end: the Malay chapters from 19 on (Sam, 24 Dec 2026: «Ok go ahead» to a trial chapter; 29 Dec: the rest), past the elementary level,
-// each with its drill and teacher page in the format of the other courses (content/ms/latihan, content/ms/guru). A learner:
-// the chapter page has its words, its drill button and both readings, and the dialogue plays. A teacher: every drill step plays to its
+// each with its drill and teacher page in the format of the other courses (content/ms/latihan, content/ms/guru). They show in teacher mode only
+// until a native reader has checked them (Sam, 24 and 29 Dec 2026). A learner reaches none of them and keeps what they had done in one.
+// Teacher mode: the chapter page has its words, its drill button and both readings, the dialogue plays, every drill step plays to its
 // summary, the class lesson takes the page and the drill steps, the page hides its answers until the key, and the prints carry every label.
 // The English chapters are covered with the other English chapters in english.cjs. Screenshots at 390×844 (or C19_SHOT_DIR) in ja and en.
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/chapter19.cjs
@@ -70,11 +71,54 @@ async function fits(page, what) {
   let N = 19;
   const shot = (name, o = {}) => page.screenshot({ path: path.join(OUT, `c${N}-${name}.png`), ...o });
   try {
+    // A learner who had already opened chapter 19: no list has it, every address says it is not open, and the record stays as it was.
+    const saved = () =>
+      page.evaluate(
+        () =>
+          new Promise((resolve, reject) => {
+            const req = indexedDB.open('katakata', 1);
+            req.onsuccess = () => {
+              const g = req.result.transaction('kv').objectStore('kv').get('state');
+              g.onsuccess = () => resolve(g.result);
+              g.onerror = () => reject(g.error);
+            };
+          }),
+      );
+    for (const lang of ['ja', 'en', 'ms']) {
+      await seed(page, lang, STUDENT);
+      const before = (await saved()).srs[first.cards[0].id];
+      assert(before && before.reps === 3, `the learner knows a word of chapter 19 (${lang})`);
+      await page.goto(BASE + '#/sedia');
+      await page.waitForSelector('.sedia-row');
+      assert((await page.locator('.sedia-row').count()) === 18, `a learner's list ends at chapter 18 (${lang})`);
+      for (const at of [`sedia/19`, `sedia/${LAST}`, 'bacaan/19', 'bacaan/19/2', 'latihan/c19', 'latihan/c19/a', 'guru/19', 'pelajaran/19']) {
+        await page.goto(BASE + '#/' + at);
+        await page.waitForSelector('.chapter-closed .course-turn-on');
+        assert(!(await page.locator('.chapter-closed').innerText()).includes('course.'), `#/${at} says the chapter is not open yet (${lang})`);
+      }
+      await fits(page, `the closed chapter (${lang})`);
+      await shot(`closed-${lang}`);
+      await page.goto(BASE + '#/konsep/ms-affixes');
+      await page.waitForSelector('.konsep-block');
+      const late = await page.locator('.konsep-block a').evaluateAll((as) => as.map((a) => a.getAttribute('href') || '').filter((x) => /^#\/(sedia|latihan)\/c?(19|[23]\d)/.test(x)));
+      assert(late.length === 0, `the concept ladder has no link to such a chapter (${lang})`);
+      assert(JSON.stringify((await saved()).srs[first.cards[0].id]) === JSON.stringify(before), `nothing the learner had done there is lost (${lang})`);
+    }
+    // One tap turns teacher mode on and opens the chapter asked for; English 19 needs no teacher mode.
+    await page.goto(BASE + '#/sedia/19');
+    await page.click('.chapter-closed .course-turn-on');
+    await page.waitForSelector('.latihan-btn');
+    assert((await page.locator('.screen').innerText()).includes(first.title.ms), 'the button turns teacher mode on and opens the chapter');
+    await seed(page, 'en', STUDENT);
+    await page.goto(BASE + '#/en/sedia/19');
+    await page.waitForSelector('.latihan-btn');
+    assert((await page.locator('.chapter-closed').count()) === 0, 'English chapter 19 is open to a learner');
+
     for (N = 19; N <= LAST; N++) {
       const pack = read(`ms/kelas/c${N}.json`);
       const drill = read(`ms/latihan/c${N}.json`);
       for (const lang of ['ja', 'en']) {
-        await seed(page, lang, STUDENT);
+        await seed(page, lang, TEACHER);
         await page.goto(BASE + `#/sedia/${N}`);
         await page.waitForSelector('.latihan-btn');
         const text = await page.locator('.screen').innerText();
@@ -103,7 +147,7 @@ async function fits(page, what) {
       await page.click('.summary .btn-primary');
       await page.waitForSelector('.home');
 
-      // A teacher: the drill steps, their cards and a round of each.
+      // The drill steps, their cards and a round of each.
       await seed(page, 'ja', TEACHER);
       for (const st of drill.steps) {
         await page.goto(BASE + `#/latihan/c${N}/${st.id}`);

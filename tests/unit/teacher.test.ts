@@ -3,7 +3,7 @@
 import 'fake-indexeddb/auto';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import * as db from '../../src/core/db';
 import { activities, buildSlides, ClassRun, optionCount, rightOption, type Slide } from '../../src/core/classroom';
 import { content } from '../../src/core/content';
@@ -133,6 +133,9 @@ describe('a class run never changes the learner', () => {
 });
 
 describe('class slides', () => {
+  // Every chapter, the ones that show in teacher mode only included.
+  beforeAll(() => setTeacher({ on: true }));
+  afterAll(() => setTeacher({ on: false }));
   const all = (act: Parameters<typeof buildSlides>[1]) => content.chapters.flatMap((c) => buildSlides({ kind: 'chapter', chapter: c.chapter }, act));
   it('dialogues: one slide per line, in order; a ⚡ reply step has three options and exactly one right', () => {
     for (const ch of content.chapters) {
@@ -571,6 +574,9 @@ describe('Warna & Saiz in class: ClassSource sifat, activities sifat and explore
 });
 
 describe('chapter dialogues have reply steps in class (Sam, 18 Nov 2026)', () => {
+  // Every chapter, the ones that show in teacher mode only included.
+  beforeAll(() => setTeacher({ on: true }));
+  afterAll(() => setTeacher({ on: false }));
   const dialogue = (n: number) => buildSlides({ kind: 'chapter', chapter: n }, 'dialogue');
   it('every line after the first is a reply step; the first stays a plain line; the slide count is the line count', () => {
     for (const ch of content.chapters) {
@@ -648,6 +654,9 @@ describe('chapter dialogues have reply steps in class (Sam, 18 Nov 2026)', () =>
 });
 
 describe('"All chapter words" is a class activity next to the Sedia Kelas words (Sam, 18 Nov 2026)', () => {
+  // Every chapter, the ones that show in teacher mode only included.
+  beforeAll(() => setTeacher({ on: true }));
+  afterAll(() => setTeacher({ on: false }));
   it('is offered right after Words for every chapter that has words of its own, with one slide per word', () => {
     for (const ch of content.chapters) {
       const acts = activities({ kind: 'chapter', chapter: ch.chapter });

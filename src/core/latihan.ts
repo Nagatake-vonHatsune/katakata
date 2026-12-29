@@ -5,7 +5,7 @@
 // a new course needs content only. tools/course-check.mjs holds every sentence to its chapter's words. A step is a concept of concept
 // review («latihan:en:c03a», review.ts): a miss comes back on «Practise again». Nothing else is recorded.
 // Route #/<lang>/latihan[/cNN[/<step>]].
-import { course, type Course } from './course';
+import { chapterOpen, course, type Course } from './course';
 import { itemId, join, type Meaning, type SilapDir, type SilapItem, type SilapStep } from './silap';
 
 /** A text in the three support languages. In the course's own language it is a cue (the situation), never the sentence. */
@@ -61,7 +61,7 @@ export interface LPack {
 const files = import.meta.glob<LPack>('../../content/*/latihan/c*.json', { eager: true, import: 'default' });
 const ALL: LPack[] = Object.values(files).filter((p) => p.status === 'live').sort((a, b) => a.chapter - b.chapter);
 
-export const drillPacks = (c: Course = course): LPack[] => ALL.filter((p) => p.lang === c);
+export const drillPacks = (c: Course = course): LPack[] => ALL.filter((p) => p.lang === c && chapterOpen(p.chapter, c));
 export const drillPack = (id: string | number, c: Course = course): LPack | undefined => drillPacks(c).find((p) => p.id === id || p.chapter === id);
 
 const mean = (t: LText): Meaning => ({ en: t.en, ja: t.ja, my: t.ms });
@@ -120,7 +120,7 @@ export const drillItem = (step: SilapStep, it: SilapItem): string => `latihan:${
 /** The drill step behind a concept («latihan:en:c03a»), or null for any other concept. */
 export function conceptDrill(concept: string): { pack: LPack; step: LStep } | null {
   const m = /^latihan:(\w+):(c\d\d)(\w+)/.exec(concept);
-  const pack = m && ALL.find((p) => p.lang === m[1] && p.id === m[2]);
+  const pack = m && ALL.find((p) => p.lang === m[1] && p.id === m[2] && chapterOpen(p.chapter, p.lang));
   const step = pack ? pack.steps.find((s) => s.id === m[3]) : undefined;
   return pack && step ? { pack, step } : null;
 }

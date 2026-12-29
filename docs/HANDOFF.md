@@ -401,6 +401,9 @@ Sam, 29 Dec 2026: «you may now resume everything full speed with my authorisati
   one is added. `SCENES` (`src/core/bridge.ts`) already names a Hanashishou scene for each English chapter to 36.
 - **`content/bridge/shared-cards.json` is generated:** `npm run cards:shared` after a Malay chapter goes in (the scene words it teaches, so a learner keeps their schedule).
   `core.test.ts` fails when it is out of date.
+- **Malay chapters from 19 on are in teacher mode only** until a native reader has checked them (Sam, 24 and 29 Dec 2026): `openTo: 18` on the Malay line of `COURSES`
+  (`src/core/course.ts`). `contentFor` leaves the later chapters out for a learner, and the readings, stories, drills and ladder links ask `chapterOpen`; `courseContent`
+  has every chapter. A scene word that a closed chapter teaches keeps that chapter card's schedule: the scene's card stands in for it. To open chapters, raise the number.
 - **The di- form and the bare form of a taught meN- verb** need no row of their own from chapter 19 on (`object_voice` in `content/rules/stage-rules.json`; Sam, 29 Dec 2026:
   «Yes, accept them»): with «menyelesaikan» placed, «diselesaikan» and «yang kami selesaikan» pass. Chapters 1 to 18 are as strict as before. The bare form comes from the
   verb row's own root, so a new meN- row needs its Root (KD4) cell.
