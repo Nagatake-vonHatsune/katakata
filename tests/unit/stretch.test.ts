@@ -110,7 +110,7 @@ describe('⚡ content', () => {
 
 describe('🔥 checkpoints', () => {
   it('three per chapter (prep, the dialogue, every word), two for chapter 18 (no cards of its own)', () => {
-    for (const ch of content.chapters.filter((c) => c.chapter < 18))
+    for (const ch of content.chapters.filter((c) => c.chapter !== 18))
       expect(checkpoints(ch.chapter, defaultState()).map((c) => c.kind), `chapter ${ch.chapter}`).toEqual(['ready', 'dialogue', 'chapter']);
     expect(checkpoints(18, defaultState()).map((c) => c.kind)).toEqual(['ready', 'dialogue']);
   });
@@ -700,10 +700,10 @@ describe("Build B3 (Sam's answers of 17 Nov 2026)", () => {
   });
 
   it('adds placement batch 2 to Jambatan: every new Jambatan row has one card in the scene its place names; «bisnes» is paired with «perniagaan»', () => {
-    const rows = ledger.split('\n').filter((l) => /^L-(18[2-9]\d|181[7-9]|19\d\d|20\d\d),/.test(l) && /,Jambatan · /.test(l));
+    const rows = ledger.split('\n').filter((l) => /^L-(18[2-9]\d|181[7-9]|19\d\d|20\d\d),/.test(l) && /,(Ch\d+; )?Jambatan · /.test(l));
     expect(rows.length).toBe(210); // 211 until L-1841 «fon» was retired (Sam, 11 Dec 2026)
     for (const r of rows) {
-      const id = r.match(/,(ms-j-[a-z-]+-\d+),Jambatan · ([^,]+),/)!;
+      const id = r.match(/[,"](ms-j-[a-z-]+-\d+)(?:, ms-c\d+-\d+")?,(?:Ch\d+; )?Jambatan · ([^,]+),/)!;
       expect(id, r.slice(0, 40)).toBeTruthy();
       const c = content.cards.get(id[1])!;
       const scene = content.scenes.find((s) => `dunia-${s.id}` === c.scene)!;

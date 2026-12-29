@@ -4,16 +4,19 @@ import { gapKey, gapParts, hasCourseGuru, loadCourseGuru, plainLine, testFull } 
 
 describe('course teacher pages', () => {
   it('every English chapter has one, and no other chapter or course does', async () => {
-    for (let n = 1; n <= 18; n++) {
+    for (let n = 1; n <= 19; n++) {
       expect(hasCourseGuru(n, 'en')).toBe(true);
       const g = (await loadCourseGuru(n, 'en'))!;
       expect(g.chapter).toBe(n);
       expect(gapKey(g).length).toBeGreaterThanOrEqual(5);
       for (const x of g.test) expect(testFull(x)).not.toContain('_');
     }
-    expect(hasCourseGuru(19, 'en')).toBe(false);
+    expect(hasCourseGuru(20, 'en')).toBe(false);
     expect(hasCourseGuru(1, 'ms')).toBe(false);
-    expect(await loadCourseGuru(19, 'en')).toBeUndefined();
+    // Malay chapters 1 to 18 have the Guru files of content/guru/ms; from 19 on, a page in this format.
+    expect(hasCourseGuru(18, 'ms')).toBe(false);
+    expect(hasCourseGuru(19, 'ms')).toBe(true);
+    expect(await loadCourseGuru(20, 'en')).toBeUndefined();
   });
   it('splits a line into what is said and what is a gap', () => {
     expect(gapParts("I'm [[fine]], thank you.")).toEqual([{ text: "I'm ", gap: false }, { text: 'fine', gap: true }, { text: ', thank you.', gap: false }]);

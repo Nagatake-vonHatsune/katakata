@@ -67,7 +67,7 @@ export function jaSupport({ write = false } = {}) {
   const stale = [];
   const behind = [];
   const ids = new Set();
-  for (const file of walk(join(root, 'content/ms'))) {
+  for (const file of walk(join(root, 'content/ms')).filter((f) => !/[\\/](latihan|guru)[\\/]c\d\d\.json$/.test(f))) {
     const text = readFileSync(file, 'utf8');
     const pack = JSON.parse(text);
     for (const x of [...pack.cards, ...(pack.scenario?.lines ?? [])]) ids.add(x.id);
