@@ -9,7 +9,7 @@ import { speak } from '../../core/tts';
 import { add, h } from '../../core/ui';
 import { audioButtons } from '../../views/widgets';
 import type { Game, GameContext, StepResult } from '../game';
-import { logMistake } from '../../core/mistakes';
+import { logAnswer } from '../../core/mistakes';
 import { actionLine } from '../../views/action';
 
 type ReplyStep = Extract<Step, { kind: 'reply' }>;
@@ -54,7 +54,7 @@ function run(step: ReplyStep, ctx: GameContext): Promise<StepResult> {
     const finish = (correct: boolean, chosen?: HTMLButtonElement, pick?: string, why?: string) => {
       if (done) return;
       done = true;
-      if (!correct) logMistake({ id: answer.id, game: 'reply', answer: pick ?? null, right: answer.ms });
+      logAnswer(correct, { id: answer.id, game: 'reply', answer: pick ?? null, right: answer.ms });
       list.querySelectorAll<HTMLButtonElement>('button').forEach((b) => {
         b.disabled = true;
         if (b.dataset.right === '1') b.classList.add(correct ? 'opt-correct' : 'opt-answer');

@@ -21,7 +21,10 @@
    chapter behind teacher mode (Sam, 29 Dec 2026: «no need teacher mode lock let it be open keep this as a standing rule»).
 8. **Before you push:** `npm run check`, then the e2e scripts listed in HANDOFF.md ("Checks") against `npx vite preview --port 4173`.
    Do not commit regenerated screenshots unless the screen they show changed.
-9. Free, offline, no accounts, no analytics, no runtime services. Class runs and the Guru area never read or write learner data.
+9. Free, offline, no accounts, no analytics, no runtime services. Class runs and the Guru area write nothing to anyone's learner data by
+   themselves. Only while the teacher records a class with a student (`src/core/classlog.ts`, [docs/CLASS-REPORTS.md](docs/CLASS-REPORTS.md)) do they
+   go in that student's class record, and a wrong answer in it joins that student's own mistakes and review (Sam, 29 Dec 2026). Student names and
+   records stay on the device; they leave it only in a file or link the teacher makes, and never go in the repo or its tests.
    One exception (Sam, 22 Dec 2026): the ⚑ flag posts a report to the teacher's Google Form, only when someone presses
    Send, with the six fields in [docs/FEEDBACK-LEDGER.md](docs/FEEDBACK-LEDGER.md) and nothing else (names redacted).
    Keep it that way: no other address, no automatic sending, no learner record. Fixes from that sheet are made only when

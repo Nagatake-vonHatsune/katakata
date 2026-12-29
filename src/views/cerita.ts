@@ -11,6 +11,7 @@ import { getLang, t } from '../core/i18n';
 import { nextChapter } from '../core/progress';
 import { state, update } from '../core/state';
 import { speak, speakLines, stopSpeech } from '../core/tts';
+import { classResult } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { actionLine } from './action';
 import { meaning, questionsSection } from './bacaan';
@@ -131,6 +132,7 @@ function renderStory(root: HTMLElement, go: Go, s: Story): void {
     const right = quiz.shown.questions.filter((q, i) => quiz.picked[i] === q.answer).length;
     // Read together in class: the learner's own list of stories stays as it is.
     if (!lessonOpen()) update((st) => recordStory(st, s, right));
+    classResult({ right, total: quiz.shown.questions.length });
     drawEnd();
   };
 

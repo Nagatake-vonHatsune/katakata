@@ -11,6 +11,7 @@ import { currentChapter } from '../core/progress';
 import { SET_EMOJI, SET_WORDS, SIMPULAN_SETS, idiomsOf, meaningText, simpulanRound, type Idiom, type SimpulanQuestion, type SimpulanSet } from '../core/simpulan';
 import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
+import { classAnswer } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { ladderLinks } from './konsep';
 import { topBar } from './widgets';
@@ -208,6 +209,7 @@ function options(q: SimpulanQuestion, finish: (ok: boolean, chosen: string) => v
       const ok = k === q.answer;
       b.classList.add(ok ? 'opt-correct' : 'opt-chosen');
       if (!ok) list.children[q.answer].classList.add('opt-answer');
+      classAnswer({ id: `simpulan:${q.idiom.id}`, ok, text: q.idiom.ms, meaning: q.idiom.meaning, answer: optionText(q, o) });
       finish(ok, o);
     });
     list.append(b);

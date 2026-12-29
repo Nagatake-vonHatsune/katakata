@@ -4,7 +4,7 @@ import { isDue, isKnown, weakness } from './srs';
 import { state } from './state';
 import { shuffle } from './ui';
 import type { AppState, Card, ScenarioLine } from './types';
-import { dialogueKey, dialogueReplyIds, nextChapter, stretchPack } from './progress';
+import { dialogueKey, dialogueReplyIds, nextChapter, startChapter, stretchPack } from './progress';
 
 export type Step =
   | { kind: 'intro'; cardId: string }
@@ -56,6 +56,11 @@ export function dueIds(s: AppState = state, now = new Date()): string[] {
 
 export function newIds(n: number, s: AppState = state, pool: string[] = content.path): string[] {
   const out: string[] = [];
+  // A learner who starts at a later chapter gets the path from that chapter's own first word on, then the part before it.
+  const from = pool === content.path ? startChapter(s) : 0;
+  const core = from ? content.chapters.find((c) => c.chapter === from)!.sedia_kelas.cards.map(srsKey) : [];
+  const at = from ? pool.findIndex((id) => core.includes(id) && !content.sceneHome.has(id) && content.cards.get(id)?.chapter === from) : 0;
+  if (at > 0) pool = [...pool.slice(at), ...pool.slice(0, at)];
   for (const raw of pool) {
     const id = srsKey(raw);
     if (!s.srs[id] && !out.includes(id)) out.push(id);

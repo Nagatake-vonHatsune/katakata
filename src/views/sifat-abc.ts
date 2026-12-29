@@ -13,6 +13,7 @@ import {
 } from '../core/sifat-abc';
 import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
+import { classAnswer } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { readingBox } from './nombor';
 import { abcPicture } from './sifat-pictures';
@@ -171,6 +172,7 @@ function options(q: AbcQuestion, finish: (ok: boolean) => void): HTMLElement {
       const ok = k === q.answer;
       b.classList.add(ok ? 'opt-correct' : 'opt-chosen');
       if (!ok) list.children[q.answer].classList.add('opt-answer');
+      classAnswer({ id: `abc:${q.step}:${q.reading.text}`, ok, text: q.reading.text, meaning: q.meaning, ...(typeof o === 'string' ? { answer: o } : {}) });
       finish(ok);
     });
     list.append(b);
@@ -196,6 +198,7 @@ function builder(q: AbcQuestion, finish: (ok: boolean) => void): HTMLElement {
     check.disabled = true;
     const ok = buildMatches(q, built.map((b) => b.w));
     answer.classList.add(ok ? 'nm-built-ok' : 'nm-built-no');
+    classAnswer({ id: `abc:${q.step}:${q.reading.text}`, ok, text: q.reading.text, meaning: q.meaning, answer: built.map((b) => b.w).join(' ') });
     finish(ok);
   }, 'btn btn-primary btn-wide nm-check');
   return h('div', { class: 'stack nm-builder', 'data-answer': q.accept![0] }, answer, bankRow, h('div', { class: 'row' }, button(t('nm.clear'), () => !done && (bank.push(...built.splice(0)), draw()), 'btn btn-ghost'), check));

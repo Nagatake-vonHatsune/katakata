@@ -4,6 +4,7 @@
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
 import { drillItem, drillPack, drillPacks, drillSource, drillStep, drillSteps, type LPack, type LText } from '../core/latihan';
+import { classOnlyAnswer } from '../core/classlog';
 import { recordAnswer } from '../core/review';
 import { stopSpeech } from '../core/tts';
 import { h, mount } from '../core/ui';
@@ -27,7 +28,7 @@ export const trainer = (): SilapTrainer => ({
   slip: (s, note, w) => tell(drillSource(s).pack.slips[note]).replaceAll('{w}', w),
   itemOf: drillItem,
   answered: (s, it, ok, said) => {
-    if (!lessonOpen()) recordAnswer(ok, { id: drillItem(s, it), game: 'latihan', answer: said, right: it.ms });
+    (lessonOpen() ? classOnlyAnswer : recordAnswer)(ok, { id: drillItem(s, it), game: 'latihan', answer: said, right: it.ms });
   },
 });
 

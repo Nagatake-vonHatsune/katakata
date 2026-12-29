@@ -20,6 +20,8 @@ import { teacher } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount, toast } from '../core/ui';
 import type { ClassActivity, ClassSource } from '../core/classroom';
+import { classAutoStart } from '../core/classlog';
+import { classTalkCard, classTalkMark } from './classlog';
 import { stepLabel } from './lesson';
 import { setTeacherMode } from './teacher';
 import { topBar } from './widgets';
@@ -189,6 +191,7 @@ function planScreen(root: HTMLElement, nav: KilatNav, now: KilatNow, focus?: str
     if (running) return nav.go('kilat/now');
     const wasOff = !teacher.on;
     if (wasOff) await setTeacherMode(true);
+    classAutoStart(); // with a student in use, the class goes into their record
     saveHistory(remember(plan, kilatHistory()));
     saveKilat({ ...goPart(now, 0, Date.now()), ...(wasOff ? { wasOff: true as const } : {}) });
     nav.go('kilat/now');
@@ -402,6 +405,7 @@ function talkScreen(root: HTMLElement, nav: KilatNav, now: KilatNow, stepIndex: 
   stopSpeech();
   const { task, cards } = step;
   const card = cards[at];
+  classTalkCard(task, () => talkTitle(task), card);
   const key = `${now.part}:${stepIndex}:${at}`;
   const draw = (x: KilatNow, i = at, o = open, hid = hidden): void => talkScreen(root, nav, x, stepIndex, i, o, hid);
   const next = (x: KilatNow): void => {
@@ -409,6 +413,7 @@ function talkScreen(root: HTMLElement, nav: KilatNav, now: KilatNow, stepIndex: 
     else nav.go('kilat/now');
   };
   const mark = (ok: boolean): void => {
+    if (now.marks[key] === undefined) classTalkMark(card, ok);
     const x = { ...now, marks: { ...now.marks, [key]: ok } };
     saveKilat(x);
     next(x);
