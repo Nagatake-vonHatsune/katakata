@@ -11,6 +11,7 @@ import { getLang, t } from '../core/i18n';
 import { IMB_PART_MS, type ImbPart } from '../core/imbuhan';
 import { BOOKLET_KINDS, BOOKLET_VERSIONS, bookletFor, bookletRoute, parseBookletArg } from '../core/booklet';
 import { conceptDrill } from '../core/latihan';
+import { kilatUnderWay } from '../core/kilat-store';
 import { goStage, lessonPlan, parsePlace, placeFor, stepCount, STAGES, type Lesson, type LessonPlace, type LessonStep } from '../core/lesson';
 import { silapStep, SILAP_PACK_ICON, SILAP_PACK_MS, type SilapPackId } from '../core/silap';
 import { teacher } from '../core/teacher';
@@ -23,8 +24,8 @@ import { topBar } from './widgets';
 
 export interface LessonNav {
   go(route: string): void;
-  /** A class run that returns to this lesson when it ends. */
-  runLessonStep(src: ClassSource, activity: ClassActivity, limit: number | undefined, chapter: number): void;
+  /** A class run that returns to `back` (this lesson) when it ends. */
+  runLessonStep(src: ClassSource, activity: ClassActivity, limit: number | undefined, back: string): void;
 }
 
 /** The lesson in progress, one per course. */
@@ -151,7 +152,7 @@ function lessonScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson): void {
   const startStep = (step: LessonStep) => {
     savePlace(place);
     stopClock();
-    if (step.kind === 'class') nav.runLessonStep(step.src, step.activity, step.limit, n);
+    if (step.kind === 'class') nav.runLessonStep(step.src, step.activity, step.limit, `pelajaran/${n}`);
     else nav.go(step.route);
   };
 
@@ -235,23 +236,30 @@ function lessonScreen(root: HTMLElement, nav: LessonNav, lesson: Lesson): void {
   draw();
 }
 
-/** True while a class lesson is under way in this tab: its practice screens are the class's, so they write nothing. */
+/** True while a class lesson or a quick class is under way in this tab: its practice screens are the class's, so they write nothing. */
 export function lessonOpen(): boolean {
   const place = loadPlace();
-  return teacher.on && !!place && !!lessonPlan(place.chapter);
+  return teacher.on && (!!kilatUnderWay() || (!!place && !!lessonPlan(place.chapter)));
 }
 
 /** The floating chip on a practice-only screen opened from a lesson: one tap back to the lesson. */
 export function lessonChip(go: (r: string) => void): void {
   document.getElementById('lesson-chip')?.parentElement?.remove();
   const route = readRoute(location.hash.replace(/^#\/?/, ''), course).route.split('/')[0];
+  if (!teacher.on || route === 'pelajaran' || route === 'kilat' || route === '') return;
   const place = loadPlace();
-  if (!teacher.on || !place || route === 'pelajaran' || route === '' || !lessonPlan(place.chapter)) return;
+  const quick = kilatUnderWay();
+  const lesson = place && lessonPlan(place.chapter) ? place : null;
+  if (!lesson && !quick) return;
+  // The one the teacher was in last.
+  const toQuick = !!quick && (!lesson || quick.since >= lesson.since);
   document.body.append(
     h(
       'nav',
       { 'aria-label': t('lesson.title') },
-      h('button', { id: 'lesson-chip', class: 'lesson-chip', type: 'button', onclick: () => go(`pelajaran/${place.chapter}`) }, '📋 ', t('lesson.chip', { n: place.chapter })),
+      toQuick
+        ? h('button', { id: 'lesson-chip', class: 'lesson-chip', type: 'button', onclick: () => void (location.hash = '#/' + routeIn(quick.plan.course, 'kilat/now')) }, '⚡ ', t('kilat.chip'))
+        : h('button', { id: 'lesson-chip', class: 'lesson-chip', type: 'button', onclick: () => go(`pelajaran/${lesson!.chapter}`) }, '📋 ', t('lesson.chip', { n: lesson!.chapter })),
     ),
   );
 }
