@@ -95,6 +95,7 @@ const ROUNDS = [
     for (const [route, start] of ROUNDS) {
       await page.goto(BASE + '#/');
       await page.goto(BASE + '#/' + route);
+      await page.locator(start).first().waitFor({ timeout: 10000 }).catch(() => null); // the app may still be starting after the reload
       if (!(await page.locator(start).count())) throw new Error(`no Play on ${route}: ${await page.evaluate(() => location.hash)}`);
       await page.locator(start).first().click();
       await page.waitForSelector('.nm-round [data-action]');

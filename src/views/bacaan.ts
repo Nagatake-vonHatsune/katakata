@@ -11,6 +11,7 @@ import { squash } from '../core/ja';
 import { build, passageFor, seeded, visitQuestions, type BPassage, type ShownLine, type ShownPassage } from '../core/bacaan';
 import { freshPick } from '../core/fresh';
 import { speak, stopSpeech } from '../core/tts';
+import { classAnswer, classOn } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { topBar } from './widgets';
 import { VISUAL_SIZE, bacaanVisual, visualAlt, visualSrc, visualSrcSet } from '../core/visuals';
@@ -179,6 +180,12 @@ function label(l: ShownLine): HTMLElement {
   return h('span', null, h('span', { lang: course }, l.ms), m && squash(m) !== squash(l.ms) ? h('span', { class: 'muted small' }, ' · ' + m) : null);
 }
 
+/** An answer to a question on a text, for the class record (it counts nowhere else). */
+function noteTextAnswer(q: ShownPassage['questions'][number], opts: ShownLine[], j: number): void {
+  if (!classOn()) return;
+  classAnswer({ id: `text:${q.q.ms}`, ok: j === q.answer, text: q.lead ? `${t(q.lead)} ${q.q.ms}` : q.q.ms, ...(q.q.en ? { meaning: { en: q.q.en, ...(q.q.ja ? { ja: q.q.ja } : {}) } } : {}), answer: opts[j].ms, right: opts[q.answer].ms });
+}
+
 /** The questions under a text (Cerita uses them too). `onPick` runs after an answer, with the question's place in the list. */
 export function questionsSection(shown: Pick<ShownPassage, 'questions'>, v: Pick<View, 'picked'>, onPick: (i: number) => void): HTMLElement {
   const done = v.picked.filter((x) => x !== null).length;
@@ -204,7 +211,7 @@ export function questionsSection(shown: Pick<ShownPassage, 'questions'>, v: Pick
               const state = pickedNow === null ? '' : j === q.answer ? ' correct' : j === pickedNow ? ' wrong' : '';
               return h(
                 'button',
-                { class: 'btn btn-small bacaan-option' + state, type: 'button', disabled: pickedNow !== null, 'data-i': String(j), onclick: () => ((v.picked[i] = j), onPick(i)) },
+                { class: 'btn btn-small bacaan-option' + state, type: 'button', disabled: pickedNow !== null, 'data-i': String(j), onclick: () => ((v.picked[i] = j), noteTextAnswer(q, opts, j), onPick(i)) },
                 q.kind === 'truefalse' ? o.ms : label(o),
               );
             }),

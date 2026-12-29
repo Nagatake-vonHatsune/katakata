@@ -6,6 +6,7 @@ import { kanaOf } from '../core/ja';
 import { webCard } from '../core/jaring';
 import { change, isNote, moneyLabel, purseOf, shopFor, showMoney, visit, type KedaiShop, type Purchase } from '../core/kedai';
 import { speak, stopSpeech } from '../core/tts';
+import { classAnswer } from '../core/classlog';
 import { button, h, mount, progressBar } from '../core/ui';
 import { actionLine } from './action';
 import { topBar } from './widgets';
@@ -81,6 +82,7 @@ function play(root: HTMLElement, go: Go): void {
           onclick: (e: Event) => {
             const b = e.currentTarget as HTMLButtonElement;
             if (k !== p.answer) {
+              if (first) classAnswer({ id: `kedai:${p.order}`, ok: false, text: p.order, answer: o });
               first = false;
               b.disabled = true;
               b.classList.add('opt-chosen');
@@ -88,7 +90,10 @@ function play(root: HTMLElement, go: Go): void {
               note.replaceChildren(h('p', { class: 'feedback neutral' }, t('kedai.try_again')), ...(what ? [h('p', { class: 'small' }, h('b', { lang: course }, o), ' · ', what)] : []));
               return;
             }
-            if (first) counters++;
+            if (first) {
+              counters++;
+              classAnswer({ id: `kedai:${p.order}`, ok: true, text: p.order });
+            }
             opts.forEach((x) => (x.disabled = true));
             b.classList.add('opt-correct');
             order.replaceChildren(p.order);

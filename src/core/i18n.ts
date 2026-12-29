@@ -22,6 +22,17 @@ export function setLang(l: Lang): void {
   document.documentElement.lang = l;
 }
 
+/** What `fn` writes with t(), in each interface language (a class record keeps a title in all three, so its report can be in any). */
+export function inEveryLang(fn: () => string): { en: string; ja: string; ms: string } {
+  const was = lang;
+  const say = (l: Lang): string => ((lang = l), fn());
+  try {
+    return { en: say('en'), ja: say('ja'), ms: say('ms') };
+  } finally {
+    lang = was;
+  }
+}
+
 export function getLang(): Lang {
   return lang;
 }
