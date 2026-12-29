@@ -80,7 +80,7 @@ export const coursePrefix = (c: Course = course): string => (c === DEFAULT_COURS
 export const stampCourse = (s: { course?: string }): Course => (isCourse(s.course) ? s.course : DEFAULT_COURSE);
 
 /** Screens that belong to a course: «#/en/sedia/1» is the English chapter 1, «#/sedia/1» the Malay one. */
-const COURSE_ROUTES = new Set(['', 'sedia', 'ulang', 'main', 'jaring', 'kedai', 'cakap', 'laju', 'bacaan', 'cerita', 'rekod', 'pelajaran', 'latihan', 'ujian', 'kaji', 'guru']);
+const COURSE_ROUTES = new Set(['', 'sedia', 'ulang', 'main', 'jaring', 'kedai', 'cakap', 'laju', 'bacaan', 'cerita', 'rekod', 'pelajaran', 'kilat', 'latihan', 'ujian', 'kaji', 'guru']);
 /** Screens shared by every course: they keep the course they were opened from. */
 const SHARED_ROUTES = new Set(['settings', 'students', 'tanya', 'semak', 'konsep']);
 
