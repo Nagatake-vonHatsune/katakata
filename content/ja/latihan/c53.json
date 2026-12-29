@@ -1,0 +1,1274 @@
+{
+ "slip_words": [
+  "なり",
+  "{倒|たお}れ",
+  "{流出|りゅうしゅつ}し",
+  "{間違|まちが}い",
+  "{値段|ねだん}",
+  "{結果|けっか}",
+  "{1回|いっかい}",
+  "{子|こ}ども",
+  "{引退|いんたい}",
+  "{入院|にゅういん}"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c53",
+ "chapter": 53,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🩺",
+ "title": {
+  "text": "{機械|きかい}‿と {人|ひと}",
+  "meaning": {
+   "en": "It might well, no denying, never mind, no exaggeration, down to, forced to, and what it means",
+   "ja": "「かねない」「否めない」「はともかく」「過言ではない」「に至るまで」「を余儀なくされる」「というものだ」",
+   "ms": "Mungkin akan, tidak dapat dinafikan, ketepikan, tidak keterlaluan, sehinggalah, terpaksa, dan itulah maknanya"
+  }
+ },
+ "slips": {
+  "kane": {
+   "en": "Something bad may happen: the verb without ます + かねません.",
+   "ja": "悪いことになりそうなときは「ますをとった形＋かねません」です。",
+   "ms": "Perkara buruk mungkin berlaku: kata kerja tanpa ます + かねません."
+  },
+  "kaneru": {
+   "en": "かねます is the opposite: “I'm afraid I can't”.",
+   "ja": "「かねます」は反対に「できません」という意味です。",
+   "ms": "かねます sebaliknya bermaksud “tidak dapat”."
+  },
+  "tomo": {
+   "en": "“Leave that aside” is はともかく.",
+   "ja": "「それは今は考えないで」は「はともかく」です。",
+   "ms": "“Ketepikan itu dahulu” ialah はともかく."
+  },
+  "mada": {
+   "en": "A lesser evil that one could bear: ならまだしも.",
+   "ja": "「それならまだいいが」は「ならまだしも」です。",
+   "ms": "Keburukan yang lebih ringan: ならまだしも."
+  },
+  "itaru": {
+   "en": "Right down to the last thing: に{至|いた}るまで.",
+   "ja": "「細かい所まで全部」は「に至るまで」です。",
+   "ms": "Sehingga yang terakhir: に{至|いた}るまで."
+  },
+  "yogi": {
+   "en": "No choice left: a noun + を{余儀|よぎ}なくされます.",
+   "ja": "ほかに方法がないときは「名詞＋を余儀なくされます」です。",
+   "ms": "Tiada pilihan: kata nama + を{余儀|よぎ}なくされます."
+  },
+  "mono": {
+   "en": "What a thing truly is: それが {家族|かぞく}というものです.",
+   "ja": "「それが当然だ」は「というものです」です。",
+   "ms": "Hakikat sesuatu: それが {家族|かぞく}というものです."
+  },
+  "ina": {
+   "en": "Admitting a fact: 〜ことは {否|いな}めません.",
+   "ja": "事実を認めるときは「ことは否めません」です。",
+   "ms": "Mengakui fakta: 〜ことは {否|いな}めません."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{事故|じこ}に なりかねません",
+   "about": {
+    "en": "Something bad may come of it",
+    "ja": "悪いことになるかもしれない",
+    "ms": "Mungkin membawa keburukan"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{事故|じこ}に なりかねない ・ {間違|まちが}いかねない ・ {遅|おく}れた ことは {否|いな}めない",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Only for bad outcomes. For a good one, say 〜かもしれません.",
+     "ja": "悪い結果だけに使います。よいことは「かもしれません」です。",
+     "ms": "Hanya untuk akibat buruk. Untuk yang baik, guna 〜かもしれません."
+    },
+    {
+     "en": "Don't mix it up with 〜かねます, a polite “I can't”: お{答|こた}えしかねます.",
+     "ja": "「お答えしかねます」は「答えられません」のていねいな言い方です。",
+     "ms": "Jangan keliru dengan 〜かねます, “tidak dapat” yang sopan: お{答|こた}えしかねます."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "この まま‿では、{大|おお}きな {事故|じこ}‿に ",
+      "なりかねません",
+      "。"
+     ],
+     "meaning": {
+      "en": "As it is, this could turn into a serious accident.",
+      "ja": "古い橋を調べた人が言います",
+      "ms": "Kalau dibiarkan, ini boleh menjadi kemalangan besar."
+     },
+     "wrong": [
+      [
+       "なるかねません",
+       "kane"
+      ],
+      [
+       "なりかねます",
+       "kaneru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{計画|けいかく}‿が {遅|おく}れて いる こと‿は ",
+      "{否|いな}めません",
+      "。"
+     ],
+     "meaning": {
+      "en": "It can't be denied that the plan is behind.",
+      "ja": "会議で、部長が認めます",
+      "ms": "Tidak dapat dinafikan rancangan itu lewat."
+     },
+     "wrong": [
+      [
+       "{過言|かごん}ではありません",
+       "ina"
+      ],
+      [
+       "{限|かぎ}りません",
+       "ina"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "そんな こと‿を {言|い}えば、{友|とも}だち‿を ",
+      "{失|うしな}いかねません",
+      "。"
+     ],
+     "meaning": {
+      "en": "Say a thing like that, and you could lose your friends.",
+      "ja": "怒っている弟に言います",
+      "ms": "Kalau cakap begitu, awak mungkin kehilangan kawan."
+     },
+     "wrong": [
+      [
+       "{失|うしな}うかねません",
+       "kane"
+      ],
+      [
+       "{失|うしな}いかねます",
+       "kaneru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会社|かいしゃ}‿の {発表|はっぴょう}‿に {矛盾|むじゅん}‿が ある こと‿は ",
+      "{否|いな}めません",
+      "。"
+     ],
+     "meaning": {
+      "en": "There's no denying that the company's statement contradicts itself.",
+      "ja": "事故の発表を聞きました",
+      "ms": "Tidak dapat dinafikan kenyataan syarikat itu bercanggah."
+     },
+     "wrong": [
+      [
+       "{過言|かごん}ではありません",
+       "ina"
+      ],
+      [
+       "{限|かぎ}りません",
+       "ina"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{飲|の}みすぎる‿と、{体|からだ}‿を ",
+      "{壊|こわ}しかねません",
+      "。"
+     ],
+     "meaning": {
+      "en": "Drink too much, and you could ruin your health.",
+      "ja": "医師が、父に言います",
+      "ms": "Kalau terlalu banyak minum, badan boleh rosak."
+     },
+     "wrong": [
+      [
+       "{壊|こわ}すかねません",
+       "kane"
+      ],
+      [
+       "{壊|こわ}しかねます",
+       "kaneru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{医療|いりょう}‿の {費|ひ}{用|よう}‿が {増|ふ}えて いる こと‿は ",
+      "{否|いな}めません",
+      "。"
+     ],
+     "meaning": {
+      "en": "It can't be denied that the cost of medical care is rising.",
+      "ja": "国の会議の話です",
+      "ms": "Tidak dapat dinafikan kos perubatan semakin meningkat."
+     },
+     "wrong": [
+      [
+       "{過言|かごん}ではありません",
+       "ina"
+      ],
+      [
+       "{限|かぎ}りません",
+       "ina"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この うわさ‿は、{会社|かいしゃ}‿の {信用|しんよう}‿を ",
+      "{脅|おびや}かしかねません",
+      "。"
+     ],
+     "meaning": {
+      "en": "This rumour could threaten the company's good name.",
+      "ja": "会社の会議です",
+      "ms": "Khabar angin ini boleh mengancam nama baik syarikat."
+     },
+     "wrong": [
+      [
+       "{脅|おびや}かすかねません",
+       "kane"
+      ],
+      [
+       "{脅|おびや}かしかねます",
+       "kaneru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{私|わたし}‿にも {責任|せきにん}‿が ある こと‿は ",
+      "{否|いな}めません",
+      "。"
+     ],
+     "meaning": {
+      "en": "I can't deny that I too am responsible.",
+      "ja": "失敗について話しています",
+      "ms": "Tidak dapat dinafikan saya juga bertanggungjawab."
+     },
+     "wrong": [
+      [
+       "{過言|かごん}ではありません",
+       "ina"
+      ],
+      [
+       "{限|かぎ}りません",
+       "ina"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{暗|くら}い {道|みち}‿で {走|はし}る‿と、",
+      "けが‿を しかねません",
+      "。"
+     ],
+     "meaning": {
+      "en": "Run on a dark road and you could get hurt.",
+      "ja": "夜、走りに行く友人に言います",
+      "ms": "Berlari di jalan gelap boleh mendatangkan kecederaan."
+     },
+     "wrong": [
+      [
+       "けが‿を するかねません",
+       "kane"
+      ],
+      [
+       "けが‿を しかねます",
+       "kaneru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{技術|ぎじゅつ}‿が {進歩|しんぽ}した こと‿は ",
+      "{否|いな}めません",
+      "。"
+     ],
+     "meaning": {
+      "en": "There's no denying that technology has advanced.",
+      "ja": "反対する人も、認めて言います",
+      "ms": "Tidak dapat dinafikan teknologi sudah maju."
+     },
+     "wrong": [
+      [
+       "{過言|かごん}ではありません",
+       "ina"
+      ],
+      [
+       "{限|かぎ}りません",
+       "ina"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{情報|じょうほう}‿が ",
+      "{流出|りゅうしゅつ}し‿かねない",
+      " ので、{気|き}を つけて ください。"
+     ],
+     "meaning": {
+      "en": "Take care: information could leak.",
+      "ja": "会社で、メールの使い方を教えます",
+      "ms": "Berhati-hati, maklumat mungkin bocor."
+     },
+     "wrong": [
+      [
+       "{流出|りゅうしゅつ}する‿かねない",
+       "kane"
+      ],
+      [
+       "{流出|りゅうしゅつ}しかねる",
+       "kaneru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昔|むかし}‿より {忙|いそが}しく なった こと‿は ",
+      "{否|いな}めません",
+      "。"
+     ],
+     "meaning": {
+      "en": "It can't be denied that we're busier than we used to be.",
+      "ja": "働き方の調査に答えます",
+      "ms": "Tidak dapat dinafikan kita lebih sibuk daripada dahulu."
+     },
+     "wrong": [
+      [
+       "{過言|かごん}ではありません",
+       "ina"
+      ],
+      [
+       "{限|かぎ}りません",
+       "ina"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{値段|ねだん}はともかく、 {1回|いっかい}ならまだしも",
+   "about": {
+    "en": "Set aside, or just bearable",
+    "ja": "今は考えない、それならまだいい",
+    "ms": "Ketepikan, atau masih boleh diterima"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{値段|ねだん}はともかく、{味|あじ}は いい ・ {1回|いっかい}ならまだしも、{3回|さんかい}も",
+   "example": 0,
+   "notes": [
+    {
+     "en": "はともかく puts one thing away to talk of another. ならまだしも compares: that I could bear, but this!",
+     "ja": "「はともかく」は一つを横に置きます。「ならまだしも」は「それならいいが、これは」と比べます。",
+     "ms": "はともかく mengetepikan satu hal. ならまだしも membandingkan: itu boleh, tetapi ini!"
+    },
+    {
+     "en": "After ならまだしも the voice rises with annoyance.",
+     "ja": "「ならまだしも」の後は、怒りや驚きの気持ちです。",
+     "ms": "Selepas ならまだしも, nada naik kerana marah atau terkejut."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{見|み}た{目|め}‿",
+      "はともかく",
+      "、とても {便利|べんり}‿な {道具|どうぐ}‿です。"
+     ],
+     "meaning": {
+      "en": "Never mind its looks, it's a very handy tool.",
+      "ja": "古い道具を友人に見せます",
+      "ms": "Ketepikan rupanya, alat ini sangat berguna."
+     },
+     "wrong": [
+      [
+       "ならまだしも",
+       "tomo"
+      ],
+      [
+       "に{至|いた}るまで",
+       "tomo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{5分|ごふん}‿",
+      "ならまだしも",
+      "、{1時間|いちじかん}‿も {遅|おく}れる‿なんて。"
+     ],
+     "meaning": {
+      "en": "Five minutes, maybe, but a whole hour late!",
+      "ja": "駅で、友人をずっと待っていました",
+      "ms": "Lima minit bolehlah, tetapi lewat sejam!"
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "mada"
+      ],
+      [
+       "に{至|いた}るまで",
+       "mada"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "ほか‿の {人|ひと}‿",
+      "はともかく",
+      "、{私|わたし}‿は {賛成|さんせい}‿です。"
+     ],
+     "meaning": {
+      "en": "I can't speak for others, but I'm in favour.",
+      "ja": "会議で、意見を聞かれました",
+      "ms": "Orang lain saya tidak tahu, tetapi saya bersetuju."
+     },
+     "wrong": [
+      [
+       "ならまだしも",
+       "tomo"
+      ],
+      [
+       "に{至|いた}るまで",
+       "tomo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{家族|かぞく}‿",
+      "ならまだしも",
+      "、{知|し}らない {人|ひと}‿に {見|み}られたく ありません。"
+     ],
+     "meaning": {
+      "en": "My family, perhaps, but I don't want strangers to see it.",
+      "ja": "病気の記録の話です",
+      "ms": "Keluarga bolehlah, tetapi saya tidak mahu orang asing melihatnya."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "mada"
+      ],
+      [
+       "に{至|いた}るまで",
+       "mada"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{結果|けっか}‿",
+      "はともかく",
+      "、よく {頑張|がんば}りました‿ね。"
+     ],
+     "meaning": {
+      "en": "Whatever the result, you did very well.",
+      "ja": "試験が終わった子に、母が言います",
+      "ms": "Apa pun hasilnya, awak sudah berusaha dengan baik."
+     },
+     "wrong": [
+      [
+       "ならまだしも",
+       "tomo"
+      ],
+      [
+       "に{至|いた}るまで",
+       "tomo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}{語|ご}‿",
+      "ならまだしも",
+      "、ほか‿の {外国|がいこく}{語|ご}‿は {全然|ぜんぜん} わかりません。"
+     ],
+     "meaning": {
+      "en": "Japanese I might manage, but I know no other foreign language at all.",
+      "ja": "外国からの電話に出ました",
+      "ms": "Bahasa Jepun bolehlah, tetapi bahasa asing lain langsung tidak faham."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "mada"
+      ],
+      [
+       "に{至|いた}るまで",
+       "mada"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{理由|りゆう}‿",
+      "はともかく",
+      "、まず {謝|あやま}った ほう‿が いい‿です。"
+     ],
+     "meaning": {
+      "en": "Whatever the reason, you'd better apologise first.",
+      "ja": "客を怒らせた部下に言います",
+      "ms": "Apa pun sebabnya, lebih baik minta maaf dahulu."
+     },
+     "wrong": [
+      [
+       "ならまだしも",
+       "tomo"
+      ],
+      [
+       "に{至|いた}るまで",
+       "tomo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{冬|ふゆ}‿",
+      "ならまだしも",
+      "、{夏|なつ}‿に この {服|ふく}‿は {暑|あつ}い‿です。"
+     ],
+     "meaning": {
+      "en": "In winter, maybe, but in summer these clothes are too hot.",
+      "ja": "店で、服を選んでいます",
+      "ms": "Musim sejuk bolehlah, tetapi musim panas baju ini panas."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "mada"
+      ],
+      [
+       "に{至|いた}るまで",
+       "mada"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{有名|ゆうめい}‿か どうか",
+      "はともかく",
+      "、いい {医師|いし}‿だと {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "Famous or not, I think they're a good doctor.",
+      "ja": "友人に、病院を紹介します",
+      "ms": "Terkenal atau tidak, saya rasa dia doktor yang baik."
+     },
+     "wrong": [
+      [
+       "ならまだしも",
+       "tomo"
+      ],
+      [
+       "に{至|いた}るまで",
+       "tomo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一人|ひとり}‿",
+      "ならまだしも",
+      "、{全員|ぜんいん}‿が {忘|わす}れて いました。"
+     ],
+     "meaning": {
+      "en": "One person I could understand, but everybody had forgotten.",
+      "ja": "約束の会議に、だれも来ませんでした",
+      "ms": "Seorang bolehlah, tetapi semua orang terlupa."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "mada"
+      ],
+      [
+       "に{至|いた}るまで",
+       "mada"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{冗談|じょうだん}‿",
+      "はともかく",
+      "、{体|からだ}‿は {大丈夫|だいじょうぶ}‿ですか。"
+     ],
+     "meaning": {
+      "en": "Joking apart, are you all right?",
+      "ja": "入院した友人に会いに来ました",
+      "ms": "Gurau ketepi, awak sihat?"
+     },
+     "wrong": [
+      [
+       "ならまだしも",
+       "tomo"
+      ],
+      [
+       "に{至|いた}るまで",
+       "tomo"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{見|み}る‿だけ",
+      "ならまだしも",
+      "、{写真|しゃしん}‿まで {撮|と}られました。"
+     ],
+     "meaning": {
+      "en": "Looking I could have borne, but they even took photographs.",
+      "ja": "事故にあった人の話です",
+      "ms": "Setakat melihat bolehlah, tetapi gambar pun diambil."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "mada"
+      ],
+      [
+       "に{至|いた}るまで",
+       "mada"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{名前|なまえ}から {住所|じゅうしょ}に{至|いた}るまで、 {引退|いんたい}を{余儀|よぎ}なくされました",
+   "about": {
+    "en": "Down to the last detail, and no choice left",
+    "ja": "細かい所まで、しかたなく",
+    "ms": "Hingga ke perincian, dan tanpa pilihan"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{名前|なまえ}から {住所|じゅうしょ}に{至|いた}るまで ・ けがで {引退|いんたい}を{余儀|よぎ}なくされた",
+   "example": 0,
+   "notes": [
+    {
+     "en": "に{至|いた}るまで often pairs with から: from the big thing right down to the small.",
+     "ja": "「から」といっしょに使うことが多いです：大きいことから小さいことに至るまで。",
+     "ms": "に{至|いた}るまで kerap berpasangan dengan から."
+    },
+    {
+     "en": "を{余儀|よぎ}なくされる follows a doing-noun: {引退|いんたい}, {中止|ちゅうし}, {入院|にゅういん}, {変更|へんこう}. It belongs to the news.",
+     "ja": "「引退」「中止」「入院」などの名詞の後に来ます。ニュースの言葉です。",
+     "ms": "を{余儀|よぎ}なくされる mengikuti kata nama perbuatan: {引退|いんたい}, {中止|ちゅうし}, {入院|にゅういん}, {変更|へんこう}."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{頭|あたま}‿から {足|あし}‿の {先|さき}‿",
+      "に{至|いた}るまで",
+      "、{詳|くわ}しく {検査|けんさ}しました。"
+     ],
+     "meaning": {
+      "en": "They examined me thoroughly from head to toe.",
+      "ja": "健康診断の話です",
+      "ms": "Saya diperiksa dari kepala hingga ke hujung kaki."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "itaru"
+      ],
+      [
+       "ならまだしも",
+       "itaru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{台風|たいふう}‿で、{大会|たいかい}‿は {中止|ちゅうし}‿",
+      "を{余儀|よぎ}なくされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "The typhoon forced the tournament to be called off.",
+      "ja": "スポーツのニュースです",
+      "ms": "Taufan memaksa kejohanan itu dibatalkan."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででした",
+       "yogi"
+      ],
+      [
+       "はともかくでした",
+       "yogi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{社長|しゃちょう}‿から アルバイト‿",
+      "に{至|いた}るまで",
+      "、{全員|ぜんいん}‿が {参加|さんか}します。"
+     ],
+     "meaning": {
+      "en": "Everyone takes part, from the president to the part-timers.",
+      "ja": "会社の行事のお知らせです",
+      "ms": "Semua menyertainya, daripada presiden hinggalah pekerja sambilan."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "itaru"
+      ],
+      [
+       "ならまだしも",
+       "itaru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{病気|びょうき}‿で、{学生|がくせい}‿は {留学|りゅうがく}‿の {中止|ちゅうし}‿",
+      "を{余儀|よぎ}なくされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "Illness forced the student to give up studying abroad.",
+      "ja": "大学の先生が話します",
+      "ms": "Penyakit memaksa pelajar itu membatalkan pengajian di luar negara."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででした",
+       "yogi"
+      ],
+      [
+       "はともかくでした",
+       "yogi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{計画|けいかく}‿から {予算|よさん}‿",
+      "に{至|いた}るまで",
+      "、{一人|ひとり}で {決|き}めました。"
+     ],
+     "meaning": {
+      "en": "They decided everything alone, from the plan to the budget.",
+      "ja": "仕事の速い上司の話です",
+      "ms": "Dia menentukan semuanya sendiri, daripada rancangan hinggalah bajet."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "itaru"
+      ],
+      [
+       "ならまだしも",
+       "itaru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{赤字|あかじ}‿が {続|つづ}き、{工場|こうじょう}‿は {生産|せいさん}‿の {中止|ちゅうし}‿",
+      "を{余儀|よぎ}なくされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "Continued losses forced the factory to stop production.",
+      "ja": "町の歴史を調べています",
+      "ms": "Kerugian berterusan memaksa kilang itu menghentikan pengeluaran."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででした",
+       "yogi"
+      ],
+      [
+       "はともかくでした",
+       "yogi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{服|ふく}‿から かばん‿",
+      "に{至|いた}るまで",
+      "、すべて {黒|くろ}い {色|いろ}‿です。"
+     ],
+     "meaning": {
+      "en": "Everything is black, from the clothes to the bag.",
+      "ja": "不思議な客の話をします",
+      "ms": "Semuanya hitam, daripada baju hinggalah beg."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "itaru"
+      ],
+      [
+       "ならまだしも",
+       "itaru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雪|ゆき}‿で、{電車|でんしゃ}‿は {運休|うんきゅう}‿",
+      "を{余儀|よぎ}なくされて",
+      " います。"
+     ],
+     "meaning": {
+      "en": "Snow has forced the trains to stop running.",
+      "ja": "朝のニュースです",
+      "ms": "Salji memaksa kereta api menghentikan perkhidmatan."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまでして",
+       "yogi"
+      ],
+      [
+       "はともかくして",
+       "yogi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{歴史|れきし}‿から {料理|りょうり}‿",
+      "に{至|いた}るまで",
+      "、{何|なん}でも {知|し}って います。"
+     ],
+     "meaning": {
+      "en": "They know everything, from history to cooking.",
+      "ja": "町の案内をする人をほめます",
+      "ms": "Dia tahu segalanya, daripada sejarah hinggalah masakan."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "itaru"
+      ],
+      [
+       "ならまだしも",
+       "itaru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{反対|はんたい}‿が {多|おお}く、{市|し}‿は {計画|けいかく}‿の {変更|へんこう}‿",
+      "を{余儀|よぎ}なくされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "So many were against it that the city was forced to change the plan.",
+      "ja": "駅前の工事の話です",
+      "ms": "Bantahan yang banyak memaksa majlis mengubah pelan."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででした",
+       "yogi"
+      ],
+      [
+       "はともかくでした",
+       "yogi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{機械|きかい}‿は、{細|こま}かい {傷|きず}‿",
+      "に{至|いた}るまで",
+      " {見|み}つけます。"
+     ],
+     "meaning": {
+      "en": "The machine finds everything, down to the tiniest scratch.",
+      "ja": "工場で、最新の機械を見せます",
+      "ms": "Mesin itu mengesan semuanya, hinggalah calar halus."
+     },
+     "wrong": [
+      [
+       "はともかく",
+       "itaru"
+      ],
+      [
+       "ならまだしも",
+       "itaru"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{手術|しゅじゅつ}‿を して、{3か月|さんかげつ}‿の {入院|にゅういん}‿",
+      "を{余儀|よぎ}なくされました",
+      "。"
+     ],
+     "meaning": {
+      "en": "After the operation I was forced to spend three months in hospital.",
+      "ja": "去年のことを友人に話します",
+      "ms": "Selepas pembedahan, saya terpaksa tinggal di hospital tiga bulan."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででした",
+       "yogi"
+      ],
+      [
+       "はともかくでした",
+       "yogi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "それが {家族|かぞく}というものです",
+   "about": {
+    "en": "That's what it means",
+    "ja": "それが当然だ",
+    "ms": "Itulah maknanya"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "それが {家族|かぞく}というものです ・ {新|あたら}しければ いいというものでは ない",
+   "example": 0,
+   "notes": [
+    {
+     "en": "というものです states what you think is only right. Said to someone older it can sound like a lesson.",
+     "ja": "「というものです」は、当然だと思うことを言います。目上の人に言うと、教えているように聞こえます。",
+     "ms": "というものです menyatakan apa yang dianggap sewajarnya."
+    },
+    {
+     "en": "The negative is very useful: 〜ば いいというものでは ありません, “it isn't enough just to …”.",
+     "ja": "「〜ばいいというものではありません」は、議論で便利です。",
+     "ms": "Bentuk nafi sangat berguna: “tidak cukup sekadar …”."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{助|たす}け{合|あ}う‿のが {友|とも}だち",
+      "という‿ものです",
+      "。"
+     ],
+     "meaning": {
+      "en": "Helping each other is what friends are for.",
+      "ja": "引っ越しを手伝ってくれた友人の言葉です",
+      "ms": "Saling membantu, itulah kawan."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまでです",
+       "mono"
+      ],
+      [
+       "はともかくです",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{高|たか}ければ いい",
+      "という‿ものでは ありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "It isn't good just because it's dear.",
+      "ja": "病院を選ぶ友人に言います",
+      "ms": "Bukan semua yang mahal itu bagus."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででは ありません",
+       "mono"
+      ],
+      [
+       "はともかくでは ありません",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{約束|やくそく}‿を {守|まも}る‿のが {大人|おとな}",
+      "という‿ものです",
+      "。"
+     ],
+     "meaning": {
+      "en": "Keeping promises is what it means to be grown up.",
+      "ja": "遅れてきた弟に言います",
+      "ms": "Menepati janji, itulah orang dewasa."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまでです",
+       "mono"
+      ],
+      [
+       "はともかくです",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{長|なが}く {勉強|べんきょう}すれば {上手|じょうず}‿に なる",
+      "という‿ものでは ありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "Studying long doesn't in itself make you good.",
+      "ja": "先生が、やり方を変えるように言います",
+      "ms": "Belajar lama tidak semestinya menjadi pandai."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででは ありません",
+       "mono"
+      ],
+      [
+       "はともかくでは ありません",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{失敗|しっぱい}して {学|まな}ぶ‿のが {人|ひと}",
+      "という‿ものだ",
+      "。"
+     ],
+     "meaning": {
+      "en": "To fail and learn is only human.",
+      "ja": "父が、落ち込む息子に言います",
+      "ms": "Gagal dan belajar, itulah manusia."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまでだ",
+       "mono"
+      ],
+      [
+       "はともかくだ",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{謝|あやま}れば {済|す}む",
+      "という‿ものでは ありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "It isn't something an apology can settle.",
+      "ja": "大きな事故の後の会議です",
+      "ms": "Ini bukan perkara yang selesai dengan minta maaf sahaja."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででは ありません",
+       "mono"
+      ],
+      [
+       "はともかくでは ありません",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わからない こと‿を {聞|き}く‿のが {礼儀|れいぎ}",
+      "という‿ものです",
+      "。"
+     ],
+     "meaning": {
+      "en": "To ask when you don't understand is good manners.",
+      "ja": "新人に、先輩が教えます",
+      "ms": "Bertanya apabila tidak faham, itulah adab."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまでです",
+       "mono"
+      ],
+      [
+       "はともかくです",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{人|ひと}‿は、{多|おお}ければ いい",
+      "という‿ものでは ありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "More people isn't always better.",
+      "ja": "会議に出る人を決めています",
+      "ms": "Lebih ramai tidak semestinya lebih baik."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででは ありません",
+       "mono"
+      ],
+      [
+       "はともかくでは ありません",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "それ‿は、{少|すこ}し {勝手|かって}",
+      "という‿ものですよ",
+      "。"
+     ],
+     "meaning": {
+      "en": "I'd call that a little selfish.",
+      "ja": "約束を変えてばかりの友人に言います",
+      "ms": "Itu agak pentingkan diri namanya."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまでですよ",
+       "mono"
+      ],
+      [
+       "はともかくですよ",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{薬|くすり}‿を {飲|の}めば {治|なお}る",
+      "という‿ものでは ありません",
+      "。"
+     ],
+     "meaning": {
+      "en": "Medicine alone won't cure it.",
+      "ja": "医師が、休むことの大切さを話します",
+      "ms": "Bukan dengan makan ubat sahaja akan sembuh."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででは ありません",
+       "mono"
+      ],
+      [
+       "はともかくでは ありません",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{自分|じぶん}‿の {目|め}‿で {見|み}て {決|き}める。それ‿が {責任|せきにん}",
+      "という‿ものです",
+      "。"
+     ],
+     "meaning": {
+      "en": "To see with one's own eyes and decide: that is responsibility.",
+      "ja": "社長が、部下に言います",
+      "ms": "Melihat dengan mata sendiri dan membuat keputusan, itulah tanggungjawab."
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまでです",
+       "mono"
+      ],
+      [
+       "はともかくです",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{速|はや}ければ いい",
+      "という‿ものでは ない",
+      " でしょう。"
+     ],
+     "meaning": {
+      "en": "Faster isn't necessarily better, is it?",
+      "ja": "仕事を急ぐ同僚に言います",
+      "ms": "Lebih laju tidak semestinya lebih baik, bukan?"
+     },
+     "wrong": [
+      [
+       "に{至|いた}るまででは ない",
+       "mono"
+      ],
+      [
+       "はともかくでは ない",
+       "mono"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

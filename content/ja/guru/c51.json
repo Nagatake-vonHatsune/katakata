@@ -1,0 +1,309 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "ja",
+ "id": "g51",
+ "chapter": 51,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "Explain where a food comes from and what its price depends on.",
+   "ja": "食べ物がどこから来て、値段が何で決まるかを説明する。",
+   "ms": "Menerangkan asal sesuatu makanan dan apa yang menentukan harganya."
+  },
+  {
+   "en": "Give advice on eating safely without frightening anyone.",
+   "ja": "相手を怖がらせないで、安全に食べるための助言をする。",
+   "ms": "Memberi nasihat makan dengan selamat tanpa menakutkan."
+  },
+  {
+   "en": "Read a recall notice and say what a customer must do.",
+   "ja": "回収のお知らせを読んで、客がすることを言う。",
+   "ms": "Membaca notis penarikan balik dan menyatakan tindakan pelanggan."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "{天候|てんこう}‿{次第|しだい}で、 {天候|てんこう}‿に {左右|さゆう}されます",
+   "patterns": [
+    "f02",
+    "f03",
+    "f01"
+   ],
+   "qa": [
+    {
+     "a": "{今年|ことし}‿は {豊作|ほうさく}‿ですか。",
+     "b": "まだ わかりません。{天候|てんこう}‿{次第|しだい}です。"
+    },
+    {
+     "a": "{野菜|やさい}‿の {値段|ねだん}‿は どう {決|き}まります‿か。",
+     "b": "{市場|しじょう}‿に {左右|さゆう}されます。"
+    },
+    {
+     "a": "{被害|ひがい}‿は {霜|しも}‿だけですか。",
+     "b": "いいえ、{霜|しも}‿に {加|くわ}え、{虫|むし}‿の {被害|ひがい}‿も あります。"
+    }
+   ],
+   "note": {
+    "en": "Write «{朝|あさ}ご{飯|はん}» on the board. Learners trace each thing in it back to what it depends on: {天候|てんこう}, {円|えん}, {水|みず}, {人|ひと}{手|で}.",
+    "ja": "「朝ご飯」と書いて、一つ一つが何に左右されるかを話します。",
+    "ms": "Tulis «{朝|あさ}ご{飯|はん}» di papan putih. Pelajar menjejaki setiap makanan kepada apa yang mempengaruhinya: {天候|てんこう}, {円|えん}, {水|みず}, {人|ひと}{手|で}."
+   },
+   "watch": {
+    "en": "{次第|しだい} after a noun: “depends on”. After a verb stem it means “as soon as”: «{着|つ}き‿{次第|しだい} {電話|でんわ}します» (chapter 33).",
+    "ja": "動詞の後の「次第」は「すぐに」という意味です：「着き次第」（33章）。",
+    "ms": "{次第|しだい} selepas kata kerja bermaksud “sebaik sahaja”: «{着|つ}き‿{次第|しだい} {電話|でんわ}します» (bab 33)."
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "{何|なん}‿とか ならない ものでしょうか、 {早|はや}い‿に {越|こ}した こと‿は ありません",
+   "patterns": [
+    "f04",
+    "f05"
+   ],
+   "qa": [
+    {
+     "a": "{農薬|のうやく}‿を {使|つか}わなければ なりません‿か。",
+     "b": "{使|つか}わない‿に {越|こ}した こと‿は ありません。"
+    },
+    {
+     "a": "この {値段|ねだん}‿は {高|たか}い‿ですね。",
+     "b": "もう {少|すこ}し {安|やす}く ならない ものでしょうか。"
+    },
+    {
+     "a": "いつ {準備|じゅんび}しましょう‿か。",
+     "b": "{早|はや}い‿に {越|こ}した こと‿は ありません。"
+    }
+   ],
+   "note": {
+    "en": "One learner has a problem and sighs with ない ものでしょうか; the other advises with に {越|こ}した ことは ありません.",
+    "ja": "一人が「ないものでしょうか」と困って言い、もう一人が「に越したことはありません」で助言します。",
+    "ms": "Seorang mengeluh dengan ない ものでしょうか; seorang lagi menasihati dengan に {越|こ}した ことは ありません."
+   },
+   "watch": {
+    "en": "ない ものか said alone is a sigh, not a question. The voice goes down.",
+    "ja": "「ないものか」は、ため息のような言葉です。質問ではありません。",
+    "ms": "ない ものか ialah keluhan, bukan soalan. Nada menurun."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "{父|ちち}‿の ことだから、 {味|あじ}‿といい {値段|ねだん}‿といい",
+   "patterns": [
+    "f06",
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "{田中|たなか}さん‿は {来|き}ます‿か。",
+     "b": "{田中|たなか}さん‿の ことだから、{必|かなら}ず {来|き}ます‿よ。"
+    },
+    {
+     "a": "この {店|みせ}‿は どう‿ですか。",
+     "b": "{味|あじ}‿といい {値段|ねだん}‿といい、{最高|さいこう}‿です。"
+    },
+    {
+     "a": "お{父|とう}さん‿は どこ‿ですか。",
+     "b": "{父|ちち}‿の ことです‿から、{畑|はたけ}‿でしょう。"
+    }
+   ],
+   "note": {
+    "en": "Learners guess what a classmate is doing on Sunday morning, using の ことだから. The classmate says if it is true.",
+    "ja": "日曜の朝、友人が何をしているか「のことだから」で当てます。",
+    "ms": "Pelajar meneka apa yang dibuat oleh rakan pada pagi Ahad dengan の ことだから."
+   },
+   "watch": {
+    "en": "The person must be known to both. Of a stranger you can't say の ことだから.",
+    "ja": "相手も知っている人に使います。",
+    "ms": "Orang itu mesti dikenali kedua-dua pihak."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "{水|みず}‿なくしては、{何|なに}‿も {育|そだ}ちません",
+   "patterns": [
+    "f08"
+   ],
+   "qa": [
+    {
+     "a": "{成功|せいこう}‿の {秘密|ひみつ}‿は {何|なん}‿ですか。",
+     "b": "{努力|どりょく}‿なくしては、{成功|せいこう}‿は ありません。"
+    },
+    {
+     "a": "{朝市|あさいち}‿は {続|つづ}きそう‿ですか。",
+     "b": "{皆様|みなさま}‿の {協力|きょうりょく}‿なくしては、{続|つづ}きません。"
+    },
+    {
+     "a": "{温室|おんしつ}‿は {必要|ひつよう}‿ですか。",
+     "b": "{温室|おんしつ}‿なくしては、{冬|ふゆ}‿は {作|つく}れません。"
+    }
+   ],
+   "note": {
+    "en": "Learners write the opening line of a speech in thanks to someone: «… なくしては、… なかった‿でしょう».",
+    "ja": "だれかに感謝するスピーチの最初の文を書きます。",
+    "ms": "Pelajar menulis ayat pembuka ucapan terima kasih: «… なくしては、… なかった‿でしょう»."
+   },
+   "watch": {
+    "en": "Not for things you'd simply miss: ‹コーヒーなくしては {朝|あさ}が {来|こ}ない› is a joke, and a good one.",
+    "ja": "小さいことに使うと、冗談になります。",
+    "ms": "Untuk hal kecil ia menjadi gurauan."
+   },
+   "drill": "d"
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "{食品|しょくひん}・{職員|しょくいん}",
+   "lines": [
+    "{食品|しょくひん}‿を {売|う}ります。",
+    "{職員|しょくいん}‿に {聞|き}きます。"
+   ],
+   "note": {
+    "en": "しょくひん and しょくいん: one h apart. A supermarket sells the first and employs the second.",
+    "ja": "「しょくひん」と「しょくいん」は一つの音だけちがいます。",
+    "ms": "しょくひん dan しょくいん: berbeza satu bunyi sahaja."
+   }
+  },
+  {
+   "focus": "{収穫|しゅうかく}",
+   "lines": [
+    "{収穫|しゅうかく}‿の {秋|あき}。",
+    "{10月|じゅうがつ}‿の {収穫|しゅうかく}。"
+   ],
+   "note": {
+    "en": "しゅうかく: a long しゅう, then a short crisp かく.",
+    "ja": "「しゅう」は長く、「かく」は短く言います。",
+    "ms": "しゅう panjang, かく pendek dan jelas."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "A customer talks with a farmer at the morning market.",
+   "ja": "朝市で、客が農家の人と話します。",
+   "ms": "Di pasar pagi, seorang pelanggan berbual dengan petani."
+  },
+  "lines": [
+   {
+    "who": "ファラ",
+    "text": "おはようございます。{今日|きょう}‿の {人参|にんじん}、きれい‿ですね。"
+   },
+   {
+    "who": "{木村|きむら}",
+    "text": "{色|いろ}‿[[といい]] {味|あじ}‿といい、{今年|ことし} いちばん‿ですよ。"
+   },
+   {
+    "who": "ファラ",
+    "text": "{農薬|のうやく}‿は {使|つか}って いる‿んですか。"
+   },
+   {
+    "who": "{木村|きむら}",
+    "text": "{少|すこ}し‿だけ。{使|つか}わない‿[[に {越|こ}した こと‿は]] ない‿んですが。"
+   },
+   {
+    "who": "ファラ",
+    "text": "{全|まった}く {使|つか}わないで {作|つく}れない [[ものでしょうか]]。"
+   },
+   {
+    "who": "{木村|きむら}",
+    "text": "{虫|むし}‿[[{次第|しだい}]]ですね。{今年|ことし}‿は {多|おお}かった‿ので。"
+   },
+   {
+    "who": "ファラ",
+    "text": "そうです‿か。{毎日|まいにち} {大変|たいへん}‿ですね。"
+   },
+   {
+    "who": "{木村|きむら}",
+    "text": "ええ、{天気|てんき}‿[[に {左右|さゆう}される]] {仕事|しごと}‿ですから。でも、お{客|きゃく}さん‿の {声|こえ}‿[[なくしては]] {続|つづ}きません‿よ。"
+   },
+   {
+    "who": "ファラ",
+    "text": "では、{三|みっ}つ ください。{母|はは}‿の [[ことだから]]、すぐ {全部|ぜんぶ} {食|た}べて しまいます‿けど。"
+   },
+   {
+    "who": "{木村|きむら}",
+    "text": "ありがとうございます。{一|ひと}つ おまけ‿です。"
+   }
+  ],
+  "change": {
+   "en": "Change it: the customer found an insect in yesterday's vegetables.",
+   "ja": "条件を変える：昨日買った野菜に虫がいた。",
+   "ms": "Ubah: pelanggan menemui serangga dalam sayur semalam."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are a customer worried about chemicals. Ask three questions.",
+   "ja": "農薬が心配な客になる。質問を三つする。",
+   "ms": "Anda pelanggan yang risau tentang racun perosak. Tanya tiga soalan."
+  },
+  "b": {
+   "en": "You are the farmer. Answer honestly: what you use, when, and why.",
+   "ja": "農家の人になる。何を、いつ、なぜ使うか、正直に答える。",
+   "ms": "Anda petani. Jawab dengan jujur: apa, bila, dan mengapa."
+  },
+  "after": {
+   "en": "Say whether you would buy, and what decided it.",
+   "ja": "買うかどうか、何で決めたかを話す。",
+   "ms": "Nyatakan sama ada anda akan membeli, dan apa yang menentukannya."
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write about a food from your home: where it grows and what makes it good (about 150 characters).",
+   "ja": "自分の国や町の食べ物について、どこでとれるか、なぜおいしいかを書く（150字ぐらい）。",
+   "ms": "Tulis tentang makanan dari tempat anda: di mana ia tumbuh dan apa yang membuatnya sedap (kira-kira 150 aksara)."
+  },
+  "model": "{私|わたし}‿の {町|まち}‿は {果物|くだもの}‿が {有名|ゆうめい}‿です。{海|うみ}‿に {近|ちか}く、{天候|てんこう}‿に {左右|さゆう}されます‿が、いい {年|とし}‿は {甘|あま}くて {大|おお}きい {実|み}‿が {採|と}れます。{味|あじ}‿といい {香|かお}り‿といい、{店|みせ}‿の {物|もの}‿とは {全|まった}く ちがいます。{食|た}べる‿なら、{採|と}った その {日|ひ}‿に {食|た}べる‿に {越|こ}した こと‿は ありません。{農家|のうか}‿の {人|ひと}‿は、{5時|ごじ}‿から {働|はたら}きます。その {努力|どりょく}‿なくしては、この {味|あじ}‿は {生|う}まれない‿と {思|おも}います。"
+ },
+ "test": [
+  {
+   "prompt": "{収穫|しゅうかく}‿は {天候|てんこう}‿___です。",
+   "answer": "{次第|しだい}"
+  },
+  {
+   "prompt": "{農業|のうぎょう}‿は {天気|てんき}‿に ___されます。",
+   "answer": "{左右|さゆう}"
+  },
+  {
+   "prompt": "{準備|じゅんび}‿は {早|はや}い‿に ___ こと‿は ありません。",
+   "answer": "{越|こ}した"
+  },
+  {
+   "prompt": "{父|ちち}‿の ___だから、{必|かなら}ず {来|く}る‿でしょう。",
+   "answer": "こと"
+  },
+  {
+   "prompt": "{味|あじ}‿___ {値段|ねだん}‿といい、いい {店|みせ}‿です。",
+   "answer": "といい"
+  },
+  {
+   "prompt": "{水|みず}‿___、{何|なに}‿も {育|そだ}ちません。",
+   "answer": "なくしては"
+  },
+  {
+   "prompt": "もう {少|すこ}し {安|やす}く ならない ___でしょうか。",
+   "answer": "もの"
+  },
+  {
+   "prompt": "{霜|しも}‿に ___、{虫|むし}‿の {被害|ひがい}‿も ありました。",
+   "answer": "{加|くわ}え",
+   "cue": {
+    "en": "Use {加|くわ}えます.",
+    "ja": "「加えます」を使います。",
+    "ms": "Guna {加|くわ}えます."
+   }
+  }
+ ],
+ "culture": {
+  "en": "Before eating, Japanese people say いただきます, “I receive”. It thanks not only the cook but the plants and animals, and those who grew them.",
+  "ja": "食べる前の「いただきます」は、料理をした人だけでなく、植物や動物、育てた人への感謝の言葉です。",
+  "ms": "Sebelum makan, orang Jepun menyebut いただきます, “saya menerima”. Ia berterima kasih bukan sahaja kepada tukang masak, malah kepada tumbuhan, haiwan dan petani."
+ }
+}

@@ -1,0 +1,1267 @@
+{
+ "slip_words": [
+  "{現|あらわ}れ",
+  "{急|いそ}い",
+  "{信|しん}じ",
+  "{会|あ}っ",
+  "{出|で}かけ",
+  "{言|い}う",
+  "{聞|き}く",
+  "{書|か}く"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c47",
+ "chapter": 47,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "📖",
+ "title": {
+  "text": "{物語|ものがたり}‿の {言葉|ことば}",
+  "meaning": {
+   "en": "No sooner … than, all because, how I …!, no need to, and never since",
+   "ja": "「かと思うと」「ばかりに」「ことか」「までもない」「たきり」「ごとく」",
+   "ms": "Sebaik sahaja, hanya kerana, betapa, tidak perlu, dan sejak itu tidak lagi"
+  }
+ },
+ "slips": {
+  "bakari": {
+   "en": "“All because of that, and it ended badly”: ばかりに.",
+   "ja": "「それだけの理由で悪い結果に」は「ばかりに」です。",
+   "ms": "“Hanya kerana itu, akibatnya buruk”: ばかりに."
+  },
+  "sudden": {
+   "en": "Two things in a flash: 〜たかと {思|おも}うと.",
+   "ja": "すぐに続いて起こることは「〜たかと思うと」です。",
+   "ms": "Dua perkara sekelip mata: 〜たかと {思|おも}うと."
+  },
+  "kiri": {
+   "en": "“That was the last time”: 〜たきり.",
+   "ja": "「それが最後」は「〜たきり」です。",
+   "ms": "“Itulah kali terakhir”: 〜たきり."
+  },
+  "koto": {
+   "en": "どんなに and {何度|なんど} lead to ことか.",
+   "ja": "「どんなに」「何度」の終わりは「ことか」です。",
+   "ms": "どんなに dan {何度|なんど} berakhir dengan ことか."
+  },
+  "made": {
+   "en": "“No need even to” is the dictionary form + までも ない.",
+   "ja": "「する必要もない」は「辞書の形＋までもない」です。",
+   "ms": "“Tidak perlu pun” ialah bentuk kamus + までも ない."
+  },
+  "goto": {
+   "en": "“Like an arrow” in the old style is {矢|や}の ごとく.",
+   "ja": "古い言い方の「矢のように」は「矢のごとく」です。",
+   "ms": "“Bagaikan anak panah” dalam gaya lama ialah {矢|や}の ごとく."
+  },
+  "mono": {
+   "en": "A feeling the work gives: 〜ものが あります.",
+   "ja": "作品から受ける感じは「〜ものがあります」です。",
+   "ms": "Perasaan yang ditimbulkan karya: 〜ものが あります."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{急|いそ}いだばかりに、… {光|ひか}ったかと {思|おも}うと、…",
+   "about": {
+    "en": "The cause of the trouble, and the flash",
+    "ja": "悪い結果の理由と、すぐ次のこと",
+    "ms": "Punca masalah, dan sekelip mata"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{急|いそ}いだばかりに、{転|ころ}んだ ・ {光|ひか}ったかと {思|おも}うと、{消|き}えた",
+   "example": 0,
+   "notes": [
+    {
+     "en": "ばかりに looks back with regret. The result is bad, and the cause was small.",
+     "ja": "「ばかりに」は、後悔の気持ちです。小さな理由で、悪い結果になりました。",
+     "ms": "ばかりに menoleh dengan kesal: puncanya kecil, akibatnya buruk."
+    },
+    {
+     "en": "たかと {思|おも}うと tells what you saw, quick as a wink. It is never about yourself.",
+     "ja": "「たかと思うと」は、見たことをすばやく伝えます。自分のことには使いません。",
+     "ms": "たかと {思|おも}うと menceritakan apa yang dilihat, sekelip mata. Bukan tentang diri sendiri."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "まで"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{嘘|うそ}‿を ついた‿",
+      "ばかりに",
+      "、{友|とも}だち‿を なくしました。"
+     ],
+     "meaning": {
+      "en": "All because I lied, I lost a friend.",
+      "ja": "子どものころの後悔です",
+      "ms": "Hanya kerana berbohong, saya kehilangan kawan."
+     },
+     "wrong": [
+      [
+       "かと {思|おも}う‿と",
+       "bakari"
+      ],
+      [
+       "きり",
+       "bakari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{電気|でんき}‿が {消|き}えた‿",
+      "かと {思|おも}う‿と",
+      "、だれか‿が {叫|さけ}びました。"
+     ],
+     "meaning": {
+      "en": "No sooner had the lights gone out than someone screamed.",
+      "ja": "怖い小説の一場面です",
+      "ms": "Sebaik sahaja lampu padam, seseorang menjerit."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "sudden"
+      ],
+      [
+       "までも なく",
+       "sudden"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{1分|いっぷん} {遅|おく}れた‿",
+      "ばかりに",
+      "、{会|あ}えませんでした。"
+     ],
+     "meaning": {
+      "en": "All because I was one minute late, we didn't meet.",
+      "ja": "悲しい恋の物語です",
+      "ms": "Hanya kerana lewat seminit, kami tidak dapat bertemu."
+     },
+     "wrong": [
+      [
+       "かと {思|おも}う‿と",
+       "bakari"
+      ],
+      [
+       "きり",
+       "bakari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{鳥|とり}‿は {木|き}‿に {止|と}まった‿",
+      "かと {思|おも}う‿と",
+      "、すぐ {飛|と}んで いきました。"
+     ],
+     "meaning": {
+      "en": "No sooner had the bird settled on the tree than it flew off.",
+      "ja": "庭を見ながら書いたエッセイです",
+      "ms": "Sebaik sahaja burung itu hinggap di pokok, terus ia terbang."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "sudden"
+      ],
+      [
+       "までも なく",
+       "sudden"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{安|やす}い {薬|くすり}‿を {買|か}った‿",
+      "ばかりに",
+      "、{病気|びょうき}‿が {重|おも}く なりました。"
+     ],
+     "meaning": {
+      "en": "All because I bought cheap medicine, I got worse.",
+      "ja": "友人に注意します",
+      "ms": "Hanya kerana membeli ubat murah, penyakit saya melarat."
+     },
+     "wrong": [
+      [
+       "かと {思|おも}う‿と",
+       "bakari"
+      ],
+      [
+       "きり",
+       "bakari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{風|かぜ}‿が やんだ‿",
+      "かと {思|おも}う‿と",
+      "、{雪|ゆき}‿が {降|ふ}り{始|はじ}めました。"
+     ],
+     "meaning": {
+      "en": "The wind had no sooner dropped than it began to snow.",
+      "ja": "峠の小屋で書いた日記です",
+      "ms": "Sebaik sahaja angin berhenti, salji mula turun."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "sudden"
+      ],
+      [
+       "までも なく",
+       "sudden"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{名前|なまえ}‿が {同|おな}じ‿だった",
+      "ばかりに",
+      "、{警察|けいさつ}‿に {呼|よ}ばれました。"
+     ],
+     "meaning": {
+      "en": "Just because I had the same name, I was called in by the police.",
+      "ja": "おかしくて、怖い話です",
+      "ms": "Hanya kerana nama yang sama, saya dipanggil polis."
+     },
+     "wrong": [
+      [
+       "かと {思|おも}う‿と",
+       "bakari"
+      ],
+      [
+       "きり",
+       "bakari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{赤|あか}ちゃん‿は {泣|な}いた‿",
+      "かと {思|おも}う‿と",
+      "、もう {笑|わら}って いました。"
+     ],
+     "meaning": {
+      "en": "The baby was crying one moment and laughing the next.",
+      "ja": "電車の中で見たことを話します",
+      "ms": "Bayi itu baru menangis, kemudian sudah ketawa."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "sudden"
+      ],
+      [
+       "までも なく",
+       "sudden"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{窓|まど}‿を {開|あ}けて おいた‿",
+      "ばかりに",
+      "、{原稿|げんこう}‿が {飛|と}んで しまいました。"
+     ],
+     "meaning": {
+      "en": "Just because I'd left the window open, my manuscript blew away.",
+      "ja": "作家の失敗の話です",
+      "ms": "Hanya kerana tingkap dibiarkan terbuka, manuskrip saya diterbangkan angin."
+     },
+     "wrong": [
+      [
+       "かと {思|おも}う‿と",
+       "bakari"
+      ],
+      [
+       "きり",
+       "bakari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{老人|ろうじん}‿は {笑|わら}った‿",
+      "かと {思|おも}う‿と",
+      "、{闇|やみ}‿の {中|なか}‿に {消|き}えました。"
+     ],
+     "meaning": {
+      "en": "The old man smiled, and the next moment vanished into the dark.",
+      "ja": "短編小説の結末です",
+      "ms": "Orang tua itu tersenyum, dan sekelip mata lenyap dalam kegelapan."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "sudden"
+      ],
+      [
+       "までも なく",
+       "sudden"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一言|ひとこと} {多|おお}かった‿",
+      "ばかりに",
+      "、けんか‿に なりました。"
+     ],
+     "meaning": {
+      "en": "One word too many, and it turned into a quarrel.",
+      "ja": "夫婦の話です",
+      "ms": "Hanya kerana terlebih sepatah kata, kami bergaduh."
+     },
+     "wrong": [
+      [
+       "かと {思|おも}う‿と",
+       "bakari"
+      ],
+      [
+       "きり",
+       "bakari"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{太陽|たいよう}‿が {沈|しず}んだ‿",
+      "かと {思|おも}う‿と",
+      "、{星|ほし}‿が {光|ひか}り{始|はじ}めました。"
+     ],
+     "meaning": {
+      "en": "The sun had hardly set when the stars began to shine.",
+      "ja": "海の近くの旅のエッセイです",
+      "ms": "Sebaik sahaja matahari terbenam, bintang mula bersinar."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "sudden"
+      ],
+      [
+       "までも なく",
+       "sudden"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "どんなに うれしかった ことか",
+   "about": {
+    "en": "How very …!",
+    "ja": "とても強い気持ち",
+    "ms": "Betapa …!"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "どんなに うれしかった ことか ・ {何度|なんど} {読|よ}んだ ことか ・ {考|かんが}えさせられる ものが あります",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The question word comes first and ことか closes. The voice falls at the end; it isn't a question.",
+     "ja": "「どんなに」「何度」で始めて「ことか」で終わります。質問ではないので、最後は下がります。",
+     "ms": "Kata tanya di depan, ことか di belakang. Nada menurun; bukan soalan."
+    },
+    {
+     "en": "ものが あります is quieter: “there's something about it”. Good for a review.",
+     "ja": "「ものがあります」は静かな言い方で、書評に合います。",
+     "ms": "ものが あります lebih lembut: “ada sesuatu padanya”. Sesuai untuk ulasan."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "どんな‿に {会|あ}いたかった ",
+      "こと‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "How I longed to see you!",
+      "ja": "10年ぶりに友人と会いました",
+      "ms": "Betapa saya rindu hendak bertemu!"
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "koto"
+      ],
+      [
+       "ものか",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {詩|し}‿には、{悲|かな}しい ",
+      "ものが",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "There's something sad about this poem.",
+      "ja": "授業で、詩の感想を話します",
+      "ms": "Sajak ini ada kesedihannya."
+     },
+     "wrong": [
+      [
+       "こと‿か",
+       "mono"
+      ],
+      [
+       "ごとく",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{何度|なんど} {諦|あきら}めよう‿と {思|おも}った ",
+      "こと‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "How many times I thought of giving up!",
+      "ja": "賞をもらった作家の言葉です",
+      "ms": "Entah berapa kali saya terfikir untuk mengalah!"
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "koto"
+      ],
+      [
+       "ものか",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿の {描写|びょうしゃ}‿には、{素晴|すば}らしい ",
+      "ものが",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "There's something wonderful about their descriptions.",
+      "ja": "新しい作家をほめます",
+      "ms": "Gambarannya ada sesuatu yang mengagumkan."
+     },
+     "wrong": [
+      [
+       "こと‿か",
+       "mono"
+      ],
+      [
+       "ごとく",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "どれ‿ほど {寂|さび}しかった ",
+      "こと‿でしょう",
+      "。"
+     ],
+     "meaning": {
+      "en": "How lonely it must have been!",
+      "ja": "一人で暮らした祖母のことを話します",
+      "ms": "Betapa sunyinya ketika itu!"
+     },
+     "wrong": [
+      [
+       "ばかりでしょう",
+       "koto"
+      ],
+      [
+       "ものでしょうか",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {仕事|しごと}‿を {一人|ひとり}で する‿のは、{厳|きび}しい ",
+      "ものが",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "Doing this job alone is hard going.",
+      "ja": "上司に、助けを求めます",
+      "ms": "Membuat kerja ini seorang diri memang berat."
+     },
+     "wrong": [
+      [
+       "こと‿か",
+       "mono"
+      ],
+      [
+       "ごとく",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{続編|ぞくへん}‿が {出|で}る‿のを、どんな‿に {待|ま}った ",
+      "こと‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "How I waited for the sequel!",
+      "ja": "書店で、新刊を手に取ります",
+      "ms": "Betapa saya menantikan sambungannya!"
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "koto"
+      ],
+      [
+       "ものか",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{真夜中|まよなか}‿の {学校|がっこう}‿には、{不気味|ぶきみ}‿な ",
+      "ものが",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "There's something eerie about a school at midnight.",
+      "ja": "怖い小説の話をしています",
+      "ms": "Sekolah pada tengah malam ada seramnya."
+     },
+     "wrong": [
+      [
+       "こと‿か",
+       "mono"
+      ],
+      [
+       "ごとく",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{原稿|げんこう}‿を {何回|なんかい} {書|か}き{直|なお}した ",
+      "こと‿か",
+      "。"
+     ],
+     "meaning": {
+      "en": "How many times I rewrote the manuscript!",
+      "ja": "編集の人と、昔の話をします",
+      "ms": "Entah berapa kali saya menulis semula manuskrip itu!"
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "koto"
+      ],
+      [
+       "ものか",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿の {言葉|ことば}‿には、{信|しん}じられない ",
+      "ものが",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "There's something unbelievable in what they say.",
+      "ja": "会議の後で、同僚に話します",
+      "ms": "Kata-katanya ada sesuatu yang sukar dipercayai."
+     },
+     "wrong": [
+      [
+       "こと‿か",
+       "mono"
+      ],
+      [
+       "ごとく",
+       "mono"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{両親|りょうしん}‿は どんな‿に {喜|よろこ}ぶ ",
+      "こと‿でしょう",
+      "。"
+     ],
+     "meaning": {
+      "en": "How happy your parents will be!",
+      "ja": "合格した友人に言います",
+      "ms": "Betapa gembiranya ibu bapa awak nanti!"
+     },
+     "wrong": [
+      [
+       "ばかりでしょう",
+       "koto"
+      ],
+      [
+       "ものでしょうか",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {古|ふる}い {写真|しゃしん}‿には、{懐|なつ}かしい ",
+      "ものが",
+      " あります。"
+     ],
+     "meaning": {
+      "en": "There's something nostalgic about this old photograph.",
+      "ja": "祖父の部屋で話しています",
+      "ms": "Gambar lama ini menggamit kenangan."
+     },
+     "wrong": [
+      [
+       "こと‿か",
+       "mono"
+      ],
+      [
+       "ごとく",
+       "mono"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{言|い}う までも ありません、 {矢|や}の ごとく",
+   "about": {
+    "en": "No need to say it, and the old-style “like”",
+    "ja": "必要がないこと、古い「ように」",
+    "ms": "Tidak perlu dikatakan, dan “bagaikan” gaya lama"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{言|い}う までも ありません ・ {聞|き}く までも なく ・ {矢|や}の ごとく",
+   "example": 0,
+   "notes": [
+    {
+     "en": "までも ない: so clear that the step isn't even needed. Always after the dictionary form.",
+     "ja": "「までもない」は、はっきりしていて必要がないことです。前は辞書の形です。",
+     "ms": "までも ない: terlalu jelas hingga tidak perlu. Selalu selepas bentuk kamus."
+    },
+    {
+     "en": "ごとく belongs to old books, speeches and set phrases. In talk, say のように.",
+     "ja": "「ごとく」は古い本や、決まった言い方で使います。会話では「のように」です。",
+     "ms": "ごとく untuk buku lama, ucapan dan frasa tetap. Dalam perbualan, guna のように."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "きり"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{言|い}う ",
+      "までも",
+      " なく、{健康|けんこう}‿が いちばん {大切|たいせつ}‿です。"
+     ],
+     "meaning": {
+      "en": "Needless to say, health comes first.",
+      "ja": "病院の広告の言葉です",
+      "ms": "Tidak perlu dikatakan, kesihatan paling penting."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "made"
+      ],
+      [
+       "ごとく",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{時間|じかん}‿は {矢|や}‿の ",
+      "ごとく",
+      " {過|す}ぎました。"
+     ],
+     "meaning": {
+      "en": "The time went by like an arrow.",
+      "ja": "退職する人のあいさつです",
+      "ms": "Masa berlalu bagaikan anak panah."
+     },
+     "wrong": [
+      [
+       "までも",
+       "goto"
+      ],
+      [
+       "きり",
+       "goto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{医者|いしゃ}‿に {聞|き}く ",
+      "までも",
+      " ありません。ただ‿の {風邪|かぜ}‿です。"
+     ],
+     "meaning": {
+      "en": "There's no need to ask a doctor. It's just a cold.",
+      "ja": "心配する家族に言います",
+      "ms": "Tidak perlu bertanya doktor. Selesema biasa sahaja."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "made"
+      ],
+      [
+       "ごとく",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿は {風|かぜ}‿の ",
+      "ごとく",
+      " {現|あらわ}れて、{風|かぜ}‿の ごとく {去|さ}りました。"
+     ],
+     "meaning": {
+      "en": "He came like the wind and went like the wind.",
+      "ja": "古い物語の終わりです",
+      "ms": "Dia datang bagaikan angin dan pergi bagaikan angin."
+     },
+     "wrong": [
+      [
+       "までも",
+       "goto"
+      ],
+      [
+       "きり",
+       "goto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{調|しら}べる ",
+      "までも",
+      " なく、{答|こた}え‿は わかって います。"
+     ],
+     "meaning": {
+      "en": "I know the answer without even looking it up.",
+      "ja": "クイズの番組を見ています",
+      "ms": "Saya tahu jawapannya tanpa perlu menyemak."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "made"
+      ],
+      [
+       "ごとく",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{男|おとこ}‿は {山|やま}‿の ",
+      "ごとく",
+      " {動|うご}きませんでした。"
+     ],
+     "meaning": {
+      "en": "The man stood as still as a mountain.",
+      "ja": "小説の、驚いた場面です",
+      "ms": "Lelaki itu tidak bergerak bagaikan gunung."
+     },
+     "wrong": [
+      [
+       "までも",
+       "goto"
+      ],
+      [
+       "きり",
+       "goto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "わざわざ {行|い}く ",
+      "までも",
+      " ない‿と {思|おも}います。{電話|でんわ}‿で わかります。"
+     ],
+     "meaning": {
+      "en": "I don't think you need even go there. A phone call will tell you.",
+      "ja": "店が開いているか、心配しています",
+      "ms": "Saya rasa tidak perlu pergi pun. Telefon sahaja."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "made"
+      ],
+      [
+       "ごとく",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{雪|ゆき}‿は {花|はな}‿の ",
+      "ごとく",
+      " {舞|ま}って いました。"
+     ],
+     "meaning": {
+      "en": "The snow was dancing like petals.",
+      "ja": "詩の一行です",
+      "ms": "Salji berterbangan bagaikan bunga."
+     },
+     "wrong": [
+      [
+       "までも",
+       "goto"
+      ],
+      [
+       "きり",
+       "goto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{説明|せつめい}する ",
+      "までも",
+      " ない‿でしょうが、もう{一度|いちど} {言|い}います。"
+     ],
+     "meaning": {
+      "en": "I hardly need explain, but I'll say it once more.",
+      "ja": "会議の始めの言葉です",
+      "ms": "Rasanya tidak perlu diterangkan, tetapi saya sebut sekali lagi."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "made"
+      ],
+      [
+       "ごとく",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼女|かのじょ}‿は {太陽|たいよう}‿の ",
+      "ごとく",
+      " {明|あか}るい {人|ひと}‿です。"
+     ],
+     "meaning": {
+      "en": "She is a person as bright as the sun.",
+      "ja": "結婚式のスピーチです",
+      "ms": "Dia seorang yang ceria bagaikan matahari."
+     },
+     "wrong": [
+      [
+       "までも",
+       "goto"
+      ],
+      [
+       "きり",
+       "goto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{傘|かさ}‿を {買|か}う ",
+      "までも",
+      " ありません。すぐ やみます。"
+     ],
+     "meaning": {
+      "en": "There's no need to buy an umbrella. It'll soon stop.",
+      "ja": "急な雨で、店に入りました",
+      "ms": "Tidak perlu membeli payung. Sekejap lagi berhenti."
+     },
+     "wrong": [
+      [
+       "ばかりに",
+       "made"
+      ],
+      [
+       "ごとく",
+       "made"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{言葉|ことば}‿は {泉|いずみ}‿の ",
+      "ごとく",
+      " {出|で}て きました。"
+     ],
+     "meaning": {
+      "en": "The words came welling up like a spring.",
+      "ja": "詩人が、作品ができた夜の話をします",
+      "ms": "Kata-kata memancar bagaikan mata air."
+     },
+     "wrong": [
+      [
+       "までも",
+       "goto"
+      ],
+      [
+       "きり",
+       "goto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{会|あ}ったきり、{会|あ}って いません",
+   "about": {
+    "en": "That was the last time",
+    "ja": "それが最後",
+    "ms": "Itulah kali terakhir"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{会|あ}ったきり、{会|あ}って いない ・ {出|で}かけたきり、{帰|かえ}らない ・ {二人|ふたり}きり",
+   "example": 0,
+   "notes": [
+    {
+     "en": "〜たきり: it happened once, and what you'd expect next never came.",
+     "ja": "「〜たきり」は、その後のことがまだ起きていないという意味です。",
+     "ms": "〜たきり: berlaku sekali, dan yang dijangka selepas itu tidak pernah tiba."
+    },
+    {
+     "en": "After a number or {一人|ひとり}, {二人|ふたり} it means “only”: {二人|ふたり}きり.",
+     "ja": "「一人」「二人」の後は「だけ」の意味です：二人きり。",
+     "ms": "Selepas {一人|ひとり}, {二人|ふたり} maksudnya “hanya”: {二人|ふたり}きり."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{彼女|かのじょ}‿とは、{3年|さんねん}{前|まえ}‿に ",
+      "{会|あ}った",
+      "きり、{会|あ}って いません。"
+     ],
+     "meaning": {
+      "en": "I last saw her three years ago and not since.",
+      "ja": "初恋の人のことを聞かれました",
+      "ms": "Kali terakhir saya bertemu dengannya tiga tahun lalu."
+     },
+     "wrong": [
+      [
+       "{会|あ}う",
+       "kiri"
+      ],
+      [
+       "{会|あ}って",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その {本|ほん}‿は、{一度|いちど} ",
+      "{読|よ}んだ",
+      "きり、{棚|たな}‿に {置|お}いて あります。"
+     ],
+     "meaning": {
+      "en": "I read that book once, and it's been on the shelf ever since.",
+      "ja": "部屋の本を見せます",
+      "ms": "Buku itu saya baca sekali, kemudian terbiar di rak."
+     },
+     "wrong": [
+      [
+       "{読|よ}む",
+       "kiri"
+      ],
+      [
+       "{読|よ}んで",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{弟|おとうと}‿は {家|いえ}‿を ",
+      "{出|で}た",
+      "きり、{電話|でんわ}‿も {手紙|てがみ}‿も ありません。"
+     ],
+     "meaning": {
+      "en": "My brother left home, and we've had no word since.",
+      "ja": "警察の人に話します",
+      "ms": "Adik lelaki saya keluar dari rumah, dan sejak itu tiada berita."
+     },
+     "wrong": [
+      [
+       "{出|で}る",
+       "kiri"
+      ],
+      [
+       "{出|で}て",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あ‿の {店|みせ}‿には、{1回|いっかい} ",
+      "{行|い}った",
+      "きり‿です。"
+     ],
+     "meaning": {
+      "en": "I've been to that shop just the once.",
+      "ja": "駅前の店の話をしています",
+      "ms": "Saya pernah pergi ke kedai itu sekali sahaja."
+     },
+     "wrong": [
+      [
+       "{行|い}く",
+       "kiri"
+      ],
+      [
+       "{行|い}って",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{祖父|そふ}‿は {倒|たお}れて ",
+      "{寝|ね}た",
+      "きり‿に なって しまいました。"
+     ],
+     "meaning": {
+      "en": "Grandfather collapsed and has been bedridden since.",
+      "ja": "家族の病気の話です",
+      "ms": "Datuk rebah dan sejak itu terlantar."
+     },
+     "wrong": [
+      [
+       "{寝|ね}る",
+       "kiri"
+      ],
+      [
+       "{寝|ね}て",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿は「うん」と ",
+      "{言|い}った",
+      "きり、{黙|だま}って しまいました。"
+     ],
+     "meaning": {
+      "en": "He said “Mm”, and after that not another word.",
+      "ja": "けんかした夜の話です",
+      "ms": "Dia berkata “Hmm”, kemudian terus diam."
+     },
+     "wrong": [
+      [
+       "{言|い}う",
+       "kiri"
+      ],
+      [
+       "{言|い}って",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{辞書|じしょ}‿を ",
+      "{貸|か}した",
+      "きり、{返|かえ}して もらって いません。"
+     ],
+     "meaning": {
+      "en": "I lent out my dictionary and have never got it back.",
+      "ja": "友人のことで困っています",
+      "ms": "Saya meminjamkan kamus dan belum dipulangkan."
+     },
+     "wrong": [
+      [
+       "{貸|か}す",
+       "kiri"
+      ],
+      [
+       "{貸|か}して",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{日本|にほん}‿には、{子|こ}ども‿の ころ‿に ",
+      "{来|き}た",
+      "きり‿です。"
+     ],
+     "meaning": {
+      "en": "I came to Japan once as a child, and not since.",
+      "ja": "旅行の前に、友人と話します",
+      "ms": "Saya datang ke Jepun semasa kecil, dan tidak pernah lagi."
+     },
+     "wrong": [
+      [
+       "{来|く}る",
+       "kiri"
+      ],
+      [
+       "{来|き}て",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{先生|せんせい}‿は、{教室|きょうしつ}‿を ",
+      "{出|で}て いった",
+      "きり、{戻|もど}りませんでした。"
+     ],
+     "meaning": {
+      "en": "The teacher walked out of the classroom and did not come back.",
+      "ja": "学生のころの、怖い思い出です",
+      "ms": "Guru itu keluar dari kelas dan tidak kembali."
+     },
+     "wrong": [
+      [
+       "{出|で}て いく",
+       "kiri"
+      ],
+      [
+       "{出|で}て いって",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "その {作家|さっか}‿は {1冊|いっさつ} ",
+      "{書|か}いた",
+      "きり、{消|き}えて しまいました。"
+     ],
+     "meaning": {
+      "en": "The writer wrote one book and then disappeared.",
+      "ja": "不思議な作家の話をします",
+      "ms": "Penulis itu menulis sebuah buku, kemudian menghilang."
+     },
+     "wrong": [
+      [
+       "{書|か}く",
+       "kiri"
+      ],
+      [
+       "{書|か}いて",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{手紙|てがみ}‿は {1通|いっつう} ",
+      "{届|とど}いた",
+      "きり‿でした。"
+     ],
+     "meaning": {
+      "en": "One letter arrived, and that was all.",
+      "ja": "遠くへ行った友人の話です",
+      "ms": "Sepucuk surat tiba, itu sahaja."
+     },
+     "wrong": [
+      [
+       "{届|とど}く",
+       "kiri"
+      ],
+      [
+       "{届|とど}いて",
+       "kiri"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昨日|きのう}‿から、{水|みず}‿を ",
+      "{飲|の}んだ",
+      "きり、{何|なに}‿も {食|た}べて いません。"
+     ],
+     "meaning": {
+      "en": "I've had some water and nothing to eat since yesterday.",
+      "ja": "病院で、医者に話します",
+      "ms": "Sejak semalam saya hanya minum air, tidak makan apa-apa."
+     },
+     "wrong": [
+      [
+       "{飲|の}む",
+       "kiri"
+      ],
+      [
+       "{飲|の}んで",
+       "kiri"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

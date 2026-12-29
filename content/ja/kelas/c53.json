@@ -1,0 +1,2199 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c53",
+  "chapter": 53,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{機械|きかい}‿が {診断|しんだん}する {日|ひ}",
+    "ja": "医療と未来の技術",
+    "ms": "Hari mesin membuat diagnosis"
+  },
+  "can": {
+    "en": "Discuss what new technology can and can't do in medicine, admit what is true on the other side, and answer an editorial with your own reasons.",
+    "ja": "医療の新しい技術にできること、できないことを話し合い、反対の意見の正しい点も認め、社説に自分の理由で答えることができます。",
+    "ms": "Membincangkan apa yang mampu dan tidak mampu dibuat oleh teknologi baharu dalam perubatan, mengakui kebenaran di pihak lain, dan menjawab editorial dengan alasan sendiri."
+  },
+  "cards": [
+    {
+      "id": "ja-c53-001",
+      "text": "{症候群|しょうこうぐん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "syndrome",
+        "ja": "いくつかの症状が、いつもいっしょに出る病気",
+        "ms": "sindrom"
+      }
+    },
+    {
+      "id": "ja-c53-002",
+      "text": "{肺|はい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lung",
+        "ja": "胸の中にあって、息をする臓器",
+        "ms": "paru-paru"
+      }
+    },
+    {
+      "id": "ja-c53-003",
+      "text": "{皮膚|ひふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "skin",
+        "ja": "体の外側を包んでいるもの",
+        "ms": "kulit"
+      }
+    },
+    {
+      "id": "ja-c53-004",
+      "text": "{疾患|しっかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "disease, disorder",
+        "ja": "「病気」の、医学での言い方",
+        "ms": "penyakit"
+      }
+    },
+    {
+      "id": "ja-c53-005",
+      "text": "{療法|りょうほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "therapy",
+        "ja": "病気を治す方法",
+        "ms": "terapi"
+      }
+    },
+    {
+      "id": "ja-c53-006",
+      "text": "{処置|しょち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "treatment, measures",
+        "ja": "傷などを、手当てすること",
+        "ms": "rawatan, tindakan"
+      },
+      "note": {
+        "en": "Add します: {処置|しょち}します.",
+        "ja": "「{処置|しょち}します」と使います。",
+        "ms": "Tambah します: {処置|しょち}します."
+      }
+    },
+    {
+      "id": "ja-c53-007",
+      "text": "{視覚|しかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(sense of) sight",
+        "ja": "目で見る感覚",
+        "ms": "deria penglihatan"
+      }
+    },
+    {
+      "id": "ja-c53-008",
+      "text": "{装着|そうちゃく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fitting, wearing (a device)",
+        "ja": "器具などを、体や機械に付けること",
+        "ms": "pemasangan"
+      },
+      "note": {
+        "en": "Add します: {装着|そうちゃく}します.",
+        "ja": "「{装着|そうちゃく}します」と使います。",
+        "ms": "Tambah します: {装着|そうちゃく}します."
+      }
+    },
+    {
+      "id": "ja-c53-009",
+      "text": "{医療|いりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "medical care",
+        "ja": "病気やけがを、治す仕事",
+        "ms": "perubatan, rawatan"
+      }
+    },
+    {
+      "id": "ja-c53-010",
+      "text": "{最新|さいしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the latest",
+        "ja": "いちばん新しいこと",
+        "ms": "terkini"
+      }
+    },
+    {
+      "id": "ja-c53-011",
+      "text": "{聴診器|ちょうしんき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stethoscope",
+        "ja": "医者が、胸などの音を聞く道具",
+        "ms": "stetoskop"
+      }
+    },
+    {
+      "id": "ja-c53-012",
+      "text": "{遠隔|えんかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "remote, at a distance",
+        "ja": "遠く離れていること",
+        "ms": "jarak jauh"
+      }
+    },
+    {
+      "id": "ja-c53-013",
+      "text": "{移植|いしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "transplant",
+        "ja": "臓器などを、ほかの体に移すこと",
+        "ms": "pemindahan (organ)"
+      },
+      "note": {
+        "en": "Add します: {移植|いしょく}します.",
+        "ja": "「{移植|いしょく}します」と使います。",
+        "ms": "Tambah します: {移植|いしょく}します."
+      }
+    },
+    {
+      "id": "ja-c53-014",
+      "text": "{臓器|ぞうき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(internal) organ",
+        "ja": "心臓など、体の中で働くもの",
+        "ms": "organ dalaman"
+      }
+    },
+    {
+      "id": "ja-c53-015",
+      "text": "{提供|ていきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "offer, donation",
+        "ja": "役に立つ物などを、相手に出すこと",
+        "ms": "pemberian, derma"
+      },
+      "note": {
+        "en": "Add します: {提供|ていきょう}します.",
+        "ja": "「{提供|ていきょう}します」と使います。",
+        "ms": "Tambah します: {提供|ていきょう}します."
+      }
+    },
+    {
+      "id": "ja-c53-016",
+      "text": "{献血|けんけつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blood donation",
+        "ja": "自分の血を、病人のために出すこと",
+        "ms": "derma darah"
+      },
+      "note": {
+        "en": "Add します: {献血|けんけつ}します.",
+        "ja": "「{献血|けんけつ}します」と使います。",
+        "ms": "Tambah します: {献血|けんけつ}します."
+      }
+    },
+    {
+      "id": "ja-c53-017",
+      "text": "{輸血|ゆけつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blood transfusion",
+        "ja": "ほかの人の血を、体に入れること",
+        "ms": "pemindahan darah"
+      },
+      "note": {
+        "en": "Add します: {輸血|ゆけつ}します.",
+        "ja": "「{輸血|ゆけつ}します」と使います。",
+        "ms": "Tambah します: {輸血|ゆけつ}します."
+      }
+    },
+    {
+      "id": "ja-c53-018",
+      "text": "{脳死|のうし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "brain death",
+        "ja": "脳の働きが、全部止まった状態",
+        "ms": "mati otak"
+      }
+    },
+    {
+      "id": "ja-c53-019",
+      "text": "{尊厳|そんげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dignity",
+        "ja": "人として、大切にされるべき価値",
+        "ms": "maruah, martabat"
+      }
+    },
+    {
+      "id": "ja-c53-020",
+      "text": "{延命|えんめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prolonging life",
+        "ja": "命を、少しでも長くすること",
+        "ms": "memanjangkan nyawa"
+      },
+      "note": {
+        "en": "Add します: {延命|えんめい}します.",
+        "ja": "「{延命|えんめい}します」と使います。",
+        "ms": "Tambah します: {延命|えんめい}します."
+      }
+    },
+    {
+      "id": "ja-c53-021",
+      "text": "{生命|せいめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "life",
+        "ja": "「命」のかたい言い方",
+        "ms": "nyawa, kehidupan"
+      }
+    },
+    {
+      "id": "ja-c53-022",
+      "text": "{余命|よめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "remaining life",
+        "ja": "これから生きられる時間",
+        "ms": "baki hayat"
+      }
+    },
+    {
+      "id": "ja-c53-023",
+      "text": "{末期|まっき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "last stage, terminal",
+        "ja": "病気などの、終わりの時期",
+        "ms": "peringkat akhir"
+      }
+    },
+    {
+      "id": "ja-c53-024",
+      "text": "がん",
+      "pos": "noun",
+      "meaning": {
+        "en": "cancer",
+        "ja": "体の中に、悪い細胞が増える病気",
+        "ms": "barah"
+      }
+    },
+    {
+      "id": "ja-c53-025",
+      "text": "{腫瘍|しゅよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tumour",
+        "ja": "体の中にできる、細胞のかたまり",
+        "ms": "tumor"
+      }
+    },
+    {
+      "id": "ja-c53-026",
+      "text": "{早期|そうき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "early stage",
+        "ja": "早い時期",
+        "ms": "peringkat awal"
+      }
+    },
+    {
+      "id": "ja-c53-027",
+      "text": "{発症|はっしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "onset (of an illness)",
+        "ja": "病気の症状が、出ること",
+        "ms": "permulaan penyakit"
+      },
+      "note": {
+        "en": "Add します: {発症|はっしょう}します.",
+        "ja": "「{発症|はっしょう}します」と使います。",
+        "ms": "Tambah します: {発症|はっしょう}します."
+      }
+    },
+    {
+      "id": "ja-c53-028",
+      "text": "{発病|はつびょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "falling ill",
+        "ja": "病気になること",
+        "ms": "jatuh sakit"
+      },
+      "note": {
+        "en": "Add します: {発病|はつびょう}します.",
+        "ja": "「{発病|はつびょう}します」と使います。",
+        "ms": "Tambah します: {発病|はつびょう}します."
+      }
+    },
+    {
+      "id": "ja-c53-029",
+      "text": "{難病|なんびょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "incurable disease",
+        "ja": "治すのが、とても難しい病気",
+        "ms": "penyakit sukar diubati"
+      }
+    },
+    {
+      "id": "ja-c53-030",
+      "text": "{慢性|まんせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chronic",
+        "ja": "病気が、長く続くこと",
+        "ms": "kronik"
+      }
+    },
+    {
+      "id": "ja-c53-031",
+      "text": "{急性|きゅうせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "acute",
+        "ja": "病気が、急に出ること",
+        "ms": "akut"
+      }
+    },
+    {
+      "id": "ja-c53-032",
+      "text": "{脳卒中|のうそっちゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stroke",
+        "ja": "脳の血管に、急に問題が起こる病気",
+        "ms": "strok"
+      }
+    },
+    {
+      "id": "ja-c53-033",
+      "text": "{肺炎|はいえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pneumonia",
+        "ja": "肺に、菌などが入って起こる病気",
+        "ms": "radang paru-paru"
+      }
+    },
+    {
+      "id": "ja-c53-034",
+      "text": "{結核|けっかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tuberculosis",
+        "ja": "菌で、肺などが悪くなる病気",
+        "ms": "batuk kering (tibi)"
+      }
+    },
+    {
+      "id": "ja-c53-035",
+      "text": "ワクチン",
+      "pos": "noun",
+      "meaning": {
+        "en": "vaccine",
+        "ja": "病気を防ぐために、体に入れる薬",
+        "ms": "vaksin"
+      }
+    },
+    {
+      "id": "ja-c53-036",
+      "text": "{接種|せっしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "inoculation",
+        "ja": "ワクチンを、体に入れること",
+        "ms": "suntikan vaksin"
+      },
+      "note": {
+        "en": "Add します: {接種|せっしゅ}します.",
+        "ja": "「{接種|せっしゅ}します」と使います。",
+        "ms": "Tambah します: {接種|せっしゅ}します."
+      }
+    },
+    {
+      "id": "ja-c53-037",
+      "text": "{免疫|めんえき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "immunity",
+        "ja": "病気に負けない、体の力",
+        "ms": "imuniti"
+      }
+    },
+    {
+      "id": "ja-c53-038",
+      "text": "{抗体|こうたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "antibody",
+        "ja": "体が作る、病気と戦う物",
+        "ms": "antibodi"
+      }
+    },
+    {
+      "id": "ja-c53-039",
+      "text": "{薬品|やくひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "drugs, chemicals",
+        "ja": "薬や、化学の材料",
+        "ms": "ubat-ubatan, bahan kimia"
+      }
+    },
+    {
+      "id": "ja-c53-040",
+      "text": "{新薬|しんやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "new drug",
+        "ja": "新しく作られた薬",
+        "ms": "ubat baharu"
+      }
+    },
+    {
+      "id": "ja-c53-041",
+      "text": "{臨床|りんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "clinical",
+        "ja": "病人を、実際に診ること",
+        "ms": "klinikal"
+      }
+    },
+    {
+      "id": "ja-c53-042",
+      "text": "{治験|ちけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "clinical trial",
+        "ja": "新薬などを、人で試して調べること",
+        "ms": "percubaan klinikal"
+      }
+    },
+    {
+      "id": "ja-c53-043",
+      "text": "{投薬|とうやく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "giving medicine",
+        "ja": "病人に、薬を出すこと",
+        "ms": "pemberian ubat"
+      },
+      "note": {
+        "en": "Add します: {投薬|とうやく}します.",
+        "ja": "「{投薬|とうやく}します」と使います。",
+        "ms": "Tambah します: {投薬|とうやく}します."
+      }
+    },
+    {
+      "id": "ja-c53-044",
+      "text": "{投与|とうよ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "administering (a drug)",
+        "ja": "病人に、薬を与えること",
+        "ms": "pemberian ubat (dos)"
+      },
+      "note": {
+        "en": "Add します: {投与|とうよ}します.",
+        "ja": "「{投与|とうよ}します」と使います。",
+        "ms": "Tambah します: {投与|とうよ}します."
+      }
+    },
+    {
+      "id": "ja-c53-045",
+      "text": "{診療|しんりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "medical examination and treatment",
+        "ja": "医者が診て、治すこと",
+        "ms": "rawatan doktor"
+      },
+      "note": {
+        "en": "Add します: {診療|しんりょう}します.",
+        "ja": "「{診療|しんりょう}します」と使います。",
+        "ms": "Tambah します: {診療|しんりょう}します."
+      }
+    },
+    {
+      "id": "ja-c53-046",
+      "text": "{主治医|しゅじい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "doctor in charge",
+        "ja": "その病人を、いつも診ている医者",
+        "ms": "doktor yang merawat"
+      }
+    },
+    {
+      "id": "ja-c53-047",
+      "text": "{医師|いし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "physician",
+        "ja": "「医者」の正式な言い方",
+        "ms": "doktor (perubatan)"
+      }
+    },
+    {
+      "id": "ja-c53-048",
+      "text": "{救命|きゅうめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "life-saving",
+        "ja": "危ない命を、助けること",
+        "ms": "penyelamatan nyawa"
+      }
+    },
+    {
+      "id": "ja-c53-049",
+      "text": "{麻酔|ますい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "anaesthetic",
+        "ja": "手術などで、痛みを感じなくさせること",
+        "ms": "bius"
+      }
+    },
+    {
+      "id": "ja-c53-050",
+      "text": "{傷口|きずぐち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(open) wound",
+        "ja": "傷の、開いている所",
+        "ms": "luka terbuka"
+      }
+    },
+    {
+      "id": "ja-c53-051",
+      "text": "{傷跡|きずあと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "scar",
+        "ja": "傷が治った後に、残る跡",
+        "ms": "parut"
+      }
+    },
+    {
+      "id": "ja-c53-052",
+      "text": "{出血|しゅっけつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bleeding",
+        "ja": "血が出ること",
+        "ms": "pendarahan"
+      },
+      "note": {
+        "en": "Add します: {出血|しゅっけつ}します.",
+        "ja": "「{出血|しゅっけつ}します」と使います。",
+        "ms": "Tambah します: {出血|しゅっけつ}します."
+      }
+    },
+    {
+      "id": "ja-c53-053",
+      "text": "{止血|しけつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stopping bleeding",
+        "ja": "出ている血を、止めること",
+        "ms": "menghentikan pendarahan"
+      },
+      "note": {
+        "en": "Add します: {止血|しけつ}します.",
+        "ja": "「{止血|しけつ}します」と使います。",
+        "ms": "Tambah します: {止血|しけつ}します."
+      }
+    },
+    {
+      "id": "ja-c53-054",
+      "text": "{血管|けっかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blood vessel",
+        "ja": "体の中で、血が流れる管",
+        "ms": "saluran darah"
+      }
+    },
+    {
+      "id": "ja-c53-055",
+      "text": "{診断|しんだん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "diagnosis",
+        "ja": "医者が、病気かどうか決めること",
+        "ms": "diagnosis"
+      },
+      "note": {
+        "en": "Add します: {診断|しんだん}します.",
+        "ja": "「{診断|しんだん}します」と使います。",
+        "ms": "Tambah します: {診断|しんだん}します."
+      }
+    },
+    {
+      "id": "ja-c53-056",
+      "text": "{流出|りゅうしゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leak, outflow",
+        "ja": "大事な物が、外に出てしまうこと",
+        "ms": "kebocoran, aliran keluar"
+      },
+      "note": {
+        "en": "Add します: {流出|りゅうしゅつ}します.",
+        "ja": "「{流出|りゅうしゅつ}します」と使います。",
+        "ms": "Tambah します: {流出|りゅうしゅつ}します."
+      }
+    },
+    {
+      "id": "ja-c53-057",
+      "text": "{義足|ぎそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "artificial leg",
+        "ja": "足の代わりに付ける道具",
+        "ms": "kaki palsu"
+      }
+    },
+    {
+      "id": "ja-c53-058",
+      "text": "{義手|ぎしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "artificial arm or hand",
+        "ja": "手の代わりに付ける道具",
+        "ms": "tangan palsu"
+      }
+    },
+    {
+      "id": "ja-c53-059",
+      "text": "{補聴器|ほちょうき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hearing aid",
+        "ja": "耳に付けて、音を聞きやすくする道具",
+        "ms": "alat bantu dengar"
+      }
+    },
+    {
+      "id": "ja-c53-060",
+      "text": "{盲点|もうてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blind spot",
+        "ja": "だれも気づかない、弱い所",
+        "ms": "titik buta"
+      }
+    },
+    {
+      "id": "ja-c53-061",
+      "text": "{知能|ちのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "intelligence",
+        "ja": "考えたり覚えたりする力",
+        "ms": "kecerdasan"
+      }
+    },
+    {
+      "id": "ja-c53-062",
+      "text": "{人工知能|じんこうちのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "artificial intelligence",
+        "ja": "人のように、考えて答える機械の力",
+        "ms": "kecerdasan buatan"
+      }
+    },
+    {
+      "id": "ja-c53-063",
+      "text": "{学習|がくしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "learning",
+        "ja": "勉強して、身に付けること",
+        "ms": "pembelajaran"
+      },
+      "note": {
+        "en": "Add します: {学習|がくしゅう}します.",
+        "ja": "「{学習|がくしゅう}します」と使います。",
+        "ms": "Tambah します: {学習|がくしゅう}します."
+      }
+    },
+    {
+      "id": "ja-c53-064",
+      "text": "{認識|にんしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "recognition, awareness",
+        "ja": "物事を見分けて、正しく知ること",
+        "ms": "pengecaman, kesedaran"
+      },
+      "note": {
+        "en": "Add します: {認識|にんしき}します.",
+        "ja": "「{認識|にんしき}します」と使います。",
+        "ms": "Tambah します: {認識|にんしき}します."
+      }
+    },
+    {
+      "id": "ja-c53-065",
+      "text": "{代替|だいたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "substitution, alternative",
+        "ja": "ほかの物を、代わりに使うこと",
+        "ms": "gantian"
+      },
+      "note": {
+        "en": "Add します: {代替|だいたい}します.",
+        "ja": "「{代替|だいたい}します」と使います。",
+        "ms": "Tambah します: {代替|だいたい}します."
+      }
+    },
+    {
+      "id": "ja-c53-066",
+      "text": "{置|お}き{換|か}え",
+      "pos": "noun",
+      "meaning": {
+        "en": "replacement",
+        "ja": "ほかの物と、換えて置くこと",
+        "ms": "penggantian"
+      }
+    },
+    {
+      "id": "ja-c53-067",
+      "text": "{創造|そうぞう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "creation",
+        "ja": "新しい物を、初めて作り出すこと",
+        "ms": "penciptaan"
+      },
+      "note": {
+        "en": "Add します: {創造|そうぞう}します.",
+        "ja": "「{創造|そうぞう}します」と使います。",
+        "ms": "Tambah します: {創造|そうぞう}します."
+      }
+    },
+    {
+      "id": "ja-c53-068",
+      "text": "{所在|しょざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "whereabouts, location",
+        "ja": "人や物が、ある所",
+        "ms": "tempat, kedudukan"
+      }
+    },
+    {
+      "id": "ja-c53-069",
+      "text": "{暴走|ぼうそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "running out of control",
+        "ja": "止められないで、勝手に動くこと",
+        "ms": "hilang kawalan"
+      },
+      "note": {
+        "en": "Add します: {暴走|ぼうそう}します.",
+        "ja": "「{暴走|ぼうそう}します」と使います。",
+        "ms": "Tambah します: {暴走|ぼうそう}します."
+      }
+    },
+    {
+      "id": "ja-c53-070",
+      "text": "{論説|ろんせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "editorial essay, commentary",
+        "ja": "筋道を立てて、意見を述べる文章",
+        "ms": "rencana pendapat"
+      }
+    },
+    {
+      "id": "ja-c53-071",
+      "text": "{悪用|あくよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "misuse",
+        "ja": "悪い目的に、使うこと",
+        "ms": "penyalahgunaan"
+      },
+      "note": {
+        "en": "Add します: {悪用|あくよう}します.",
+        "ja": "「{悪用|あくよう}します」と使います。",
+        "ms": "Tambah します: {悪用|あくよう}します."
+      }
+    },
+    {
+      "id": "ja-c53-072",
+      "text": "{監視|かんし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "watching, surveillance",
+        "ja": "悪いことが起きないように、見ていること",
+        "ms": "pemantauan"
+      },
+      "note": {
+        "en": "Add します: {監視|かんし}します.",
+        "ja": "「{監視|かんし}します」と使います。",
+        "ms": "Tambah します: {監視|かんし}します."
+      }
+    },
+    {
+      "id": "ja-c53-073",
+      "text": "{利便|りべん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "convenience",
+        "ja": "便利なこと",
+        "ms": "kemudahan"
+      }
+    },
+    {
+      "id": "ja-c53-074",
+      "text": "{危惧|きぐ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "misgiving, fear",
+        "ja": "悪いことになると、心配すること",
+        "ms": "kebimbangan"
+      },
+      "note": {
+        "en": "Add します: {危惧|きぐ}します.",
+        "ja": "「{危惧|きぐ}します」と使います。",
+        "ms": "Tambah します: {危惧|きぐ}します."
+      }
+    },
+    {
+      "id": "ja-c53-075",
+      "text": "{両面|りょうめん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "both sides",
+        "ja": "表と裏。よい点と悪い点",
+        "ms": "kedua-dua belah"
+      }
+    },
+    {
+      "id": "ja-c53-076",
+      "text": "{恩恵|おんけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "benefit, blessing",
+        "ja": "自然や技術などから受ける、よいこと",
+        "ms": "manfaat"
+      }
+    },
+    {
+      "id": "ja-c53-077",
+      "text": "{弊害|へいがい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "harmful effect",
+        "ja": "よくない影響",
+        "ms": "kesan buruk"
+      }
+    },
+    {
+      "id": "ja-c53-078",
+      "text": "{副産物|ふくさんぶつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "by-product",
+        "ja": "目的の物といっしょに、できる物",
+        "ms": "hasil sampingan"
+      }
+    },
+    {
+      "id": "ja-c53-079",
+      "text": "{代償|だいしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "price paid, compensation",
+        "ja": "何かを得るために、失うもの",
+        "ms": "harga yang dibayar"
+      }
+    },
+    {
+      "id": "ja-c53-080",
+      "text": "{犠牲|ぎせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sacrifice, victim",
+        "ja": "目的のために、大切なものを失うこと",
+        "ms": "pengorbanan, mangsa"
+      }
+    },
+    {
+      "id": "ja-c53-081",
+      "text": "{引|ひ}き{換|か}え",
+      "pos": "noun",
+      "meaning": {
+        "en": "exchange",
+        "ja": "ある物を渡して、別の物をもらうこと",
+        "ms": "pertukaran"
+      }
+    },
+    {
+      "id": "ja-c53-082",
+      "text": "{折|お}り{合|あ}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "compromise, getting along",
+        "ja": "お互いにゆずって、うまくいくこと",
+        "ms": "persetujuan, tolak ansur"
+      }
+    },
+    {
+      "id": "ja-c53-083",
+      "text": "{共存|きょうぞん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "coexistence",
+        "ja": "ちがうものが、いっしょに生きること",
+        "ms": "hidup bersama"
+      },
+      "note": {
+        "en": "Add します: {共存|きょうぞん}します.",
+        "ja": "「{共存|きょうぞん}します」と使います。",
+        "ms": "Tambah します: {共存|きょうぞん}します."
+      }
+    },
+    {
+      "id": "ja-c53-084",
+      "text": "{調和|ちょうわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "harmony",
+        "ja": "ちがうものが、よく合っていること",
+        "ms": "keharmonian"
+      },
+      "note": {
+        "en": "Add します: {調和|ちょうわ}します.",
+        "ja": "「{調和|ちょうわ}します」と使います。",
+        "ms": "Tambah します: {調和|ちょうわ}します."
+      }
+    },
+    {
+      "id": "ja-c53-085",
+      "text": "{歯止|はど}め",
+      "pos": "noun",
+      "meaning": {
+        "en": "brake, check",
+        "ja": "物事が進みすぎないように、止める物",
+        "ms": "kawalan, sekatan"
+      }
+    },
+    {
+      "id": "ja-c53-086",
+      "text": "{予言|よげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prophecy",
+        "ja": "これから起こることを、言うこと",
+        "ms": "ramalan"
+      },
+      "note": {
+        "en": "Add します: {予言|よげん}します.",
+        "ja": "「{予言|よげん}します」と使います。",
+        "ms": "Tambah します: {予言|よげん}します."
+      }
+    },
+    {
+      "id": "ja-c53-087",
+      "text": "{予知|よち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "foreseeing",
+        "ja": "起こる前に、知ること",
+        "ms": "menjangka lebih awal"
+      },
+      "note": {
+        "en": "Add します: {予知|よち}します.",
+        "ja": "「{予知|よち}します」と使います。",
+        "ms": "Tambah します: {予知|よち}します."
+      }
+    },
+    {
+      "id": "ja-c53-088",
+      "text": "{進歩|しんぽ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "progress, advance",
+        "ja": "だんだん、よい方へ進むこと",
+        "ms": "maju"
+      },
+      "forms": [
+        "{進歩|しんぽ}"
+      ]
+    },
+    {
+      "id": "ja-c53-089",
+      "text": "{治癒|ちゆ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "be cured, heal",
+        "ja": "病気やけがが、治ること",
+        "ms": "sembuh"
+      },
+      "forms": [
+        "{治癒|ちゆ}"
+      ]
+    },
+    {
+      "id": "ja-c53-090",
+      "text": "{識別|しきべつ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "tell apart, identify",
+        "ja": "ちがいを見て、見分けること",
+        "ms": "mengenal pasti"
+      },
+      "forms": [
+        "{識別|しきべつ}"
+      ]
+    },
+    {
+      "id": "ja-c53-091",
+      "text": "{判別|はんべつ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "distinguish",
+        "ja": "種類などを、はっきり分けること",
+        "ms": "membezakan"
+      },
+      "forms": [
+        "{判別|はんべつ}"
+      ]
+    },
+    {
+      "id": "ja-c53-092",
+      "text": "{置|お}き{換|か}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "replace",
+        "ja": "ほかの物と、換えること",
+        "ms": "menggantikan"
+      }
+    },
+    {
+      "id": "ja-c53-093",
+      "text": "{置|お}き{換|か}わります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be replaced",
+        "ja": "ほかの物に、換わること",
+        "ms": "digantikan"
+      }
+    },
+    {
+      "id": "ja-c53-094",
+      "text": "{代|か}わります",
+      "pos": "verb",
+      "meaning": {
+        "en": "take the place of",
+        "ja": "ほかの人や物の役目を、すること",
+        "ms": "mengambil alih, menggantikan"
+      }
+    },
+    {
+      "id": "ja-c53-095",
+      "text": "{漏|も}らします",
+      "pos": "verb",
+      "meaning": {
+        "en": "leak, let out",
+        "ja": "水や秘密を、外へ出してしまうこと",
+        "ms": "membocorkan"
+      }
+    },
+    {
+      "id": "ja-c53-096",
+      "text": "{脅|おびや}かします",
+      "pos": "verb",
+      "meaning": {
+        "en": "threaten",
+        "ja": "怖がらせること。危なくすること",
+        "ms": "mengancam"
+      }
+    },
+    {
+      "id": "ja-c53-097",
+      "text": "{懸念|けねん}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "be concerned about",
+        "ja": "よくないことが起こらないか、心配すること",
+        "ms": "bimbang tentang"
+      },
+      "forms": [
+        "{懸念|けねん}"
+      ]
+    },
+    {
+      "id": "ja-c53-098",
+      "text": "{直面|ちょくめん}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "be faced with",
+        "ja": "難しい問題などに、向かい合うこと",
+        "ms": "berhadapan dengan"
+      },
+      "forms": [
+        "{直面|ちょくめん}"
+      ]
+    },
+    {
+      "id": "ja-c53-099",
+      "text": "{強|し}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "force (upon)",
+        "ja": "無理にさせること",
+        "ms": "memaksa"
+      }
+    },
+    {
+      "id": "ja-c53-100",
+      "text": "{見|み}{通|とお}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "foresee, see through",
+        "ja": "先のことを、予想すること",
+        "ms": "meramal, melihat jauh"
+      }
+    },
+    {
+      "id": "ja-c53-101",
+      "text": "{見据|みす}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "fix one's eyes on",
+        "ja": "目を離さないで、しっかり見ること",
+        "ms": "memandang tetap"
+      }
+    },
+    {
+      "id": "ja-c53-102",
+      "text": "{夢見|ゆめみ}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "dream of",
+        "ja": "こうなりたいと、想像すること",
+        "ms": "mengimpikan"
+      }
+    },
+    {
+      "id": "ja-c53-103",
+      "text": "{飛躍|ひやく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "leap forward",
+        "ja": "大きく、進歩すること",
+        "ms": "melonjak maju"
+      },
+      "forms": [
+        "{飛躍|ひやく}"
+      ]
+    },
+    {
+      "id": "ja-c53-104",
+      "text": "{追|お}い{求|もと}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pursue",
+        "ja": "どこまでも、手に入れようとすること",
+        "ms": "mengejar (cita-cita)"
+      }
+    },
+    {
+      "id": "ja-c53-105",
+      "text": "{革新|かくしん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "innovative, reform",
+        "ja": "古いやり方を、新しくすること",
+        "ms": "inovatif"
+      }
+    },
+    {
+      "id": "ja-c53-106",
+      "text": "{万全|ばんぜん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "perfect, leaving nothing to chance",
+        "ja": "準備などに、足りない所がないようす",
+        "ms": "rapi, sempurna"
+      }
+    },
+    {
+      "id": "ja-c53-107",
+      "text": "{不完全|ふかんぜん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "incomplete, imperfect",
+        "ja": "足りない所があるようす",
+        "ms": "tidak sempurna"
+      }
+    },
+    {
+      "id": "ja-c53-108",
+      "text": "{精巧|せいこう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "exquisite, precise",
+        "ja": "作りが細かくて、よくできているようす",
+        "ms": "halus dan tepat"
+      }
+    },
+    {
+      "id": "ja-c53-109",
+      "text": "{高性能|こうせいのう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "high-performance",
+        "ja": "機械などの力が、とてもすぐれているようす",
+        "ms": "berprestasi tinggi"
+      }
+    },
+    {
+      "id": "ja-c53-110",
+      "text": "{無限|むげん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "infinite",
+        "ja": "終わりがなくて、いくらでもあるようす",
+        "ms": "tidak terhingga"
+      }
+    },
+    {
+      "id": "ja-c53-111",
+      "text": "{有限|ゆうげん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "limited, finite",
+        "ja": "終わりや限りがあるようす",
+        "ms": "terhad"
+      }
+    },
+    {
+      "id": "ja-c53-112",
+      "text": "{不自然|ふしぜん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unnatural",
+        "ja": "普通とちがって、おかしいようす",
+        "ms": "tidak semula jadi"
+      }
+    },
+    {
+      "id": "ja-c53-113",
+      "text": "{荒唐無稽|こうとうむけい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "absurd, nonsensical",
+        "ja": "でたらめで、信じられないようす",
+        "ms": "tidak masuk akal"
+      }
+    },
+    {
+      "id": "ja-c53-114",
+      "text": "{不可解|ふかかい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "incomprehensible",
+        "ja": "どうしても、わからないようす",
+        "ms": "tidak dapat difahami"
+      }
+    },
+    {
+      "id": "ja-c53-115",
+      "text": "{未開|みかい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "undeveloped, uncivilised",
+        "ja": "文明や土地が、まだ開けていないようす",
+        "ms": "belum maju"
+      }
+    },
+    {
+      "id": "ja-c53-116",
+      "text": "{切実|せつじつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "pressing, keenly felt",
+        "ja": "自分にとって、とても大切なようす",
+        "ms": "mendesak, amat dirasakan"
+      }
+    },
+    {
+      "id": "ja-c53-117",
+      "text": "{深遠|しんえん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "profound",
+        "ja": "考えなどが、とても深いようす",
+        "ms": "mendalam"
+      }
+    },
+    {
+      "id": "ja-c53-118",
+      "text": "ひとたび",
+      "pos": "adverb",
+      "meaning": {
+        "en": "once (it happens)",
+        "ja": "一度そうなると",
+        "ms": "sekali (berlaku)"
+      }
+    },
+    {
+      "id": "ja-c53-119",
+      "text": "いったん",
+      "pos": "adverb",
+      "meaning": {
+        "en": "once, for the moment",
+        "ja": "一度。しばらくの間",
+        "ms": "sekali, buat seketika"
+      }
+    },
+    {
+      "id": "ja-c53-120",
+      "text": "なんら",
+      "pos": "adverb",
+      "meaning": {
+        "en": "(not) in any way",
+        "ja": "「少しも」「何も」のかたい言い方",
+        "ms": "langsung (tidak)"
+      }
+    },
+    {
+      "id": "ja-c53-121",
+      "text": "おそらく",
+      "pos": "adverb",
+      "meaning": {
+        "en": "probably",
+        "ja": "たぶん、そうだろうと思って",
+        "ms": "mungkin, barangkali"
+      }
+    },
+    {
+      "id": "ja-c53-122",
+      "text": "{一概|いちがい}に",
+      "pos": "adverb",
+      "meaning": {
+        "en": "(not) as a rule, sweepingly",
+        "ja": "「全部同じように」は言えない、というとき",
+        "ms": "secara keseluruhan (tidak boleh)"
+      }
+    },
+    {
+      "id": "ja-c53-123",
+      "text": "かねません",
+      "pos": "particle",
+      "meaning": {
+        "en": "might well (do something bad)",
+        "ja": "「悪いことになるかもしれない」",
+        "ms": "mungkin akan (sesuatu yang buruk)"
+      },
+      "note": {
+        "en": "After a verb without ます: {事故|じこ}に なりかねません.",
+        "ja": "「なります」→「なりかねません」。",
+        "ms": "Selepas kata kerja tanpa ます: {事故|じこ}に なりかねません."
+      },
+      "forms": [
+        "かねない",
+        "かねなかった"
+      ]
+    },
+    {
+      "id": "ja-c53-124",
+      "text": "{否|いな}めません",
+      "pos": "particle",
+      "meaning": {
+        "en": "cannot be denied",
+        "ja": "「そうではないとは言えない」",
+        "ms": "tidak dapat dinafikan"
+      },
+      "note": {
+        "en": "{遅|おく}れた ことは {否|いな}めません.",
+        "ja": "「〜ことは否めません」のように使います。",
+        "ms": "{遅|おく}れた ことは {否|いな}めません."
+      },
+      "forms": [
+        "{否|いな}めない"
+      ],
+      "register": "formal"
+    },
+    {
+      "id": "ja-c53-125",
+      "text": "はともかく",
+      "pos": "particle",
+      "meaning": {
+        "en": "leaving aside, never mind",
+        "ja": "「今は、そのことは考えないで」",
+        "ms": "ketepikan dahulu"
+      },
+      "note": {
+        "en": "{値段|ねだん}はともかく、{味|あじ}が いい.",
+        "ja": "「値段はともかく」のように使います。",
+        "ms": "{値段|ねだん}はともかく、{味|あじ}が いい."
+      },
+      "forms": [
+        "はともかくとして"
+      ]
+    },
+    {
+      "id": "ja-c53-126",
+      "text": "{過言|かごん}では ありません",
+      "pos": "particle",
+      "meaning": {
+        "en": "it is no exaggeration",
+        "ja": "「そう言っても、言い過ぎではない」",
+        "ms": "tidak keterlaluan"
+      },
+      "note": {
+        "en": "〜と {言|い}っても {過言|かごん}では ありません.",
+        "ja": "「〜と言っても過言ではありません」のように使います。",
+        "ms": "〜と {言|い}っても {過言|かごん}では ありません."
+      },
+      "forms": [
+        "{過言|かごん}では ない"
+      ],
+      "register": "formal"
+    },
+    {
+      "id": "ja-c53-127",
+      "text": "ならまだしも",
+      "pos": "particle",
+      "meaning": {
+        "en": "it would be one thing if …, but",
+        "ja": "「それならまだいいが、これは」と困って言うとき",
+        "ms": "kalau … boleh juga diterima, tetapi"
+      },
+      "note": {
+        "en": "{一度|いちど}ならまだしも、{三|さん}{度|ど}も.",
+        "ja": "「一度ならまだしも、三度も」のように使います。",
+        "ms": "{一度|いちど}ならまだしも、{三|さん}{度|ど}も."
+      }
+    },
+    {
+      "id": "ja-c53-128",
+      "text": "に{至|いた}るまで",
+      "pos": "particle",
+      "meaning": {
+        "en": "right down to, up to and including",
+        "ja": "細かい所まで、全部",
+        "ms": "sehinggalah kepada"
+      },
+      "note": {
+        "en": "{名前|なまえ}から {住所|じゅうしょ}に{至|いた}るまで.",
+        "ja": "「名前から住所に至るまで」のように使います。",
+        "ms": "{名前|なまえ}から {住所|じゅうしょ}に{至|いた}るまで."
+      }
+    },
+    {
+      "id": "ja-c53-129",
+      "text": "を{余儀|よぎ}なくされます",
+      "pos": "particle",
+      "meaning": {
+        "en": "be forced to",
+        "ja": "事情があって、しかたなくそうすること",
+        "ms": "terpaksa"
+      },
+      "note": {
+        "en": "{入院|にゅういん}を{余儀|よぎ}なくされました: no choice.",
+        "ja": "「入院を余儀なくされました」のように使います。",
+        "ms": "{入院|にゅういん}を{余儀|よぎ}なくされました: tiada pilihan."
+      },
+      "forms": [
+        "を{余儀|よぎ}なくされました",
+        "を{余儀|よぎ}なくされた",
+        "を{余儀|よぎ}なくされて"
+      ],
+      "register": "formal"
+    },
+    {
+      "id": "ja-c53-130",
+      "text": "という‿ものです",
+      "pos": "particle",
+      "meaning": {
+        "en": "that is what … is",
+        "ja": "「それが当然だ」と、自分の考えを言うとき",
+        "ms": "itulah yang dinamakan"
+      },
+      "note": {
+        "en": "それが {親切|しんせつ}というものです.",
+        "ja": "「それが親切というものです」のように使います。",
+        "ms": "それが {親切|しんせつ}というものです."
+      },
+      "forms": [
+        "という‿ものだ",
+        "という‿ものでは ありません",
+        "という‿ものでは ない"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c53-f01",
+      "pattern": "___かねません。",
+      "sentences": [
+        {
+          "text": "{情報|じょうほう}‿が {流出|りゅうしゅつ}すれば、{悪用|あくよう}されかねません。",
+          "meaning": {
+            "en": "If the data leaks, it might well be misused.",
+            "ja": "病院の会議で、心配を話します",
+            "ms": "Jika maklumat bocor, ia mungkin disalahgunakan."
+          }
+        },
+        {
+          "text": "この まま {働|はたら}き{続|つづ}けたら、{倒|たお}れかねません。",
+          "meaning": {
+            "en": "If you go on working like this, you could collapse.",
+            "ja": "医師が、過労の人に言います",
+            "ms": "Kalau terus bekerja begini, awak mungkin rebah."
+          }
+        },
+        {
+          "text": "{小|ちい}さな {間違|まちが}い‿が、{命|いのち}‿にかかわる {事故|じこ}‿に なりかねません。",
+          "meaning": {
+            "en": "A small mistake could turn into a fatal accident.",
+            "ja": "新人の看護師に説明します",
+            "ms": "Kesilapan kecil boleh menjadi kemalangan maut."
+          }
+        },
+        {
+          "text": "{機械|きかい}‿に {頼|たよ}りすぎる‿と、{判断|はんだん}‿を {間違|まちが}えかねません。",
+          "meaning": {
+            "en": "Rely too much on machines, and you may well judge wrongly.",
+            "ja": "医者のための講演です",
+            "ms": "Jika terlalu bergantung pada mesin, keputusan mungkin silap."
+          }
+        },
+        {
+          "text": "うわさ‿が {広|ひろ}がれば、{差別|さべつ}‿に つながりかねません。",
+          "meaning": {
+            "en": "If the rumour spreads, it could lead to discrimination.",
+            "ja": "新しい病気のニュースについて話します",
+            "ms": "Jika khabar angin merebak, ia boleh membawa kepada diskriminasi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c53-f02",
+      "pattern": "___ことは {否|いな}めません。",
+      "sentences": [
+        {
+          "text": "{便利|べんり}‿に なった こと‿は {否|いな}めません。",
+          "meaning": {
+            "en": "There is no denying that it has become more convenient.",
+            "ja": "遠隔の診療について、反対の人も認めます",
+            "ms": "Tidak dapat dinafikan ia menjadi lebih mudah."
+          }
+        },
+        {
+          "text": "{準備|じゅんび}‿が {足|た}りなかった こと‿は {否|いな}めません。",
+          "meaning": {
+            "en": "It can't be denied that we were ill prepared.",
+            "ja": "失敗の後の会議です",
+            "ms": "Tidak dapat dinafikan persediaan kami tidak mencukupi."
+          }
+        },
+        {
+          "text": "{費|ひ}{用|よう}‿が {高|たか}い こと‿は {否|いな}めません。",
+          "meaning": {
+            "en": "One can't deny that the cost is high.",
+            "ja": "最新の療法について説明します",
+            "ms": "Tidak dapat dinafikan kosnya tinggi."
+          }
+        },
+        {
+          "text": "{医師|いし}‿の {数|かず}‿が {少|すく}ない こと‿は {否|いな}めません。",
+          "meaning": {
+            "en": "It cannot be denied that there are few doctors.",
+            "ja": "地方の病院の人が話します",
+            "ms": "Tidak dapat dinafikan bilangan doktor sedikit."
+          }
+        },
+        {
+          "text": "{副作用|ふくさよう}‿の {危険|きけん}‿が ある こと‿は {否|いな}めません。",
+          "meaning": {
+            "en": "The risk of side effects can't be denied.",
+            "ja": "新薬の発表で、質問に答えます",
+            "ms": "Tidak dapat dinafikan ada risiko kesan sampingan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c53-f03",
+      "pattern": "___はともかく、 / ___はともかくとして、",
+      "sentences": [
+        {
+          "text": "{値段|ねだん}‿はともかく、{性能|せいのう}‿は {素晴|すば}らしい‿です。",
+          "meaning": {
+            "en": "Never mind the price, its performance is wonderful.",
+            "ja": "新しい補聴器を試しました",
+            "ms": "Ketepikan harganya, prestasinya hebat."
+          }
+        },
+        {
+          "text": "{結果|けっか}‿はともかく、{最後|さいご}‿まで {頑張|がんば}りました。",
+          "meaning": {
+            "en": "Whatever the result, we did our best to the end.",
+            "ja": "長い治験が終わりました",
+            "ms": "Apa pun hasilnya, kami berusaha hingga akhir."
+          }
+        },
+        {
+          "text": "{費|ひ}{用|よう}‿の {問題|もんだい}‿はともかくとして、{安全|あんぜん}‿なのでしょうか。",
+          "meaning": {
+            "en": "Leaving aside the question of cost, is it safe?",
+            "ja": "新しい機械の説明会で質問します",
+            "ms": "Ketepikan soal kos, adakah ia selamat?"
+          }
+        },
+        {
+          "text": "{見|み}た{目|め}‿はともかく、この {義足|ぎそく}‿は とても {軽|かる}い‿です。",
+          "meaning": {
+            "en": "Its looks aside, this artificial leg is very light.",
+            "ja": "開発した人が、使う人と話します",
+            "ms": "Ketepikan rupanya, kaki palsu ini sangat ringan."
+          }
+        },
+        {
+          "text": "{冗談|じょうだん}‿はともかく、{本当|ほんとう}‿に {検査|けんさ}‿を {受|う}けた ほう‿が いい‿ですよ。",
+          "meaning": {
+            "en": "Joking apart, you really should have that test.",
+            "ja": "痛みを笑って話す友人に言います",
+            "ms": "Gurau ketepi, awak memang patut menjalani pemeriksaan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c53-f04",
+      "pattern": "___と {言|い}っても {過言|かごん}では ありません。",
+      "sentences": [
+        {
+          "text": "この {薬|くすり}‿は、{世界|せかい}‿を {変|か}えた‿と {言|い}って‿も {過言|かごん}では ありません。",
+          "meaning": {
+            "en": "It is no exaggeration to say that this drug changed the world.",
+            "ja": "医学の歴史の授業です",
+            "ms": "Tidak keterlaluan jika dikatakan ubat ini mengubah dunia."
+          }
+        },
+        {
+          "text": "{早期|そうき}‿の {発見|はっけん}‿が、{命|いのち}‿を {決|き}める‿と {言|い}って‿も {過言|かごん}では ありません。",
+          "meaning": {
+            "en": "It's no exaggeration to say that early detection decides whether one lives.",
+            "ja": "がんの検査をすすめる紙です",
+            "ms": "Tidak keterlaluan jika dikatakan pengesanan awal menentukan hidup mati."
+          }
+        },
+        {
+          "text": "{今|いま}や、{人工知能|じんこうちのう}‿なしでは {仕事|しごと}‿が できない‿と {言|い}って‿も {過言|かごん}では ありません。",
+          "meaning": {
+            "en": "One may fairly say that by now we can't work without artificial intelligence.",
+            "ja": "会社での使い方を話します",
+            "ms": "Tidak keterlaluan jika dikatakan kini kita tidak dapat bekerja tanpa kecerdasan buatan."
+          }
+        },
+        {
+          "text": "この {病院|びょういん}‿は、{町|まち}‿の {命|いのち}‿だと {言|い}って‿も {過言|かごん}では ありません。",
+          "meaning": {
+            "en": "It is no exaggeration to call this hospital the life of the town.",
+            "ja": "病院を残してほしい住民の声です",
+            "ms": "Tidak keterlaluan jika dikatakan hospital ini nyawa bandar."
+          }
+        },
+        {
+          "text": "{看護師|かんごし}‿の {仕事|しごと}‿は、{医師|いし}‿と {同|おな}じ ぐらい {大切|たいせつ}‿だと {言|い}って‿も {過言|かごん}では ありません。",
+          "meaning": {
+            "en": "It's no exaggeration to say that a nurse's work matters as much as a doctor's.",
+            "ja": "病院の会長の話です",
+            "ms": "Tidak keterlaluan jika dikatakan kerja jururawat sama penting dengan doktor."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c53-f05",
+      "pattern": "___ならまだしも、",
+      "sentences": [
+        {
+          "text": "{子|こ}ども‿ならまだしも、{大人|おとな}‿が {注射|ちゅうしゃ}‿を {怖|こわ}い‿と {言|い}う‿なんて。",
+          "meaning": {
+            "en": "It would be one thing in a child, but a grown-up afraid of a needle!",
+            "ja": "夫と病院に来た妻が、笑って言います",
+            "ms": "Kalau budak bolehlah, tetapi orang dewasa takut disuntik!"
+          }
+        },
+        {
+          "text": "{1回|いっかい}‿ならまだしも、{3回|さんかい}‿も {同|おな}じ {間違|まちが}い‿を しました。",
+          "meaning": {
+            "en": "Once might be forgiven, but they made the same mistake three times.",
+            "ja": "薬の間違いについての会議です",
+            "ms": "Kalau sekali bolehlah, tetapi tiga kali membuat kesilapan yang sama."
+          }
+        },
+        {
+          "text": "{名前|なまえ}‿だけならまだしも、{病気|びょうき}‿の {記録|きろく}‿まで {流出|りゅうしゅつ}しました。",
+          "meaning": {
+            "en": "It would have been bad enough with names alone, but medical records leaked as well.",
+            "ja": "病院の事件のニュースです",
+            "ms": "Kalau nama sahaja masih boleh diterima, tetapi rekod penyakit pun bocor."
+          }
+        },
+        {
+          "text": "{無料|むりょう}‿ならまだしも、こんな‿に {高|たか}い {検査|けんさ}‿は {受|う}けられません。",
+          "meaning": {
+            "en": "If it were free, maybe, but I can't have a test as dear as this.",
+            "ja": "病院の受付で、値段を聞きました",
+            "ms": "Kalau percuma bolehlah, tetapi pemeriksaan semahal ini tidak mampu."
+          }
+        },
+        {
+          "text": "{少|すこ}し‿ならまだしも、{2時間|にじかん}‿も {待|ま}たされました。",
+          "meaning": {
+            "en": "A little while I could understand, but I was kept waiting two hours.",
+            "ja": "病院から帰って、家族に話します",
+            "ms": "Kalau sekejap bolehlah, tetapi saya disuruh menunggu dua jam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c53-f06",
+      "pattern": "___に{至|いた}るまで",
+      "sentences": [
+        {
+          "text": "{食事|しょくじ}‿から {薬|くすり}‿に{至|いた}るまで、すべて {記録|きろく}します。",
+          "meaning": {
+            "en": "Everything from meals to medicines is recorded.",
+            "ja": "病気の父の世話について話します",
+            "ms": "Semuanya direkodkan, daripada makanan sehinggalah ubat."
+          }
+        },
+        {
+          "text": "この {機械|きかい}‿は、{細|ほそ}い {血管|けっかん}‿に{至|いた}るまで はっきり {見|み}せます。",
+          "meaning": {
+            "en": "This machine shows everything clearly, right down to the thinnest vessels.",
+            "ja": "病院に、最新の機械が来ました",
+            "ms": "Mesin ini menunjukkan semuanya dengan jelas, sehinggalah saluran darah yang halus."
+          }
+        },
+        {
+          "text": "{医師|いし}‿から {受付|うけつけ}‿の {人|ひと}‿に{至|いた}るまで、みんな‿が {規則|きそく}‿を {守|まも}って います。",
+          "meaning": {
+            "en": "Everybody keeps the rules, from the doctors to the people at the desk.",
+            "ja": "手術室の衛生の話です",
+            "ms": "Semua orang mematuhi peraturan, daripada doktor sehinggalah petugas kaunter."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿から {老人|ろうじん}‿に{至|いた}るまで、ワクチン‿を {受|う}けられます。",
+          "meaning": {
+            "en": "Everyone from children to old people can have the vaccine.",
+            "ja": "市からのお知らせです",
+            "ms": "Semua orang, daripada kanak-kanak hinggalah warga tua, boleh menerima vaksin."
+          }
+        },
+        {
+          "text": "{原因|げんいん}‿から {今後|こんご}‿の {対策|たいさく}‿に{至|いた}るまで、{詳|くわ}しく {説明|せつめい}しました。",
+          "meaning": {
+            "en": "They explained in detail, from the cause to the steps to be taken.",
+            "ja": "事故を起こした会社の発表です",
+            "ms": "Mereka menerangkan dengan terperinci, daripada punca hinggalah langkah seterusnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c53-f07",
+      "pattern": "___を{余儀|よぎ}なくされます。",
+      "sentences": [
+        {
+          "text": "けが‿で、{引退|いんたい}‿を{余儀|よぎ}なくされました。",
+          "meaning": {
+            "en": "An injury forced them to retire.",
+            "ja": "有名な選手の話です",
+            "ms": "Kecederaan memaksanya bersara."
+          }
+        },
+        {
+          "text": "{医師|いし}‿の {不足|ふそく}‿で、{病院|びょういん}‿は {診療|しんりょう}‿の {中止|ちゅうし}‿を{余儀|よぎ}なくされました。",
+          "meaning": {
+            "en": "The lack of doctors forced the hospital to stop seeing patients.",
+            "ja": "小さな町のニュースです",
+            "ms": "Kekurangan doktor memaksa hospital itu menghentikan rawatan."
+          }
+        },
+        {
+          "text": "{大雨|おおあめ}‿で、{手術|しゅじゅつ}‿の {延期|えんき}‿を{余儀|よぎ}なくされました。",
+          "meaning": {
+            "en": "Heavy rain forced the operation to be put off.",
+            "ja": "山の中の病院の話です",
+            "ms": "Hujan lebat memaksa pembedahan ditangguhkan."
+          }
+        },
+        {
+          "text": "{副作用|ふくさよう}‿が {見|み}つかり、{会社|かいしゃ}‿は {発売|はつばい}‿の {中止|ちゅうし}‿を{余儀|よぎ}なくされました。",
+          "meaning": {
+            "en": "Side effects were found, and the company was forced to drop the launch.",
+            "ja": "新薬の発表のニュースです",
+            "ms": "Kesan sampingan ditemui dan syarikat terpaksa membatalkan pelancaran."
+          }
+        },
+        {
+          "text": "{病気|びょうき}‿で、{長|なが}い {入院|にゅういん}‿を{余儀|よぎ}なくされて います。",
+          "meaning": {
+            "en": "Illness has forced them into a long stay in hospital.",
+            "ja": "休んでいる同僚のことを話します",
+            "ms": "Penyakit memaksanya tinggal lama di hospital."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c53-f08",
+      "pattern": "___というものです。",
+      "sentences": [
+        {
+          "text": "{困|こま}った とき‿に {助|たす}け{合|あ}う‿のが、{家族|かぞく}という‿ものです。",
+          "meaning": {
+            "en": "Helping each other in trouble is what a family is.",
+            "ja": "移植のために臓器を提供した兄の言葉です",
+            "ms": "Saling membantu semasa susah, itulah keluarga."
+          }
+        },
+        {
+          "text": "{患者|かんじゃ}‿に {嘘|うそ}‿を つかない‿のが、{医師|いし}‿の {責任|せきにん}という‿ものです。",
+          "meaning": {
+            "en": "Not to lie to a patient is what a doctor's duty means.",
+            "ja": "年を取った医師が、若い医師に言います",
+            "ms": "Tidak berbohong kepada pesakit, itulah tanggungjawab seorang doktor."
+          }
+        },
+        {
+          "text": "{新|あたら}しければ いいという‿ものでは ありません。",
+          "meaning": {
+            "en": "It isn't good just because it's new.",
+            "ja": "新薬について、慎重な意見を言います",
+            "ms": "Bukan semua yang baharu itu bagus."
+          }
+        },
+        {
+          "text": "{長|なが}く {生|い}きれば {幸|しあわ}せという‿ものでは ありません。",
+          "meaning": {
+            "en": "Living long is not in itself happiness.",
+            "ja": "延命について話し合っています",
+            "ms": "Hidup lama tidak semestinya bahagia."
+          }
+        },
+        {
+          "text": "{自分|じぶん}‿の こと‿は {自分|じぶん}‿で {決|き}める。それ‿が {自由|じゆう}という‿ものだ。",
+          "meaning": {
+            "en": "To decide one's own affairs oneself: that is freedom.",
+            "ja": "治療を選ぶ人の言葉です",
+            "ms": "Menentukan hal sendiri, itulah kebebasan."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "In a hospital, with a machine's diagnosis on the screen",
+      "ja": "病院で、画面に機械の診断が出ている",
+      "ms": "Di hospital, dengan diagnosis mesin pada skrin"
+    },
+    "lines": [
+      {
+        "id": "ja-c53-s01",
+        "speaker": "{佐藤|さとう}{先生|せんせい}",
+        "text": "{検査|けんさ}‿の {結果|けっか}‿です。{人工知能|じんこうちのう}‿の {診断|しんだん}‿では、がん‿の {可能性|かのうせい}‿は {低|ひく}い そうです。",
+        "meaning": {
+          "en": "Here are the test results. According to the artificial intelligence, the likelihood of cancer is low.",
+          "ms": "Ini keputusan pemeriksaan. Menurut kecerdasan buatan, kemungkinan barah adalah rendah."
+        }
+      },
+      {
+        "id": "ja-c53-s02",
+        "speaker": "{木村|きむら}",
+        "text": "よかった。でも、{先生|せんせい}、{機械|きかい}‿の {言|い}う こと‿を、そのまま {信|しん}じて いい‿のでしょうか。",
+        "meaning": {
+          "en": "Thank goodness. But, Doctor, may I simply believe what a machine says?",
+          "ms": "Syukurlah. Tetapi doktor, bolehkah saya terus percaya kata mesin?"
+        },
+        "wrong": [
+          {
+            "text": "よかった。でも、{先生|せんせい}、{機械|きかい}‿は どこ‿で {買|か}えます‿か。",
+            "why": {
+              "en": "It's the result that worries Kimura-san, not the shop.",
+              "ja": "心配しているのは診断のことです。",
+              "ms": "Yang dirisaukan ialah diagnosisnya, bukan kedainya."
+            }
+          },
+          {
+            "text": "{悲|かな}しい‿です。{可能性|かのうせい}‿は {低|ひく}い‿んですね。",
+            "why": {
+              "en": "A low likelihood of cancer is good news.",
+              "ja": "がんの可能性が低いのは、よい知らせです。",
+              "ms": "Kemungkinan barah yang rendah ialah berita baik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c53-s03",
+        "speaker": "{佐藤|さとう}{先生|せんせい}",
+        "text": "いい {質問|しつもん}‿ですね。{画像|がぞう}‿を {見|み}る {力|ちから}‿は、もう {私|わたし}‿より {上|うえ}‿だと {言|い}って‿も {過言|かごん}では ありません。",
+        "meaning": {
+          "en": "A good question. In reading images, it's no exaggeration to say that it's already better than I am.",
+          "ms": "Soalan yang bagus. Dalam membaca imej, tidak keterlaluan jika dikatakan ia sudah lebih hebat daripada saya."
+        },
+        "wrong": [
+          {
+            "text": "いい {質問|しつもん}‿ですね。{画像|がぞう}‿を {見|み}る {力|ちから}‿は、もう {私|わたし}‿より {上|うえ}‿になりかねません。",
+            "why": {
+              "en": "かねません is for something bad that may happen.",
+              "ja": "「かねません」は、悪いことが起こりそうなときに使います。",
+              "ms": "かねません untuk perkara buruk yang mungkin berlaku."
+            }
+          },
+          {
+            "text": "いい {質問|しつもん}‿ですね。では、{質問|しつもん}‿は {終|お}わり‿です。",
+            "why": {
+              "en": "A doctor who praises a question goes on to answer it.",
+              "ja": "質問をほめたのですから、答えるはずです。",
+              "ms": "Doktor yang memuji soalan tentu menjawabnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c53-s04",
+        "speaker": "{木村|きむら}",
+        "text": "{先生|せんせい}‿より？ では、いつか {医師|いし}‿は {必要|ひつよう}‿で なく なる‿んですか。",
+        "meaning": {
+          "en": "Better than you? Then will doctors one day not be needed?",
+          "ms": "Lebih hebat daripada doktor? Kalau begitu, suatu hari nanti doktor tidak diperlukan?"
+        },
+        "wrong": [
+          {
+            "text": "{先生|せんせい}‿より？ では、いつか {機械|きかい}‿も {病気|びょうき}‿に なる‿んですか。",
+            "why": {
+              "en": "The question follows from the machine being better: who needs doctors?",
+              "ja": "機械のほうが上なら、医師はどうなるかと聞く所です。",
+              "ms": "Soalannya: kalau mesin lebih hebat, apa jadi kepada doktor?"
+            }
+          },
+          {
+            "text": "では、{今日|きょう}‿から {先生|せんせい}‿は {患者|かんじゃ}‿ですね。",
+            "why": {
+              "en": "Being second at reading images doesn't make anyone a patient.",
+              "ja": "画像を見る力の話で、病気の話ではありません。",
+              "ms": "Kalah membaca imej tidak menjadikan doktor pesakit."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c53-s05",
+        "speaker": "{佐藤|さとう}{先生|せんせい}",
+        "text": "{画像|がぞう}‿はともかく、{機械|きかい}‿は {木村|きむら}さん‿の {不安|ふあん}‿までは {見|み}て くれません。",
+        "meaning": {
+          "en": "Images aside, a machine doesn't see how worried you are, Kimura-san.",
+          "ms": "Ketepikan imej, mesin tidak dapat melihat kebimbangan Kimura-san."
+        },
+        "wrong": [
+          {
+            "text": "{画像|がぞう}‿ならまだしも、{機械|きかい}‿は {不安|ふあん}‿まで よく {見|み}て くれます。",
+            "why": {
+              "en": "ならまだしも must be followed by something worse.",
+              "ja": "「ならまだしも」の後は、もっと悪いことが来ます。",
+              "ms": "ならまだしも mesti diikuti sesuatu yang lebih buruk."
+            }
+          },
+          {
+            "text": "{画像|がぞう}‿はともかく、{機械|きかい}‿は {毎日|まいにち} {休|やす}みます。",
+            "why": {
+              "en": "A machine doesn't take days off.",
+              "ja": "機械は休みを取りません。",
+              "ms": "Mesin tidak bercuti."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c53-s06",
+        "speaker": "{木村|きむら}",
+        "text": "{確|たし}かに、{機械|きかい}‿に {悩|なや}み‿は {話|はな}しにくい‿ですね。",
+        "meaning": {
+          "en": "True, it's hard to confide in a machine.",
+          "ms": "Betul juga, susah hendak berbincang dengan mesin."
+        },
+        "wrong": [
+          {
+            "text": "{確|たし}かに、{機械|きかい}‿は {安|やす}い‿ですね。",
+            "why": {
+              "en": "The point was feeling, not price.",
+              "ja": "値段ではなく、気持ちの話です。",
+              "ms": "Yang dibincangkan ialah perasaan, bukan harga."
+            }
+          },
+          {
+            "text": "いいえ、{不安|ふあん}‿は ありません。{機械|きかい}‿が {怖|こわ}い‿です。",
+            "why": {
+              "en": "To be afraid is to be uneasy.",
+              "ja": "怖いなら、不安があるということです。",
+              "ms": "Takut itu pun satu kebimbangan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c53-s07",
+        "speaker": "{佐藤|さとう}{先生|せんせい}",
+        "text": "それに、{学習|がくしゅう}した データ‿に {間違|まちが}い‿が あれば、{答|こた}え‿も {間違|まちが}いかねません。だから、{最後|さいご}‿は {必|かなら}ず {人|ひと}‿が {見|み}ます。",
+        "meaning": {
+          "en": "Besides, if there are errors in the data it learned from, its answers may well be wrong too. That's why in the end a person always looks.",
+          "ms": "Lagipun jika data yang dipelajarinya silap, jawapannya mungkin silap juga. Sebab itu akhirnya manusia mesti memeriksanya."
+        },
+        "wrong": [
+          {
+            "text": "それに、データ‿に {間違|まちが}い‿が あれば、{答|こた}え‿は {必|かなら}ず {正|ただ}しい‿です。",
+            "why": {
+              "en": "Wrong data doesn't make right answers.",
+              "ja": "データが間違っていれば、答えも間違います。",
+              "ms": "Data yang silap tidak memberi jawapan yang betul."
+            }
+          },
+          {
+            "text": "それに、{機械|きかい}‿は {完璧|かんぺき}‿ですから、{人|ひと}‿は {見|み}ません。",
+            "why": {
+              "en": "The doctor has just said where its limits are.",
+              "ja": "機械の限界の話をしているところです。",
+              "ms": "Doktor baru menerangkan batasnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c53-s08",
+        "speaker": "{木村|きむら}",
+        "text": "{安心|あんしん}しました。{人|ひと}‿と {機械|きかい}‿が {助|たす}け{合|あ}う‿のが、これ‿からの {医療|いりょう}という‿ものですね。",
+        "meaning": {
+          "en": "That puts my mind at rest. People and machines helping each other: that's what medicine will be.",
+          "ms": "Saya lega. Manusia dan mesin saling membantu, itulah perubatan masa depan."
+        },
+        "wrong": [
+          {
+            "text": "{安心|あんしん}しました。もう {病院|びょういん}‿には {来|き}ません。",
+            "why": {
+              "en": "Low risk is not no risk; one still comes back for tests.",
+              "ja": "可能性が低くても、検査は続けます。",
+              "ms": "Risiko rendah bukan bermakna tiada risiko."
+            }
+          },
+          {
+            "text": "{安心|あんしん}しました。{機械|きかい}‿に {引退|いんたい}‿を{余儀|よぎ}なくされましたね。",
+            "why": {
+              "en": "Nobody has been forced to retire.",
+              "ja": "だれも引退していません。",
+              "ms": "Tiada sesiapa yang dipaksa bersara."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c53-004",
+      "ja-c53-005",
+      "ja-c53-006",
+      "ja-c53-009",
+      "ja-c53-010",
+      "ja-c53-012",
+      "ja-c53-013",
+      "ja-c53-014",
+      "ja-c53-015",
+      "ja-c53-021",
+      "ja-c53-024",
+      "ja-c53-026",
+      "ja-c53-035",
+      "ja-c53-040",
+      "ja-c53-045",
+      "ja-c53-047",
+      "ja-c53-052",
+      "ja-c53-054",
+      "ja-c53-055",
+      "ja-c53-056",
+      "ja-c53-062",
+      "ja-c53-063",
+      "ja-c53-064",
+      "ja-c53-068",
+      "ja-c53-070",
+      "ja-c53-071",
+      "ja-c53-075",
+      "ja-c53-076",
+      "ja-c53-077",
+      "ja-c53-080",
+      "ja-c53-083",
+      "ja-c53-088",
+      "ja-c53-091",
+      "ja-c53-092",
+      "ja-c53-094",
+      "ja-c53-096",
+      "ja-c53-098",
+      "ja-c53-106",
+      "ja-c53-107",
+      "ja-c53-110",
+      "ja-c53-112",
+      "ja-c53-116",
+      "ja-c53-118",
+      "ja-c53-121",
+      "ja-c53-122",
+      "ja-c53-123",
+      "ja-c53-124",
+      "ja-c53-125",
+      "ja-c53-126",
+      "ja-c53-127",
+      "ja-c53-128",
+      "ja-c53-129",
+      "ja-c53-130"
+    ],
+    "patterns": [
+      "ja-c53-f01",
+      "ja-c53-f02",
+      "ja-c53-f03",
+      "ja-c53-f04",
+      "ja-c53-f05",
+      "ja-c53-f06",
+      "ja-c53-f07",
+      "ja-c53-f08"
+    ]
+  }
+}

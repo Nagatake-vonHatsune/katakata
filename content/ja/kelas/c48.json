@@ -1,0 +1,2155 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c48",
+  "chapter": 48,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{幕|まく}‿が {上|あ}がる‿まで",
+    "ja": "芸術と楽しみ",
+    "ms": "Sebelum tirai dibuka"
+  },
+  "can": {
+    "en": "Talk about a concert, an exhibition or a play, say what moved you, quote what others think of it, and thank the people behind the scenes.",
+    "ja": "コンサートや展覧会や劇について話し、感動したことや人の意見を伝え、舞台の裏で働く人に感謝を伝えることができます。",
+    "ms": "Bercakap tentang konsert, pameran atau drama, menyatakan apa yang menyentuh hati, menyampaikan pendapat orang lain, dan berterima kasih kepada orang di belakang tabir."
+  },
+  "cards": [
+    {
+      "id": "ja-c48-001",
+      "text": "アイドル",
+      "pos": "noun",
+      "meaning": {
+        "en": "pop idol",
+        "ja": "若い人に人気がある、歌ったり踊ったりする人",
+        "ms": "idola"
+      }
+    },
+    {
+      "id": "ja-c48-002",
+      "text": "シーン",
+      "pos": "noun",
+      "meaning": {
+        "en": "scene",
+        "ja": "映画などの、一つの場面",
+        "ms": "babak"
+      }
+    },
+    {
+      "id": "ja-c48-003",
+      "text": "ステージ",
+      "pos": "noun",
+      "meaning": {
+        "en": "stage",
+        "ja": "歌や踊りを、見せる所",
+        "ms": "pentas"
+      }
+    },
+    {
+      "id": "ja-c48-004",
+      "text": "カメラマン",
+      "pos": "noun",
+      "meaning": {
+        "en": "cameraman, photographer",
+        "ja": "写真や映画をとる仕事の人",
+        "ms": "jurukamera"
+      }
+    },
+    {
+      "id": "ja-c48-005",
+      "text": "ライブ",
+      "pos": "noun",
+      "meaning": {
+        "en": "live show",
+        "ja": "目の前で、演奏を聴くこと",
+        "ms": "persembahan langsung"
+      }
+    },
+    {
+      "id": "ja-c48-006",
+      "text": "ファン",
+      "pos": "noun",
+      "meaning": {
+        "en": "fan",
+        "ja": "歌手や選手などを、とても好きな人",
+        "ms": "peminat"
+      }
+    },
+    {
+      "id": "ja-c48-007",
+      "text": "アルバム",
+      "pos": "noun",
+      "meaning": {
+        "en": "album",
+        "ja": "写真を入れる本。曲を集めた物",
+        "ms": "album"
+      }
+    },
+    {
+      "id": "ja-c48-008",
+      "text": "{芸術|げいじゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "art",
+        "ja": "絵や音楽など、美しさを表すもの",
+        "ms": "seni"
+      }
+    },
+    {
+      "id": "ja-c48-009",
+      "text": "{美|び}",
+      "pos": "noun",
+      "meaning": {
+        "en": "beauty",
+        "ja": "美しいこと",
+        "ms": "keindahan"
+      }
+    },
+    {
+      "id": "ja-c48-010",
+      "text": "{絵画|かいが}",
+      "pos": "noun",
+      "meaning": {
+        "en": "painting",
+        "ja": "「絵」のかたい言い方",
+        "ms": "lukisan"
+      }
+    },
+    {
+      "id": "ja-c48-011",
+      "text": "{彫刻|ちょうこく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sculpture",
+        "ja": "木や石などから、形を作った物",
+        "ms": "arca"
+      },
+      "note": {
+        "en": "Add します: {彫刻|ちょうこく}します.",
+        "ja": "「{彫刻|ちょうこく}します」と使います。",
+        "ms": "Tambah します: {彫刻|ちょうこく}します."
+      }
+    },
+    {
+      "id": "ja-c48-012",
+      "text": "{模様|もよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pattern",
+        "ja": "物の表面にある、かざりの形",
+        "ms": "corak"
+      }
+    },
+    {
+      "id": "ja-c48-013",
+      "text": "デザイナー",
+      "pos": "noun",
+      "meaning": {
+        "en": "designer",
+        "ja": "服や物の形を、考える人",
+        "ms": "pereka"
+      }
+    },
+    {
+      "id": "ja-c48-014",
+      "text": "{色彩|しきさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "colouring",
+        "ja": "色の組み合わせや、色の感じ",
+        "ms": "warna-warni"
+      }
+    },
+    {
+      "id": "ja-c48-015",
+      "text": "{構図|こうず}",
+      "pos": "noun",
+      "meaning": {
+        "en": "composition (of a picture)",
+        "ja": "絵や写真の中の、物の置き方",
+        "ms": "komposisi"
+      }
+    },
+    {
+      "id": "ja-c48-016",
+      "text": "{直線|ちょくせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "straight line",
+        "ja": "まっすぐな線",
+        "ms": "garis lurus"
+      }
+    },
+    {
+      "id": "ja-c48-017",
+      "text": "{三角|さんかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "triangle",
+        "ja": "三つの角がある形",
+        "ms": "segi tiga"
+      }
+    },
+    {
+      "id": "ja-c48-018",
+      "text": "{立体|りったい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "solid, three dimensions",
+        "ja": "高さや厚さがある形",
+        "ms": "bentuk tiga dimensi"
+      }
+    },
+    {
+      "id": "ja-c48-019",
+      "text": "{絵|え}の{具|ぐ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "paints",
+        "ja": "絵に色を付ける材料",
+        "ms": "cat lukisan"
+      }
+    },
+    {
+      "id": "ja-c48-020",
+      "text": "{筆|ふで}",
+      "pos": "noun",
+      "meaning": {
+        "en": "brush",
+        "ja": "字や絵を書く、毛の付いた道具",
+        "ms": "berus"
+      }
+    },
+    {
+      "id": "ja-c48-021",
+      "text": "{白黒|しろくろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "black and white",
+        "ja": "白と黒だけで、色がないこと",
+        "ms": "hitam putih"
+      }
+    },
+    {
+      "id": "ja-c48-022",
+      "text": "{撮影|さつえい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "filming, photographing",
+        "ja": "写真や映画をとること",
+        "ms": "penggambaran"
+      },
+      "note": {
+        "en": "Add します: {撮影|さつえい}します.",
+        "ja": "「{撮影|さつえい}します」と使います。",
+        "ms": "Tambah します: {撮影|さつえい}します."
+      }
+    },
+    {
+      "id": "ja-c48-023",
+      "text": "{監督|かんとく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "director, coach",
+        "ja": "映画やチームを、まとめて動かす人",
+        "ms": "pengarah, jurulatih"
+      }
+    },
+    {
+      "id": "ja-c48-024",
+      "text": "{俳優|はいゆう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "actor",
+        "ja": "映画や劇に出る仕事の人",
+        "ms": "pelakon"
+      }
+    },
+    {
+      "id": "ja-c48-025",
+      "text": "{女優|じょゆう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "actress",
+        "ja": "女の人の俳優",
+        "ms": "pelakon wanita"
+      }
+    },
+    {
+      "id": "ja-c48-026",
+      "text": "{声優|せいゆう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "voice actor",
+        "ja": "アニメなどで、声の役をする人",
+        "ms": "pelakon suara"
+      }
+    },
+    {
+      "id": "ja-c48-027",
+      "text": "{芸能|げいのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "show business, performing arts",
+        "ja": "映画、劇、音楽、踊りなど、人を楽しませるもの",
+        "ms": "seni persembahan"
+      }
+    },
+    {
+      "id": "ja-c48-028",
+      "text": "{演技|えんぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "acting",
+        "ja": "劇などで、役になって見せること",
+        "ms": "lakonan"
+      },
+      "note": {
+        "en": "Add します: {演技|えんぎ}します.",
+        "ja": "「{演技|えんぎ}します」と使います。",
+        "ms": "Tambah します: {演技|えんぎ}します."
+      }
+    },
+    {
+      "id": "ja-c48-029",
+      "text": "{役|やく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "role, part",
+        "ja": "劇などで、その人が演じる人物",
+        "ms": "watak, peranan"
+      }
+    },
+    {
+      "id": "ja-c48-030",
+      "text": "{役者|やくしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stage actor",
+        "ja": "劇で、役を演じる人",
+        "ms": "pelakon pentas"
+      }
+    },
+    {
+      "id": "ja-c48-031",
+      "text": "{演劇|えんげき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "drama, theatre",
+        "ja": "舞台で、役者が演じて見せる芸術",
+        "ms": "drama, teater"
+      }
+    },
+    {
+      "id": "ja-c48-032",
+      "text": "{劇|げき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "play",
+        "ja": "舞台で演じる物語",
+        "ms": "drama"
+      }
+    },
+    {
+      "id": "ja-c48-033",
+      "text": "{劇場|げきじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "theatre",
+        "ja": "劇や音楽を見せる建物",
+        "ms": "panggung"
+      }
+    },
+    {
+      "id": "ja-c48-034",
+      "text": "{劇団|げきだん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "theatre company",
+        "ja": "いっしょに劇をする人たちの集まり",
+        "ms": "kumpulan drama"
+      }
+    },
+    {
+      "id": "ja-c48-035",
+      "text": "{脚本|きゃくほん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "script",
+        "ja": "劇や映画の、台詞などを書いた物",
+        "ms": "skrip"
+      }
+    },
+    {
+      "id": "ja-c48-036",
+      "text": "{台本|だいほん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "script book",
+        "ja": "台詞や動きが書いてある本",
+        "ms": "buku skrip"
+      }
+    },
+    {
+      "id": "ja-c48-037",
+      "text": "{演出|えんしゅつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "direction, staging",
+        "ja": "劇などを、どう見せるか決めること",
+        "ms": "pengarahan"
+      },
+      "note": {
+        "en": "Add します: {演出|えんしゅつ}します.",
+        "ja": "「{演出|えんしゅつ}します」と使います。",
+        "ms": "Tambah します: {演出|えんしゅつ}します."
+      }
+    },
+    {
+      "id": "ja-c48-038",
+      "text": "{幕|まく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "curtain, act",
+        "ja": "舞台の前に下げる、大きな布",
+        "ms": "tirai, babak"
+      }
+    },
+    {
+      "id": "ja-c48-039",
+      "text": "{開幕|かいまく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "opening (of a show or season)",
+        "ja": "劇や大会が、始まること",
+        "ms": "pembukaan"
+      },
+      "note": {
+        "en": "Add します: {開幕|かいまく}します.",
+        "ja": "「{開幕|かいまく}します」と使います。",
+        "ms": "Tambah します: {開幕|かいまく}します."
+      }
+    },
+    {
+      "id": "ja-c48-040",
+      "text": "{上映|じょうえい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "screening",
+        "ja": "映画を、客に見せること",
+        "ms": "tayangan"
+      },
+      "note": {
+        "en": "Add します: {上映|じょうえい}します.",
+        "ja": "「{上映|じょうえい}します」と使います。",
+        "ms": "Tambah します: {上映|じょうえい}します."
+      }
+    },
+    {
+      "id": "ja-c48-041",
+      "text": "{公演|こうえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "performance",
+        "ja": "客の前で、劇や音楽をすること",
+        "ms": "persembahan"
+      },
+      "note": {
+        "en": "Add します: {公演|こうえん}します.",
+        "ja": "「{公演|こうえん}します」と使います。",
+        "ms": "Tambah します: {公演|こうえん}します."
+      }
+    },
+    {
+      "id": "ja-c48-042",
+      "text": "{公開|こうかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "opening to the public, release",
+        "ja": "だれでも見られるようにすること",
+        "ms": "pembukaan kepada umum"
+      },
+      "note": {
+        "en": "Add します: {公開|こうかい}します.",
+        "ja": "「{公開|こうかい}します」と使います。",
+        "ms": "Tambah します: {公開|こうかい}します."
+      }
+    },
+    {
+      "id": "ja-c48-043",
+      "text": "{字幕|じまく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "subtitles",
+        "ja": "映画などの画面に出る、台詞の文字",
+        "ms": "sari kata"
+      }
+    },
+    {
+      "id": "ja-c48-044",
+      "text": "{吹|ふ}き{替|か}え",
+      "pos": "noun",
+      "meaning": {
+        "en": "dubbing",
+        "ja": "外国の映画の声を、自分の国の言葉にすること",
+        "ms": "alih suara"
+      }
+    },
+    {
+      "id": "ja-c48-045",
+      "text": "{主演|しゅえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "starring role",
+        "ja": "映画や劇で、中心の役をすること",
+        "ms": "pelakon utama"
+      },
+      "note": {
+        "en": "Add します: {主演|しゅえん}します.",
+        "ja": "「{主演|しゅえん}します」と使います。",
+        "ms": "Tambah します: {主演|しゅえん}します."
+      }
+    },
+    {
+      "id": "ja-c48-046",
+      "text": "{出演|しゅつえん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "appearance (on stage, on TV)",
+        "ja": "舞台やテレビに、出ること",
+        "ms": "penampilan"
+      },
+      "note": {
+        "en": "Add します: {出演|しゅつえん}します.",
+        "ja": "「{出演|しゅつえん}します」と使います。",
+        "ms": "Tambah します: {出演|しゅつえん}します."
+      }
+    },
+    {
+      "id": "ja-c48-047",
+      "text": "{観客|かんきゃく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "audience",
+        "ja": "映画や試合などを、見る客",
+        "ms": "penonton"
+      }
+    },
+    {
+      "id": "ja-c48-048",
+      "text": "{拍手|はくしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "applause",
+        "ja": "手をたたいて、ほめること",
+        "ms": "tepukan"
+      },
+      "note": {
+        "en": "Add します: {拍手|はくしゅ}します.",
+        "ja": "「{拍手|はくしゅ}します」と使います。",
+        "ms": "Tambah します: {拍手|はくしゅ}します."
+      }
+    },
+    {
+      "id": "ja-c48-049",
+      "text": "{作曲|さっきょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "composing",
+        "ja": "曲を作ること",
+        "ms": "penggubahan lagu"
+      },
+      "note": {
+        "en": "Add します: {作曲|さっきょく}します.",
+        "ja": "「{作曲|さっきょく}します」と使います。",
+        "ms": "Tambah します: {作曲|さっきょく}します."
+      }
+    },
+    {
+      "id": "ja-c48-050",
+      "text": "{作詞|さくし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "writing lyrics",
+        "ja": "歌の言葉を作ること",
+        "ms": "penulisan lirik"
+      },
+      "note": {
+        "en": "Add します: {作詞|さくし}します.",
+        "ja": "「{作詞|さくし}します」と使います。",
+        "ms": "Tambah します: {作詞|さくし}します."
+      }
+    },
+    {
+      "id": "ja-c48-051",
+      "text": "{曲|きょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "piece of music, tune",
+        "ja": "音楽の、一つの作品",
+        "ms": "lagu"
+      }
+    },
+    {
+      "id": "ja-c48-052",
+      "text": "{名曲|めいきょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "famous piece",
+        "ja": "とてもいい、有名な曲",
+        "ms": "lagu terkenal"
+      }
+    },
+    {
+      "id": "ja-c48-053",
+      "text": "{新曲|しんきょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "new song",
+        "ja": "新しく作った曲",
+        "ms": "lagu baharu"
+      }
+    },
+    {
+      "id": "ja-c48-054",
+      "text": "{楽曲|がっきょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "musical work",
+        "ja": "「曲」のかたい言い方",
+        "ms": "karya muzik"
+      }
+    },
+    {
+      "id": "ja-c48-055",
+      "text": "{楽譜|がくふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sheet music",
+        "ja": "音楽を、記号で書いた物",
+        "ms": "not muzik"
+      }
+    },
+    {
+      "id": "ja-c48-056",
+      "text": "メロディー",
+      "pos": "noun",
+      "meaning": {
+        "en": "melody",
+        "ja": "曲の、音の流れ",
+        "ms": "melodi"
+      }
+    },
+    {
+      "id": "ja-c48-057",
+      "text": "リズム",
+      "pos": "noun",
+      "meaning": {
+        "en": "rhythm",
+        "ja": "音の強さや長さの、くり返し",
+        "ms": "rentak, irama"
+      }
+    },
+    {
+      "id": "ja-c48-058",
+      "text": "テンポ",
+      "pos": "noun",
+      "meaning": {
+        "en": "tempo",
+        "ja": "曲や話の速さ",
+        "ms": "tempo"
+      }
+    },
+    {
+      "id": "ja-c48-059",
+      "text": "{歌詞|かし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lyrics",
+        "ja": "歌の言葉",
+        "ms": "lirik"
+      }
+    },
+    {
+      "id": "ja-c48-060",
+      "text": "{歌手|かしゅ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "singer",
+        "ja": "歌を歌う仕事の人",
+        "ms": "penyanyi"
+      }
+    },
+    {
+      "id": "ja-c48-061",
+      "text": "{歌声|うたごえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "singing voice",
+        "ja": "歌を歌う声",
+        "ms": "suara nyanyian"
+      }
+    },
+    {
+      "id": "ja-c48-062",
+      "text": "{合唱|がっしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chorus",
+        "ja": "たくさんの人で、いっしょに歌うこと",
+        "ms": "nyanyian beramai-ramai"
+      },
+      "note": {
+        "en": "Add します: {合唱|がっしょう}します.",
+        "ja": "「{合唱|がっしょう}します」と使います。",
+        "ms": "Tambah します: {合唱|がっしょう}します."
+      }
+    },
+    {
+      "id": "ja-c48-063",
+      "text": "{演奏|えんそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "performance (of music)",
+        "ja": "楽器を使って、音楽を聞かせること",
+        "ms": "persembahan muzik"
+      },
+      "note": {
+        "en": "Add します: {演奏|えんそう}します.",
+        "ja": "「{演奏|えんそう}します」と使います。",
+        "ms": "Tambah します: {演奏|えんそう}します."
+      }
+    },
+    {
+      "id": "ja-c48-064",
+      "text": "{指揮|しき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "conducting",
+        "ja": "演奏などを、前に立ってまとめること",
+        "ms": "pimpinan (orkestra)"
+      },
+      "note": {
+        "en": "Add します: {指揮|しき}します.",
+        "ja": "「{指揮|しき}します」と使います。",
+        "ms": "Tambah します: {指揮|しき}します."
+      }
+    },
+    {
+      "id": "ja-c48-065",
+      "text": "ピアノ",
+      "pos": "noun",
+      "meaning": {
+        "en": "piano",
+        "ja": "指でたたいて音を出す、大きな楽器",
+        "ms": "piano"
+      }
+    },
+    {
+      "id": "ja-c48-066",
+      "text": "クラシック",
+      "pos": "noun",
+      "meaning": {
+        "en": "classical music",
+        "ja": "昔のヨーロッパなどの、古典の音楽",
+        "ms": "muzik klasik"
+      }
+    },
+    {
+      "id": "ja-c48-067",
+      "text": "ジャズ",
+      "pos": "noun",
+      "meaning": {
+        "en": "jazz",
+        "ja": "アメリカで生まれた、自由な音楽",
+        "ms": "jaz"
+      }
+    },
+    {
+      "id": "ja-c48-068",
+      "text": "バレエ",
+      "pos": "noun",
+      "meaning": {
+        "en": "ballet",
+        "ja": "音楽に合わせて、踊りで物語を見せる芸術",
+        "ms": "balet"
+      }
+    },
+    {
+      "id": "ja-c48-069",
+      "text": "{稽古|けいこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "practice, rehearsal",
+        "ja": "劇や踊りなどを、習うことや練習すること",
+        "ms": "latihan"
+      },
+      "note": {
+        "en": "Add します: {稽古|けいこ}します.",
+        "ja": "「{稽古|けいこ}します」と使います。",
+        "ms": "Tambah します: {稽古|けいこ}します."
+      }
+    },
+    {
+      "id": "ja-c48-070",
+      "text": "{本番|ほんばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the real performance",
+        "ja": "練習ではなく、客の前ですること",
+        "ms": "persembahan sebenar"
+      }
+    },
+    {
+      "id": "ja-c48-071",
+      "text": "{照明|しょうめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lighting",
+        "ja": "光を当てて、明るくすること",
+        "ms": "pencahayaan"
+      }
+    },
+    {
+      "id": "ja-c48-072",
+      "text": "{音響|おんきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sound, acoustics",
+        "ja": "音の聞こえ方や、音を出す設備",
+        "ms": "bunyi, akustik"
+      }
+    },
+    {
+      "id": "ja-c48-073",
+      "text": "{鑑賞|かんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "appreciation (of art)",
+        "ja": "芸術を見たり聞いたりして、味わうこと",
+        "ms": "penghayatan seni"
+      },
+      "note": {
+        "en": "Add します: {鑑賞|かんしょう}します.",
+        "ja": "「{鑑賞|かんしょう}します」と使います。",
+        "ms": "Tambah します: {鑑賞|かんしょう}します."
+      }
+    },
+    {
+      "id": "ja-c48-074",
+      "text": "{感覚|かんかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sense, sensation",
+        "ja": "見る、聞くなどの、感じる力",
+        "ms": "deria, perasaan"
+      }
+    },
+    {
+      "id": "ja-c48-075",
+      "text": "{感性|かんせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sensibility",
+        "ja": "物事を、心で感じる力",
+        "ms": "kepekaan rasa"
+      }
+    },
+    {
+      "id": "ja-c48-076",
+      "text": "{天才|てんさい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "genius",
+        "ja": "生まれつき、すぐれた力を持つ人",
+        "ms": "genius"
+      }
+    },
+    {
+      "id": "ja-c48-077",
+      "text": "{素人|しろうと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "amateur",
+        "ja": "その仕事を、専門にしていない人",
+        "ms": "orang amatur"
+      }
+    },
+    {
+      "id": "ja-c48-078",
+      "text": "コンクール",
+      "pos": "noun",
+      "meaning": {
+        "en": "contest (music, art)",
+        "ja": "音楽や絵などの、よさを争う会",
+        "ms": "pertandingan (seni)"
+      }
+    },
+    {
+      "id": "ja-c48-079",
+      "text": "コンテスト",
+      "pos": "noun",
+      "meaning": {
+        "en": "contest",
+        "ja": "よさを争う会",
+        "ms": "peraduan"
+      }
+    },
+    {
+      "id": "ja-c48-080",
+      "text": "{受賞|じゅしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "winning a prize",
+        "ja": "賞をもらうこと",
+        "ms": "menerima anugerah"
+      },
+      "note": {
+        "en": "Add します: {受賞|じゅしょう}します.",
+        "ja": "「{受賞|じゅしょう}します」と使います。",
+        "ms": "Tambah します: {受賞|じゅしょう}します."
+      }
+    },
+    {
+      "id": "ja-c48-081",
+      "text": "{記念|きねん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "commemoration, memento",
+        "ja": "大事なことを、忘れないようにすること",
+        "ms": "peringatan, kenangan"
+      },
+      "note": {
+        "en": "Add します: {記念|きねん}します.",
+        "ja": "「{記念|きねん}します」と使います。",
+        "ms": "Tambah します: {記念|きねん}します."
+      }
+    },
+    {
+      "id": "ja-c48-082",
+      "text": "{満員|まんいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "full (of people)",
+        "ja": "人がいっぱいで、もう入れないこと",
+        "ms": "penuh (orang)"
+      }
+    },
+    {
+      "id": "ja-c48-083",
+      "text": "{電灯|でんとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "electric light, torch",
+        "ja": "電気の明かり",
+        "ms": "lampu elektrik, lampu suluh"
+      }
+    },
+    {
+      "id": "ja-c48-084",
+      "text": "{印|しるし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mark, sign",
+        "ja": "目で見てわかるように、付けた物",
+        "ms": "tanda"
+      }
+    },
+    {
+      "id": "ja-c48-085",
+      "text": "{表彰|ひょうしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "award, commendation",
+        "ja": "よい行いや結果を、みんなの前でほめること",
+        "ms": "penganugerahan"
+      },
+      "note": {
+        "en": "Add します: {表彰|ひょうしょう}します.",
+        "ja": "「{表彰|ひょうしょう}します」と使います。",
+        "ms": "Tambah します: {表彰|ひょうしょう}します."
+      }
+    },
+    {
+      "id": "ja-c48-086",
+      "text": "{賞金|しょうきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prize money",
+        "ja": "賞としてもらうお金",
+        "ms": "wang hadiah"
+      }
+    },
+    {
+      "id": "ja-c48-087",
+      "text": "{模倣|もほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "imitation",
+        "ja": "まねをすること",
+        "ms": "peniruan"
+      },
+      "note": {
+        "en": "Add します: {模倣|もほう}します.",
+        "ja": "「{模倣|もほう}します」と使います。",
+        "ms": "Tambah します: {模倣|もほう}します."
+      }
+    },
+    {
+      "id": "ja-c48-088",
+      "text": "コレクション",
+      "pos": "noun",
+      "meaning": {
+        "en": "collection",
+        "ja": "好きで集めた物",
+        "ms": "koleksi"
+      }
+    },
+    {
+      "id": "ja-c48-089",
+      "text": "{真実|しんじつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "truth",
+        "ja": "本当のこと",
+        "ms": "kebenaran"
+      }
+    },
+    {
+      "id": "ja-c48-090",
+      "text": "{最終|さいしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "last, final",
+        "ja": "いちばん終わり",
+        "ms": "terakhir"
+      }
+    },
+    {
+      "id": "ja-c48-091",
+      "text": "{誕生|たんじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "birth",
+        "ja": "人や物が、生まれること",
+        "ms": "kelahiran"
+      },
+      "note": {
+        "en": "Add します: {誕生|たんじょう}します.",
+        "ja": "「{誕生|たんじょう}します」と使います。",
+        "ms": "Tambah します: {誕生|たんじょう}します."
+      }
+    },
+    {
+      "id": "ja-c48-092",
+      "text": "{両側|りょうがわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "both sides",
+        "ja": "物の左と右の、二つの側",
+        "ms": "kedua-dua belah"
+      }
+    },
+    {
+      "id": "ja-c48-093",
+      "text": "{聴|き}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "listen (closely)",
+        "ja": "音楽などを、心を向けて聞くこと",
+        "ms": "mendengar dengan teliti"
+      }
+    },
+    {
+      "id": "ja-c48-094",
+      "text": "{観|み}ます",
+      "pos": "verb",
+      "meaning": {
+        "en": "watch (a film, a play)",
+        "ja": "映画や劇などを、見ること",
+        "ms": "menonton"
+      }
+    },
+    {
+      "id": "ja-c48-095",
+      "text": "{創作|そうさく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "create (a work)",
+        "ja": "新しい作品を、作り出すこと",
+        "ms": "mencipta (karya)"
+      },
+      "forms": [
+        "{創作|そうさく}"
+      ]
+    },
+    {
+      "id": "ja-c48-096",
+      "text": "{制作|せいさく}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "produce (a film, a programme)",
+        "ja": "映画や番組や作品を、作ること",
+        "ms": "menghasilkan"
+      },
+      "forms": [
+        "{制作|せいさく}"
+      ]
+    },
+    {
+      "id": "ja-c48-097",
+      "text": "{演|えん}じます",
+      "pos": "verb",
+      "meaning": {
+        "en": "act, perform",
+        "ja": "劇などで、役をすること",
+        "ms": "melakonkan"
+      }
+    },
+    {
+      "id": "ja-c48-098",
+      "text": "{奏|かな}でます",
+      "pos": "verb",
+      "meaning": {
+        "en": "play (an instrument)",
+        "ja": "楽器で、美しい音を出すこと",
+        "ms": "memainkan (alat muzik)"
+      }
+    },
+    {
+      "id": "ja-c48-099",
+      "text": "{叩|たた}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "hit, beat",
+        "ja": "手や物で、続けて打つこと",
+        "ms": "memukul"
+      }
+    },
+    {
+      "id": "ja-c48-100",
+      "text": "{振|ふ}り{付|つ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "choreograph",
+        "ja": "踊りの動きを、考えて教えること",
+        "ms": "mereka tari"
+      }
+    },
+    {
+      "id": "ja-c48-101",
+      "text": "{披露|ひろう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "show, present",
+        "ja": "人の前で、見せること",
+        "ms": "mempersembahkan"
+      },
+      "forms": [
+        "{披露|ひろう}"
+      ]
+    },
+    {
+      "id": "ja-c48-102",
+      "text": "{削|けず}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "shave, cut down",
+        "ja": "少しずつ切って、小さくすること",
+        "ms": "mengikis, mengurangkan"
+      }
+    },
+    {
+      "id": "ja-c48-103",
+      "text": "{盛|も}り{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "liven up, bring to a peak",
+        "ja": "みんなの気持ちを、高くすること",
+        "ms": "memeriahkan"
+      }
+    },
+    {
+      "id": "ja-c48-104",
+      "text": "{力強|ちからづよ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "powerful",
+        "ja": "力があって、安心できるようす",
+        "ms": "bertenaga"
+      }
+    },
+    {
+      "id": "ja-c48-105",
+      "text": "{優雅|ゆうが}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "elegant, graceful",
+        "ja": "上品で、美しいようす",
+        "ms": "anggun"
+      }
+    },
+    {
+      "id": "ja-c48-106",
+      "text": "{優美|ゆうび}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "refined, graceful",
+        "ja": "形などが上品で、美しいようす",
+        "ms": "indah dan halus"
+      }
+    },
+    {
+      "id": "ja-c48-107",
+      "text": "{緻密|ちみつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "minute, precise",
+        "ja": "細かい所まで、よくできているようす",
+        "ms": "teliti, terperinci"
+      }
+    },
+    {
+      "id": "ja-c48-108",
+      "text": "{多彩|たさい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "varied, colourful",
+        "ja": "種類が多くて、にぎやかなようす",
+        "ms": "pelbagai"
+      }
+    },
+    {
+      "id": "ja-c48-109",
+      "text": "{鮮明|せんめい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "clear, vivid",
+        "ja": "はっきりして、よくわかるようす",
+        "ms": "jelas"
+      }
+    },
+    {
+      "id": "ja-c48-110",
+      "text": "{神聖|しんせい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "sacred",
+        "ja": "神のように、清いようす",
+        "ms": "suci"
+      }
+    },
+    {
+      "id": "ja-c48-111",
+      "text": "{壮大|そうだい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "grand",
+        "ja": "とても大きくて、立派なようす",
+        "ms": "hebat dan luas"
+      }
+    },
+    {
+      "id": "ja-c48-112",
+      "text": "{雄大|ゆうだい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "majestic",
+        "ja": "山や海などが、大きくて美しいようす",
+        "ms": "agung"
+      }
+    },
+    {
+      "id": "ja-c48-113",
+      "text": "{見事|みごと}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "splendid",
+        "ja": "すばらしいと思うほど、上手なようす",
+        "ms": "cemerlang, hebat"
+      },
+      "forms": [
+        "{見事|みごと}に"
+      ]
+    },
+    {
+      "id": "ja-c48-114",
+      "text": "{華麗|かれい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "gorgeous",
+        "ja": "はなやかで、美しいようす",
+        "ms": "gemilang"
+      }
+    },
+    {
+      "id": "ja-c48-115",
+      "text": "{生|い}き{生|い}き",
+      "pos": "adverb",
+      "meaning": {
+        "en": "lively",
+        "ja": "元気で、力があるようす",
+        "ms": "dengan bertenaga"
+      }
+    },
+    {
+      "id": "ja-c48-116",
+      "text": "いっそ",
+      "pos": "adverb",
+      "meaning": {
+        "en": "rather, (might) as well",
+        "ja": "思い切って、そのほうがいいと思って",
+        "ms": "lebih baik terus"
+      }
+    },
+    {
+      "id": "ja-c48-117",
+      "text": "さすが",
+      "pos": "adverb",
+      "meaning": {
+        "en": "as you'd expect, true to one's name",
+        "ja": "思ったとおり、すばらしいと感じて",
+        "ms": "memang patut"
+      }
+    },
+    {
+      "id": "ja-c48-118",
+      "text": "なんと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "how …!, to one's amazement",
+        "ja": "驚いたときの言葉",
+        "ms": "betapa"
+      }
+    },
+    {
+      "id": "ja-c48-119",
+      "text": "まさに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "exactly, truly",
+        "ja": "「本当に」「ちょうど」を強く言うことば",
+        "ms": "tepat sekali, memang"
+      }
+    },
+    {
+      "id": "ja-c48-120",
+      "text": "さほど",
+      "pos": "adverb",
+      "meaning": {
+        "en": "not particularly",
+        "ja": "「それほど」のかたい言い方",
+        "ms": "tidaklah begitu"
+      }
+    },
+    {
+      "id": "ja-c48-121",
+      "text": "それほど",
+      "pos": "adverb",
+      "meaning": {
+        "en": "that much, not so",
+        "ja": "思ったほどは、という気持ち",
+        "ms": "sebegitu, tidak begitu"
+      }
+    },
+    {
+      "id": "ja-c48-122",
+      "text": "{間|ま}もなく",
+      "pos": "adverb",
+      "meaning": {
+        "en": "shortly, before long",
+        "ja": "少し後に、すぐ",
+        "ms": "tidak lama lagi"
+      }
+    },
+    {
+      "id": "ja-c48-123",
+      "text": "を{込|こ}めて",
+      "pos": "particle",
+      "meaning": {
+        "en": "with, putting (feeling) into",
+        "ja": "気持ちを、中に入れて",
+        "ms": "dengan sepenuh (hati)"
+      },
+      "note": {
+        "en": "{感謝|かんしゃ}を{込|こ}めて, {願|ねが}いを{込|こ}めて.",
+        "ja": "「感謝を込めて」のように使います。",
+        "ms": "{感謝|かんしゃ}を{込|こ}めて, {願|ねが}いを{込|こ}めて."
+      },
+      "forms": [
+        "を{込|こ}めた"
+      ]
+    },
+    {
+      "id": "ja-c48-124",
+      "text": "のみならず",
+      "pos": "particle",
+      "meaning": {
+        "en": "not only … but also",
+        "ja": "「〜だけでなく」のかたい言い方",
+        "ms": "bukan sahaja … malah"
+      },
+      "note": {
+        "en": "{国内|こくない}のみならず、{海外|かいがい}でも.",
+        "ja": "「国内のみならず」のように使います。",
+        "ms": "{国内|こくない}のみならず、{海外|かいがい}でも."
+      },
+      "register": "formal"
+    },
+    {
+      "id": "ja-c48-125",
+      "text": "に{言|い}わせれば",
+      "pos": "particle",
+      "meaning": {
+        "en": "if you ask (someone)",
+        "ja": "「その人の意見では」という意味",
+        "ms": "menurut pendapat"
+      },
+      "note": {
+        "en": "{母|はは}に{言|い}わせれば: that person's own opinion.",
+        "ja": "「母に言わせれば」のように使います。",
+        "ms": "{母|はは}に{言|い}わせれば: pendapat orang itu sendiri."
+      },
+      "forms": [
+        "に{言|い}わせると"
+      ]
+    },
+    {
+      "id": "ja-c48-126",
+      "text": "というと",
+      "pos": "particle",
+      "meaning": {
+        "en": "speaking of, when you say",
+        "ja": "その言葉から、すぐ思い出すことを言うとき",
+        "ms": "apabila disebut tentang"
+      },
+      "note": {
+        "en": "{京都|きょうと}というと; {京都|きょうと}といえば.",
+        "ja": "「京都というと」「京都といえば」。",
+        "ms": "{京都|きょうと}というと; {京都|きょうと}といえば."
+      },
+      "forms": [
+        "といえば",
+        "といったら"
+      ]
+    },
+    {
+      "id": "ja-c48-127",
+      "text": "とあって",
+      "pos": "particle",
+      "meaning": {
+        "en": "it being so (a special case)",
+        "ja": "特別なことなので、当然",
+        "ms": "oleh sebab (keadaan istimewa)"
+      },
+      "note": {
+        "en": "Seen in the news: {最後|さいご}の {日|ひ}とあって、{満員|まんいん}だ.",
+        "ja": "ニュースでよく使います。",
+        "ms": "Kerap dalam berita: {最後|さいご}の {日|ひ}とあって、{満員|まんいん}だ."
+      },
+      "register": "formal"
+    },
+    {
+      "id": "ja-c48-128",
+      "text": "だけのことはあります",
+      "pos": "particle",
+      "meaning": {
+        "en": "it's no surprise, true to",
+        "ja": "「やはり、それだけの価値がある」",
+        "ms": "memang patut pun"
+      },
+      "note": {
+        "en": "さすが {専門家|せんもんか}だけの ことは ある.",
+        "ja": "「さすが専門家だけのことはある」のように使います。",
+        "ms": "さすが {専門家|せんもんか}だけの ことは ある."
+      },
+      "forms": [
+        "だけのことはある"
+      ]
+    },
+    {
+      "id": "ja-c48-129",
+      "text": "といっても",
+      "pos": "particle",
+      "meaning": {
+        "en": "although I say",
+        "ja": "「〜と言うが、実際はちがう」",
+        "ms": "walaupun dikatakan"
+      },
+      "note": {
+        "en": "{歌|うた}えると いっても、{一|ひと}つだけです.",
+        "ja": "「〜と言うほどではない」ときに使います。",
+        "ms": "{歌|うた}えると いっても、{一|ひと}つだけです."
+      }
+    },
+    {
+      "id": "ja-c48-130",
+      "text": "てみせます",
+      "pos": "particle",
+      "meaning": {
+        "en": "I'll show you I can",
+        "ja": "強い気持ちで「必ずする」と言うとき",
+        "ms": "akan membuktikan"
+      },
+      "note": {
+        "en": "{必|かなら}ず {勝|か}って みせます.",
+        "ja": "「必ず勝ってみせます」のように使います。",
+        "ms": "{必|かなら}ず {勝|か}って みせます."
+      },
+      "forms": [
+        "みせます",
+        "みせる",
+        "みせた"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c48-f01",
+      "pattern": "___を{込|こ}めて、",
+      "sentences": [
+        {
+          "text": "{感謝|かんしゃ}‿を{込|こ}めて、{最後|さいご}‿の {曲|きょく}‿を {歌|うた}います。",
+          "meaning": {
+            "en": "With thanks, we'll sing our last song.",
+            "ja": "コンサートの終わりのあいさつです",
+            "ms": "Dengan penuh rasa terima kasih, kami menyanyikan lagu terakhir."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿は {家族|かぞく}‿への {愛|あい}‿を{込|こ}めて、この {絵|え}‿を {描|えが}きました。",
+          "meaning": {
+            "en": "He painted this picture with love for his family.",
+            "ja": "美術館で、案内の人が話します",
+            "ms": "Dia melukis gambar ini dengan kasih sayang kepada keluarganya."
+          }
+        },
+        {
+          "text": "{母|はは}‿は {愛|あい}‿を{込|こ}めて、{服|ふく}‿を {作|つく}って くれました。",
+          "meaning": {
+            "en": "My mother made the clothes with love.",
+            "ja": "舞台で着た服の思い出です",
+            "ms": "Emak membuat pakaian itu dengan penuh kasih sayang."
+          }
+        },
+        {
+          "text": "{平和|へいわ}‿への {願|ねが}い‿を{込|こ}めた {歌詞|かし}‿が、{若者|わかもの}‿の {人気|にんき}‿を {集|あつ}めました。",
+          "meaning": {
+            "en": "Lyrics that prayed for peace won the hearts of the young.",
+            "ja": "昔の歌を紹介する番組です",
+            "ms": "Lirik yang penuh harapan untuk keamanan mendapat sambutan anak muda."
+          }
+        },
+        {
+          "text": "{観客|かんきゃく}‿は {感動|かんどう}‿を{込|こ}めて、{拍手|はくしゅ}‿を {送|おく}りました。",
+          "meaning": {
+            "en": "Deeply moved, the audience applauded.",
+            "ja": "公演の次の日の新聞です",
+            "ms": "Penonton memberi tepukan dengan penuh rasa kagum."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c48-f02",
+      "pattern": "___のみならず、___",
+      "sentences": [
+        {
+          "text": "この {監督|かんとく}‿の {映画|えいが}‿は、{国内|こくない}‿のみならず {海外|かいがい}でも {上映|じょうえい}されて います。",
+          "meaning": {
+            "en": "This director's films are shown not only in this country but abroad too.",
+            "ja": "映画祭の案内です",
+            "ms": "Filem pengarah ini ditayangkan bukan sahaja di dalam negara, malah di luar negara."
+          }
+        },
+        {
+          "text": "{彼女|かのじょ}‿は {歌|うた}‿のみならず、{作曲|さっきょく}‿も します。",
+          "meaning": {
+            "en": "She not only sings, she composes as well.",
+            "ja": "新しい歌手を紹介します",
+            "ms": "Dia bukan sahaja menyanyi, malah menggubah lagu."
+          }
+        },
+        {
+          "text": "{舞台|ぶたい}‿のみならず、{客|きゃく}{席|せき}‿にも {照明|しょうめい}‿が {使|つか}われました。",
+          "meaning": {
+            "en": "Lights were used not only on the stage but in the seats too.",
+            "ja": "新しい演出について説明します",
+            "ms": "Lampu digunakan bukan sahaja di pentas, malah di tempat duduk penonton."
+          }
+        },
+        {
+          "text": "この {劇|げき}‿は、{大人|おとな}‿のみならず {子|こ}ども‿にも {人気|にんき}‿です。",
+          "meaning": {
+            "en": "This play is popular not only with adults but with children too.",
+            "ja": "劇場の入口の紙に書いてあります",
+            "ms": "Drama ini popular bukan sahaja dalam kalangan orang dewasa, malah kanak-kanak."
+          }
+        },
+        {
+          "text": "{芸術|げいじゅつ}‿のみならず、{科学|かがく}‿にも {感性|かんせい}‿が {必要|ひつよう}‿です。",
+          "meaning": {
+            "en": "Sensibility is needed not only in art but in science too.",
+            "ja": "大学の先生の講演です",
+            "ms": "Kepekaan diperlukan bukan sahaja dalam seni, malah dalam sains."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c48-f03",
+      "pattern": "___に {言|い}わせれば、",
+      "sentences": [
+        {
+          "text": "{祖父|そふ}‿に {言|い}わせれば、{昔|むかし}‿の {歌手|かしゅ}‿の ほう‿が {上手|じょうず}‿だった そうです。",
+          "meaning": {
+            "en": "If you ask my grandfather, singers were better in the old days.",
+            "ja": "テレビの歌番組を見ています",
+            "ms": "Menurut datuk, penyanyi zaman dahulu lebih hebat."
+          }
+        },
+        {
+          "text": "{専門家|せんもんか}‿に {言|い}わせれば、この {彫刻|ちょうこく}‿は {模倣|もほう}‿だ という ことです。",
+          "meaning": {
+            "en": "If you ask an expert, this sculpture is an imitation.",
+            "ja": "展覧会の後で、友人と話します",
+            "ms": "Menurut pakar, arca ini hanyalah tiruan."
+          }
+        },
+        {
+          "text": "{素人|しろうと}‿に {言|い}わせれば、どちら‿も {同|おな}じ‿です。",
+          "meaning": {
+            "en": "To an amateur, they're both the same.",
+            "ja": "二つのピアノの音を比べました",
+            "ms": "Bagi orang amatur, kedua-duanya sama."
+          }
+        },
+        {
+          "text": "{妻|つま}‿に {言|い}わせれば、{私|わたし}‿は {音楽|おんがく}‿が わかって いません。",
+          "meaning": {
+            "en": "According to my wife, I don't understand music.",
+            "ja": "コンサートの休み時間に話します",
+            "ms": "Menurut isteri saya, saya tidak faham muzik."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿に {言|い}わせる‿と、{演技|えんぎ}‿は {目|め}‿で {決|き}まるそうです。",
+          "meaning": {
+            "en": "As he would have it, acting is all in the eyes.",
+            "ja": "有名な俳優の言葉を伝えます",
+            "ms": "Menurutnya, lakonan ditentukan oleh mata."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c48-f04",
+      "pattern": "___というと、 / ___といえば、",
+      "sentences": [
+        {
+          "text": "{夏|なつ}‿というと、{花火|はなび}‿の {音|おと}‿を {思|おも}い{出|だ}します。",
+          "meaning": {
+            "en": "Speaking of summer, I think of the sound of fireworks.",
+            "ja": "好きな季節について話します",
+            "ms": "Apabila disebut musim panas, saya teringat bunyi bunga api."
+          }
+        },
+        {
+          "text": "この {町|まち}‿といえば、{古|ふる}い {劇場|げきじょう}‿が {有名|ゆうめい}‿です。",
+          "meaning": {
+            "en": "When you talk of this town, it's the old theatre that is famous.",
+            "ja": "旅行者を案内しています",
+            "ms": "Kalau disebut bandar ini, panggung lamanya yang terkenal."
+          }
+        },
+        {
+          "text": "ピアノ‿といえば、{鈴木|すずき}さん‿の {娘|むすめ}さん‿が コンクール‿に {出|で}るそうです‿ね。",
+          "meaning": {
+            "en": "Speaking of pianos, I hear Suzuki-san's daughter is entering a contest.",
+            "ja": "隣から、練習の音が聞こえます",
+            "ms": "Bercakap tentang piano, dengarnya anak perempuan Suzuki-san masuk pertandingan."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿の {映画|えいが}‿といったら、やはり この {監督|かんとく}‿でしょう。",
+          "meaning": {
+            "en": "When it comes to Japanese films, it has to be this director.",
+            "ja": "外国の友人に映画をすすめます",
+            "ms": "Kalau filem Jepun, tentulah pengarah ini."
+          }
+        },
+        {
+          "text": "クラシック‿というと、{難|むずか}しい‿と {思|おも}う {人|ひと}‿が {多|おお}い‿です。",
+          "meaning": {
+            "en": "Say “classical”, and many people think it's difficult.",
+            "ja": "音楽の先生が話し始めます",
+            "ms": "Apabila disebut klasik, ramai menganggapnya sukar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c48-f05",
+      "pattern": "___と あって、",
+      "sentences": [
+        {
+          "text": "{最後|さいご}‿の {日|ひ}‿と あって、{会場|かいじょう}‿は {満員|まんいん}‿でした。",
+          "meaning": {
+            "en": "It being the last day, the place was full.",
+            "ja": "展覧会のニュースです",
+            "ms": "Oleh sebab hari terakhir, dewan penuh."
+          }
+        },
+        {
+          "text": "{10年|じゅうねん}‿に {一度|いちど}‿の {公演|こうえん}‿と あって、{朝|あさ}‿から {行列|ぎょうれつ}‿が できました。",
+          "meaning": {
+            "en": "As the show comes once in ten years, a queue formed from the morning.",
+            "ja": "人気の劇団の話です",
+            "ms": "Oleh sebab persembahan sepuluh tahun sekali, orang beratur sejak pagi."
+          }
+        },
+        {
+          "text": "{無料|むりょう}‿と あって、{子|こ}ども‿と いっしょに {来|く}る {人|ひと}‿も {多|おお}かった‿です。",
+          "meaning": {
+            "en": "Admission being free, many people came with children.",
+            "ja": "公園のコンサートです",
+            "ms": "Oleh sebab percuma, ramai yang datang bersama anak."
+          }
+        },
+        {
+          "text": "{有名|ゆうめい}‿な {俳優|はいゆう}‿が {出|で}る‿と あって、{切符|きっぷ}‿は すぐ‿に {売|う}り{切|き}れました。",
+          "meaning": {
+            "en": "With a famous actor appearing, the tickets sold out at once.",
+            "ja": "劇場の人が、電話で答えます",
+            "ms": "Oleh sebab pelakon terkenal beraksi, tiket habis serta-merta."
+          }
+        },
+        {
+          "text": "{初|はじ}めて‿の {舞台|ぶたい}‿と あって、{彼女|かのじょ}‿は かなり {緊張|きんちょう}して いました。",
+          "meaning": {
+            "en": "It being her first time on stage, she was very tense.",
+            "ja": "新人の女優の話です",
+            "ms": "Oleh sebab pertama kali di pentas, dia sangat gementar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c48-f06",
+      "pattern": "さすが(に) ___だけの ことは あります。",
+      "sentences": [
+        {
+          "text": "さすが {本物|ほんもの}‿だけの こと‿は あります。{色|いろ}‿が {鮮|あざ}やか‿です。",
+          "meaning": {
+            "en": "You can tell it's the real thing. The colours are so vivid.",
+            "ja": "美術館で、有名な絵の前に立っています",
+            "ms": "Memang patut, ini yang asli. Warnanya sangat terang."
+          }
+        },
+        {
+          "text": "{3年|さんねん} {稽古|けいこ}した‿だけの こと‿は あります。{見事|みごと}‿な {演技|えんぎ}‿でした。",
+          "meaning": {
+            "en": "Three years of rehearsing were not for nothing. The acting was splendid.",
+            "ja": "劇が終わって、友人をほめます",
+            "ms": "Berbaloi berlatih tiga tahun. Lakonannya cemerlang."
+          }
+        },
+        {
+          "text": "さすが {天才|てんさい}‿と {言|い}われる‿だけの こと‿は あります。",
+          "meaning": {
+            "en": "You can see why they call them a genius.",
+            "ja": "10歳の子のピアノを聴きました",
+            "ms": "Memang patut dia digelar genius."
+          }
+        },
+        {
+          "text": "{高|たか}い‿だけの こと‿は あります‿ね。{音|おと}‿が ちがいます。",
+          "meaning": {
+            "en": "It's worth the price. The sound is different.",
+            "ja": "いい楽器をひいてみました",
+            "ms": "Memang berbaloi harganya. Bunyinya lain."
+          }
+        },
+        {
+          "text": "{受賞|じゅしょう}した‿だけの こと‿は あって、{最後|さいご}‿まで {退屈|たいくつ}しませんでした。",
+          "meaning": {
+            "en": "It deserved its prize: I wasn't bored right up to the end.",
+            "ja": "賞をもらった映画の感想です",
+            "ms": "Memang layak menang; saya tidak bosan hingga akhir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c48-f07",
+      "pattern": "___て みせます。",
+      "sentences": [
+        {
+          "text": "{今度|こんど}‿こそ、コンクール‿で {受賞|じゅしょう}して みせます。",
+          "meaning": {
+            "en": "This time I'll win a prize at the contest, you'll see.",
+            "ja": "去年は賞が取れませんでした",
+            "ms": "Kali ini saya pasti menang dalam pertandingan."
+          }
+        },
+        {
+          "text": "{必|かなら}ず {本番|ほんばん}‿までに {覚|おぼ}えて みせます。",
+          "meaning": {
+            "en": "I'll have it learned by the real performance, I promise.",
+            "ja": "台詞が多くて、監督が心配しています",
+            "ms": "Saya pasti menghafalnya sebelum persembahan sebenar."
+          }
+        },
+        {
+          "text": "いつか この {舞台|ぶたい}‿に {立|た}って みせます。",
+          "meaning": {
+            "en": "One day I'll stand on this stage.",
+            "ja": "客席から、舞台を見ています",
+            "ms": "Suatu hari nanti saya akan berdiri di pentas ini."
+          }
+        },
+        {
+          "text": "{一人|ひとり}で {最後|さいご}‿まで {演奏|えんそう}して みせます。",
+          "meaning": {
+            "en": "I'll play it to the end by myself, just watch.",
+            "ja": "先生が、手伝おうかと聞きました",
+            "ms": "Saya akan memainkannya hingga habis seorang diri."
+          }
+        },
+        {
+          "text": "もっと {観客|かんきゃく}‿を {笑|わら}わせて みせます。",
+          "meaning": {
+            "en": "I'll make the audience laugh even more.",
+            "ja": "公演の一日目が終わりました",
+            "ms": "Saya akan membuat penonton ketawa lebih lagi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c48-f08",
+      "pattern": "___と いっても、",
+      "sentences": [
+        {
+          "text": "ピアノ‿が {弾|ひ}ける‿と いって‿も、{簡単|かんたん}‿な {曲|きょく}‿だけです。",
+          "meaning": {
+            "en": "I say I can play the piano, but only easy pieces.",
+            "ja": "演奏を頼まれて、困っています",
+            "ms": "Memang saya boleh bermain piano, tetapi lagu mudah sahaja."
+          }
+        },
+        {
+          "text": "{俳優|はいゆう}‿と いって‿も、{台詞|せりふ}‿は {一|ひと}つし‿か ありません。",
+          "meaning": {
+            "en": "I may be an actor, but I've only one line.",
+            "ja": "小さな役をもらった人の話です",
+            "ms": "Walaupun saya pelakon, dialognya cuma satu."
+          }
+        },
+        {
+          "text": "コレクション‿と いって‿も、{古|ふる}い {切符|きっぷ}‿が {30枚|さんじゅうまい} ある‿だけです。",
+          "meaning": {
+            "en": "Collection is a big word; it's just thirty old tickets.",
+            "ja": "部屋に来た友人に見せます",
+            "ms": "Kononnya koleksi, tetapi cuma 30 keping tiket lama."
+          }
+        },
+        {
+          "text": "{休|やす}み‿と いって‿も、{家|いえ}‿で {稽古|けいこ}‿を して いました。",
+          "meaning": {
+            "en": "It was a day off, but I was rehearsing at home.",
+            "ja": "休みの日のことを聞かれました",
+            "ms": "Walaupun cuti, saya berlatih di rumah."
+          }
+        },
+        {
+          "text": "{賞金|しょうきん}‿と いって‿も、{食事|しょくじ}‿を したら なくなる ぐらい‿です。",
+          "meaning": {
+            "en": "It's prize money, but it's gone after one meal.",
+            "ja": "コンテストで3位になりました",
+            "ms": "Ada wang hadiah, tetapi sekali makan pun habis."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "In the lobby after a play",
+      "ja": "劇が終わった後、劇場の入口で",
+      "ms": "Di lobi selepas drama tamat"
+    },
+    "lines": [
+      {
+        "id": "ja-c48-s01",
+        "speaker": "{木村|きむら}",
+        "text": "さすが {有名|ゆうめい}‿な {劇団|げきだん}‿だけの こと‿は ある‿ね。{最後|さいご}‿は {涙|なみだ}‿が {止|と}まらなかった‿よ。",
+        "meaning": {
+          "en": "You can see why they're famous. At the end I couldn't stop crying.",
+          "ms": "Memang patut kumpulan ini terkenal. Akhirnya saya tidak dapat menahan air mata."
+        }
+      },
+      {
+        "id": "ja-c48-s02",
+        "speaker": "{山田|やまだ}",
+        "text": "{本当|ほんとう}‿に。{主演|しゅえん}‿の {俳優|はいゆう}、まさに {完璧|かんぺき}‿な {演技|えんぎ}‿だったね。",
+        "meaning": {
+          "en": "Truly. The lead's acting was nothing short of perfect.",
+          "ms": "Betul. Lakonan pelakon utamanya memang sempurna."
+        },
+        "wrong": [
+          {
+            "text": "{本当|ほんとう}‿に。だから、{途中|とちゅう}‿で {寝|ね}て しまった‿よ。",
+            "why": {
+              "en": "You don't fall asleep at what moved you to agree.",
+              "ja": "感動した話に「寝てしまった」は合いません。",
+              "ms": "“Tertidur” tidak sesuai dengan rasa terharu."
+            }
+          },
+          {
+            "text": "{本当|ほんとう}‿に。{主演|しゅえん}‿の {俳優|はいゆう}、{台本|だいほん}‿を {忘|わす}れた‿ね。",
+            "why": {
+              "en": "That's a complaint; {本当|ほんとう}に agrees with the praise.",
+              "ja": "「本当に」は、ほめたことに賛成する言葉です。",
+              "ms": "{本当|ほんとう}に bersetuju dengan pujian tadi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c48-s03",
+        "speaker": "{木村|きむら}",
+        "text": "{10年|じゅうねん}‿に {一度|いちど}‿の {公演|こうえん}‿と あって、{切符|きっぷ}‿を {取|と}る‿のが {大変|たいへん}‿だったでしょう。",
+        "meaning": {
+          "en": "As they only put it on once in ten years, getting tickets must have been hard.",
+          "ms": "Oleh sebab persembahan sepuluh tahun sekali, tentu susah mendapatkan tiket."
+        },
+        "wrong": [
+          {
+            "text": "{10年|じゅうねん}‿に {一度|いちど}‿の {公演|こうえん}‿と いって‿も、{切符|きっぷ}‿を {取|と}る‿のが {大変|たいへん}‿だったでしょう。",
+            "why": {
+              "en": "といっても plays something down; here it's the reason.",
+              "ja": "「といっても」は「実はちがう」という意味です。ここは理由です。",
+              "ms": "といっても memperkecilkan; di sini ia sebab."
+            }
+          },
+          {
+            "text": "{毎日|まいにち} やって いる‿から、{切符|きっぷ}‿を {取|と}る‿のが {大変|たいへん}‿だったでしょう。",
+            "why": {
+              "en": "If it were on every day, tickets would be easy.",
+              "ja": "毎日あるなら、切符は取りやすいです。",
+              "ms": "Kalau setiap hari, tiket mudah didapati."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c48-s04",
+        "speaker": "{山田|やまだ}",
+        "text": "{実|じつ}は、{弟|おとうと}‿が {照明|しょうめい}‿の {仕事|しごと}‿を して いる‿んだ。{照明|しょうめい}‿と いって‿も、まだ {新人|しんじん}‿だけど。",
+        "meaning": {
+          "en": "Actually my brother works on the lighting. I say lighting, but he's still a beginner.",
+          "ms": "Sebenarnya adik saya bekerja bahagian lampu. Kata lampu, tetapi dia masih baharu."
+        },
+        "wrong": [
+          {
+            "text": "{実|じつ}は、{弟|おとうと}‿が {照明|しょうめい}‿の {仕事|しごと}‿を して いる‿んだ。さすが {社長|しゃちょう}‿だけの こと‿は ある。",
+            "why": {
+              "en": "He's a beginner, not the boss.",
+              "ja": "弟さんは新人で、社長ではありません。",
+              "ms": "Dia orang baharu, bukan presiden."
+            }
+          },
+          {
+            "text": "{実|じつ}は、{弟|おとうと}‿が {照明|しょうめい}‿を {買|か}った‿んだ。{部屋|へや}‿が {暗|くら}い‿から。",
+            "why": {
+              "en": "They're talking about how the tickets were got.",
+              "ja": "切符の話をしています。部屋の電気の話ではありません。",
+              "ms": "Mereka bercakap tentang tiket, bukan lampu bilik."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c48-s05",
+        "speaker": "{木村|きむら}",
+        "text": "へえ。あ‿の {夕焼|ゆうや}け‿の {場面|ばめん}‿の {光|ひかり}‿は、{弟|おとうと}さん‿が？",
+        "meaning": {
+          "en": "Really? Was it your brother who did the light in that sunset scene?",
+          "ms": "Betulkah? Cahaya babak senja itu hasil kerja adik awak?"
+        },
+        "wrong": [
+          {
+            "text": "へえ。{弟|おとうと}さん‿は、{昨日|きのう} {何|なに}‿を {食|た}べた‿の？",
+            "why": {
+              "en": "Nothing in the talk leads to food.",
+              "ja": "食べ物の話は、だれもしていません。",
+              "ms": "Tiada siapa bercakap tentang makanan."
+            }
+          },
+          {
+            "text": "へえ。あ‿の {歌手|かしゅ}‿の {歌|うた}‿は、{弟|おとうと}さん‿が？",
+            "why": {
+              "en": "His job is the lighting, not singing.",
+              "ja": "弟さんの仕事は照明です。",
+              "ms": "Kerjanya lampu, bukan menyanyi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c48-s06",
+        "speaker": "{山田|やまだ}",
+        "text": "うん。{弟|おとうと}‿に {言|い}わせれば、あ‿の {光|ひかり}‿が いちばん {難|むずか}しい‿らしい。{何度|なんど}‿も やり{直|なお}した‿って。",
+        "meaning": {
+          "en": "Yes. If you ask him, that light is the hardest of all. He did it over and over.",
+          "ms": "Ya. Menurutnya, cahaya itulah yang paling sukar. Berkali-kali dia mengulanginya."
+        },
+        "wrong": [
+          {
+            "text": "うん。{弟|おとうと}‿が {言|い}わせれば、あ‿の {光|ひかり}‿が いちばん {難|むずか}しい‿らしい。",
+            "why": {
+              "en": "The person takes に: {弟|おとうと}に {言|い}わせれば.",
+              "ja": "人には「に」を付けます：弟に言わせれば。",
+              "ms": "Orang itu mengambil に: {弟|おとうと}に {言|い}わせれば."
+            }
+          },
+          {
+            "text": "うん。{弟|おとうと}‿に {言|い}わせれば、{簡単|かんたん}‿で つまらない {仕事|しごと}‿らしい。{何度|なんど}‿も やり{直|なお}した‿って。",
+            "why": {
+              "en": "Easy work isn't done over and over.",
+              "ja": "簡単なら、何度もやり直しません。",
+              "ms": "Kerja mudah tidak perlu diulang berkali-kali."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c48-s07",
+        "speaker": "{木村|きむら}",
+        "text": "{役者|やくしゃ}‿のみならず、{裏|うら}‿で {働|はたら}く {人|ひと}‿も、{心|こころ}‿を{込|こ}めて {作|つく}って いる‿んだね。",
+        "meaning": {
+          "en": "It's not only the actors; the people behind the scenes put their hearts into it too.",
+          "ms": "Bukan sahaja pelakon, malah orang di belakang tabir pun bekerja sepenuh hati."
+        },
+        "wrong": [
+          {
+            "text": "{役者|やくしゃ}‿だけが、{心|こころ}‿を{込|こ}めて {作|つく}って いる‿んだね。",
+            "why": {
+              "en": "They've just been talking about the lighting crew.",
+              "ja": "照明の人の話をした後です。",
+              "ms": "Mereka baru bercakap tentang krew lampu."
+            }
+          },
+          {
+            "text": "{役者|やくしゃ}‿とあって、{裏|うら}‿で {働|はたら}く {人|ひと}‿も {作|つく}って いる‿んだね。",
+            "why": {
+              "en": "“Not only … but also” is のみならず.",
+              "ja": "「〜だけでなく」は「のみならず」です。",
+              "ms": "“Bukan sahaja … malah” ialah のみならず."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c48-s08",
+        "speaker": "{山田|やまだ}",
+        "text": "{本人|ほんにん}‿は「いつか {自分|じぶん}‿の {演出|えんしゅつ}‿で {幕|まく}‿を {開|あ}けて みせる」って {言|い}って いる‿よ。",
+        "meaning": {
+          "en": "He himself says, “One day I'll raise the curtain on a show of my own.”",
+          "ms": "Dia sendiri berkata, “Suatu hari nanti tirai akan dibuka dengan pengarahan saya sendiri.”"
+        },
+        "wrong": [
+          {
+            "text": "{本人|ほんにん}‿は「もう {仕事|しごと}‿を やめたい」って {言|い}って いる‿よ。うれしそう‿に。",
+            "why": {
+              "en": "Wanting to quit doesn't fit the pride in the talk.",
+              "ja": "頑張っている話に合いません。",
+              "ms": "Tidak sesuai dengan cerita kesungguhannya."
+            }
+          },
+          {
+            "text": "{本人|ほんにん}‿は「いつか {幕|まく}‿を {開|あ}けて みる‿らしい」って {言|い}って いる‿よ。",
+            "why": {
+              "en": "A strong promise is て みせる, not て みる.",
+              "ja": "強い気持ちは「てみせる」です。「てみる」は試すことです。",
+              "ms": "Janji yang kuat ialah て みせる, bukan て みる."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c48-003",
+      "ja-c48-005",
+      "ja-c48-006",
+      "ja-c48-008",
+      "ja-c48-013",
+      "ja-c48-022",
+      "ja-c48-023",
+      "ja-c48-024",
+      "ja-c48-028",
+      "ja-c48-029",
+      "ja-c48-032",
+      "ja-c48-033",
+      "ja-c48-035",
+      "ja-c48-037",
+      "ja-c48-038",
+      "ja-c48-041",
+      "ja-c48-043",
+      "ja-c48-045",
+      "ja-c48-047",
+      "ja-c48-048",
+      "ja-c48-051",
+      "ja-c48-053",
+      "ja-c48-055",
+      "ja-c48-057",
+      "ja-c48-059",
+      "ja-c48-060",
+      "ja-c48-063",
+      "ja-c48-064",
+      "ja-c48-065",
+      "ja-c48-069",
+      "ja-c48-070",
+      "ja-c48-071",
+      "ja-c48-081",
+      "ja-c48-082",
+      "ja-c48-093",
+      "ja-c48-097",
+      "ja-c48-099",
+      "ja-c48-103",
+      "ja-c48-104",
+      "ja-c48-109",
+      "ja-c48-113",
+      "ja-c48-115",
+      "ja-c48-117",
+      "ja-c48-119",
+      "ja-c48-121",
+      "ja-c48-122",
+      "ja-c48-123",
+      "ja-c48-124",
+      "ja-c48-125",
+      "ja-c48-126",
+      "ja-c48-127",
+      "ja-c48-128",
+      "ja-c48-129",
+      "ja-c48-130"
+    ],
+    "patterns": [
+      "ja-c48-f01",
+      "ja-c48-f02",
+      "ja-c48-f03",
+      "ja-c48-f04",
+      "ja-c48-f05",
+      "ja-c48-f06",
+      "ja-c48-f07",
+      "ja-c48-f08"
+    ]
+  }
+}

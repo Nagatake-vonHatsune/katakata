@@ -1,0 +1,2100 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c46",
+  "chapter": 46,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{広告|こうこく}‿に だまされない",
+    "ja": "広告と消費者",
+    "ms": "Jangan tertipu oleh iklan"
+  },
+  "can": {
+    "en": "Judge an advertisement, say how a product compares with its price, ask for your money back, and write to a consumer centre.",
+    "ja": "広告を見分け、値段と品質を比べて話し、返金を求め、消費者センターに手紙を書くことができます。",
+    "ms": "Menilai iklan, membandingkan barang dengan harganya, meminta wang dikembalikan, dan menulis kepada pusat pengguna."
+  },
+  "cards": [
+    {
+      "id": "ja-c46-001",
+      "text": "オリジナル",
+      "pos": "noun",
+      "meaning": {
+        "en": "original",
+        "ja": "まねではなく、自分で作った物",
+        "ms": "asli"
+      }
+    },
+    {
+      "id": "ja-c46-002",
+      "text": "ランキング",
+      "pos": "noun",
+      "meaning": {
+        "en": "ranking",
+        "ja": "人気などの順番を付けた表",
+        "ms": "senarai kedudukan"
+      }
+    },
+    {
+      "id": "ja-c46-003",
+      "text": "キャンペーン",
+      "pos": "noun",
+      "meaning": {
+        "en": "campaign",
+        "ja": "売るためなどに、決めた間だけ行う活動",
+        "ms": "kempen"
+      }
+    },
+    {
+      "id": "ja-c46-004",
+      "text": "クーポン",
+      "pos": "noun",
+      "meaning": {
+        "en": "coupon",
+        "ja": "持って行くと、安くなる券",
+        "ms": "kupon"
+      }
+    },
+    {
+      "id": "ja-c46-005",
+      "text": "{特典|とくてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "special benefit",
+        "ja": "買った人や会員だけがもらえる、いいこと",
+        "ms": "keistimewaan, ganjaran"
+      }
+    },
+    {
+      "id": "ja-c46-006",
+      "text": "オススメ",
+      "pos": "noun",
+      "meaning": {
+        "en": "recommendation",
+        "ja": "「これがいい」と人に言う物",
+        "ms": "pilihan yang disyorkan"
+      }
+    },
+    {
+      "id": "ja-c46-007",
+      "text": "{定番|ていばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "standard item, classic",
+        "ja": "いつも人気があって、変わらない物",
+        "ms": "barang wajib, pilihan biasa"
+      }
+    },
+    {
+      "id": "ja-c46-008",
+      "text": "コマーシャル",
+      "pos": "noun",
+      "meaning": {
+        "en": "commercial (on TV or radio)",
+        "ja": "テレビなどの、短い広告",
+        "ms": "iklan TV"
+      }
+    },
+    {
+      "id": "ja-c46-009",
+      "text": "{陳列|ちんれつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "display (of goods)",
+        "ja": "店で、商品を並べて見せること",
+        "ms": "susunan barang"
+      },
+      "note": {
+        "en": "Add します: {陳列|ちんれつ}します.",
+        "ja": "「{陳列|ちんれつ}します」と使います。",
+        "ms": "Tambah します: {陳列|ちんれつ}します."
+      }
+    },
+    {
+      "id": "ja-c46-010",
+      "text": "{店頭|てんとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shop front",
+        "ja": "店の前や、店の中の売り場",
+        "ms": "hadapan kedai"
+      }
+    },
+    {
+      "id": "ja-c46-011",
+      "text": "{試食|ししょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tasting, free sample",
+        "ja": "買う前に、少し食べてみること",
+        "ms": "cubaan rasa"
+      },
+      "note": {
+        "en": "Add します: {試食|ししょく}します.",
+        "ja": "「{試食|ししょく}します」と使います。",
+        "ms": "Tambah します: {試食|ししょく}します."
+      }
+    },
+    {
+      "id": "ja-c46-012",
+      "text": "{景品|けいひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "free gift, prize",
+        "ja": "買った人などに、おまけで付ける物",
+        "ms": "hadiah percuma"
+      }
+    },
+    {
+      "id": "ja-c46-013",
+      "text": "おまけ",
+      "pos": "noun",
+      "meaning": {
+        "en": "extra, free gift",
+        "ja": "買った物に付いてくる物",
+        "ms": "barang percuma tambahan"
+      }
+    },
+    {
+      "id": "ja-c46-014",
+      "text": "{福袋|ふくぶくろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lucky bag",
+        "ja": "新年に店が売る、中が見えない袋",
+        "ms": "beg bertuah"
+      }
+    },
+    {
+      "id": "ja-c46-015",
+      "text": "{懸賞|けんしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prize draw",
+        "ja": "応募した人に、賞品が当たること",
+        "ms": "peraduan berhadiah"
+      }
+    },
+    {
+      "id": "ja-c46-016",
+      "text": "{抽選|ちゅうせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "drawing lots",
+        "ja": "くじで、当たる人を決めること",
+        "ms": "cabutan undi"
+      },
+      "note": {
+        "en": "Add します: {抽選|ちゅうせん}します.",
+        "ja": "「{抽選|ちゅうせん}します」と使います。",
+        "ms": "Tambah します: {抽選|ちゅうせん}します."
+      }
+    },
+    {
+      "id": "ja-c46-017",
+      "text": "{当選|とうせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "winning (a draw or an election)",
+        "ja": "くじに当たること。選挙で選ばれること",
+        "ms": "menang (cabutan, pilihan raya)"
+      },
+      "note": {
+        "en": "Add します: {当選|とうせん}します.",
+        "ja": "「{当選|とうせん}します」と使います。",
+        "ms": "Tambah します: {当選|とうせん}します."
+      }
+    },
+    {
+      "id": "ja-c46-018",
+      "text": "{外|はず}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "miss, losing ticket",
+        "ja": "くじなどに当たらないこと",
+        "ms": "tidak mengena, gagal"
+      }
+    },
+    {
+      "id": "ja-c46-019",
+      "text": "{当|あ}たり",
+      "pos": "noun",
+      "meaning": {
+        "en": "hit, winning ticket",
+        "ja": "くじなどに当たること",
+        "ms": "mengena, menang"
+      }
+    },
+    {
+      "id": "ja-c46-020",
+      "text": "くじ",
+      "pos": "noun",
+      "meaning": {
+        "en": "lottery ticket, lot",
+        "ja": "引いて、当たりか外れかを決める物",
+        "ms": "cabutan bertuah"
+      }
+    },
+    {
+      "id": "ja-c46-021",
+      "text": "{限定|げんてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "limited (edition)",
+        "ja": "数や期間を決めて、それだけにすること",
+        "ms": "terhad"
+      },
+      "note": {
+        "en": "Add します: {限定|げんてい}します.",
+        "ja": "「{限定|げんてい}します」と使います。",
+        "ms": "Tambah します: {限定|げんてい}します."
+      }
+    },
+    {
+      "id": "ja-c46-022",
+      "text": "{先着|せんちゃく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "first come, first served",
+        "ja": "先に着くこと。着いた順番",
+        "ms": "siapa cepat dia dapat"
+      }
+    },
+    {
+      "id": "ja-c46-023",
+      "text": "{発売|はつばい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "release, putting on sale",
+        "ja": "新しい商品を、売り始めること",
+        "ms": "pelancaran jualan"
+      },
+      "note": {
+        "en": "Add します: {発売|はつばい}します.",
+        "ja": "「{発売|はつばい}します」と使います。",
+        "ms": "Tambah します: {発売|はつばい}します."
+      }
+    },
+    {
+      "id": "ja-c46-024",
+      "text": "{品切|しなぎ}れ",
+      "pos": "noun",
+      "meaning": {
+        "en": "out of stock",
+        "ja": "商品が、全部売れてしまうこと",
+        "ms": "kehabisan stok"
+      }
+    },
+    {
+      "id": "ja-c46-025",
+      "text": "{入荷|にゅうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "arrival of stock",
+        "ja": "店に、商品が入ってくること",
+        "ms": "ketibaan stok"
+      },
+      "note": {
+        "en": "Add します: {入荷|にゅうか}します.",
+        "ja": "「{入荷|にゅうか}します」と使います。",
+        "ms": "Tambah します: {入荷|にゅうか}します."
+      }
+    },
+    {
+      "id": "ja-c46-026",
+      "text": "{銘柄|めいがら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "brand (of rice, shares)",
+        "ja": "商品の名前や種類",
+        "ms": "jenama"
+      }
+    },
+    {
+      "id": "ja-c46-027",
+      "text": "{商標|しょうひょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "trademark",
+        "ja": "会社が商品に付ける、特別な印",
+        "ms": "tanda dagangan"
+      }
+    },
+    {
+      "id": "ja-c46-028",
+      "text": "ロゴ",
+      "pos": "noun",
+      "meaning": {
+        "en": "logo",
+        "ja": "会社などの名前を、デザインした印",
+        "ms": "logo"
+      }
+    },
+    {
+      "id": "ja-c46-029",
+      "text": "{包装|ほうそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wrapping, packaging",
+        "ja": "商品を紙などで包むこと",
+        "ms": "pembungkusan"
+      },
+      "note": {
+        "en": "Add します: {包装|ほうそう}します.",
+        "ja": "「{包装|ほうそう}します」と使います。",
+        "ms": "Tambah します: {包装|ほうそう}します."
+      }
+    },
+    {
+      "id": "ja-c46-030",
+      "text": "{容器|ようき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "container",
+        "ja": "物を入れるための入れ物",
+        "ms": "bekas"
+      }
+    },
+    {
+      "id": "ja-c46-031",
+      "text": "{成分|せいぶん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ingredient",
+        "ja": "物を作っている、一つ一つの材料",
+        "ms": "kandungan, ramuan"
+      }
+    },
+    {
+      "id": "ja-c46-032",
+      "text": "{偽装|ぎそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "faking, disguise",
+        "ja": "本当とちがうように、見せること",
+        "ms": "pemalsuan"
+      },
+      "note": {
+        "en": "Add します: {偽装|ぎそう}します.",
+        "ja": "「{偽装|ぎそう}します」と使います。",
+        "ms": "Tambah します: {偽装|ぎそう}します."
+      }
+    },
+    {
+      "id": "ja-c46-033",
+      "text": "{欠陥|けっかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "defect",
+        "ja": "物の、足りない所や悪い所",
+        "ms": "kecacatan"
+      }
+    },
+    {
+      "id": "ja-c46-034",
+      "text": "{不具合|ふぐあい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fault, malfunction",
+        "ja": "機械などの調子が、よくないこと",
+        "ms": "kerosakan, masalah"
+      }
+    },
+    {
+      "id": "ja-c46-035",
+      "text": "リコール",
+      "pos": "noun",
+      "meaning": {
+        "en": "recall (of a product)",
+        "ja": "問題のある商品を、会社が集めて直すこと",
+        "ms": "penarikan balik produk"
+      },
+      "note": {
+        "en": "Add します: リコールします.",
+        "ja": "「リコールします」と使います。",
+        "ms": "Tambah します: リコールします."
+      }
+    },
+    {
+      "id": "ja-c46-036",
+      "text": "{回収|かいしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "collection, withdrawal",
+        "ja": "配った物や売った物を、集めること",
+        "ms": "pengumpulan semula"
+      },
+      "note": {
+        "en": "Add します: {回収|かいしゅう}します.",
+        "ja": "「{回収|かいしゅう}します」と使います。",
+        "ms": "Tambah します: {回収|かいしゅう}します."
+      }
+    },
+    {
+      "id": "ja-c46-037",
+      "text": "{返金|へんきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "refund",
+        "ja": "払ったお金を、客に返すこと",
+        "ms": "bayaran balik"
+      },
+      "note": {
+        "en": "Add します: {返金|へんきん}します.",
+        "ja": "「{返金|へんきん}します」と使います。",
+        "ms": "Tambah します: {返金|へんきん}します."
+      }
+    },
+    {
+      "id": "ja-c46-038",
+      "text": "{感想|かんそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "impressions, comments",
+        "ja": "見たり使ったりして、思ったこと",
+        "ms": "pendapat, kesan"
+      }
+    },
+    {
+      "id": "ja-c46-039",
+      "text": "{安売|やすう}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "bargain sale",
+        "ja": "いつもより安く売ること",
+        "ms": "jualan murah"
+      },
+      "note": {
+        "en": "Add します: {安売|やすう}りします.",
+        "ja": "「{安売|やすう}りします」と使います。",
+        "ms": "Tambah します: {安売|やすう}りします."
+      }
+    },
+    {
+      "id": "ja-c46-040",
+      "text": "{化粧品|けしょうひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cosmetics",
+        "ja": "顔や肌をきれいにするために塗る物",
+        "ms": "kosmetik"
+      }
+    },
+    {
+      "id": "ja-c46-041",
+      "text": "{購買|こうばい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "purchasing",
+        "ja": "物を買うこと",
+        "ms": "pembelian"
+      },
+      "note": {
+        "en": "Add します: {購買|こうばい}します.",
+        "ja": "「{購買|こうばい}します」と使います。",
+        "ms": "Tambah します: {購買|こうばい}します."
+      }
+    },
+    {
+      "id": "ja-c46-042",
+      "text": "{庶民|しょみん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ordinary people",
+        "ja": "特別ではない、普通の人々",
+        "ms": "rakyat biasa"
+      }
+    },
+    {
+      "id": "ja-c46-043",
+      "text": "{大衆|たいしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the general public",
+        "ja": "世の中の、多くの普通の人々",
+        "ms": "orang ramai, massa"
+      }
+    },
+    {
+      "id": "ja-c46-044",
+      "text": "{先端|せんたん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the leading edge, tip",
+        "ja": "物のいちばん先。時代のいちばん前",
+        "ms": "hujung, barisan hadapan"
+      }
+    },
+    {
+      "id": "ja-c46-045",
+      "text": "ブーム",
+      "pos": "noun",
+      "meaning": {
+        "en": "boom, craze",
+        "ja": "急に人気が出て、はやること",
+        "ms": "kegilaan, demam"
+      }
+    },
+    {
+      "id": "ja-c46-046",
+      "text": "{知名度|ちめいど}",
+      "pos": "noun",
+      "meaning": {
+        "en": "name recognition",
+        "ja": "どのくらい名前が知られているか",
+        "ms": "tahap dikenali"
+      }
+    },
+    {
+      "id": "ja-c46-047",
+      "text": "{好感|こうかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "good impression",
+        "ja": "「いいな」と思う気持ち",
+        "ms": "tanggapan baik"
+      }
+    },
+    {
+      "id": "ja-c46-048",
+      "text": "{信用|しんよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "trust, credit",
+        "ja": "信じて、任せること",
+        "ms": "kepercayaan"
+      },
+      "note": {
+        "en": "Add します: {信用|しんよう}します.",
+        "ja": "「{信用|しんよう}します」と使います。",
+        "ms": "Tambah します: {信用|しんよう}します."
+      }
+    },
+    {
+      "id": "ja-c46-049",
+      "text": "{誘惑|ゆうわく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "temptation",
+        "ja": "悪い方へ、心を誘うこと",
+        "ms": "godaan"
+      },
+      "note": {
+        "en": "Add します: {誘惑|ゆうわく}します.",
+        "ja": "「{誘惑|ゆうわく}します」と使います。",
+        "ms": "Tambah します: {誘惑|ゆうわく}します."
+      }
+    },
+    {
+      "id": "ja-c46-050",
+      "text": "{罠|わな}",
+      "pos": "noun",
+      "meaning": {
+        "en": "trap",
+        "ja": "動物や人を捕まえる仕掛け",
+        "ms": "perangkap"
+      }
+    },
+    {
+      "id": "ja-c46-051",
+      "text": "{錯覚|さっかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "illusion",
+        "ja": "本当とちがうように、感じること",
+        "ms": "ilusi, salah tanggapan"
+      },
+      "note": {
+        "en": "Add します: {錯覚|さっかく}します.",
+        "ja": "「{錯覚|さっかく}します」と使います。",
+        "ms": "Tambah します: {錯覚|さっかく}します."
+      }
+    },
+    {
+      "id": "ja-c46-052",
+      "text": "{見|み}せかけ",
+      "pos": "noun",
+      "meaning": {
+        "en": "mere show",
+        "ja": "外から見た様子だけで、本当はちがうこと",
+        "ms": "luaran sahaja"
+      }
+    },
+    {
+      "id": "ja-c46-053",
+      "text": "{外見|がいけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "outward appearance",
+        "ja": "外から見た様子",
+        "ms": "rupa luaran"
+      }
+    },
+    {
+      "id": "ja-c46-054",
+      "text": "{使|つか}い{勝手|かって}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ease of use",
+        "ja": "使いやすいか、使いにくいか",
+        "ms": "kemudahan penggunaan"
+      }
+    },
+    {
+      "id": "ja-c46-055",
+      "text": "{使|つか}い{道|みち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "use, purpose",
+        "ja": "何に使うか、ということ",
+        "ms": "kegunaan"
+      }
+    },
+    {
+      "id": "ja-c46-056",
+      "text": "{相応|そうおう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "being suitable, in keeping",
+        "ja": "つり合っていること",
+        "ms": "sesuai, setimpal"
+      }
+    },
+    {
+      "id": "ja-c46-057",
+      "text": "{志向|しこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leaning, preference",
+        "ja": "心が、ある方へ向いていること",
+        "ms": "kecenderungan"
+      }
+    },
+    {
+      "id": "ja-c46-058",
+      "text": "{浪費|ろうひ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "waste, extravagance",
+        "ja": "お金や時間を、むだに使うこと",
+        "ms": "pembaziran"
+      },
+      "note": {
+        "en": "Add します: {浪費|ろうひ}します.",
+        "ja": "「{浪費|ろうひ}します」と使います。",
+        "ms": "Tambah します: {浪費|ろうひ}します."
+      }
+    },
+    {
+      "id": "ja-c46-059",
+      "text": "{退会|たいかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leaving (a club)",
+        "ja": "会員をやめること",
+        "ms": "berhenti menjadi ahli"
+      },
+      "note": {
+        "en": "Add します: {退会|たいかい}します.",
+        "ja": "「{退会|たいかい}します」と使います。",
+        "ms": "Tambah します: {退会|たいかい}します."
+      }
+    },
+    {
+      "id": "ja-c46-060",
+      "text": "{効能|こうのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "effect (of medicine)",
+        "ja": "薬などの、体に効く力",
+        "ms": "khasiat"
+      }
+    },
+    {
+      "id": "ja-c46-061",
+      "text": "{惹|ひ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "attract",
+        "ja": "人の心を、自分の方へ向けること",
+        "ms": "menarik (hati)"
+      }
+    },
+    {
+      "id": "ja-c46-062",
+      "text": "{狙|ねら}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "aim at",
+        "ja": "目標を決めて、手に入れようとすること",
+        "ms": "menyasarkan"
+      }
+    },
+    {
+      "id": "ja-c46-063",
+      "text": "{売|う}り{出|だ}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "put on sale, launch",
+        "ja": "新しく売り始めること",
+        "ms": "mula menjual, melancarkan"
+      }
+    },
+    {
+      "id": "ja-c46-064",
+      "text": "{売|う}り{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "push, sell hard",
+        "ja": "買ってもらおうと、強くすすめること",
+        "ms": "mempromosikan bersungguh-sungguh"
+      }
+    },
+    {
+      "id": "ja-c46-065",
+      "text": "{売|う}り{切|き}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "sell out",
+        "ja": "商品が全部売れてしまうこと",
+        "ms": "habis dijual"
+      }
+    },
+    {
+      "id": "ja-c46-066",
+      "text": "{取|と}り{扱|あつか}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "handle, deal in",
+        "ja": "物を使ったり、売ったりすること",
+        "ms": "mengendalikan, menjual"
+      }
+    },
+    {
+      "id": "ja-c46-067",
+      "text": "{取|と}り{寄|よ}せます",
+      "pos": "verb",
+      "meaning": {
+        "en": "order in, send for",
+        "ja": "注文して、送ってもらうこと",
+        "ms": "menempah dari jauh"
+      }
+    },
+    {
+      "id": "ja-c46-068",
+      "text": "{詰|つ}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pack, stuff",
+        "ja": "物をいっぱいに入れること",
+        "ms": "mengisi padat"
+      }
+    },
+    {
+      "id": "ja-c46-069",
+      "text": "{詰|つ}め{替|か}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "refill",
+        "ja": "中身を、別の入れ物に入れること",
+        "ms": "mengisi semula"
+      }
+    },
+    {
+      "id": "ja-c46-070",
+      "text": "{偽|いつわ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "falsify, lie about",
+        "ja": "本当ではないことを言うこと",
+        "ms": "memalsukan, berbohong"
+      }
+    },
+    {
+      "id": "ja-c46-071",
+      "text": "ごまかします",
+      "pos": "verb",
+      "meaning": {
+        "en": "cheat, gloss over",
+        "ja": "本当のことがわからないようにすること",
+        "ms": "memperdaya, menyembunyikan"
+      }
+    },
+    {
+      "id": "ja-c46-072",
+      "text": "{誇張|こちょう}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "exaggerate",
+        "ja": "本当より、大きく言うこと",
+        "ms": "membesar-besarkan"
+      },
+      "forms": [
+        "{誇張|こちょう}"
+      ]
+    },
+    {
+      "id": "ja-c46-073",
+      "text": "{飛|と}びつきます",
+      "pos": "verb",
+      "meaning": {
+        "en": "jump at",
+        "ja": "よく考えないで、すぐ手を出すこと",
+        "ms": "segera menyambar"
+      }
+    },
+    {
+      "id": "ja-c46-074",
+      "text": "{引|ひ}っかかります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be taken in, get caught",
+        "ja": "だまされること。何かに当たって止まること",
+        "ms": "terpedaya, tersangkut"
+      }
+    },
+    {
+      "id": "ja-c46-075",
+      "text": "{釣|つ}り{上|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pull up (a fish), push up (a price)",
+        "ja": "魚を釣って上げること。値段を無理に上げること",
+        "ms": "menaikkan (harga, ikan)"
+      }
+    },
+    {
+      "id": "ja-c46-076",
+      "text": "{釣|つ}り{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "balance, match",
+        "ja": "両方が、ちょうどよく合っていること",
+        "ms": "seimbang, sepadan"
+      }
+    },
+    {
+      "id": "ja-c46-077",
+      "text": "{見比|みくら}べます",
+      "pos": "verb",
+      "meaning": {
+        "en": "compare by eye",
+        "ja": "二つの物を、見て比べること",
+        "ms": "membandingkan dengan melihat"
+      }
+    },
+    {
+      "id": "ja-c46-078",
+      "text": "{見極|みきわ}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "see through to the truth",
+        "ja": "よく見て、本当のことを知ること",
+        "ms": "menilai dengan tepat"
+      }
+    },
+    {
+      "id": "ja-c46-079",
+      "text": "{見|み}{逃|のが}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "miss, overlook",
+        "ja": "見ていて、気が付かないこと",
+        "ms": "terlepas pandang"
+      }
+    },
+    {
+      "id": "ja-c46-080",
+      "text": "{外|はず}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "come off, miss",
+        "ja": "付いていた物が取れること。当たらないこと",
+        "ms": "tertanggal, tidak mengena"
+      }
+    },
+    {
+      "id": "ja-c46-081",
+      "text": "{買|か}い{占|し}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "buy up, corner",
+        "ja": "全部一人で買ってしまうこと",
+        "ms": "memborong habis"
+      }
+    },
+    {
+      "id": "ja-c46-082",
+      "text": "{買|か}い{換|か}えます",
+      "pos": "verb",
+      "meaning": {
+        "en": "replace with a new one",
+        "ja": "古い物をやめて、新しいのを買うこと",
+        "ms": "menggantikan dengan yang baharu"
+      }
+    },
+    {
+      "id": "ja-c46-083",
+      "text": "{使|つか}い{捨|す}てます",
+      "pos": "verb",
+      "meaning": {
+        "en": "use once and throw away",
+        "ja": "1回使って、捨てること",
+        "ms": "guna lalu buang"
+      }
+    },
+    {
+      "id": "ja-c46-084",
+      "text": "{長持|ながも}ちします",
+      "pos": "verb",
+      "meaning": {
+        "en": "last long",
+        "ja": "長い間、壊れないで使えること",
+        "ms": "tahan lama"
+      }
+    },
+    {
+      "id": "ja-c46-085",
+      "text": "{手|て}{放|ばな}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "part with, let go",
+        "ja": "持っている物を、人に渡すこと",
+        "ms": "melepaskan"
+      }
+    },
+    {
+      "id": "ja-c46-086",
+      "text": "{欲張|よくば}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be greedy",
+        "ja": "必要より多く、ほしがること",
+        "ms": "tamak"
+      }
+    },
+    {
+      "id": "ja-c46-087",
+      "text": "{満|み}たします",
+      "pos": "verb",
+      "meaning": {
+        "en": "satisfy, fill",
+        "ja": "いっぱいにすること。求められた条件に合うこと",
+        "ms": "memenuhi"
+      }
+    },
+    {
+      "id": "ja-c46-088",
+      "text": "{閉|と}じます",
+      "pos": "verb",
+      "meaning": {
+        "en": "close, shut",
+        "ja": "開いている物を、元のようにすること",
+        "ms": "menutup"
+      }
+    },
+    {
+      "id": "ja-c46-089",
+      "text": "{直|なお}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be mended, get well",
+        "ja": "壊れた物などが、よくなること",
+        "ms": "dibaiki, pulih"
+      }
+    },
+    {
+      "id": "ja-c46-090",
+      "text": "{経|た}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pass (time)",
+        "ja": "時間が過ぎること",
+        "ms": "berlalu (masa)"
+      }
+    },
+    {
+      "id": "ja-c46-091",
+      "text": "{安|やす}っぽい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "cheap-looking",
+        "ja": "安く、質が悪そうに見えるようす",
+        "ms": "nampak murahan"
+      }
+    },
+    {
+      "id": "ja-c46-092",
+      "text": "{物足|ものた}りない",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "not quite enough",
+        "ja": "何かが少し足りないと感じるようす",
+        "ms": "terasa kurang"
+      }
+    },
+    {
+      "id": "ja-c46-093",
+      "text": "{胡散臭|うさんくさ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "shady, fishy",
+        "ja": "どこか怪しくて、信じられないようす",
+        "ms": "mencurigakan"
+      }
+    },
+    {
+      "id": "ja-c46-094",
+      "text": "{手|て}っ{取|と}り{早|はや}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "quick and easy",
+        "ja": "時間がかからず、簡単なようす",
+        "ms": "cepat dan mudah"
+      }
+    },
+    {
+      "id": "ja-c46-095",
+      "text": "{派手|はで}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "showy, loud",
+        "ja": "色や形などが、目立つようす",
+        "ms": "mencolok, meriah"
+      }
+    },
+    {
+      "id": "ja-c46-096",
+      "text": "{過度|かど}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "excessive",
+        "ja": "普通の程度を、超えているようす",
+        "ms": "berlebihan"
+      }
+    },
+    {
+      "id": "ja-c46-097",
+      "text": "{割安|わりやす}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "good value",
+        "ja": "物のよさに比べて、安いようす",
+        "ms": "berbaloi, murah"
+      }
+    },
+    {
+      "id": "ja-c46-098",
+      "text": "{割高|わりだか}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "dear for what it is",
+        "ja": "物のよさに比べて、高いようす",
+        "ms": "mahal berbanding nilainya"
+      }
+    },
+    {
+      "id": "ja-c46-099",
+      "text": "{圧倒的|あっとうてき}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "overwhelming",
+        "ja": "比べられないほど、強いようす",
+        "ms": "amat jelas, mengatasi yang lain"
+      }
+    },
+    {
+      "id": "ja-c46-100",
+      "text": "{斬新|ざんしん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "novel, fresh",
+        "ja": "考えなどが、とても新しいようす",
+        "ms": "baharu dan segar"
+      }
+    },
+    {
+      "id": "ja-c46-101",
+      "text": "{上等|じょうとう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "first-rate",
+        "ja": "物が、とてもいいようす",
+        "ms": "bermutu tinggi"
+      }
+    },
+    {
+      "id": "ja-c46-102",
+      "text": "{上品|じょうひん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "refined, elegant",
+        "ja": "落ち着いていて、きれいなようす",
+        "ms": "halus, sopan"
+      }
+    },
+    {
+      "id": "ja-c46-103",
+      "text": "{下品|げひん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "vulgar",
+        "ja": "言葉や態度が、きれいではないようす",
+        "ms": "kasar, tidak sopan"
+      }
+    },
+    {
+      "id": "ja-c46-104",
+      "text": "お{洒落|しゃれ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "stylish",
+        "ja": "服や物などが、すてきなようす",
+        "ms": "bergaya"
+      }
+    },
+    {
+      "id": "ja-c46-105",
+      "text": "{頑丈|がんじょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "sturdy",
+        "ja": "強くて、壊れにくいようす",
+        "ms": "kukuh"
+      }
+    },
+    {
+      "id": "ja-c46-106",
+      "text": "{粗末|そまつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "poor, shabby",
+        "ja": "作りや質が、よくないようす",
+        "ms": "buruk, daif"
+      }
+    },
+    {
+      "id": "ja-c46-107",
+      "text": "{粗悪|そあく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "crude, inferior",
+        "ja": "作りが悪くて、質が低いようす",
+        "ms": "bermutu rendah"
+      }
+    },
+    {
+      "id": "ja-c46-108",
+      "text": "{良質|りょうしつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "good quality",
+        "ja": "質がいいようす",
+        "ms": "bermutu baik"
+      }
+    },
+    {
+      "id": "ja-c46-109",
+      "text": "{悪質|あくしつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "malicious, vicious",
+        "ja": "やり方が、とても悪いようす",
+        "ms": "berniat jahat"
+      }
+    },
+    {
+      "id": "ja-c46-110",
+      "text": "{巧妙|こうみょう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "clever, crafty",
+        "ja": "やり方が、とても上手なようす",
+        "ms": "licik, bijak"
+      }
+    },
+    {
+      "id": "ja-c46-111",
+      "text": "{万能|ばんのう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "all-purpose, almighty",
+        "ja": "何にでも使えるようす",
+        "ms": "serba guna"
+      }
+    },
+    {
+      "id": "ja-c46-112",
+      "text": "{大|おお}げさ",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "exaggerated",
+        "ja": "本当より、ずっと大きく言うようす",
+        "ms": "keterlaluan, berlebih-lebihan"
+      }
+    },
+    {
+      "id": "ja-c46-113",
+      "text": "{実質|じっしつ}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "in real terms",
+        "ja": "見た目ではなく、中身で考えると",
+        "ms": "pada hakikatnya"
+      }
+    },
+    {
+      "id": "ja-c46-114",
+      "text": "やたら",
+      "pos": "adverb",
+      "meaning": {
+        "en": "awfully, far too much",
+        "ja": "「とても」「多すぎるほど」の話し言葉",
+        "ms": "terlalu, sangat"
+      }
+    },
+    {
+      "id": "ja-c46-115",
+      "text": "こぞって",
+      "pos": "adverb",
+      "meaning": {
+        "en": "one and all",
+        "ja": "みんなで、一人も残らず",
+        "ms": "beramai-ramai"
+      }
+    },
+    {
+      "id": "ja-c46-116",
+      "text": "とびきり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "exceptionally",
+        "ja": "普通より、ずっとすぐれて",
+        "ms": "luar biasa"
+      }
+    },
+    {
+      "id": "ja-c46-117",
+      "text": "あらゆる",
+      "pos": "adverb",
+      "meaning": {
+        "en": "every, all possible",
+        "ja": "あるだけ全部の",
+        "ms": "segala"
+      }
+    },
+    {
+      "id": "ja-c46-118",
+      "text": "ありとあらゆる",
+      "pos": "adverb",
+      "meaning": {
+        "en": "every single, all kinds of",
+        "ja": "「あらゆる」を強く言うことば",
+        "ms": "segala macam"
+      }
+    },
+    {
+      "id": "ja-c46-119",
+      "text": "たかが",
+      "pos": "adverb",
+      "meaning": {
+        "en": "mere, only",
+        "ja": "大したことではない、という気持ち",
+        "ms": "cuma, sekadar"
+      }
+    },
+    {
+      "id": "ja-c46-120",
+      "text": "と{見|み}えます",
+      "pos": "particle",
+      "meaning": {
+        "en": "it seems, evidently",
+        "ja": "様子から考えて、そうらしい",
+        "ms": "nampaknya"
+      },
+      "note": {
+        "en": "Like らしい, but judged by what you see: {疲|つか}れて いると {見|み}えます.",
+        "ja": "「らしい」と近い意味です。",
+        "ms": "Seperti らしい, berdasarkan apa yang dilihat: {疲|つか}れて いると {見|み}えます."
+      },
+      "forms": [
+        "と{見|み}えて",
+        "と{見|み}える"
+      ]
+    },
+    {
+      "id": "ja-c46-121",
+      "text": "っこありません",
+      "pos": "particle",
+      "meaning": {
+        "en": "there's no way",
+        "ja": "「絶対に〜ない」の話し言葉",
+        "ms": "mustahil"
+      },
+      "note": {
+        "en": "After a verb without ます: できっこ ありません.",
+        "ja": "「できます」→「できっこありません」。",
+        "ms": "Selepas kata kerja tanpa ます: できっこ ありません."
+      },
+      "forms": [
+        "っこない",
+        "っこ"
+      ]
+    },
+    {
+      "id": "ja-c46-122",
+      "text": "わりに",
+      "pos": "particle",
+      "meaning": {
+        "en": "for, considering",
+        "ja": "「〜から思うほどではなく」という意味",
+        "ms": "berbanding dengan"
+      },
+      "note": {
+        "en": "{値段|ねだん}の わりに いい.",
+        "ja": "「値段のわりに」のように使います。",
+        "ms": "{値段|ねだん}の わりに いい."
+      },
+      "forms": [
+        "わりには"
+      ]
+    },
+    {
+      "id": "ja-c46-123",
+      "text": "からして",
+      "pos": "particle",
+      "meaning": {
+        "en": "even (the very first thing)",
+        "ja": "「一つの例を見ただけでも」という意味",
+        "ms": "daripada … lagi sudah"
+      },
+      "note": {
+        "en": "{名前|なまえ}からして {怪|あや}しい.",
+        "ja": "「名前からして」のように使います。",
+        "ms": "{名前|なまえ}からして {怪|あや}しい."
+      }
+    },
+    {
+      "id": "ja-c46-124",
+      "text": "からすると",
+      "pos": "particle",
+      "meaning": {
+        "en": "judging from, from the point of view of",
+        "ja": "「その立場や事実から考えると」",
+        "ms": "dilihat dari sudut"
+      },
+      "note": {
+        "en": "{客|きゃく}からすると, {客|きゃく}から{見|み}ると.",
+        "ja": "「客からすると」「客から見ると」。",
+        "ms": "{客|きゃく}からすると, {客|きゃく}から{見|み}ると."
+      },
+      "forms": [
+        "からすれば"
+      ]
+    },
+    {
+      "id": "ja-c46-125",
+      "text": "ものなら",
+      "pos": "particle",
+      "meaning": {
+        "en": "if (it were possible); if you dare to",
+        "ja": "できたらいいが、難しいとき。もしすれば、大変なことになるとき",
+        "ms": "jika boleh; sekiranya berani"
+      },
+      "note": {
+        "en": "できる ものなら; {遅|おく}れようものなら.",
+        "ja": "「できるものなら」「遅れようものなら」。",
+        "ms": "できる ものなら; {遅|おく}れようものなら."
+      }
+    },
+    {
+      "id": "ja-c46-126",
+      "text": "にしては",
+      "pos": "particle",
+      "meaning": {
+        "en": "for (a surprising case)",
+        "ja": "「〜から考えると、意外だ」という意味",
+        "ms": "bagi (sesuatu yang di luar jangkaan)"
+      },
+      "note": {
+        "en": "{初|はじ}めてにしては {上手|じょうず}だ.",
+        "ja": "「初めてにしては上手だ」のように使います。",
+        "ms": "{初|はじ}めてにしては {上手|じょうず}だ."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c46-f01",
+      "pattern": "___と {見|み}えます。",
+      "sentences": [
+        {
+          "text": "この {店|みせ}‿は {人気|にんき}‿が ある‿と {見|み}えます。{長|なが}い {行列|ぎょうれつ}‿が できて います。",
+          "meaning": {
+            "en": "This shop is evidently popular. There's a long queue.",
+            "ja": "旅行先で、初めての町を歩いています",
+            "ms": "Nampaknya kedai ini popular. Barisannya panjang."
+          }
+        },
+        {
+          "text": "{広告|こうこく}‿に お{金|かね}‿を かけて いる‿と {見|み}えて、{派手|はで}‿です。",
+          "meaning": {
+            "en": "It's flashy; they have evidently spent money on advertising.",
+            "ja": "駅の大きなポスターを見て話します",
+            "ms": "Iklannya mencolok; nampaknya mereka berbelanja besar."
+          }
+        },
+        {
+          "text": "{商品|しょうひん}‿が {売|う}れない‿と {見|み}えて、また {安|やす}く なりました。",
+          "meaning": {
+            "en": "It seems the goods aren't selling: the price has come down again.",
+            "ja": "スーパーの棚の前で話します",
+            "ms": "Nampaknya barang itu tidak laku, harganya turun lagi."
+          }
+        },
+        {
+          "text": "{店員|てんいん}‿は {新人|しんじん}‿と {見|み}えて、{話|はなし}‿が {少|すこ}し {物|もの}{足|た}りませんでした。",
+          "meaning": {
+            "en": "The assistant was evidently new; what they told me left something to be desired.",
+            "ja": "買い物から帰って、家族に話します",
+            "ms": "Nampaknya pekerja itu baharu; penerangannya agak kurang."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿は よほど うれしかった‿と {見|み}えて、ずっと {笑|わら}って いました。",
+          "meaning": {
+            "en": "He must have been very happy, for he never stopped smiling.",
+            "ja": "くじで当たりが出た人の話です",
+            "ms": "Nampaknya dia sangat gembira, sepanjang masa dia tersenyum."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c46-f02",
+      "pattern": "___っこ ありません。",
+      "sentences": [
+        {
+          "text": "{三日|みっか}‿で {英語|えいご}‿が {話|はな}せる‿なんて、でき‿っこ ありません。",
+          "meaning": {
+            "en": "Speak English in three days? There's no way.",
+            "ja": "怪しい教材の広告を見ています",
+            "ms": "Bertutur bahasa Inggeris dalam tiga hari? Mustahil."
+          }
+        },
+        {
+          "text": "こんな {値段|ねだん}‿では、だれ‿も {買|か}い‿っこ ありません。",
+          "meaning": {
+            "en": "At a price like this, nobody will ever buy it.",
+            "ja": "会議で、値段に反対します",
+            "ms": "Dengan harga begini, mustahil ada orang membelinya."
+          }
+        },
+        {
+          "text": "{外見|がいけん}‿だけでは、{本物|ほんもの}‿か どうか わかり‿っこ ありません。",
+          "meaning": {
+            "en": "From the outside alone you can't possibly tell if it's real.",
+            "ja": "ブランドのかばんを見比べます",
+            "ms": "Dengan melihat luarannya sahaja, mustahil kita tahu sama ada ia tulen."
+          }
+        },
+        {
+          "text": "くじ‿なんて、{当|あ}たり‿っこ ない‿よ。",
+          "meaning": {
+            "en": "A lottery ticket? You'll never win.",
+            "ja": "兄が、弟に言います",
+            "ms": "Cabutan bertuah? Mustahil menang."
+          }
+        },
+        {
+          "text": "そんな {大|おお}げさ‿な {話|はなし}、だれ‿も {信|しん}じ‿っこ ない‿よ。",
+          "meaning": {
+            "en": "Nobody's ever going to believe a tall story like that.",
+            "ja": "友人の話を聞いて、笑います",
+            "ms": "Tiada siapa akan percaya cerita yang berlebih-lebihan begitu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c46-f03",
+      "pattern": "___わりに",
+      "sentences": [
+        {
+          "text": "{値段|ねだん}‿の わりに、{質|しつ}‿が いい‿です。",
+          "meaning": {
+            "en": "It's good quality for the price.",
+            "ja": "買ったいすを、友人にすすめます",
+            "ms": "Mutunya baik berbanding harganya."
+          }
+        },
+        {
+          "text": "{有名|ゆうめい}‿な わりに、おいしく ありませんでした。",
+          "meaning": {
+            "en": "Considering how famous it is, it wasn't good.",
+            "ja": "旅行の感想を聞かれました",
+            "ms": "Walaupun terkenal, rasanya tidaklah sedap."
+          }
+        },
+        {
+          "text": "この かばん‿は {安|やす}い わりに {頑丈|がんじょう}‿です。",
+          "meaning": {
+            "en": "This bag is sturdy for something so cheap.",
+            "ja": "店員が、客にすすめます",
+            "ms": "Beg ini murah tetapi kukuh."
+          }
+        },
+        {
+          "text": "{広告|こうこく}‿に お{金|かね}‿を かけた わりには、{売|う}れませんでした。",
+          "meaning": {
+            "en": "It didn't sell, considering what we spent on advertising.",
+            "ja": "販売の会議で、結果を話します",
+            "ms": "Walaupun banyak berbelanja untuk iklan, jualannya tidak memuaskan."
+          }
+        },
+        {
+          "text": "{父|ちち}‿は {年|とし}‿の わりに {若|わか}く {見|み}えます。",
+          "meaning": {
+            "en": "My father looks young for his age.",
+            "ja": "家族の写真を見せます",
+            "ms": "Ayah nampak muda berbanding usianya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c46-f04",
+      "pattern": "___からして",
+      "sentences": [
+        {
+          "text": "この サイト‿は、{名前|なまえ}‿からして {胡散臭|うさんくさ}い‿です。",
+          "meaning": {
+            "en": "This site is fishy from the name onwards.",
+            "ja": "友人が、買う前に相談してきました",
+            "ms": "Laman ini, namanya sahaja sudah mencurigakan."
+          }
+        },
+        {
+          "text": "{有名|ゆうめい}‿な {店|みせ}‿は、{入口|いりぐち}‿からして ちがいます。",
+          "meaning": {
+            "en": "A first-class shop is different from the very entrance.",
+            "ja": "初めて高い店に来ました",
+            "ms": "Kedai bertaraf tinggi berbeza sejak dari pintu masuk lagi."
+          }
+        },
+        {
+          "text": "あ‿の {店員|てんいん}‿は、{話|はな}し{方|かた}‿からして {失礼|しつれい}‿です。",
+          "meaning": {
+            "en": "That assistant is rude, starting with the way they talk.",
+            "ja": "店を出てから話します",
+            "ms": "Pekerja itu biadab, cara bercakapnya sahaja sudah begitu."
+          }
+        },
+        {
+          "text": "この {化粧品|けしょうひん}‿は、{容器|ようき}‿からして お{洒落|しゃれ}‿です。",
+          "meaning": {
+            "en": "With these cosmetics, even the container is stylish.",
+            "ja": "プレゼントを選んでいます",
+            "ms": "Kosmetik ini, bekasnya sahaja sudah bergaya."
+          }
+        },
+        {
+          "text": "{考|かんが}え{方|かた}‿からして、{二人|ふたり}‿は {合|あ}いません。",
+          "meaning": {
+            "en": "Those two don't get on, starting with the way they think.",
+            "ja": "同僚のけんかについて話します",
+            "ms": "Mereka berdua tidak serasi, bermula daripada cara berfikir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c46-f05",
+      "pattern": "___からすると / ___から{見|み}ると、",
+      "sentences": [
+        {
+          "text": "{消費|しょうひ}{者|しゃ}‿からすると、{成分|せいぶん}‿が わかりにくい‿です。",
+          "meaning": {
+            "en": "From the consumer's point of view, the ingredients are hard to make out.",
+            "ja": "会議で、意見を言います",
+            "ms": "Dari sudut pengguna, ramuannya sukar difahami."
+          }
+        },
+        {
+          "text": "{売|う}る {側|がわ}‿からすると、{大|おお}げさ‿に {言|い}いたく なる ものです。",
+          "meaning": {
+            "en": "From the seller's side, one is tempted to exaggerate.",
+            "ja": "広告の授業です",
+            "ms": "Dari sudut penjual, memang terasa hendak membesar-besarkan."
+          }
+        },
+        {
+          "text": "この {包装|ほうそう}‿からすると、{贈|おく}り{物|もの}‿でしょう。",
+          "meaning": {
+            "en": "Judging from the wrapping, it must be a present.",
+            "ja": "知らない荷物が届きました",
+            "ms": "Berdasarkan bungkusannya, tentu ini hadiah."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿から {見|み}る‿と、おまけ‿の ほう‿が {大切|たいせつ}‿です。",
+          "meaning": {
+            "en": "As children see it, the free gift matters more.",
+            "ja": "お菓子を買う子どもの話です",
+            "ms": "Pada mata kanak-kanak, hadiah percuma itulah yang penting."
+          }
+        },
+        {
+          "text": "{話|はな}し{方|かた}‿からすると、かなり {怒|おこ}って います。",
+          "meaning": {
+            "en": "Judging from the way they talk, they're pretty angry.",
+            "ja": "電話に出た人が、上司に伝えます",
+            "ms": "Berdasarkan cara bercakapnya, dia sangat marah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c46-f06",
+      "pattern": "___ものなら、",
+      "sentences": [
+        {
+          "text": "{返|かえ}せる ものなら、{今|いま}すぐ {返|かえ}したい‿です。",
+          "meaning": {
+            "en": "If I could return it, I'd do so right now.",
+            "ja": "高い買い物を後悔しています",
+            "ms": "Jika boleh dipulangkan, saya mahu memulangkannya sekarang juga."
+          }
+        },
+        {
+          "text": "{戻|もど}れる ものなら、{学生|がくせい}‿の ころ‿に {戻|もど}りたい‿です。",
+          "meaning": {
+            "en": "If I could go back, I'd go back to my student days.",
+            "ja": "古い友人と、お酒を飲んでいます",
+            "ms": "Jika boleh kembali, saya mahu kembali ke zaman belajar."
+          }
+        },
+        {
+          "text": "{行|い}ける ものなら、{私|わたし}‿も {行|い}きたかった‿です。",
+          "meaning": {
+            "en": "I'd have liked to go too, if I could have.",
+            "ja": "旅行の写真を見せてもらいました",
+            "ms": "Jika boleh pergi, saya pun mahu pergi."
+          }
+        },
+        {
+          "text": "{信用|しんよう}‿を {買|か}える ものなら、いくらでも {払|はら}います。",
+          "meaning": {
+            "en": "If trust could be bought, I'd pay any amount.",
+            "ja": "問題を起こした会社の社長の言葉です",
+            "ms": "Jika kepercayaan boleh dibeli, berapa pun saya sanggup bayar."
+          }
+        },
+        {
+          "text": "できる ものなら、{時間|じかん}‿を {止|と}めて しまいたい‿です。",
+          "meaning": {
+            "en": "If only I could, I'd make time stand still.",
+            "ja": "楽しい旅行の、最後の夜です",
+            "ms": "Kalaulah boleh, saya mahu menghentikan masa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c46-f07",
+      "pattern": "___ようものなら、",
+      "sentences": [
+        {
+          "text": "うっかり {押|お}そう‿ものなら、すぐ‿に {会員|かいいん}‿に されて しまいます。",
+          "meaning": {
+            "en": "Press it by mistake and you find yourself made a member at once.",
+            "ja": "危ないサイトについて、注意します",
+            "ms": "Kalau tertekan, terus kita dijadikan ahli."
+          }
+        },
+        {
+          "text": "{一日|いちにち}でも {遅|おく}れよう‿ものなら、{電話|でんわ}‿が かかって きます。",
+          "meaning": {
+            "en": "Be even a day late and they're on the phone.",
+            "ja": "お金を返す約束の話です",
+            "ms": "Lewat sehari pun, terus mereka menelefon."
+          }
+        },
+        {
+          "text": "{不具合|ふぐあい}‿を {隠|かく}そう‿ものなら、{会社|かいしゃ}‿は {信用|しんよう}‿を {失|うしな}います。",
+          "meaning": {
+            "en": "Try to hide a fault, and the company loses all trust.",
+            "ja": "社長が、強い言葉で言います",
+            "ms": "Kalau menyembunyikan kerosakan, syarikat hilang kepercayaan."
+          }
+        },
+        {
+          "text": "{母|はは}‿に {嘘|うそ}‿を つこう‿ものなら、{大変|たいへん}‿な こと‿に なります。",
+          "meaning": {
+            "en": "Tell my mother a lie, and there'll be trouble.",
+            "ja": "子どものころの話をします",
+            "ms": "Kalau berbohong kepada emak, nahas."
+          }
+        },
+        {
+          "text": "{品切|しなぎ}れ‿に なろう‿ものなら、{客|きゃく}‿は ほか‿の {店|みせ}‿へ {行|い}きます。",
+          "meaning": {
+            "en": "Let it go out of stock, and customers go elsewhere.",
+            "ja": "店長が、注文を急ぎます",
+            "ms": "Kalau kehabisan stok, pelanggan akan pergi ke kedai lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c46-f08",
+      "pattern": "___にしては",
+      "sentences": [
+        {
+          "text": "{初|はじ}めて‿にしては、よく できた {広告|こうこく}‿です。",
+          "meaning": {
+            "en": "It's a well-made advert for a first try.",
+            "ja": "新人が作った物を見ています",
+            "ms": "Bagi percubaan pertama, iklan ini bagus."
+          }
+        },
+        {
+          "text": "{無料|むりょう}‿にしては、{上等|じょうとう}‿な {景品|けいひん}‿です。",
+          "meaning": {
+            "en": "For something free, it's a first-rate gift.",
+            "ja": "店でもらった物の話です",
+            "ms": "Bagi barang percuma, hadiah ini bermutu."
+          }
+        },
+        {
+          "text": "この {値段|ねだん}‿にしては、{使|つか}い{勝手|かって}‿が いい‿です。",
+          "meaning": {
+            "en": "It's easy to use for this price.",
+            "ja": "新しい掃除機を使ってみました",
+            "ms": "Bagi harga ini, ia mudah digunakan."
+          }
+        },
+        {
+          "text": "{日曜日|にちようび}‿にしては、{店|みせ}‿が {空|あ}いて います。",
+          "meaning": {
+            "en": "The shop is empty for a Sunday.",
+            "ja": "買い物に来ています",
+            "ms": "Bagi hari Ahad, kedai ini lengang."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿が {描|えが}いた‿にしては、{上手|じょうず}‿な {絵|え}‿です。",
+          "meaning": {
+            "en": "It's a good picture for one drawn by a child.",
+            "ja": "商品のロゴについて話します",
+            "ms": "Lukisan ini cantik bagi hasil tangan kanak-kanak."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A call to a mail-order company",
+      "ja": "通信販売の会社に電話をかける",
+      "ms": "Menelefon syarikat jualan pos"
+    },
+    "lines": [
+      {
+        "id": "ja-c46-s01",
+        "speaker": "メイ",
+        "text": "もしもし、{先週|せんしゅう} {買|か}った {化粧品|けしょうひん}‿の {返品|へんぴん}‿を お{願|ねが}いしたい‿のですが。",
+        "meaning": {
+          "en": "Hello, I'd like to return a face cream I bought last week.",
+          "ms": "Helo, saya mahu memulangkan krim yang dibeli minggu lepas."
+        }
+      },
+      {
+        "id": "ja-c46-s02",
+        "speaker": "{店員|てんいん}",
+        "text": "ありがとうございます。{何|なに}か {不具合|ふぐあい}‿が ございました‿か。",
+        "meaning": {
+          "en": "Thank you for calling. Was there something wrong with it?",
+          "ms": "Terima kasih. Adakah apa-apa masalah?"
+        },
+        "wrong": [
+          {
+            "text": "ありがとうございます。ご{注文|ちゅうもん}‿は いくつ‿ですか。",
+            "why": {
+              "en": "She wants to return it, not to order more.",
+              "ja": "注文ではなく、返品の電話です。",
+              "ms": "Dia mahu memulangkan, bukan menempah."
+            }
+          },
+          {
+            "text": "ございます。{化粧品|けしょうひん}‿の {店|みせ}‿へ {行|い}って ください。",
+            "why": {
+              "en": "They are the shop; they can't send her elsewhere without asking why.",
+              "ja": "まず理由を聞くのが普通です。",
+              "ms": "Mereka penjualnya; sepatutnya bertanya sebab dahulu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c46-s03",
+        "speaker": "メイ",
+        "text": "{広告|こうこく}‿には「{三日|みっか}‿で {若|わか}く なる」と ありました‿が、{1週間|いっしゅうかん} {使|つか}って‿も {何|なに}‿も {変|か}わらない‿んです。",
+        "meaning": {
+          "en": "The advert said “Look younger in three days”, but after a week nothing has changed.",
+          "ms": "Iklannya berkata “Muda dalam tiga hari”, tetapi selepas seminggu tiada apa-apa berubah."
+        },
+        "wrong": [
+          {
+            "text": "{広告|こうこく}‿には「{三日|みっか}‿で {若|わか}く なる」と ありました‿が、{本当|ほんとう}‿に {若|わか}く なりました。",
+            "why": {
+              "en": "If it had worked, she would have no reason to return it.",
+              "ja": "効いたのなら、返す理由がありません。",
+              "ms": "Kalau berkesan, tiada sebab untuk memulangkannya."
+            }
+          },
+          {
+            "text": "{広告|こうこく}‿には「{三日|みっか}‿で {若|わか}く なる」と {見|み}えます‿が、{変|か}わらない‿んです。",
+            "why": {
+              "en": "と {見|み}えます is a guess about what is so; an advert says it: と ありました.",
+              "ja": "「と見えます」は推測です。書いてある言葉は「とありました」です。",
+              "ms": "と {見|み}えます ialah tekaan; kata-kata iklan: と ありました."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c46-s04",
+        "speaker": "{店員|てんいん}",
+        "text": "{申|もう}し{訳|わけ}ございません。ただ、{効能|こうのう}‿には {個人|こじん}{差|さ}‿が ありまして。",
+        "meaning": {
+          "en": "I am very sorry. However, the effect differs from person to person.",
+          "ms": "Maaf sekali. Namun, kesannya berbeza antara individu."
+        },
+        "wrong": [
+          {
+            "text": "{申|もう}し{訳|わけ}ございません。ただ、{効能|こうのう}‿は だれでも {同|おな}じ‿ですから。",
+            "why": {
+              "en": "If it were the same for all, the advert would simply be false.",
+              "ja": "だれでも同じなら、広告がうそだったことになります。",
+              "ms": "Kalau sama untuk semua, iklan itu memang palsu."
+            }
+          },
+          {
+            "text": "{申|もう}し{訳|わけ}ございません。ただ、{化粧品|けしょうひん}‿は もう {閉|と}じました。",
+            "why": {
+              "en": "{閉|と}じます is for a book, an eye or a lid.",
+              "ja": "「閉じます」は、本や目などに使います。",
+              "ms": "{閉|と}じます digunakan untuk buku, mata atau penutup."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c46-s05",
+        "speaker": "メイ",
+        "text": "でも、お{客|きゃく}さん‿の {側|がわ}‿からすると、あ‿の {書|か}き{方|かた}‿では だれでも {効|き}く‿と {思|おも}います‿よ。",
+        "meaning": {
+          "en": "But from a customer's side, written like that, anyone would think it works.",
+          "ms": "Tetapi dari sudut pelanggan, dengan cara tulisan itu, sesiapa pun akan menyangka ia berkesan."
+        },
+        "wrong": [
+          {
+            "text": "でも、お{客|きゃく}さん‿の わりに、あ‿の {書|か}き{方|かた}‿では {効|き}く‿と {思|おも}います‿よ。",
+            "why": {
+              "en": "わりに compares with what you'd expect; for a point of view use からすると.",
+              "ja": "立場を言うときは「からすると」です。",
+              "ms": "わりに membandingkan jangkaan; untuk sudut pandangan guna からすると."
+            }
+          },
+          {
+            "text": "でも、お{客|きゃく}さん‿の {側|がわ}‿からすると、{広告|こうこく}‿なんて だれ‿も {読|よ}み‿っこ ありません。",
+            "why": {
+              "en": "She read it and bought the cream because of it.",
+              "ja": "メイさんは広告を読んで買いました。",
+              "ms": "Dia membaca iklan itu lalu membeli."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c46-s06",
+        "speaker": "{店員|てんいん}",
+        "text": "{確|たし}かに、そうです‿ね。{開|あ}けて いない {物|もの}‿なら、{返品|へんぴん}‿を お{受|う}けできる‿のですが。",
+        "meaning": {
+          "en": "That is true. If it had not been opened, we could accept the return.",
+          "ms": "Memang benar. Jika belum dibuka, kami boleh menerimanya."
+        },
+        "wrong": [
+          {
+            "text": "{確|たし}かに、そうです‿ね。では、{電話|でんわ}‿を {切|き}ります。",
+            "why": {
+              "en": "Hanging up on a complaint is no way to treat a customer.",
+              "ja": "苦情の途中で切るのは失礼です。",
+              "ms": "Memutuskan talian semasa aduan memang tidak sopan."
+            }
+          },
+          {
+            "text": "{確|たし}かに、そうです‿ね。{広告|こうこく}‿は {全部|ぜんぶ} {本当|ほんとう}‿です。",
+            "why": {
+              "en": "That contradicts “That is true”.",
+              "ja": "「確かに、そうですね」と反対のことを言っています。",
+              "ms": "Itu bercanggah dengan “Memang benar”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c46-s07",
+        "speaker": "メイ",
+        "text": "{使|つか}って みなければ、{効|き}く‿か どうか わかり‿っこ ありません‿よ。",
+        "meaning": {
+          "en": "But there's no way to know if it works without trying it, is there?",
+          "ms": "Tetapi mustahil kita tahu ia berkesan tanpa mencubanya, bukan?"
+        },
+        "wrong": [
+          {
+            "text": "{使|つか}って みる ものなら、わかり‿っこ ありません‿ね。",
+            "why": {
+              "en": "ものなら is for a wish; she is objecting.",
+              "ja": "願いではなく、反対の気持ちを言う所です。",
+              "ms": "ものなら untuk harapan; di sini dia membantah."
+            }
+          },
+          {
+            "text": "{使|つか}って みなければ、{値段|ねだん}‿が わかり‿っこ ありません。",
+            "why": {
+              "en": "The price is printed on the box; it's the effect she means.",
+              "ja": "値段は使わなくてもわかります。",
+              "ms": "Harga boleh diketahui tanpa menggunakannya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c46-s08",
+        "speaker": "{店員|てんいん}",
+        "text": "それ‿も そうです‿ね。{上|うえ}‿の {人|ひと}‿に {確認|かくにん}して、{今日|きょう}‿の うち‿に ご{連絡|れんらく}します。",
+        "meaning": {
+          "en": "True… I'll check with my superior and contact you before the day is out.",
+          "ms": "Betul juga… Saya akan bertanya kepada ketua dan menghubungi puan hari ini juga."
+        },
+        "wrong": [
+          {
+            "text": "それ‿も そうです‿ね。{来年|らいねん} また お{電話|でんわ}ください。",
+            "why": {
+              "en": "A year is no answer to a complaint.",
+              "ja": "来年では、返事になりません。",
+              "ms": "Setahun bukan jawapan kepada aduan."
+            }
+          },
+          {
+            "text": "それ‿も そうです‿ね。{上|うえ}‿の {人|ひと}‿に だまされて、ご{連絡|れんらく}します。",
+            "why": {
+              "en": "だまされます is “be deceived”; the word is {確認|かくにん}して.",
+              "ja": "「だまされます」ではなく「確認して」です。",
+              "ms": "だまされます bermaksud “ditipu”; perkataannya {確認|かくにん}して."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c46-s09",
+        "speaker": "メイ",
+        "text": "お{願|ねが}いします。もし {返金|へんきん}‿が {難|むずか}しい‿なら、{消費|しょうひ}{者|しゃ}センター‿に {相談|そうだん}します。",
+        "meaning": {
+          "en": "Please do. If a refund seems to be difficult, I'll go to the consumer centre.",
+          "ms": "Baik. Jika pulangan wang sukar, saya akan merujuk kepada pusat pengguna."
+        },
+        "wrong": [
+          {
+            "text": "お{願|ねが}いします。もし {返金|へんきん}‿が {難|むずか}しい‿なら、もう {三|みっ}つ {買|か}います。",
+            "why": {
+              "en": "Nobody buys more of what doesn't work.",
+              "ja": "効かない物をもっと買う人はいません。",
+              "ms": "Tiada siapa membeli lagi barang yang tidak berkesan."
+            }
+          },
+          {
+            "text": "お{願|ねが}いします。{返金|へんきん}‿が できよう‿ものなら、うれしい‿です。",
+            "why": {
+              "en": "(よ)うものなら leads to trouble, not to joy.",
+              "ja": "「〜ようものなら」の後は、困ったことが来ます。",
+              "ms": "(よ)うものなら diikuti perkara buruk, bukan gembira."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c46-007",
+      "ja-c46-008",
+      "ja-c46-011",
+      "ja-c46-013",
+      "ja-c46-016",
+      "ja-c46-021",
+      "ja-c46-022",
+      "ja-c46-023",
+      "ja-c46-024",
+      "ja-c46-029",
+      "ja-c46-031",
+      "ja-c46-034",
+      "ja-c46-036",
+      "ja-c46-048",
+      "ja-c46-051",
+      "ja-c46-053",
+      "ja-c46-054",
+      "ja-c46-058",
+      "ja-c46-060",
+      "ja-c46-061",
+      "ja-c46-062",
+      "ja-c46-066",
+      "ja-c46-071",
+      "ja-c46-073",
+      "ja-c46-074",
+      "ja-c46-077",
+      "ja-c46-078",
+      "ja-c46-079",
+      "ja-c46-088",
+      "ja-c46-089",
+      "ja-c46-091",
+      "ja-c46-092",
+      "ja-c46-095",
+      "ja-c46-097",
+      "ja-c46-099",
+      "ja-c46-101",
+      "ja-c46-102",
+      "ja-c46-105",
+      "ja-c46-106",
+      "ja-c46-109",
+      "ja-c46-110",
+      "ja-c46-112",
+      "ja-c46-114",
+      "ja-c46-117",
+      "ja-c46-119",
+      "ja-c46-120",
+      "ja-c46-121",
+      "ja-c46-122",
+      "ja-c46-123",
+      "ja-c46-124",
+      "ja-c46-125",
+      "ja-c46-126"
+    ],
+    "patterns": [
+      "ja-c46-f01",
+      "ja-c46-f02",
+      "ja-c46-f03",
+      "ja-c46-f04",
+      "ja-c46-f05",
+      "ja-c46-f06",
+      "ja-c46-f07",
+      "ja-c46-f08"
+    ]
+  }
+}

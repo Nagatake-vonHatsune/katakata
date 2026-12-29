@@ -1,0 +1,1275 @@
+{
+ "slip_words": [
+  "{天候|てんこう}",
+  "{土|つち}",
+  "{値段|ねだん}",
+  "{早|はや}い",
+  "{新|あたら}しい",
+  "{祖父|そふ}",
+  "{母|はは}",
+  "{味|あじ}",
+  "{色|いろ}",
+  "{水|みず}",
+  "{努力|どりょく}"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c51",
+ "chapter": 51,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "🌾",
+ "title": {
+  "text": "{畑|はたけ}‿の {1年|いちねん}",
+  "meaning": {
+   "en": "It depends, the more the better, knowing them, both this and that, and without it nothing",
+   "ja": "「次第」「に左右される」「に越したことはない」「のことだから」「といい」「なくしては」",
+   "ms": "Bergantung, lebih baik begitu, dia memang begitu, baik ini mahupun itu, dan tanpanya tiada apa"
+  }
+ },
+ "slips": {
+  "shidai": {
+   "en": "It hangs on that one thing: {天候|てんこう}{次第|しだい}で, with no の.",
+   "ja": "それで決まるときは「次第」です。「の」は要りません：天候次第で。",
+   "ms": "Bergantung pada satu perkara: {天候|てんこう}{次第|しだい}で, tanpa の."
+  },
+  "sayu": {
+   "en": "What does the swaying takes に: {天候|てんこう}に {左右|さゆう}されます.",
+   "ja": "影響を与えるものに「に」を付けます：天候に左右されます。",
+   "ms": "Yang mempengaruhi mengambil に: {天候|てんこう}に {左右|さゆう}されます."
+  },
+  "koshi": {
+   "en": "“Nothing better than that” follows a plain form with に: {早|はや}いに {越|こ}した ことは ない.",
+   "ja": "「それがいちばんいい」は「に越したことはない」です：早いに越したことはない。",
+   "ms": "“Itulah terbaik” mengikuti bentuk biasa dengan に: {早|はや}いに {越|こ}した ことは ない."
+  },
+  "koto": {
+   "en": "Knowing the person: {父|ちち}の ことだから.",
+   "ja": "性格から考えるときは「のことだから」です：父のことだから。",
+   "ms": "Mengenali orangnya: {父|ちち}の ことだから."
+  },
+  "toii": {
+   "en": "Two examples, といい each time: {味|あじ}といい {値段|ねだん}といい.",
+   "ja": "例は二つで、「といい」も2回です：味といい値段といい。",
+   "ms": "Dua contoh, といい setiap kali: {味|あじ}といい {値段|ねだん}といい."
+  },
+  "nakushi": {
+   "en": "“Without that, nothing” is a noun + なくしては.",
+   "ja": "「それがなければできない」は「名詞＋なくしては」です。",
+   "ms": "“Tanpa itu, tiada apa” ialah kata nama + なくしては."
+  },
+  "kuwa": {
+   "en": "One thing on top of another: {霜|しも}に {加|くわ}え.",
+   "ja": "もう一つ足すときは「に加え」です：霜に加え。",
+   "ms": "Satu lagi ditambah: {霜|しも}に {加|くわ}え."
+  },
+  "end": {
+   "en": "After なくしては the sentence ends in “not” or “hard”.",
+   "ja": "「なくしては」の文は、「ない」や「難しい」で終わります。",
+   "ms": "Selepas なくしては, ayat berakhir dengan “tidak” atau “sukar”."
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{天候|てんこう}{次第|しだい}で、 {天候|てんこう}に {左右|さゆう}されます",
+   "about": {
+    "en": "What it all hangs on",
+    "ja": "何で決まるか",
+    "ms": "Apa yang menentukannya"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{天候|てんこう}{次第|しだい}で {変|か}わる ・ {天候|てんこう}に {左右|さゆう}される ・ {霜|しも}に {加|くわ}え、{虫|むし}の {被害|ひがい}も",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{次第|しだい} sits right on the noun. With people it leaves the choice to them: あなた{次第|しだい}です.",
+     "ja": "「次第」は名詞のすぐ後です。人に使うと「その人が決める」の意味です：あなた次第です。",
+     "ms": "{次第|しだい} terus melekat pada kata nama. Dengan orang: terpulang kepada dia: あなた{次第|しだい}です."
+    },
+    {
+     "en": "に {左右|さゆう}される suggests something you can't control: weather, markets, moods.",
+     "ja": "「に左右される」は、自分では動かせないものに使います：天候、市場、気持ち。",
+     "ms": "に {左右|さゆう}される untuk perkara di luar kawalan: cuaca, pasaran, perasaan."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{値段|ねだん}‿は、その {日|ひ}‿の {漁|りょう}‿",
+      "{次第|しだい}で",
+      " {変|か}わります。"
+     ],
+     "meaning": {
+      "en": "The price changes with the day's catch.",
+      "ja": "魚の市場で、店の人が話します",
+      "ms": "Harga berubah bergantung pada tangkapan hari itu."
+     },
+     "wrong": [
+      [
+       "の{次第|しだい}で",
+       "shidai"
+      ],
+      [
+       "に{次第|しだい}で",
+       "shidai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {仕事|しごと}‿は、{天気|てんき}‿",
+      "に {左右|さゆう}されます",
+      "。"
+     ],
+     "meaning": {
+      "en": "This work depends on the weather.",
+      "ja": "漁船に乗る人の話です",
+      "ms": "Kerja ini dipengaruhi cuaca."
+     },
+     "wrong": [
+      [
+       "を {左右|さゆう}されます",
+       "sayu"
+      ],
+      [
+       "で {左右|さゆう}します",
+       "sayu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{成功|せいこう}する‿か どうかは、{努力|どりょく}‿",
+      "{次第|しだい}です",
+      "。"
+     ],
+     "meaning": {
+      "en": "Whether you succeed depends on your efforts.",
+      "ja": "先生が、学生に言います",
+      "ms": "Berjaya atau tidak bergantung pada usaha."
+     },
+     "wrong": [
+      [
+       "の{次第|しだい}です",
+       "shidai"
+      ],
+      [
+       "に{次第|しだい}です",
+       "shidai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{野菜|やさい}‿の {値段|ねだん}‿は、{市場|しじょう}‿",
+      "に {左右|さゆう}されます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Vegetable prices are at the mercy of the market.",
+      "ja": "農家の人が、ため息をつきます",
+      "ms": "Harga sayur ditentukan oleh pasaran."
+     },
+     "wrong": [
+      [
+       "を {左右|さゆう}されます",
+       "sayu"
+      ],
+      [
+       "で {左右|さゆう}します",
+       "sayu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{大雨|おおあめ}‿",
+      "に {加|くわ}え",
+      "、{強|つよ}い {風|かぜ}‿の {被害|ひがい}‿も {出|で}ました。"
+     ],
+     "meaning": {
+      "en": "On top of the heavy rain there was damage from the wind.",
+      "ja": "台風の後のニュースです",
+      "ms": "Selain hujan lebat, angin kuat juga menyebabkan kerosakan."
+     },
+     "wrong": [
+      [
+       "を {加|くわ}え",
+       "kuwa"
+      ],
+      [
+       "で {加|くわ}え",
+       "kuwa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{使|つか}い{方|かた}‿",
+      "{次第|しだい}で",
+      "、{古|ふる}い {蔵|くら}‿も お{洒落|しゃれ}‿な {店|みせ}‿に なります。"
+     ],
+     "meaning": {
+      "en": "Used well, even an old storehouse makes a lovely shop.",
+      "ja": "古い建物の相談をしています",
+      "ms": "Bergantung pada penggunaannya, gudang lama pun boleh menjadi kedai yang menarik."
+     },
+     "wrong": [
+      [
+       "の{次第|しだい}で",
+       "shidai"
+      ],
+      [
+       "に{次第|しだい}で",
+       "shidai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿は、{親|おや}‿の {言葉|ことば}‿",
+      "に {左右|さゆう}されます",
+      "。"
+     ],
+     "meaning": {
+      "en": "Children are swayed by what their parents say.",
+      "ja": "教育の専門家が話します",
+      "ms": "Anak-anak dipengaruhi oleh kata-kata ibu bapa."
+     },
+     "wrong": [
+      [
+       "を {左右|さゆう}されます",
+       "sayu"
+      ],
+      [
+       "で {左右|さゆう}します",
+       "sayu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{米|こめ}‿",
+      "に {加|くわ}え",
+      "、{果物|くだもの}‿も {栽培|さいばい}して います。"
+     ],
+     "meaning": {
+      "en": "Besides rice we grow fruit too.",
+      "ja": "自分の家の仕事を紹介します",
+      "ms": "Selain padi, kami menanam buah juga."
+     },
+     "wrong": [
+      [
+       "を {加|くわ}え",
+       "kuwa"
+      ],
+      [
+       "で {加|くわ}え",
+       "kuwa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{明日|あした} {行|い}く‿か どうかは、{体調|たいちょう}‿",
+      "{次第|しだい}です",
+      "。"
+     ],
+     "meaning": {
+      "en": "Whether I go tomorrow depends on how I feel.",
+      "ja": "釣りに誘われました",
+      "ms": "Esok pergi atau tidak bergantung pada kesihatan."
+     },
+     "wrong": [
+      [
+       "の{次第|しだい}です",
+       "shidai"
+      ],
+      [
+       "に{次第|しだい}です",
+       "shidai"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "うわさ‿",
+      "に {左右|さゆう}されないで",
+      "、{自分|じぶん}‿で {調|しら}べて ください。"
+     ],
+     "meaning": {
+      "en": "Don't be swayed by rumour; look it up yourself.",
+      "ja": "食品の安全についての話です",
+      "ms": "Jangan terpengaruh khabar angin; semaklah sendiri."
+     },
+     "wrong": [
+      [
+       "を {左右|さゆう}されないで",
+       "sayu"
+      ],
+      [
+       "で {左右|さゆう}しないで",
+       "sayu"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{味|あじ}‿",
+      "に {加|くわ}え",
+      "、{形|かたち}‿も {改良|かいりょう}されました。"
+     ],
+     "meaning": {
+      "en": "Besides the taste the shape was improved as well.",
+      "ja": "新しい品種の発表です",
+      "ms": "Selain rasa, bentuknya juga diperbaiki."
+     },
+     "wrong": [
+      [
+       "を {加|くわ}え",
+       "kuwa"
+      ],
+      [
+       "で {加|くわ}え",
+       "kuwa"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "どちら‿を {選|えら}ぶ‿かは、あなた‿",
+      "{次第|しだい}です",
+      "。"
+     ],
+     "meaning": {
+      "en": "Which you choose is up to you.",
+      "ja": "二つの苗の前で、店の人が言います",
+      "ms": "Yang mana dipilih, terpulang kepada awak."
+     },
+     "wrong": [
+      [
+       "の{次第|しだい}です",
+       "shidai"
+      ],
+      [
+       "に{次第|しだい}です",
+       "shidai"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{早|はや}いに {越|こ}した ことは ありません",
+   "about": {
+    "en": "Best of all, though not a must",
+    "ja": "それがいちばんいい",
+    "ms": "Itulah yang terbaik"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{早|はや}いに {越|こ}した ことは ない ・ {洗|あら}うに {越|こ}した ことは ない ・ それに {越|こ}した ことは ない",
+   "example": 0,
+   "notes": [
+    {
+     "en": "It states what is plainly best, and often a “but” follows: {新|あたら}しいに {越|こ}した ことは ないが、{高|たか}い.",
+     "ja": "「いちばんいいのはもちろんだが」という気持ちです。後に「が」が来ることも多いです。",
+     "ms": "Ia menyatakan yang jelas terbaik, dan kerap diikuti “tetapi”."
+    },
+    {
+     "en": "As advice it's gentle: {気|き}を つけるに {越|こ}した ことは ありません.",
+     "ja": "助言として言うと、やさしく聞こえます。",
+     "ms": "Sebagai nasihat, bunyinya lembut."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "しか"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{薬|くすり}‿は、{使|つか}わない‿",
+      "に {越|こ}した こと‿は",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "It's best not to use medicine at all.",
+      "ja": "農薬の相談をしています",
+      "ms": "Sebaik-baiknya jangan guna ubat."
+     },
+     "wrong": [
+      [
+       "を {越|こ}した こと‿は",
+       "koshi"
+      ],
+      [
+       "と {越|こ}した こと‿は",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{給料|きゅうりょう}‿は、{高|たか}い‿",
+      "に {越|こ}した こと‿は",
+      " ありません‿が、それ‿だけでは ありません。"
+     ],
+     "meaning": {
+      "en": "A high salary is best, of course, but it isn't everything.",
+      "ja": "仕事を選ぶ友人と話します",
+      "ms": "Gaji tinggi memang bagus, tetapi itu bukan segalanya."
+     },
+     "wrong": [
+      [
+       "を {越|こ}した こと‿は",
+       "koshi"
+      ],
+      [
+       "と {越|こ}した こと‿は",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{外|そと}‿から {帰|かえ}ったら、{手|て}‿を ",
+      "{洗|あら}う‿に",
+      " {越|こ}した こと‿は ありません。"
+     ],
+     "meaning": {
+      "en": "When you come home, it's best to wash your hands.",
+      "ja": "冬の風邪の予防です",
+      "ms": "Apabila pulang, sebaik-baiknya basuh tangan."
+     },
+     "wrong": [
+      [
+       "{洗|あら}って",
+       "koshi"
+      ],
+      [
+       "{洗|あら}い‿に",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{駅|えき}‿から {近|ちか}い‿",
+      "に {越|こ}した こと‿は",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "Near the station is best, of course.",
+      "ja": "部屋を探しています",
+      "ms": "Dekat dengan stesen memang paling baik."
+     },
+     "wrong": [
+      [
+       "を {越|こ}した こと‿は",
+       "koshi"
+      ],
+      [
+       "と {越|こ}した こと‿は",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{食|た}べる {前|まえ}‿に、{日付|ひづけ}‿を ",
+      "{見|み}る‿に",
+      " {越|こ}した こと‿は ありません。"
+     ],
+     "meaning": {
+      "en": "It's best to look at the date before you eat it.",
+      "ja": "冷蔵庫の古い卵の話です",
+      "ms": "Sebaik-baiknya lihat tarikh sebelum makan."
+     },
+     "wrong": [
+      [
+       "{見|み}て",
+       "koshi"
+      ],
+      [
+       "{見|み}‿に",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{道具|どうぐ}‿は、{頑丈|がんじょう}‿な",
+      "に {越|こ}した こと‿は",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "With tools, the sturdier the better.",
+      "ja": "農業の道具を買いに来ました",
+      "ms": "Alat, lebih kukuh lebih baik."
+     },
+     "wrong": [
+      [
+       "を {越|こ}した こと‿は",
+       "koshi"
+      ],
+      [
+       "と {越|こ}した こと‿は",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{困|こま}った とき‿は、{人|ひと}‿に ",
+      "{相談|そうだん}する‿に",
+      " {越|こ}した こと‿は ありません。"
+     ],
+     "meaning": {
+      "en": "When in trouble there's nothing like asking somebody.",
+      "ja": "一人で悩む友人に言います",
+      "ms": "Apabila susah, sebaik-baiknya berbincang dengan orang."
+     },
+     "wrong": [
+      [
+       "{相談|そうだん}して",
+       "koshi"
+      ],
+      [
+       "{相談|そうだん}し‿に",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{量|りょう}‿は、{多|おお}い‿",
+      "に {越|こ}した こと‿は",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "The more of it the better.",
+      "ja": "パーティーの食料を買います",
+      "ms": "Kuantitinya, lebih banyak lebih baik."
+     },
+     "wrong": [
+      [
+       "を {越|こ}した こと‿は",
+       "koshi"
+      ],
+      [
+       "と {越|こ}した こと‿は",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{台風|たいふう}‿の {前|まえ}‿に、{水|みず}‿を ",
+      "{用意|ようい}する‿に",
+      " {越|こ}した こと‿は ありません。"
+     ],
+     "meaning": {
+      "en": "It's best to get water in before a typhoon.",
+      "ja": "天気予報の後で話します",
+      "ms": "Sebaik-baiknya sediakan air sebelum taufan."
+     },
+     "wrong": [
+      [
+       "{用意|ようい}して",
+       "koshi"
+      ],
+      [
+       "{用意|ようい}し‿に",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "けんか‿は、しない‿",
+      "に {越|こ}した こと‿は",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "Not to quarrel is best of all.",
+      "ja": "兄弟に、母が言います",
+      "ms": "Tidak bergaduh itulah yang terbaik."
+     },
+     "wrong": [
+      [
+       "を {越|こ}した こと‿は",
+       "koshi"
+      ],
+      [
+       "と {越|こ}した こと‿は",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{早|はや}く ",
+      "{寝|ね}る‿に",
+      " {越|こ}した こと‿は ありません‿よ。"
+     ],
+     "meaning": {
+      "en": "An early night is the best thing for you.",
+      "ja": "風邪を引いた友人に言います",
+      "ms": "Sebaik-baiknya tidur awal."
+     },
+     "wrong": [
+      [
+       "{寝|ね}て",
+       "koshi"
+      ],
+      [
+       "{寝|ね}‿に",
+       "koshi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{魚|さかな}‿は、{鮮度|せんど}‿が {高|たか}い‿",
+      "に {越|こ}した こと‿は",
+      " ありません。"
+     ],
+     "meaning": {
+      "en": "With fish, the fresher the better.",
+      "ja": "料理の番組です",
+      "ms": "Ikan, lebih segar lebih baik."
+     },
+     "wrong": [
+      [
+       "を {越|こ}した こと‿は",
+       "koshi"
+      ],
+      [
+       "と {越|こ}した こと‿は",
+       "koshi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{父|ちち}の ことだから、 {味|あじ}といい {値段|ねだん}といい",
+   "about": {
+    "en": "Knowing them, and praise in pairs",
+    "ja": "性格からの推測と、二つの評価",
+    "ms": "Mengenali orangnya, dan pujian berpasangan"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{父|ちち}の ことだから、{必|かなら}ず {来|く}る ・ {味|あじ}といい {値段|ねだん}といい、{最高|さいこう}だ",
+   "example": 0,
+   "notes": [
+    {
+     "en": "の ことだから needs a person everybody knows: what follows is just what they'd do.",
+     "ja": "「のことだから」は、性格をよく知っている人に使います。",
+     "ms": "の ことだから untuk orang yang sudah dikenali: memang begitulah dia."
+    },
+    {
+     "en": "といい…といい praises or blames; it never just lists.",
+     "ja": "「といい…といい」は、評価するときに使います。ただ並べるだけではありません。",
+     "ms": "といい…といい untuk menilai, bukan sekadar menyenaraikan."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{彼女|かのじょ}‿の ",
+      "ことだから",
+      "、もう {終|お}わって いる‿でしょう。"
+     ],
+     "meaning": {
+      "en": "Knowing her, she'll have finished already.",
+      "ja": "仕事が速い同僚の話です",
+      "ms": "Dia memang begitu, tentu sudah siap."
+     },
+     "wrong": [
+      [
+       "ものだから",
+       "koto"
+      ],
+      [
+       "わけだから",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{色|いろ}‿",
+      "といい",
+      " {形|かたち}‿といい、{見事|みごと}‿な {果実|かじつ}‿です。"
+     ],
+     "meaning": {
+      "en": "In colour and shape alike it is a splendid fruit.",
+      "ja": "農作物のコンテストです",
+      "ms": "Baik warna mahupun bentuk, buah ini hebat."
+     },
+     "wrong": [
+      [
+       "とあって",
+       "toii"
+      ],
+      [
+       "とみえて",
+       "toii"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{父|ちち}‿の ",
+      "ことだから",
+      "、また {道|みち}‿に {迷|まよ}って いる‿のでしょう。"
+     ],
+     "meaning": {
+      "en": "Being my father, he'll be lost again.",
+      "ja": "約束の時間に、父が来ません",
+      "ms": "Ayah memang begitu, tentu sesat lagi."
+     },
+     "wrong": [
+      [
+       "ものだから",
+       "koto"
+      ],
+      [
+       "わけだから",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{声|こえ}‿",
+      "といい",
+      " {演技|えんぎ}‿といい、{素晴|すば}らしい {俳優|はいゆう}‿です。"
+     ],
+     "meaning": {
+      "en": "Both in voice and in acting, a wonderful actor.",
+      "ja": "劇の感想を話します",
+      "ms": "Baik suara mahupun lakonan, pelakon yang hebat."
+     },
+     "wrong": [
+      [
+       "とあって",
+       "toii"
+      ],
+      [
+       "とみえて",
+       "toii"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{心配|しんぱい}‿ばかり する {母|はは}‿の ",
+      "ことだから",
+      "、{3回|さんかい}‿は {電話|でんわ}して {来|き}ます。"
+     ],
+     "meaning": {
+      "en": "Mother being such a worrier, she'll ring at least three times.",
+      "ja": "旅行に出かける日です",
+      "ms": "Emak memang kuat risau, tentu dia menelefon tiga kali."
+     },
+     "wrong": [
+      [
+       "ものだから",
+       "koto"
+      ],
+      [
+       "わけだから",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{値段|ねだん}‿",
+      "といい",
+      " サービス‿といい、{文句|もんく}‿の ない {店|みせ}‿です。"
+     ],
+     "meaning": {
+      "en": "For price and service alike there's nothing to complain of in this shop.",
+      "ja": "友人にレストランをすすめます",
+      "ms": "Baik harga mahupun layanan, kedai ini tiada cacatnya."
+     },
+     "wrong": [
+      [
+       "とあって",
+       "toii"
+      ],
+      [
+       "とみえて",
+       "toii"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あ‿の {店|みせ}‿の ",
+      "ことだから",
+      "、{日曜日|にちようび}‿は {混|こ}んで いる‿でしょう。"
+     ],
+     "meaning": {
+      "en": "That shop being what it is, it'll be crowded on a Sunday.",
+      "ja": "昼ご飯の店を選んでいます",
+      "ms": "Kedai itu memang begitu, hari Ahad tentu sesak."
+     },
+     "wrong": [
+      [
+       "ものだから",
+       "koto"
+      ],
+      [
+       "わけだから",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{広|ひろ}さ‿",
+      "といい",
+      " {明|あか}るさ‿といい、ちょうど いい {部屋|へや}‿です。"
+     ],
+     "meaning": {
+      "en": "In size and light this room is just right.",
+      "ja": "不動産の会社の人と、部屋を見ます",
+      "ms": "Baik keluasan mahupun cahaya, bilik ini sangat sesuai."
+     },
+     "wrong": [
+      [
+       "とあって",
+       "toii"
+      ],
+      [
+       "とみえて",
+       "toii"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{正直|しょうじき}‿な {彼|かれ}‿の ",
+      "ことだから",
+      "、すぐ {謝|あやま}った‿と {思|おも}います。"
+     ],
+     "meaning": {
+      "en": "Honest as he is, I'm sure he apologised at once.",
+      "ja": "失敗した友人の話です",
+      "ms": "Dia memang jujur, saya rasa dia segera minta maaf."
+     },
+     "wrong": [
+      [
+       "ものだから",
+       "koto"
+      ],
+      [
+       "わけだから",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{服|ふく}‿",
+      "といい",
+      " {話|はな}し{方|かた}‿といい、まるで {別|べつ}‿の {人|ひと}‿です。"
+     ],
+     "meaning": {
+      "en": "What with the clothes and the way of talking, it's like another person.",
+      "ja": "10年ぶりに友人に会いました",
+      "ms": "Baik pakaian mahupun cara bercakap, seperti orang lain."
+     },
+     "wrong": [
+      [
+       "とあって",
+       "toii"
+      ],
+      [
+       "とみえて",
+       "toii"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あなた‿の ",
+      "ことだから",
+      "、{心配|しんぱい}‿は して いません。"
+     ],
+     "meaning": {
+      "en": "Knowing you, I'm not worried.",
+      "ja": "試験の前の日、父が言います",
+      "ms": "Awak memang boleh diharap, saya tidak risau."
+     },
+     "wrong": [
+      [
+       "ものだから",
+       "koto"
+      ],
+      [
+       "わけだから",
+       "koto"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{味|あじ}‿",
+      "といい",
+      " {香|かお}り‿といい、この お{茶|ちゃ}‿は {上等|じょうとう}‿です。"
+     ],
+     "meaning": {
+      "en": "In flavour and scent alike this is a first-rate tea.",
+      "ja": "茶の葉を摘む村に来ました",
+      "ms": "Baik rasa mahupun bau, teh ini bermutu tinggi."
+     },
+     "wrong": [
+      [
+       "とあって",
+       "toii"
+      ],
+      [
+       "とみえて",
+       "toii"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{水|みず}なくしては、{何|なに}も {育|そだ}ちません",
+   "about": {
+    "en": "Without it, nothing",
+    "ja": "それがなければ、できない",
+    "ms": "Tanpanya, tiada apa"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{水|みず}なくしては {育|そだ}たない ・ {努力|どりょく}なくしては {成功|せいこう}しない",
+   "example": 0,
+   "notes": [
+    {
+     "en": "The end is always a “not” or something close to it: {育|そだ}たない, できない, {難|むずか}しい.",
+     "ja": "終わりは「ない」や「難しい」など、否定の意味です。",
+     "ms": "Hujungnya sentiasa “tidak” atau hampir begitu: {育|そだ}たない, できない, {難|むずか}しい."
+    },
+    {
+     "en": "For speeches and articles. In talk: {水|みず}が なければ.",
+     "ja": "スピーチや記事の言葉です。会話では「水がなければ」と言います。",
+     "ms": "Untuk ucapan dan rencana. Dalam perbualan: {水|みず}が なければ."
+    }
+   ],
+   "decoys": [
+    "しか",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{努力|どりょく}‿",
+      "なくしては",
+      "、{成功|せいこう}‿は ありません。"
+     ],
+     "meaning": {
+      "en": "Without effort there is no success.",
+      "ja": "卒業式で、先生が話します",
+      "ms": "Tanpa usaha, tiada kejayaan."
+     },
+     "wrong": [
+      [
+       "ないして‿は",
+       "nakushi"
+      ],
+      [
+       "なく‿っては",
+       "nakushi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{太陽|たいよう}‿なくしては、{生|い}き{物|もの}‿は ",
+      "{生|い}きられません",
+      "。"
+     ],
+     "meaning": {
+      "en": "Without the sun no living thing could live.",
+      "ja": "理科の授業です",
+      "ms": "Tanpa matahari, hidupan tidak dapat hidup."
+     },
+     "wrong": [
+      [
+       "{生|い}きられます",
+       "end"
+      ],
+      [
+       "{生|い}きられました",
+       "end"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{家族|かぞく}‿の {協力|きょうりょく}‿",
+      "なくしては",
+      "、{続|つづ}けられませんでした。"
+     ],
+     "meaning": {
+      "en": "Without my family's help I couldn't have gone on.",
+      "ja": "賞をもらった農家の人の言葉です",
+      "ms": "Tanpa bantuan keluarga, saya tidak dapat meneruskan."
+     },
+     "wrong": [
+      [
+       "ないして‿は",
+       "nakushi"
+      ],
+      [
+       "なく‿っては",
+       "nakushi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{信頼|しんらい}‿なくしては、いい {仕事|しごと}‿は ",
+      "できません",
+      "。"
+     ],
+     "meaning": {
+      "en": "Without trust no good work can be done.",
+      "ja": "新しい社長のあいさつです",
+      "ms": "Tanpa kepercayaan, kerja yang baik tidak mungkin."
+     },
+     "wrong": [
+      [
+       "できます",
+       "end"
+      ],
+      [
+       "できました",
+       "end"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{資金|しきん}‿",
+      "なくしては",
+      "、{会社|かいしゃ}‿は {動|うご}きません。"
+     ],
+     "meaning": {
+      "en": "Without funds a company can't move.",
+      "ja": "銀行で、融資をお願いします",
+      "ms": "Tanpa dana, syarikat tidak bergerak."
+     },
+     "wrong": [
+      [
+       "ないして‿は",
+       "nakushi"
+      ],
+      [
+       "なく‿っては",
+       "nakushi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{土壌|どじょう}‿の {改良|かいりょう}‿なくしては、{豊作|ほうさく}‿は ",
+      "{難|むずか}しい‿です",
+      "。"
+     ],
+     "meaning": {
+      "en": "Without improving the soil a good harvest is unlikely.",
+      "ja": "農業の専門家が話します",
+      "ms": "Tanpa memperbaiki tanah, hasil yang baik sukar dicapai."
+     },
+     "wrong": [
+      [
+       "{簡単|かんたん}‿です",
+       "end"
+      ],
+      [
+       "できます",
+       "end"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{皆様|みなさま}‿の {応援|おうえん}‿",
+      "なくしては",
+      "、{優勝|ゆうしょう}‿は できませんでした。"
+     ],
+     "meaning": {
+      "en": "Without your support we could not have won.",
+      "ja": "優勝したチームのあいさつです",
+      "ms": "Tanpa sokongan tuan puan, kami tidak akan menang."
+     },
+     "wrong": [
+      [
+       "ないして‿は",
+       "nakushi"
+      ],
+      [
+       "なく‿っては",
+       "nakushi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{話|はな}し{合|あ}い‿なくしては、{平和|へいわ}‿は ",
+      "{来|き}ません",
+      "。"
+     ],
+     "meaning": {
+      "en": "Without talking to each other there will be no peace.",
+      "ja": "国際会議のスピーチです",
+      "ms": "Tanpa perbincangan, keamanan tidak akan tiba."
+     },
+     "wrong": [
+      [
+       "{来|き}ます",
+       "end"
+      ],
+      [
+       "{来|き}ました",
+       "end"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "きれい‿な {工場|こうじょう}‿",
+      "なくしては",
+      "、{食品|しょくひん}‿は {作|つく}れません。"
+     ],
+     "meaning": {
+      "en": "Without a clean factory one can't make food.",
+      "ja": "工場で、新人に説明します",
+      "ms": "Tanpa kilang yang bersih, makanan tidak boleh dihasilkan."
+     },
+     "wrong": [
+      [
+       "ないして‿は",
+       "nakushi"
+      ],
+      [
+       "なく‿っては",
+       "nakushi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼女|かのじょ}‿の {助|たす}け‿",
+      "なくしては",
+      "、この {本|ほん}‿は {生|う}まれませんでした。"
+     ],
+     "meaning": {
+      "en": "Without her help this book would not exist.",
+      "ja": "本の終わりに書いてあります",
+      "ms": "Tanpa bantuannya, buku ini tidak akan wujud."
+     },
+     "wrong": [
+      [
+       "ないして‿は",
+       "nakushi"
+      ],
+      [
+       "なく‿っては",
+       "nakushi"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{若|わか}い {力|ちから}‿なくしては、{村|むら}‿は ",
+      "{続|つづ}きません",
+      "。"
+     ],
+     "meaning": {
+      "en": "Without the strength of the young the village can't last.",
+      "ja": "村の集まりで、村長が話します",
+      "ms": "Tanpa tenaga muda, kampung tidak dapat bertahan."
+     },
+     "wrong": [
+      [
+       "{続|つづ}きます",
+       "end"
+      ],
+      [
+       "{続|つづ}きました",
+       "end"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{反省|はんせい}‿",
+      "なくしては",
+      "、{同|おな}じ {失敗|しっぱい}‿を します。"
+     ],
+     "meaning": {
+      "en": "Without looking back on it you repeat the same mistake.",
+      "ja": "会議の終わりに、部長が言います",
+      "ms": "Tanpa muhasabah, kesilapan yang sama berulang."
+     },
+     "wrong": [
+      [
+       "ないして‿は",
+       "nakushi"
+      ],
+      [
+       "なく‿っては",
+       "nakushi"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
