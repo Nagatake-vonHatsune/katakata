@@ -21,6 +21,12 @@ for (const p of c.packs) {
   for (const f of p.patterns) for (const s of f.sentences) s.text = cut(s.text);
   for (const l of p.dialogue.lines) for (const x of [l, ...(l.wrong ?? [])]) x.text = cut(x.text);
 }
+// A ⚡ stage is read with its own words and those of the chapters up to it.
+for (const x of c.stretch) {
+  const own = gateFor(c.rules, [...c.packs.filter((p) => p.chapter <= x.chapter), x]);
+  for (const p of x.patterns) for (const s of p.sentences) s.text = own.cut(s.text);
+  for (const l of x.dialogue.lines) for (const y of [l, ...(l.wrong ?? [])]) y.text = own.cut(y.text);
+}
 for (const r of c.readings) each(r, (x) => typeof x.text === 'string' && (x.text = cut(x.text)));
 for (const d of c.drills)
   for (const s of d.steps)
@@ -48,7 +54,7 @@ for (const g of c.pages) {
   each(g, (x) => typeof x.en === 'string' && spans(x));
 }
 let n = 0;
-for (const { _file, ...x } of [...c.packs, ...c.readings, ...c.drills, ...c.pages]) {
+for (const { _file, ...x } of [...c.packs, ...c.stretch, ...c.readings, ...c.drills, ...c.pages]) {
   const f = join(ROOT, _file);
   const was = readFileSync(f, 'utf8');
   const now = JSON.stringify(x, null, was.startsWith('{\n  ') ? 2 : 1) + '\n';

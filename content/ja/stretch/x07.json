@@ -1,0 +1,621 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "stretch",
+  "id": "x07",
+  "chapter": 7,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{駅|えき}‿は どこ‿ですか",
+    "ja": "場所と道",
+    "ms": "Tempat dan jalan"
+  },
+  "cards": [
+    {
+      "id": "ja-x07-001",
+      "text": "{横断歩道|おうだんほどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "zebra crossing, pedestrian crossing",
+        "ja": "人が道をわたるための、白い線がある所",
+        "ms": "lintasan pejalan kaki"
+      }
+    },
+    {
+      "id": "ja-x07-002",
+      "text": "{歩道橋|ほどうきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "footbridge",
+        "ja": "車の道の上を、人がわたる橋",
+        "ms": "jejantas"
+      }
+    },
+    {
+      "id": "ja-x07-003",
+      "text": "{突|つ}き{当|あ}たり",
+      "pos": "noun",
+      "meaning": {
+        "en": "end of a road or corridor",
+        "ja": "道やろうかを、もうまっすぐ行けない所",
+        "ms": "hujung jalan atau koridor"
+      }
+    },
+    {
+      "id": "ja-x07-004",
+      "text": "{十字路|じゅうじろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "crossroads",
+        "ja": "二本の道が十の形に交わる所",
+        "ms": "simpang empat"
+      },
+      "near": [
+        "ja-c07-045"
+      ]
+    },
+    {
+      "id": "ja-x07-005",
+      "text": "{行|い}き{止|ど}まり",
+      "pos": "noun",
+      "meaning": {
+        "en": "dead end",
+        "ja": "道が終わって、先へ行けない所",
+        "ms": "jalan mati"
+      },
+      "near": [
+        "ja-x07-003"
+      ]
+    },
+    {
+      "id": "ja-x07-006",
+      "text": "{遠回|とおまわ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "the long way round, detour",
+        "ja": "近い道ではなく、長い道を行くこと",
+        "ms": "jalan jauh, lencongan"
+      },
+      "note": {
+        "en": "Add します: {遠回|とおまわ}りします.",
+        "ja": "「遠回りします」と使います。",
+        "ms": "Tambah します: {遠回|とおまわ}りします."
+      }
+    },
+    {
+      "id": "ja-x07-007",
+      "text": "トンネル",
+      "pos": "noun",
+      "meaning": {
+        "en": "tunnel",
+        "ja": "山や道の下を通る、長いあな",
+        "ms": "terowong"
+      }
+    },
+    {
+      "id": "ja-x07-008",
+      "text": "{目印|めじるし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "landmark, thing to look for",
+        "ja": "場所がすぐわかるように、見る物",
+        "ms": "penanda, tanda pengenalan"
+      }
+    },
+    {
+      "id": "ja-x07-009",
+      "text": "ポスト",
+      "pos": "noun",
+      "meaning": {
+        "en": "postbox",
+        "ja": "手紙やはがきを出すために入れる、赤い箱",
+        "ms": "peti surat"
+      }
+    },
+    {
+      "id": "ja-x07-010",
+      "text": "{市役所|しやくしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "city hall",
+        "ja": "町の人が、住所などの用事で行く役所",
+        "ms": "dewan bandar raya, pejabat majlis bandar"
+      }
+    },
+    {
+      "id": "ja-x07-011",
+      "text": "{美容院|びよういん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hair salon",
+        "ja": "髪を切ったり、形を変えたりする店",
+        "ms": "salon rambut"
+      }
+    },
+    {
+      "id": "ja-x07-012",
+      "text": "{床屋|とこや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "barber's",
+        "ja": "おもに男の人が髪を切る店",
+        "ms": "kedai gunting rambut"
+      },
+      "near": [
+        "ja-x07-011"
+      ]
+    },
+    {
+      "id": "ja-x07-013",
+      "text": "ガソリンスタンド",
+      "pos": "noun",
+      "meaning": {
+        "en": "petrol station",
+        "ja": "車にガソリンを入れる所",
+        "ms": "stesen minyak"
+      }
+    },
+    {
+      "id": "ja-x07-014",
+      "text": "エスカレーター",
+      "pos": "noun",
+      "meaning": {
+        "en": "escalator",
+        "ja": "立っているだけで上や下へ行ける、動く階段",
+        "ms": "eskalator"
+      },
+      "near": [
+        "ja-c07-037",
+        "ja-c07-038"
+      ]
+    },
+    {
+      "id": "ja-x07-015",
+      "text": "{反対側|はんたいがわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the other side, opposite side",
+        "ja": "道などの、向こうの側",
+        "ms": "sebelah bertentangan"
+      }
+    },
+    {
+      "id": "ja-x07-016",
+      "text": "{案内所|あんないしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "information desk",
+        "ja": "場所などを教えてくれる所",
+        "ms": "kaunter pertanyaan"
+      }
+    },
+    {
+      "id": "ja-x07-017",
+      "text": "{待合室|まちあいしつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "waiting room",
+        "ja": "駅や病院で、すわって待つ部屋",
+        "ms": "bilik menunggu"
+      }
+    },
+    {
+      "id": "ja-x07-018",
+      "text": "ロビー",
+      "pos": "noun",
+      "meaning": {
+        "en": "lobby",
+        "ja": "ホテルや会社の、入ってすぐの広い所",
+        "ms": "lobi"
+      }
+    },
+    {
+      "id": "ja-x07-019",
+      "text": "{噴水|ふんすい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fountain",
+        "ja": "公園などで、水が上に出る所",
+        "ms": "air pancut"
+      }
+    },
+    {
+      "id": "ja-x07-020",
+      "text": "モスク",
+      "pos": "noun",
+      "meaning": {
+        "en": "mosque",
+        "ja": "イスラム教の人がいのる建物",
+        "ms": "masjid"
+      }
+    },
+    {
+      "id": "ja-x07-021",
+      "text": "ベンチ",
+      "pos": "noun",
+      "meaning": {
+        "en": "bench",
+        "ja": "公園などにある、長いいす",
+        "ms": "bangku"
+      }
+    },
+    {
+      "id": "ja-x07-022",
+      "text": "{門|もん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gate",
+        "ja": "学校や大きい家の入口にある、大きいとびら",
+        "ms": "pintu pagar"
+      },
+      "near": [
+        "ja-c07-042"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-x07-f01",
+      "pattern": "___は どこですか。___に あります。",
+      "decoys": [
+        "で"
+      ],
+      "sentences": [
+        {
+          "text": "{案内所|あんないしょ}‿は どこ‿ですか。エスカレーター‿の {右|みぎ}‿に あります。",
+          "meaning": {
+            "en": "Where is the information desk? It's to the right of the escalator.",
+            "ja": "場所を教えてくれる所を探しています",
+            "ms": "Kaunter pertanyaan di mana? Di sebelah kanan eskalator."
+          }
+        },
+        {
+          "text": "{美容院|びよういん}‿は どこ‿ですか。{床屋|とこや}‿の {上|うえ}‿に あります。",
+          "meaning": {
+            "en": "Where is the hair salon? It's above the barber's.",
+            "ja": "髪を切る店が、二つある建物です",
+            "ms": "Salon rambut di mana? Di atas kedai gunting rambut."
+          }
+        },
+        {
+          "text": "{市役所|しやくしょ}‿は どこ‿ですか。{道|みち}‿の {反対側|はんたいがわ}‿に あります。",
+          "meaning": {
+            "en": "Where is the city hall? It's on the other side of the road.",
+            "ja": "住所の用事で行く所を聞きます",
+            "ms": "Dewan bandar raya di mana? Di seberang jalan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x07-f02",
+      "pattern": "___て ください。",
+      "decoys": [
+        "が"
+      ],
+      "sentences": [
+        {
+          "text": "{十字路|じゅうじろ}‿を {左|ひだり}‿に {曲|ま}がって ください。",
+          "meaning": {
+            "en": "Turn left at the crossroads.",
+            "ja": "二本の道が交わる所で、右ではありません",
+            "ms": "Sila belok kiri di simpang empat."
+          }
+        },
+        {
+          "text": "{待合室|まちあいしつ}‿で {待|ま}って ください。",
+          "meaning": {
+            "en": "Please wait in the waiting room.",
+            "ja": "病院の人が、すわって待つ所を言います",
+            "ms": "Sila tunggu di bilik menunggu."
+          }
+        },
+        {
+          "text": "{目印|めじるし}‿は {赤|あか}い ポスト‿です。そこ‿で {降|お}りて ください。",
+          "meaning": {
+            "en": "Look for a red postbox. Get off there.",
+            "ja": "手紙を入れる箱のそばで、バスを降ります",
+            "ms": "Penandanya peti surat merah. Turun di situ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x07-f03",
+      "pattern": "___ましょう。",
+      "decoys": [
+        "に"
+      ],
+      "sentences": [
+        {
+          "text": "{歩道橋|ほどうきょう}‿の {下|した}‿で {会|あ}いましょう。",
+          "meaning": {
+            "en": "Let's meet under the footbridge.",
+            "ja": "会う場所は、車の道の上の橋の近くです",
+            "ms": "Mari kita jumpa di bawah jejantas."
+          }
+        },
+        {
+          "text": "{公園|こうえん}‿の ベンチ‿で {昼|ひる}ごはん‿を {食|た}べましょう。",
+          "meaning": {
+            "en": "Let's have lunch on the park bench.",
+            "ja": "外の長いいすで食べます",
+            "ms": "Mari kita makan tengah hari di bangku taman."
+          }
+        },
+        {
+          "text": "この {道|みち}‿は {行|い}き{止|ど}まり‿です。あそこ‿の {店|みせ}‿で {聞|き}きましょう。",
+          "meaning": {
+            "en": "This road is a dead end. Let's ask at that shop over there.",
+            "ja": "先へ行けないので、だれかに道を聞きます",
+            "ms": "Jalan ini jalan mati. Mari kita tanya di kedai sana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x07-f04",
+      "pattern": "___に ___が あります。/ います。",
+      "decoys": [
+        "を"
+      ],
+      "sentences": [
+        {
+          "text": "{公園|こうえん}‿の {中|なか}‿に {大|おお}きい {噴水|ふんすい}‿が あります。",
+          "meaning": {
+            "en": "There is a big fountain in the park.",
+            "ja": "水が上に出る所の話です",
+            "ms": "Ada air pancut besar di dalam taman itu."
+          }
+        },
+        {
+          "text": "ロビー‿に {友|とも}だち‿が います。",
+          "meaning": {
+            "en": "My friend is in the lobby.",
+            "ja": "ホテルに入ってすぐの所で待っています",
+            "ms": "Kawan saya ada di lobi."
+          }
+        },
+        {
+          "text": "{門|もん}‿の {前|まえ}‿に {白|しろ}い {車|くるま}‿が あります。",
+          "meaning": {
+            "en": "There is a white car in front of the gate.",
+            "ja": "学校の入口の話です",
+            "ms": "Ada kereta putih di depan pintu pagar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x07-f05",
+      "pattern": "___で ___{分|ふん} かかります。",
+      "decoys": [
+        "まで"
+      ],
+      "sentences": [
+        {
+          "text": "モスク‿は バス‿で {十五分|じゅうごふん} かかります。",
+          "meaning": {
+            "en": "It takes fifteen minutes to the mosque by bus.",
+            "ja": "いのる建物へ行く時間を言います",
+            "ms": "Ke masjid mengambil masa lima belas minit dengan bas."
+          }
+        },
+        {
+          "text": "{遠回|とおまわ}り‿ですから、{車|くるま}‿で {四十分|よんじゅっぷん} かかります。",
+          "meaning": {
+            "en": "It's the long way round, so it takes forty minutes by car.",
+            "ja": "近い道が使えません",
+            "ms": "Jalan ini jauh, jadi mengambil masa empat puluh minit dengan kereta."
+          }
+        },
+        {
+          "text": "トンネル‿は とても {長|なが}い‿です。{車|くるま}‿で {十分|じゅっぷん} かかります。",
+          "meaning": {
+            "en": "The tunnel is very long. It takes ten minutes by car.",
+            "ja": "山の中の道を通ります",
+            "ms": "Terowong itu sangat panjang. Mengambil masa sepuluh minit dengan kereta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x07-f06",
+      "pattern": "___の {間|あいだ}に あります。",
+      "decoys": [
+        "から"
+      ],
+      "sentences": [
+        {
+          "text": "ガソリンスタンド‿は {銀行|ぎんこう}‿と {薬局|やっきょく}‿の {間|あいだ}‿に あります。",
+          "meaning": {
+            "en": "The petrol station is between the bank and the pharmacy.",
+            "ja": "車にガソリンを入れる所を教えます",
+            "ms": "Stesen minyak itu di antara bank dengan farmasi."
+          }
+        },
+        {
+          "text": "トイレ‿は エスカレーター‿と {階段|かいだん}‿の {間|あいだ}‿に あります。",
+          "meaning": {
+            "en": "The toilet is between the escalator and the stairs.",
+            "ja": "デパートの中の場所を教えます",
+            "ms": "Tandas di antara eskalator dengan tangga."
+          }
+        },
+        {
+          "text": "{横断歩道|おうだんほどう}‿は {駅|えき}‿と {郵便局|ゆうびんきょく}‿の {間|あいだ}‿に あります。",
+          "meaning": {
+            "en": "The zebra crossing is between the station and the post office.",
+            "ja": "白い線がある所をわたってほしいです",
+            "ms": "Lintasan pejalan kaki itu di antara stesen dengan pejabat pos."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "The building at the end of the road",
+      "ja": "突き当たりの建物",
+      "ms": "Bangunan di hujung jalan"
+    },
+    "lines": [
+      {
+        "id": "ja-x07-s01",
+        "speaker": "タン",
+        "text": "すみません、{市役所|しやくしょ}‿は この {近|ちか}く‿に あります‿か。",
+        "meaning": {
+          "en": "Excuse me, is the city hall near here?",
+          "ms": "Maaf, dewan bandar raya dekat dengan sini?"
+        }
+      },
+      {
+        "id": "ja-x07-s02",
+        "speaker": "{鈴木|すずき}",
+        "text": "はい。この {道|みち}‿を まっすぐ {行|い}って ください。{十字路|じゅうじろ}‿が あります。",
+        "meaning": {
+          "en": "Yes. Go straight along this road. There's a crossroads.",
+          "ms": "Ya. Jalan terus di jalan ini. Ada simpang empat."
+        }
+      },
+      {
+        "id": "ja-x07-s03",
+        "speaker": "タン",
+        "text": "{十字路|じゅうじろ}‿ですね。{右|みぎ}‿ですか、{左|ひだり}‿ですか。",
+        "meaning": {
+          "en": "A crossroads. Right or left?",
+          "ms": "Simpang empat. Kanan atau kiri?"
+        },
+        "wrong": [
+          {
+            "text": "{十字路|じゅうじろ}‿ですね。{上|うえ}‿ですか、{下|した}‿ですか。",
+            "why": {
+              "en": "At a crossroads you turn right or left, not up or down.",
+              "ja": "十字路では、右か左に曲がります。上や下には行きません。",
+              "ms": "Di simpang empat kita belok kanan atau kiri, bukan ke atas atau ke bawah."
+            }
+          },
+          {
+            "text": "{十字路|じゅうじろ}‿ですね。{何階|なんがい}‿ですか。",
+            "why": {
+              "en": "{何階|なんがい} asks for a floor in a building.",
+              "ja": "「何階」は建物の中で聞きます。",
+              "ms": "{何階|なんがい} bertanya tingkat dalam bangunan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x07-s04",
+        "speaker": "{鈴木|すずき}",
+        "text": "{左|ひだり}‿です。{突|つ}き{当|あ}たり‿に {白|しろ}い {建物|たてもの}‿が あります。",
+        "meaning": {
+          "en": "Left. At the end there's a white building.",
+          "ms": "Kiri. Di hujung jalan ada bangunan putih."
+        }
+      },
+      {
+        "id": "ja-x07-s05",
+        "speaker": "タン",
+        "text": "{何|なに}か {目印|めじるし}‿は あります‿か。",
+        "meaning": {
+          "en": "Is there a landmark?",
+          "ms": "Ada apa-apa penanda?"
+        },
+        "wrong": [
+          {
+            "text": "{何|なに}か {目印|めじるし}‿を {飲|の}みます‿か。",
+            "why": {
+              "en": "{目印|めじるし} is a thing to look for. You can't drink it.",
+              "ja": "「目印」は場所がわかるように見る物です。飲めません。",
+              "ms": "{目印|めじるし} ialah penanda untuk dilihat, bukan minuman."
+            }
+          },
+          {
+            "text": "だれ‿か {目印|めじるし}‿が います‿か。",
+            "why": {
+              "en": "{目印|めじるし} is a thing, so it takes {何|なに}か and あります.",
+              "ja": "目印は人ではないので、「何か」「あります」を使います。",
+              "ms": "{目印|めじるし} ialah benda, jadi guna {何|なに}か dan あります."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x07-s06",
+        "speaker": "{鈴木|すずき}",
+        "text": "はい、{門|もん}‿の {前|まえ}‿に {赤|あか}い ポスト‿が あります。",
+        "meaning": {
+          "en": "Yes, there's a red postbox in front of the gate.",
+          "ms": "Ya, ada peti surat merah di depan pintu pagar."
+        }
+      },
+      {
+        "id": "ja-x07-s07",
+        "speaker": "タン",
+        "text": "ありがとうございます。{歩|ある}いて どのぐらい かかります‿か。",
+        "meaning": {
+          "en": "Thank you. How long does it take on foot?",
+          "ms": "Terima kasih. Berapa lama kalau berjalan kaki?"
+        },
+        "wrong": [
+          {
+            "text": "ありがとうございます。{歩|ある}いて いくら かかります‿か。",
+            "why": {
+              "en": "Walking is free. For time, ask どのぐらい.",
+              "ja": "歩くのにお金はいりません。時間は「どのぐらい」で聞きます。",
+              "ms": "Berjalan kaki percuma. Untuk masa, tanya どのぐらい."
+            }
+          },
+          {
+            "text": "ありがとうございます。{飛行機|ひこうき}‿で どのぐらい かかります‿か。",
+            "why": {
+              "en": "The building is just down the road!",
+              "ja": "建物は、すぐ近くにあります。",
+              "ms": "Bangunan itu di hujung jalan sahaja!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x07-s08",
+        "speaker": "{鈴木|すずき}",
+        "text": "{十分|じゅっぷん}ぐらい‿です。{案内所|あんないしょ}‿は {一階|いっかい}‿の ロビー‿に あります。",
+        "meaning": {
+          "en": "About ten minutes. The information desk is in the lobby on the ground floor.",
+          "ms": "Kira-kira sepuluh minit. Kaunter pertanyaan ada di lobi tingkat bawah."
+        }
+      },
+      {
+        "id": "ja-x07-s09",
+        "speaker": "タン",
+        "text": "{一階|いっかい}‿の ロビー‿ですね。どうも ありがとうございます。",
+        "meaning": {
+          "en": "The lobby on the ground floor. Thank you very much.",
+          "ms": "Lobi di tingkat bawah. Terima kasih banyak."
+        },
+        "wrong": [
+          {
+            "text": "{二階|にかい}‿の ロビー‿ですね。どうも ありがとうございます。",
+            "why": {
+              "en": "Suzuki-san said {一階|いっかい}.",
+              "ja": "鈴木さんは「一階」と言いました。",
+              "ms": "Suzuki-san berkata {一階|いっかい}."
+            }
+          },
+          {
+            "text": "{一階|いっかい}‿の トンネル‿ですね。どうも ありがとうございます。",
+            "why": {
+              "en": "A tunnel is for cars and trains. The desk is in the lobby.",
+              "ja": "「トンネル」は車や電車が通る所です。案内所はロビーです。",
+              "ms": "Terowong untuk kereta dan kereta api. Kaunter itu di lobi."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

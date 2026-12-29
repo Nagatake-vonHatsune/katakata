@@ -1,0 +1,639 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "stretch",
+  "id": "x01",
+  "chapter": 1,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "はじめまして",
+    "ja": "あいさつと別れのことば",
+    "ms": "Salam dan perkenalan"
+  },
+  "cards": [
+    {
+      "id": "ja-x01-001",
+      "text": "お{帰|かえ}りなさい",
+      "pos": "interjection",
+      "meaning": {
+        "en": "welcome home",
+        "ja": "帰って来た人に言うあいさつ",
+        "ms": "selamat pulang"
+      },
+      "note": {
+        "en": "note The answer to someone who is back. The person going out hears {行|い}ってらっしゃい.",
+        "ja": "出かける人には「行ってらっしゃい」、帰って来た人には「お帰りなさい」です。",
+        "ms": "Untuk orang yang baru pulang. Orang yang keluar mendengar {行|い}ってらっしゃい."
+      }
+    },
+    {
+      "id": "ja-x01-002",
+      "text": "お{邪魔|じゃま}します",
+      "pos": "expression",
+      "meaning": {
+        "en": "(said when you go into someone's home)",
+        "ja": "人の家に入るときに言うことば",
+        "ms": "(diucapkan semasa masuk ke rumah orang)"
+      }
+    },
+    {
+      "id": "ja-x01-003",
+      "text": "いらっしゃい",
+      "pos": "interjection",
+      "meaning": {
+        "en": "welcome, come in (to a guest at home)",
+        "ja": "家に来た人を迎えることば",
+        "ms": "selamat datang, jemput masuk (kepada tetamu)"
+      }
+    },
+    {
+      "id": "ja-x01-004",
+      "text": "ごちそうさま",
+      "pos": "expression",
+      "meaning": {
+        "en": "thank you for the meal (after eating)",
+        "ja": "食べたあとに言うあいさつ",
+        "ms": "terima kasih atas hidangan (selepas makan)"
+      }
+    },
+    {
+      "id": "ja-x01-005",
+      "text": "{昼間|ひるま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "daytime",
+        "ja": "朝と夕方の間の、明るい時間",
+        "ms": "waktu siang"
+      },
+      "near": [
+        "ja-c01-031"
+      ]
+    },
+    {
+      "id": "ja-x01-006",
+      "text": "お{気|き}を つけて",
+      "pos": "expression",
+      "meaning": {
+        "en": "take care on your way",
+        "ja": "出かける人や帰る人に、安全をねがって言います",
+        "ms": "hati-hati di jalan"
+      }
+    },
+    {
+      "id": "ja-x01-007",
+      "text": "お{元気|げんき}で",
+      "pos": "expression",
+      "meaning": {
+        "en": "take care, all the best (a long goodbye)",
+        "ja": "長い間会えない人に、別れるときに言います",
+        "ms": "jaga diri (perpisahan yang lama)"
+      },
+      "near": [
+        "ja-x01-006"
+      ]
+    },
+    {
+      "id": "ja-x01-008",
+      "text": "よい {週末|しゅうまつ}を",
+      "pos": "expression",
+      "meaning": {
+        "en": "have a nice weekend",
+        "ja": "金曜日の別れのあいさつ",
+        "ms": "selamat berhujung minggu"
+      }
+    },
+    {
+      "id": "ja-x01-009",
+      "text": "それでは",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "well then",
+        "ja": "話や会を終わりにするとき、はじめに言います",
+        "ms": "kalau begitu, baiklah"
+      },
+      "near": [
+        "ja-c01-041"
+      ]
+    },
+    {
+      "id": "ja-x01-010",
+      "text": "バイバイ",
+      "pos": "interjection",
+      "meaning": {
+        "en": "bye-bye",
+        "ja": "友だちや子どもに言う別れのあいさつ",
+        "ms": "bai-bai"
+      },
+      "near": [
+        "ja-c01-006",
+        "ja-x01-011"
+      ]
+    },
+    {
+      "id": "ja-x01-011",
+      "text": "またね",
+      "pos": "interjection",
+      "meaning": {
+        "en": "see you (to a friend)",
+        "ja": "友だちに言う別れのあいさつ",
+        "ms": "jumpa lagi (kepada kawan)"
+      },
+      "near": [
+        "ja-c01-006",
+        "ja-x01-010"
+      ]
+    },
+    {
+      "id": "ja-x01-012",
+      "text": "やあ",
+      "pos": "interjection",
+      "meaning": {
+        "en": "hi, hey there",
+        "ja": "友だちに会ったときの、かるいあいさつ",
+        "ms": "hai"
+      },
+      "near": [
+        "ja-c01-003"
+      ]
+    },
+    {
+      "id": "ja-x01-013",
+      "text": "あのう",
+      "pos": "interjection",
+      "meaning": {
+        "en": "um, excuse me (before you speak)",
+        "ja": "話しかける前に言うことば",
+        "ms": "err, maaf (sebelum bercakap)"
+      },
+      "near": [
+        "ja-c01-009"
+      ]
+    },
+    {
+      "id": "ja-x01-014",
+      "text": "くん",
+      "pos": "suffix",
+      "meaning": {
+        "en": "(after the name of a boy or a younger man)",
+        "ja": "男の子や年下の男の人の名前につけます",
+        "ms": "(selepas nama budak lelaki atau lelaki yang lebih muda)"
+      }
+    },
+    {
+      "id": "ja-x01-015",
+      "text": "ちゃん",
+      "pos": "suffix",
+      "meaning": {
+        "en": "(after the name of a small child or a close friend)",
+        "ja": "小さい子どもや、とても親しい人の名前につけます",
+        "ms": "(selepas nama kanak-kanak atau kawan rapat)"
+      }
+    },
+    {
+      "id": "ja-x01-016",
+      "text": "あだ{名|な}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nickname",
+        "ja": "友だちが呼ぶ、本当の名前ではない名前",
+        "ms": "nama timangan, nama gelaran"
+      }
+    },
+    {
+      "id": "ja-x01-017",
+      "text": "{名字|みょうじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "surname, family name",
+        "ja": "家族が同じ名前。「田中さくら」の「田中」",
+        "ms": "nama keluarga"
+      },
+      "near": [
+        "ja-x01-016"
+      ]
+    },
+    {
+      "id": "ja-x01-018",
+      "text": "{初対面|しょたいめん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "first meeting",
+        "ja": "その人にはじめて会うこと",
+        "ms": "pertemuan pertama"
+      }
+    },
+    {
+      "id": "ja-x01-019",
+      "text": "おととい",
+      "pos": "noun",
+      "meaning": {
+        "en": "the day before yesterday",
+        "ja": "昨日の前の日",
+        "ms": "kelmarin, dua hari lepas"
+      }
+    },
+    {
+      "id": "ja-x01-020",
+      "text": "{夕|ゆう}べ",
+      "pos": "noun",
+      "meaning": {
+        "en": "last night, yesterday evening",
+        "ja": "昨日の夜",
+        "ms": "malam tadi"
+      }
+    },
+    {
+      "id": "ja-x01-021",
+      "text": "{再来週|さらいしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the week after next",
+        "ja": "来週の次の週",
+        "ms": "dua minggu lagi"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-x01-f01",
+      "pattern": "___、お{帰|かえ}りなさい。",
+      "decoys": [
+        "{行|い}ってらっしゃい"
+      ],
+      "sentences": [
+        {
+          "text": "アミンくん、お{帰|かえ}りなさい。お{疲|つか}れさまです。",
+          "meaning": {
+            "en": "Welcome home, Amin. You must be tired.",
+            "ja": "年下の男の人が、仕事から家に帰って来ました",
+            "ms": "Selamat pulang, Amin. Tentu penat."
+          }
+        },
+        {
+          "text": "さくらちゃん、お{帰|かえ}りなさい。",
+          "meaning": {
+            "en": "Welcome home, Sakura.",
+            "ja": "小さい女の子が、学校から帰って来ました",
+            "ms": "Selamat pulang, Sakura."
+          }
+        },
+        {
+          "text": "{先生|せんせい}、お{帰|かえ}りなさい。お{元気|げんき}ですか。",
+          "meaning": {
+            "en": "Welcome back, teacher. How are you?",
+            "ja": "旅行から帰って来た先生に会いました",
+            "ms": "Selamat pulang, cikgu. Apa khabar?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x01-f02",
+      "pattern": "___は ___です。",
+      "decoys": [
+        "また"
+      ],
+      "sentences": [
+        {
+          "text": "あだ{名|な}‿は メイちゃん‿です。",
+          "meaning": {
+            "en": "My nickname is Mei-chan.",
+            "ja": "友だちが呼ぶ名前を言います",
+            "ms": "Nama timangan saya Mei-chan."
+          }
+        },
+        {
+          "text": "{名字|みょうじ}‿は {田中|たなか}‿です。よろしくお{願|ねが}いします。",
+          "meaning": {
+            "en": "My surname is Tanaka. Nice to meet you.",
+            "ja": "家族の名前を言って、あいさつします",
+            "ms": "Nama keluarga saya Tanaka. Salam perkenalan."
+          }
+        },
+        {
+          "text": "アミンさん‿は {初対面|しょたいめん}‿です。",
+          "meaning": {
+            "en": "It is my first time meeting Amin.",
+            "ja": "アミンさんには、まだ会ったことがありませんでした",
+            "ms": "Ini kali pertama saya berjumpa Amin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x01-f03",
+      "pattern": "___は どうも。",
+      "decoys": [
+        "どうぞ"
+      ],
+      "sentences": [
+        {
+          "text": "おととい‿は どうも。",
+          "meaning": {
+            "en": "Thank you for the day before yesterday.",
+            "ja": "二日前に助けてくれた人に会いました",
+            "ms": "Terima kasih untuk dua hari lepas."
+          }
+        },
+        {
+          "text": "{夕|ゆう}べ‿は どうも。お{疲|つか}れさまです。",
+          "meaning": {
+            "en": "Thanks for last night. You worked hard.",
+            "ja": "昨日の夜いっしょに働いた人に会いました",
+            "ms": "Terima kasih untuk malam tadi. Awak bekerja keras."
+          }
+        },
+        {
+          "text": "{先生|せんせい}、{夕|ゆう}べ‿は どうも すみません。",
+          "meaning": {
+            "en": "Teacher, I am very sorry about last night.",
+            "ja": "昨日の夜のことを先生にあやまります",
+            "ms": "Cikgu, saya minta maaf tentang malam tadi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x01-f04",
+      "pattern": "___、また ___。",
+      "decoys": [
+        "あ"
+      ],
+      "sentences": [
+        {
+          "text": "それでは、また {再来週|さらいしゅう}。",
+          "meaning": {
+            "en": "Well then, see you the week after next.",
+            "ja": "次に会うのは、来週の次の週です",
+            "ms": "Baiklah, jumpa lagi dua minggu lagi."
+          }
+        },
+        {
+          "text": "じゃあ、また {明日|あした}。お{気|き}を つけて。",
+          "meaning": {
+            "en": "Well, see you tomorrow. Take care on your way.",
+            "ja": "先に帰る人を見送ります",
+            "ms": "Jumpa esok. Hati-hati di jalan."
+          }
+        },
+        {
+          "text": "それでは、また {来週|らいしゅう}。よい {週末|しゅうまつ}を。",
+          "meaning": {
+            "en": "Well then, see you next week. Have a nice weekend.",
+            "ja": "金曜日の仕事が終わりました",
+            "ms": "Baiklah, jumpa minggu depan. Selamat berhujung minggu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x01-f05",
+      "pattern": "___ですか。",
+      "decoys": [
+        "じゃあ"
+      ],
+      "sentences": [
+        {
+          "text": "あのう、{名字|みょうじ}‿は {鈴木|すずき}‿ですか。",
+          "meaning": {
+            "en": "Excuse me, is your surname Suzuki?",
+            "ja": "家族の名前をていねいに聞きます",
+            "ms": "Maaf, adakah nama keluarga awak Suzuki?"
+          }
+        },
+        {
+          "text": "やあ、ラジくん。{元気|げんき}‿ですか。",
+          "meaning": {
+            "en": "Hi, Raj. How are you?",
+            "ja": "道で友だちに会いました",
+            "ms": "Hai, Raj. Apa khabar?"
+          }
+        },
+        {
+          "text": "{昼間|ひるま}‿ですか。{夜|よる}‿ですか。",
+          "meaning": {
+            "en": "Is it in the daytime or at night?",
+            "ja": "会う時間が、よくわかりません",
+            "ms": "Waktu siang, atau waktu malam?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x01-f06",
+      "pattern": "いらっしゃい。/ お{邪魔|じゃま}します。/ お{元気|げんき}で。",
+      "decoys": [
+        "こんばんは"
+      ],
+      "sentences": [
+        {
+          "text": "いらっしゃい、メイさん。どうぞ。",
+          "meaning": {
+            "en": "Welcome, Mei. Come in.",
+            "ja": "友だちが家に来ました",
+            "ms": "Selamat datang, Mei. Jemput masuk."
+          }
+        },
+        {
+          "text": "お{邪魔|じゃま}します。はじめまして。アイナ‿です。",
+          "meaning": {
+            "en": "Hello, may I come in? Nice to meet you. I'm Aina.",
+            "ja": "友だちの家に入って、家族にあいさつします",
+            "ms": "Maaf mengganggu. Salam perkenalan. Saya Aina."
+          }
+        },
+        {
+          "text": "それでは、みなさん、お{元気|げんき}で。",
+          "meaning": {
+            "en": "Well then, all the best, everyone.",
+            "ja": "今日で会社をやめます。最後のあいさつです",
+            "ms": "Baiklah, jaga diri, semua."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A visit to the Tanakas",
+      "ja": "田中さんの家で",
+      "ms": "Berkunjung ke rumah Tanaka"
+    },
+    "lines": [
+      {
+        "id": "ja-x01-s01",
+        "speaker": "{田中|たなか}",
+        "text": "やあ、アミンくん。いらっしゃい。どうぞ。",
+        "meaning": {
+          "en": "Hi, Amin. Welcome. Come in.",
+          "ms": "Hai, Amin. Selamat datang. Jemput masuk."
+        }
+      },
+      {
+        "id": "ja-x01-s02",
+        "speaker": "アミン",
+        "text": "こんにちは、{田中|たなか}さん。お{邪魔|じゃま}します。",
+        "meaning": {
+          "en": "Hello, Tanaka-san. Thank you for having me.",
+          "ms": "Selamat tengah hari, Tanaka-san. Maaf mengganggu."
+        },
+        "wrong": [
+          {
+            "text": "こんにちは、{田中|たなか}さん。お{帰|かえ}りなさい。",
+            "why": {
+              "en": "That welcomes someone back to their own home. Here you are the guest.",
+              "ja": "「お帰りなさい」は、家に帰って来た人に言います。アミンさんはお客さんです。",
+              "ms": "Itu untuk orang yang pulang ke rumahnya sendiri. Di sini awak tetamu."
+            }
+          },
+          {
+            "text": "こんにちは、{田中|たなか}さん。ごちそうさま。",
+            "why": {
+              "en": "That is for after a meal. You have only just arrived.",
+              "ja": "「ごちそうさま」は食べたあとに言います。今、着いたばかりです。",
+              "ms": "Itu untuk selepas makan. Awak baru sahaja sampai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x01-s03",
+        "speaker": "{田中|たなか}",
+        "text": "おととい‿は どうも。{元気|げんき}‿ですか。",
+        "meaning": {
+          "en": "Thank you for the other day. Are you well?",
+          "ms": "Terima kasih untuk hari itu. Sihat?"
+        }
+      },
+      {
+        "id": "ja-x01-s04",
+        "speaker": "アミン",
+        "text": "はい、おかげさまで。あ、さくらちゃん‿ですか。",
+        "meaning": {
+          "en": "Yes, thank you. Oh, is this Sakura?",
+          "ms": "Ya, terima kasih. Oh, ini Sakura?"
+        },
+        "wrong": [
+          {
+            "text": "はい、お{大事|だいじ}に。あ、さくらちゃん‿ですか。",
+            "why": {
+              "en": "You say that to someone who is ill. The question was how you are.",
+              "ja": "「お大事に」は病気の人に言います。田中さんは元気かどうか聞きました。",
+              "ms": "Itu untuk orang yang sakit. Dia bertanya khabar awak."
+            }
+          },
+          {
+            "text": "はい、お{先|さき}に{失礼|しつれい}します。あ、さくらちゃん‿ですか。",
+            "why": {
+              "en": "That is for leaving before the others.",
+              "ja": "「お先に失礼します」は、先に帰るときに言います。",
+              "ms": "Itu untuk apabila awak pulang dahulu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x01-s05",
+        "speaker": "{田中|たなか}",
+        "text": "はい。さくら、アミンさん‿です。",
+        "meaning": {
+          "en": "Yes. Sakura, this is Amin.",
+          "ms": "Ya. Sakura, ini Amin."
+        }
+      },
+      {
+        "id": "ja-x01-s06",
+        "speaker": "さくら",
+        "text": "はじめまして。さくら‿です。",
+        "meaning": {
+          "en": "Nice to meet you. I'm Sakura.",
+          "ms": "Salam perkenalan. Saya Sakura."
+        }
+      },
+      {
+        "id": "ja-x01-s07",
+        "speaker": "アミン",
+        "text": "はじめまして。アミン‿です。よろしくお{願|ねが}いします。",
+        "meaning": {
+          "en": "Nice to meet you. I'm Amin.",
+          "ms": "Salam perkenalan. Saya Amin."
+        },
+        "wrong": [
+          {
+            "text": "お{久|ひさ}しぶりです。アミン‿です。よろしくお{願|ねが}いします。",
+            "why": {
+              "en": "“Long time no see” is for someone you already know. This is a first meeting.",
+              "ja": "「お久しぶりです」は前に会った人に言います。二人は初対面です。",
+              "ms": "Itu untuk orang yang sudah dikenali. Ini pertemuan pertama."
+            }
+          },
+          {
+            "text": "はじめまして。アミンさん‿です。よろしくお{願|ねが}いします。",
+            "why": {
+              "en": "さん is for other people's names, never for your own.",
+              "ja": "「さん」はほかの人の名前につけます。自分の名前にはつけません。",
+              "ms": "さん untuk nama orang lain, bukan nama sendiri."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x01-s08",
+        "speaker": "アミン",
+        "text": "ごちそうさま。それでは、お{先|さき}に{失礼|しつれい}します。",
+        "meaning": {
+          "en": "Thank you for the meal. Well then, I'll be on my way.",
+          "ms": "Terima kasih atas hidangan. Baiklah, saya minta diri dahulu."
+        }
+      },
+      {
+        "id": "ja-x01-s09",
+        "speaker": "{田中|たなか}",
+        "text": "じゃあ、また {再来週|さらいしゅう}。お{気|き}を つけて。",
+        "meaning": {
+          "en": "See you the week after next. Take care on your way.",
+          "ms": "Jumpa dua minggu lagi. Hati-hati di jalan."
+        }
+      },
+      {
+        "id": "ja-x01-s10",
+        "speaker": "さくら",
+        "text": "バイバイ、アミンさん。またね。",
+        "meaning": {
+          "en": "Bye-bye, Amin. See you!",
+          "ms": "Bai-bai, Amin. Jumpa lagi!"
+        }
+      },
+      {
+        "id": "ja-x01-s11",
+        "speaker": "アミン",
+        "text": "さくらちゃん、またね。よい {週末|しゅうまつ}を。",
+        "meaning": {
+          "en": "See you, Sakura. Have a nice weekend.",
+          "ms": "Jumpa lagi, Sakura. Selamat berhujung minggu."
+        },
+        "wrong": [
+          {
+            "text": "さくらちゃん、いらっしゃい。よい {週末|しゅうまつ}を。",
+            "why": {
+              "en": "The guest leaves, so “welcome” does not fit.",
+              "ja": "帰るときなので、「いらっしゃい」は合いません。",
+              "ms": "Tetamu hendak pulang, jadi “selamat datang” tidak sesuai."
+            }
+          },
+          {
+            "text": "さくらちゃん、おはようございます。よい {週末|しゅうまつ}を。",
+            "why": {
+              "en": "That is a greeting for the morning, not for saying goodbye.",
+              "ja": "「おはようございます」は朝のあいさつです。別れるときには言いません。",
+              "ms": "Itu ucapan waktu pagi, bukan untuk berpisah."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

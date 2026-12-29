@@ -220,6 +220,85 @@ const said = (loc) =>
     const s = await readState(page);
     assert(s.dialogues['ja:c01'] && !s.dialogues.c01 && !s.dialogues['en:c01'], 'the dialogue score is kept for the Japanese chapter 1 only');
 
+    // The ⚡ stage (Sam, 29 Dec 2026: «Yes, both»), as a student: closed until every flame is lit, then every stage opens with its words; a run
+    // with new words, a sentence with an extra tile and three replies is saved under the Japanese chapter; the dialogue passes on right replies.
+    const stages = fs
+      .readdirSync(path.join(ROOT, 'content', 'ja', 'stretch'))
+      .filter((f) => /^x\d\d\.json$/.test(f))
+      .sort()
+      .map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'ja', 'stretch', f), 'utf8')));
+    const x03 = stages.find((x) => x.chapter === 3);
+    await seed(page, 'en', STUDENT);
+    await page.goto(BASE + '#/ja/sedia/3/x');
+    await page.waitForSelector('.stretch-screen');
+    assert((await page.locator('.btn-stretch').count()) === 0, '⚡ 3 is closed until every 🔥 is lit');
+    const lit = await readState(page);
+    lit.profile.course = 'ja';
+    lit.stamps = stages.flatMap((x) => ['ready', 'dialogue', 'chapter'].map((kind) => ({ id: `st-${kind}-${x.chapter}`, kind, date: '2026-12-20', chapter: x.chapter, course: 'ja' })));
+    await write(page, lit, STUDENT);
+    await page.goto(BASE + '#/ja');
+    await page.reload();
+    for (const x of stages) {
+      await page.goto(BASE + `#/ja/sedia/${x.chapter}/x`);
+      await page.waitForFunction((n) => document.querySelector('.stretch-screen .btn-stretch') && document.querySelector('.topbar-title').textContent.trim() === `${n} ⚡`, x.chapter);
+      assert((await page.locator('.word-list.compact li').count()) === x.cards.length, `⚡ ${x.chapter} is open with ${x.cards.length} extra words`);
+      await clean(page, `⚡ ${x.chapter}`);
+    }
+    await page.goto(BASE + '#/ja/sedia/3/x');
+    await page.waitForFunction(() => document.querySelector('.topbar-title').textContent.trim() === '3 ⚡');
+    await shot(page, 'stretch-3');
+    await page.click('.btn-stretch');
+    const cutUp = (t) => t.split(/[\s‿]+|(?<=[。、？！])/).filter(Boolean).map(plain);
+    const did = { built: 0, replied: 0 };
+    for (let i = 0; i < 120 && !(await page.locator('.summary').count()); i++) {
+      const body = page.locator('.step-body');
+      await body.waitFor();
+      if (await body.locator('.opt-reply').count()) {
+        if (!did.replied++) await shot(page, 'stretch-3-reply');
+        await body.locator('.opt-reply[data-right="1"]').click();
+      } else if (await body.locator('.opt').count()) {
+        await body.locator('.opt').first().click();
+      } else if (await body.locator('.tiles-bank').count()) {
+        const tiles = body.locator('.tiles-bank .tile');
+        const inBank = async () => Promise.all((await tiles.all()).map(said));
+        const bank = (await inBank()).sort().join('|');
+        const v = x03.patterns.flatMap((p) => p.sentences.map((x) => ({ words: cutUp(x.text), decoys: p.decoys.map(plain) }))).find((x) => [...x.words, ...x.decoys].sort().join('|') === bank);
+        if (v) {
+          if (!did.built++) await shot(page, 'stretch-3-build');
+          for (const w of v.words) await tiles.nth((await inBank()).indexOf(w)).click();
+          await body.locator('.susun-check').click();
+          await body.locator('.feedback.ok').waitFor();
+        } else {
+          while (await tiles.count()) await tiles.first().click();
+          await body.locator('.susun-check').click();
+        }
+      } else if (await body.locator('.kad-show').count()) {
+        await body.locator('.kad-show').click();
+        await body.locator('.rate-row button').last().click();
+        continue;
+      }
+      await clean(page, '⚡ 3, a step');
+      await page.locator('.btn-next').click();
+    }
+    await page.waitForSelector('.summary');
+    assert(did.built >= 2 && did.replied === 3, `the ⚡ 3 run built sentences with an extra tile and asked three replies (${JSON.stringify(did)})`);
+    await page.waitForTimeout(500);
+    assert(Object.keys((await readState(page)).srs).filter((id) => id.startsWith('ja-x03-')).length >= 8, 'its new words are scheduled for the Japanese course');
+    await page.click('.summary .btn-primary');
+    await page.waitForSelector('.home');
+    await page.goto(BASE + '#/ja/sedia/3/x');
+    await page.click('.stretch-outline');
+    for (let i = 0; i < x03.dialogue.lines.filter((l) => l.wrong).length; i++) {
+      await page.locator('.opt-reply[data-right="1"]:not([disabled])').click();
+      await page.locator('.btn-next').click();
+    }
+    await page.waitForSelector('.summary .dialogue-result.passed');
+    await page.waitForTimeout(500);
+    assert((await readState(page)).dialogues['ja:x03'].plays === 1, 'the ⚡ dialogue is kept for the Japanese chapter 3');
+    await page.click('.summary .btn-primary');
+    await page.waitForSelector('.home');
+    await seed(page, 'en', TEACHER);
+
     // The drills: every step played once on right answers but one.
     await page.goto(BASE + '#/ja/latihan');
     await page.waitForSelector('.latihan .silap-pack-item');

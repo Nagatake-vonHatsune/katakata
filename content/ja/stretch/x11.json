@@ -1,0 +1,633 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "stretch",
+  "id": "x11",
+  "chapter": 11,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "あさって‿までに できます‿か",
+    "ja": "仕事を頼む・締め切り",
+    "ms": "Tarikh akhir dan minta tolong di pejabat"
+  },
+  "cards": [
+    {
+      "id": "ja-x11-001",
+      "text": "ホチキス",
+      "pos": "noun",
+      "meaning": {
+        "en": "stapler",
+        "ja": "紙と紙を、小さい金属でとめる道具",
+        "ms": "stapler, pengokot"
+      }
+    },
+    {
+      "id": "ja-x11-002",
+      "text": "クリップ",
+      "pos": "noun",
+      "meaning": {
+        "en": "paper clip",
+        "ja": "紙をはさんで、まとめる小さい物",
+        "ms": "klip kertas"
+      },
+      "near": [
+        "ja-x11-001"
+      ]
+    },
+    {
+      "id": "ja-x11-003",
+      "text": "{付箋|ふせん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sticky note",
+        "ja": "メモを書いて、すぐはったり取ったりできる紙",
+        "ms": "nota lekat"
+      }
+    },
+    {
+      "id": "ja-x11-004",
+      "text": "はんこ",
+      "pos": "noun",
+      "meaning": {
+        "en": "name stamp, seal",
+        "ja": "サインのかわりに、書類に押す物",
+        "ms": "cop nama"
+      }
+    },
+    {
+      "id": "ja-x11-005",
+      "text": "メモ",
+      "pos": "noun",
+      "meaning": {
+        "en": "note, memo",
+        "ja": "忘れないように、短く書くこと",
+        "ms": "nota, catatan"
+      },
+      "note": {
+        "en": "Add します: メモします.",
+        "ja": "「メモします」と使います。",
+        "ms": "Tambah します: メモします."
+      }
+    },
+    {
+      "id": "ja-x11-006",
+      "text": "{名札|なふだ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "name tag",
+        "ja": "自分の名前を書いて、服につける物",
+        "ms": "tanda nama"
+      }
+    },
+    {
+      "id": "ja-x11-007",
+      "text": "{議事録|ぎじろく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "minutes (of a meeting)",
+        "ja": "会議で話したことを書いた書類",
+        "ms": "minit mesyuarat"
+      }
+    },
+    {
+      "id": "ja-x11-008",
+      "text": "{下書|したが}き",
+      "pos": "noun",
+      "meaning": {
+        "en": "draft",
+        "ja": "きれいに書く前に、はじめに書いてみた文",
+        "ms": "draf"
+      }
+    },
+    {
+      "id": "ja-x11-009",
+      "text": "{誤字|ごじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wrong character, typo",
+        "ja": "まちがって書いた字",
+        "ms": "salah ejaan, salah tulis"
+      }
+    },
+    {
+      "id": "ja-x11-010",
+      "text": "ホワイトボード",
+      "pos": "noun",
+      "meaning": {
+        "en": "whiteboard",
+        "ja": "ペンで書いて消せる、白い板",
+        "ms": "papan putih"
+      }
+    },
+    {
+      "id": "ja-x11-011",
+      "text": "プロジェクター",
+      "pos": "noun",
+      "meaning": {
+        "en": "projector",
+        "ja": "画面を大きく壁に見せる機械",
+        "ms": "projektor"
+      }
+    },
+    {
+      "id": "ja-x11-012",
+      "text": "コピー{用紙|ようし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "copy paper",
+        "ja": "コピー機に入れる白い紙",
+        "ms": "kertas fotokopi"
+      }
+    },
+    {
+      "id": "ja-x11-013",
+      "text": "{朝礼|ちょうれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "morning meeting (for all staff)",
+        "ja": "朝、仕事の前にみんなでする短い会",
+        "ms": "perhimpunan pagi"
+      }
+    },
+    {
+      "id": "ja-x11-014",
+      "text": "{早退|そうたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "leaving early",
+        "ja": "終わる時間より前に帰ること",
+        "ms": "pulang awal"
+      },
+      "note": {
+        "en": "Add します: {早退|そうたい}します.",
+        "ja": "「早退します」と使います。",
+        "ms": "Tambah します: {早退|そうたい}します."
+      }
+    },
+    {
+      "id": "ja-x11-015",
+      "text": "{代休|だいきゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "day off in lieu",
+        "ja": "休みの日に働いて、かわりにとる休み",
+        "ms": "cuti ganti"
+      }
+    },
+    {
+      "id": "ja-x11-016",
+      "text": "{夜勤|やきん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "night shift",
+        "ja": "夜に働くこと",
+        "ms": "syif malam"
+      },
+      "near": [
+        "ja-c11-017"
+      ]
+    },
+    {
+      "id": "ja-x11-017",
+      "text": "{急用|きゅうよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "urgent business",
+        "ja": "急にできた、大切な用",
+        "ms": "urusan mustahak"
+      }
+    },
+    {
+      "id": "ja-x11-018",
+      "text": "{午前中|ごぜんちゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "during the morning, before noon",
+        "ja": "朝から十二時までの間",
+        "ms": "sebelum tengah hari"
+      }
+    },
+    {
+      "id": "ja-x11-019",
+      "text": "{手分|てわ}け",
+      "pos": "noun",
+      "meaning": {
+        "en": "sharing out the work",
+        "ja": "仕事を何人かで分けてすること",
+        "ms": "berbahagi tugas"
+      },
+      "note": {
+        "en": "Add します: {手分|てわ}けします.",
+        "ja": "「手分けします」と使います。",
+        "ms": "Tambah します: {手分|てわ}けします."
+      }
+    },
+    {
+      "id": "ja-x11-020",
+      "text": "{徹夜|てつや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "staying up all night",
+        "ja": "朝まで寝ないで、何かをすること",
+        "ms": "berjaga sepanjang malam"
+      },
+      "note": {
+        "en": "Add します: {徹夜|てつや}します.",
+        "ja": "「徹夜します」と使います。",
+        "ms": "Tambah します: {徹夜|てつや}します."
+      }
+    },
+    {
+      "id": "ja-x11-021",
+      "text": "{正社員|せいしゃいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "full-time permanent employee",
+        "ja": "会社に長く働く約束で入った人",
+        "ms": "pekerja tetap"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-x11-f01",
+      "pattern": "___ことが できます。",
+      "decoys": [
+        "もう"
+      ],
+      "sentences": [
+        {
+          "text": "この {会議室|かいぎしつ}‿では プロジェクター‿を {使|つか}う こと‿が できます。",
+          "meaning": {
+            "en": "You can use the projector in this meeting room.",
+            "ja": "画面を大きく見せたいです",
+            "ms": "Awak boleh guna projektor di bilik mesyuarat ini."
+          }
+        },
+        {
+          "text": "{正社員|せいしゃいん}‿は この {駐車場|ちゅうしゃじょう}‿を {使|つか}う こと‿が できます。",
+          "meaning": {
+            "en": "Permanent staff can use this car park.",
+            "ja": "会社で長く働く人のための場所です",
+            "ms": "Pekerja tetap boleh guna tempat letak kereta ini."
+          }
+        },
+        {
+          "text": "{土曜日|どようび}‿に {働|はたら}きました。{水曜日|すいようび}‿は {代休|だいきゅう}‿で {休|やす}む こと‿が できます。",
+          "meaning": {
+            "en": "I worked on Saturday. I can take Wednesday off instead.",
+            "ja": "休みの日に会社へ行ったので、かわりに休みます",
+            "ms": "Saya bekerja hari Sabtu. Saya boleh cuti ganti hari Rabu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x11-f02",
+      "pattern": "___{前|まえ}に、___。",
+      "decoys": [
+        "{後|あと}で"
+      ],
+      "sentences": [
+        {
+          "text": "レポート‿を {書|か}く {前|まえ}‿に、{下書|したが}き‿を {作|つく}ります。",
+          "meaning": {
+            "en": "I make a draft before I write the report.",
+            "ja": "きれいに書く前に、一度書いてみます",
+            "ms": "Saya buat draf sebelum menulis laporan."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿が {始|はじ}まる {前|まえ}‿に、{名札|なふだ}‿を {置|お}きます。",
+          "meaning": {
+            "en": "I put out the name tags before the meeting starts.",
+            "ja": "来る人の名前を書いた物を、机に準備します",
+            "ms": "Saya letakkan tanda nama sebelum mesyuarat bermula."
+          }
+        },
+        {
+          "text": "コピーする {前|まえ}‿に、コピー{用紙|ようし}‿を {準備|じゅんび}します。",
+          "meaning": {
+            "en": "I get the copy paper ready before making copies.",
+            "ja": "白い紙がもうありません",
+            "ms": "Saya sediakan kertas fotokopi sebelum membuat salinan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x11-f03",
+      "pattern": "___た {後|あと}で、___。",
+      "decoys": [
+        "{前|まえ}に"
+      ],
+      "sentences": [
+        {
+          "text": "{朝礼|ちょうれい}‿が {終|お}わった {後|あと}で、メモ‿を {書|か}きました。",
+          "meaning": {
+            "en": "After the morning meeting I wrote a note.",
+            "ja": "みんなで話したことを、忘れたくないです",
+            "ms": "Selepas perhimpunan pagi, saya menulis nota."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿が {終|お}わった {後|あと}で、{議事録|ぎじろく}‿を {作|つく}ります。",
+          "meaning": {
+            "en": "After the meeting I write the minutes.",
+            "ja": "話したことを、書類にします",
+            "ms": "Selepas mesyuarat, saya buat minit mesyuarat."
+          }
+        },
+        {
+          "text": "{徹夜|てつや}‿を した {後|あと}で、{早退|そうたい}しました。",
+          "meaning": {
+            "en": "After working through the night, I went home early.",
+            "ja": "朝まで寝ないで仕事をして、とても疲れました",
+            "ms": "Selepas berjaga sepanjang malam, saya pulang awal."
+          }
+        },
+        {
+          "text": "{夜勤|やきん}‿が {終|お}わった {後|あと}で、{朝|あさ}ごはん‿を {食|た}べます。",
+          "meaning": {
+            "en": "After the night shift I have breakfast.",
+            "ja": "夜に働いて、朝うちへ帰ります",
+            "ms": "Selepas syif malam, saya bersarapan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x11-f04",
+      "pattern": "___て いただけませんか。",
+      "decoys": [
+        "ください"
+      ],
+      "sentences": [
+        {
+          "text": "すみません、ホチキス‿を {貸|か}して いただけませんか。",
+          "meaning": {
+            "en": "Excuse me, could you lend me your stapler?",
+            "ja": "紙と紙を、まとめたいです",
+            "ms": "Maaf, boleh pinjamkan stapler?"
+          }
+        },
+        {
+          "text": "この {下書|したが}き‿を {読|よ}んで いただけませんか。{誤字|ごじ}‿が あります。",
+          "meaning": {
+            "en": "Could you read this draft? There are some typos in it.",
+            "ja": "まちがった字をさがしてほしいです",
+            "ms": "Boleh tolong baca draf ini? Ada salah ejaan."
+          }
+        },
+        {
+          "text": "{急用|きゅうよう}‿です。{電話|でんわ}‿を {貸|か}して いただけませんか。",
+          "meaning": {
+            "en": "It's urgent. Could I borrow your phone?",
+            "ja": "急に大切な用ができました",
+            "ms": "Ada urusan mustahak. Boleh pinjam telefon?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x11-f05",
+      "pattern": "___までに ___。",
+      "decoys": [
+        "まで"
+      ],
+      "sentences": [
+        {
+          "text": "{手分|てわ}けして、{五時|ごじ}‿までに {終|お}わりました。",
+          "meaning": {
+            "en": "We shared the work and finished by five.",
+            "ja": "仕事を三人で分けて、早くできました",
+            "ms": "Kami berbahagi tugas dan siap sebelum pukul lima."
+          }
+        },
+        {
+          "text": "{明日|あした}‿の {午前中|ごぜんちゅう}‿までに {出|だ}して ください。",
+          "meaning": {
+            "en": "Please hand it in by tomorrow before noon.",
+            "ja": "締め切りは、次の日の十二時です",
+            "ms": "Tolong hantar sebelum tengah hari esok."
+          }
+        },
+        {
+          "text": "{金曜日|きんようび}‿までに はんこ‿を ください。",
+          "meaning": {
+            "en": "Please stamp it by Friday.",
+            "ja": "書類に、部長のしるしがいります",
+            "ms": "Tolong cop sebelum hari Jumaat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x11-f06",
+      "pattern": "___ては いけません。",
+      "decoys": [
+        "も"
+      ],
+      "sentences": [
+        {
+          "text": "この {書類|しょるい}‿に ホチキス‿を {使|つか}って‿は いけません。クリップ‿を {使|つか}います。",
+          "meaning": {
+            "en": "Don't staple this document. Use a paper clip.",
+            "ja": "紙にあなを開けないで、まとめます",
+            "ms": "Jangan guna stapler pada dokumen ini. Guna klip."
+          }
+        },
+        {
+          "text": "ホワイトボード‿に この ペン‿で {書|か}いて‿は いけません。",
+          "meaning": {
+            "en": "You must not write on the whiteboard with this pen.",
+            "ja": "消えないペンを使おうとしている人に言います",
+            "ms": "Jangan tulis di papan putih dengan pen ini."
+          }
+        },
+        {
+          "text": "{付箋|ふせん}‿に お{客|きゃく}さん‿の {電話番号|でんわばんごう}‿を {書|か}いて‿は いけません。",
+          "meaning": {
+            "en": "You must not write a customer's phone number on a sticky note.",
+            "ja": "大切な番号を、なくしやすい小さい紙に書くのはだめです",
+            "ms": "Jangan tulis nombor telefon pelanggan pada nota lekat."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Everyone helps before the meeting",
+      "ja": "会議の前の手分け",
+      "ms": "Berbahagi tugas sebelum mesyuarat"
+    },
+    "lines": [
+      {
+        "id": "ja-x11-s01",
+        "speaker": "{木村|きむら}",
+        "text": "ラジさん、すみません。{急用|きゅうよう}‿が あります。{手伝|てつだ}って くれませんか。",
+        "meaning": {
+          "en": "Raj, sorry. Something urgent has come up. Could you help me?",
+          "ms": "Raj, maaf. Ada hal mustahak. Boleh tolong saya?"
+        }
+      },
+      {
+        "id": "ja-x11-s02",
+        "speaker": "ラジ",
+        "text": "はい、{何|なに}‿を しましょう‿か。",
+        "meaning": {
+          "en": "Of course. What shall I do?",
+          "ms": "Boleh. Apa yang perlu saya buat?"
+        },
+        "wrong": [
+          {
+            "text": "はい、{早退|そうたい}‿を しましょう‿か。",
+            "why": {
+              "en": "Kimura-san needs help now. Going home early is no help.",
+              "ja": "木村さんは手伝ってほしいです。早く帰るのは、助けになりません。",
+              "ms": "Kimura-san perlukan bantuan sekarang. Pulang awal tidak membantu."
+            }
+          },
+          {
+            "text": "はい、{手伝|てつだ}って いただけませんか。",
+            "why": {
+              "en": "Kimura-san is the one asking for help. You offer it.",
+              "ja": "手伝ってほしいのは木村さんです。",
+              "ms": "Kimura-san yang meminta bantuan. Awak yang menawarkannya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x11-s03",
+        "speaker": "{木村|きむら}",
+        "text": "{二時|にじ}‿までに {資料|しりょう}‿を {準備|じゅんび}します。でも、まだ コピーして いません。",
+        "meaning": {
+          "en": "I have to get the papers ready by two. But I haven't copied them yet.",
+          "ms": "Saya perlu siapkan bahan sebelum pukul dua. Tapi belum difotokopi."
+        }
+      },
+      {
+        "id": "ja-x11-s04",
+        "speaker": "ラジ",
+        "text": "じゃあ、{手分|てわ}けしましょう。わたし‿は コピーします。{何枚|なんまい}‿ですか。",
+        "meaning": {
+          "en": "Then let's share the work. I'll do the copying. How many sheets?",
+          "ms": "Kalau begitu, kita bahagi tugas. Saya buat salinan. Berapa helai?"
+        },
+        "wrong": [
+          {
+            "text": "じゃあ、{徹夜|てつや}しましょう。わたし‿は コピーします。{何枚|なんまい}‿ですか。",
+            "why": {
+              "en": "The papers are for two o'clock today. There is no night to stay up.",
+              "ja": "資料は今日の二時までです。朝まで起きる時間はありません。",
+              "ms": "Bahan itu perlu siap pukul dua hari ini. Tiada malam untuk berjaga."
+            }
+          },
+          {
+            "text": "じゃあ、{手分|てわ}けしましょう。わたし‿は コピーします。{何|なん}{杯|はい}‿ですか。",
+            "why": {
+              "en": "{杯|はい} counts cups. Paper is {枚|まい}.",
+              "ja": "「杯」は飲み物の数です。紙は「枚」です。",
+              "ms": "{杯|はい} untuk cawan. Kertas ialah {枚|まい}."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x11-s05",
+        "speaker": "{木村|きむら}",
+        "text": "{三十枚|さんじゅうまい}‿です。その {前|まえ}‿に、{誤字|ごじ}‿を {見|み}て いただけませんか。",
+        "meaning": {
+          "en": "Thirty. Before that, could you check for typos?",
+          "ms": "Tiga puluh. Sebelum itu, boleh semak salah ejaan?"
+        }
+      },
+      {
+        "id": "ja-x11-s06",
+        "speaker": "ラジ",
+        "text": "わかりました。あ、ここ‿に {誤字|ごじ}‿が あります。{付箋|ふせん}‿に {書|か}きます‿ね。",
+        "meaning": {
+          "en": "Sure. Oh, there's a typo here. I'll put a sticky note on it.",
+          "ms": "Baik. Oh, ada salah ejaan di sini. Saya tulis pada nota lekat."
+        }
+      },
+      {
+        "id": "ja-x11-s07",
+        "speaker": "{木村|きむら}",
+        "text": "{助|たす}かります。プロジェクター‿も お{願|ねが}いします。",
+        "meaning": {
+          "en": "That's a great help. The projector too, please.",
+          "ms": "Terima kasih, sangat membantu. Projektor juga, ya."
+        }
+      },
+      {
+        "id": "ja-x11-s08",
+        "speaker": "ラジ",
+        "text": "すみません、プロジェクター‿は まだ {使|つか}った こと‿が ありません。",
+        "meaning": {
+          "en": "I'm sorry, I have never used the projector.",
+          "ms": "Maaf, saya belum pernah guna projektor."
+        },
+        "wrong": [
+          {
+            "text": "すみません、プロジェクター‿は もう {使|つか}った こと‿が ありません。",
+            "why": {
+              "en": "“Not yet” is まだ. もう means “already”.",
+              "ja": "まだしていないときは「まだ」です。「もう」は終わったときに使います。",
+              "ms": "“Belum” ialah まだ. もう bermaksud “sudah”."
+            }
+          },
+          {
+            "text": "すみません、プロジェクター‿は まだ {飲|の}んで いません。",
+            "why": {
+              "en": "A projector is a machine. You use it, you don't drink it.",
+              "ja": "プロジェクターは機械です。飲めません。",
+              "ms": "Projektor ialah mesin. Ia diguna, bukan diminum."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x11-s09",
+        "speaker": "{木村|きむら}",
+        "text": "{大丈夫|だいじょうぶ}‿です。{使|つか}う {前|まえ}‿に、{受付|うけつけ}‿で {借|か}りて ください。わたし‿も {行|い}きます。",
+        "meaning": {
+          "en": "That's fine. Borrow it from reception before we use it. I'll come too.",
+          "ms": "Tidak apa. Pinjam di kaunter dahulu. Saya ikut."
+        }
+      },
+      {
+        "id": "ja-x11-s10",
+        "speaker": "ラジ",
+        "text": "わかりました。コピーした {後|あと}で、すぐ {借|か}ります。",
+        "meaning": {
+          "en": "All right. I'll get it as soon as I've made the copies.",
+          "ms": "Baik. Saya pinjam terus selepas membuat salinan."
+        },
+        "wrong": [
+          {
+            "text": "わかりました。コピーした {前|まえ}‿に、すぐ {借|か}ります。",
+            "why": {
+              "en": "{後|あと}で follows た. Before {前|まえ}に the verb stays plain: コピーする {前|まえ}に.",
+              "ja": "「前に」の前は「コピーする」です。",
+              "ms": "{後|あと}で mengikut た. Sebelum {前|まえ}に, guna コピーする."
+            }
+          },
+          {
+            "text": "わかりました。{会議|かいぎ}‿が {終|お}わった {後|あと}で、{借|か}ります。",
+            "why": {
+              "en": "They need the projector for the meeting, not after it.",
+              "ja": "会議で使う物です。終わった後では遅いです。",
+              "ms": "Projektor diperlukan semasa mesyuarat, bukan selepasnya."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

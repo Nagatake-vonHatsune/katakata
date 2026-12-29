@@ -7,6 +7,7 @@ import { activities, buildSlides } from '../../src/core/classroom';
 import { content, contentFor, courseContent, setCourse, srsKey } from '../../src/core/content';
 import { chapterProgress, checkpoints, dialogueKey, dialogueReplyIds, recordDialogue, stretchOpen, stretchProgress, stretchSoon } from '../../src/core/progress';
 import { buildSedia, buildStretch, buildStretchDialogue, buildToday, replyOptions, stretchReplyIds } from '../../src/core/session';
+import { plain } from '../../src/core/ja';
 import { Rating, review } from '../../src/core/srs';
 import { defaultState, replaceState } from '../../src/core/state';
 import type { AppState } from '../../src/core/types';
@@ -111,5 +112,58 @@ describe('⚡ in the English course', () => {
       expect(own.length, x.id).toBeGreaterThanOrEqual(2);
       for (const a of own) expect(buildSlides(source, a.id).length, `${x.id} ${a.id}`).toBeGreaterThan(0);
     }
+  });
+});
+
+// The Japanese course's own stages (same day, after its chapters 19 to 54): the shared engine is tested above, so only what Japanese changes.
+describe('⚡ in the Japanese course', () => {
+  const japanese = contentFor('ja');
+  beforeEach(() => setCourse('ja'));
+
+  it('has a stage for chapters 1 to 18, each with words, patterns and a dialogue of its own', () => {
+    expect(japanese.stretch.map((x) => x.chapter)).toEqual(Array.from({ length: 18 }, (_, i) => i + 1));
+    for (const x of japanese.stretch) {
+      expect(x.title, x.id).toEqual(japanese.chapters[x.chapter - 1].title);
+      expect(x.cards.length, x.id).toBeGreaterThanOrEqual(20);
+      expect(x.frames, x.id).toHaveLength(6);
+      expect(stretchReplyIds(x.chapter).length, x.id).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it('cuts the tiles at every particle, and no decoy is a tile of the sentence', () => {
+    for (const x of japanese.stretch)
+      for (const f of x.frames) {
+        const own = variants(f);
+        expect(own.length, f.id).toBeGreaterThanOrEqual(3);
+        for (const v of own) {
+          const words = tiles(v.ms).map((w) => plain(w).replace(/[。、？！]+$/, ''));
+          expect(words.length, `${f.id} «${v.ms}»`).toBeGreaterThan(1);
+          for (const d of f.decoys!) expect(words, `${f.id} «${v.ms}»`).not.toContain(plain(d));
+          expect(bankTiles(v.ms, f.decoys)).toHaveLength(words.length + f.decoys!.length);
+        }
+      }
+  });
+
+  it('gives every reply two wrong ones, each with a reason in the three languages', () => {
+    for (const x of japanese.stretch)
+      for (const id of stretchReplyIds(x.chapter)) {
+        const r = replyOptions(id);
+        expect(r.options, id).toHaveLength(3);
+        for (const o of r.options.filter((o) => !o.correct)) expect([o.why, !!o.en, !!o.ja, !!o.my], `${id} «${o.ms}»`).toEqual([true, true, true, true]);
+      }
+  });
+
+  it('opens on the Japanese flames, saves under its own key, and the chapters after 18 still say «⚡ soon»', () => {
+    const s = finished(4);
+    expect([stretchOpen(4, defaultState()), stretchOpen(4, s), stretchSoon(19, finished(19))]).toEqual([false, true, true]);
+    expect(buildStretch(4, s).steps.filter((x) => x.kind === 'reply')).toHaveLength(3);
+    const x = japanese.stretch[3];
+    for (const c of x.cards) s.srs[srsKey(c.id)] = known();
+    for (const f of x.frames) s.frames[f.id] = { tries: 1, correct: 1 };
+    const n = stretchReplyIds(4).length;
+    recordDialogue(s, 'en:x04', n, n);
+    expect(stretchProgress(4, s).done).toBe(false);
+    recordDialogue(s, 'ja:x04', n, n);
+    expect(stretchProgress(4, s).done).toBe(true);
   });
 });

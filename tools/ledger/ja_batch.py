@@ -7,6 +7,8 @@
       first free numbers of the live tabs (read the sheet just before: other batches add rows too). A word that already has a
       Japanese row keeps it ("row": "J-0116") and gains its card ID, place and meanings.
       --first 8:52 9:53 plans only the cards from those numbers on (words added to a chapter later).
+      --stretch plans the chapters' ⚡ stages (content/ja/stretch/xNN.json, content/source/ja/xNN-senses.json) and places their words
+      at «Ja ChN (extension)», like the Malay and English ⚡ words (Sam, 29 Dec 2026: «Yes, both»).
   python3 -I tools/ledger/ja_batch.py paste plan.json Japanese|Senses|Links
       The planned rows as tab-separated text, for a paste into the sheet.
   python3 -I tools/ledger/ja_batch.py verify plan.json Japanese=read.json Senses=read.json Links=read.json
@@ -54,10 +56,11 @@ def plan(a):
     j, s, r = a.j, a.s, a.r
     made = {}
     for chapter in a.chapters:
-        n = f'c{chapter:02d}'
-        pack = json.loads((ROOT / 'content' / 'ja' / 'kelas' / f'{n}.json').read_text('utf-8'))
+        n = f'{"x" if a.stretch else "c"}{chapter:02d}'
+        pack = json.loads((ROOT / 'content' / 'ja' / ('stretch' if a.stretch else 'kelas') / f'{n}.json').read_text('utf-8'))
         src = json.loads((ROOT / 'content' / 'source' / 'ja' / f'{n}-senses.json').read_text('utf-8'))
-        place = f'Ja Ch{chapter}'
+        ext = ' (extension)' if a.stretch else ''
+        place = f'Ja Ch{chapter}{ext}'
         for c in pack['cards'][dict(a.first).get(chapter, 1) - 1:]:
             info = src[c['id']]
             word = base(c['text'])
@@ -72,7 +75,7 @@ def plan(a):
             else:
                 jid = f'J-{j:04d}'
                 j += 1
-                out['Japanese'].append([jid, word, reading(c['text']), c['pos'], '', '', '', '', '', f'Kata-Kata Japanese course ch {chapter}', 'pending', 'Draft',
+                out['Japanese'].append([jid, word, reading(c['text']), c['pos'], '', '', '', '', '', f'Kata-Kata Japanese course ch {chapter}{ext}', 'pending', 'Draft',
                                         'JA native check; MS native check', '', a.date, WHO, c['meaning']['en'], c['meaning']['ms'], c['id'], place])
             for x in info['senses']:
                 if isinstance(x, dict):
@@ -148,6 +151,7 @@ for k in 'jsr':
     x.add_argument(f'--{k}', type=int, required=True)
 x.add_argument('--date', required=True)
 x.add_argument('--first', type=lambda v: tuple(map(int, v.split(':'))), nargs='+', default=[])
+x.add_argument('--stretch', action='store_true')
 x.add_argument('--out', required=True)
 x = sub.add_parser('paste')
 x.add_argument('plan')
