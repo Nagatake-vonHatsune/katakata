@@ -1,0 +1,620 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "stretch",
+  "id": "x08",
+  "chapter": 8,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "シャツ‿を {2枚|にまい} ください",
+    "ja": "買い物（数とサイズ）",
+    "ms": "Membeli-belah (bilangan dan saiz)"
+  },
+  "cards": [
+    {
+      "id": "ja-x08-001",
+      "text": "ワンピース",
+      "pos": "noun",
+      "meaning": {
+        "en": "dress",
+        "ja": "上とスカートが一つになった、女の人の服",
+        "ms": "baju gaun"
+      }
+    },
+    {
+      "id": "ja-x08-002",
+      "text": "ブラウス",
+      "pos": "noun",
+      "meaning": {
+        "en": "blouse",
+        "ja": "女の人が着る、シャツのような服",
+        "ms": "blaus"
+      }
+    },
+    {
+      "id": "ja-x08-003",
+      "text": "ジーンズ",
+      "pos": "noun",
+      "meaning": {
+        "en": "jeans",
+        "ja": "青くてじょうぶな布のズボン",
+        "ms": "seluar jean"
+      }
+    },
+    {
+      "id": "ja-x08-004",
+      "text": "ジャケット",
+      "pos": "noun",
+      "meaning": {
+        "en": "jacket",
+        "ja": "シャツの上に着る、短い上着",
+        "ms": "jaket"
+      }
+    },
+    {
+      "id": "ja-x08-005",
+      "text": "パジャマ",
+      "pos": "noun",
+      "meaning": {
+        "en": "pyjamas",
+        "ja": "寝るときに着る服",
+        "ms": "baju tidur"
+      }
+    },
+    {
+      "id": "ja-x08-006",
+      "text": "サンダル",
+      "pos": "noun",
+      "meaning": {
+        "en": "sandals",
+        "ja": "夏にはく、指が見えるくつ",
+        "ms": "sandal"
+      }
+    },
+    {
+      "id": "ja-x08-007",
+      "text": "スニーカー",
+      "pos": "noun",
+      "meaning": {
+        "en": "trainers, sneakers",
+        "ja": "運動や散歩のときにはく、かるいくつ",
+        "ms": "kasut sukan"
+      }
+    },
+    {
+      "id": "ja-x08-008",
+      "text": "ブーツ",
+      "pos": "noun",
+      "meaning": {
+        "en": "boots",
+        "ja": "足首の上まであるくつ",
+        "ms": "but"
+      }
+    },
+    {
+      "id": "ja-x08-009",
+      "text": "ベルト",
+      "pos": "noun",
+      "meaning": {
+        "en": "belt",
+        "ja": "ズボンが落ちないように、こしにつける物",
+        "ms": "tali pinggang"
+      }
+    },
+    {
+      "id": "ja-x08-010",
+      "text": "マフラー",
+      "pos": "noun",
+      "meaning": {
+        "en": "scarf (for the cold)",
+        "ja": "寒いときに首にまく、長い布",
+        "ms": "selendang tebal, skarf"
+      }
+    },
+    {
+      "id": "ja-x08-011",
+      "text": "ハンカチ",
+      "pos": "noun",
+      "meaning": {
+        "en": "handkerchief",
+        "ja": "手をふくための、四角い小さい布",
+        "ms": "sapu tangan"
+      }
+    },
+    {
+      "id": "ja-x08-012",
+      "text": "{袖|そで}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sleeve",
+        "ja": "服の、うでを入れる所",
+        "ms": "lengan baju"
+      }
+    },
+    {
+      "id": "ja-x08-013",
+      "text": "{長袖|ながそで}",
+      "pos": "noun",
+      "meaning": {
+        "en": "long sleeves",
+        "ja": "手首までそでがある服",
+        "ms": "lengan panjang"
+      },
+      "near": [
+        "ja-x08-014"
+      ]
+    },
+    {
+      "id": "ja-x08-014",
+      "text": "{半袖|はんそで}",
+      "pos": "noun",
+      "meaning": {
+        "en": "short sleeves",
+        "ja": "ひじの上までしかそでがない服",
+        "ms": "lengan pendek"
+      },
+      "near": [
+        "ja-x08-013"
+      ]
+    },
+    {
+      "id": "ja-x08-015",
+      "text": "しま{模様|もよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stripes",
+        "ja": "線がたくさんならんだ模様",
+        "ms": "corak belang"
+      }
+    },
+    {
+      "id": "ja-x08-016",
+      "text": "{水玉|みずたま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "polka dots",
+        "ja": "小さい丸がたくさんある模様",
+        "ms": "corak bintik"
+      },
+      "near": [
+        "ja-x08-015"
+      ]
+    },
+    {
+      "id": "ja-x08-017",
+      "text": "{花柄|はながら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "floral pattern",
+        "ja": "花の絵がついた模様",
+        "ms": "corak bunga"
+      },
+      "near": [
+        "ja-x08-016"
+      ]
+    },
+    {
+      "id": "ja-x08-018",
+      "text": "{鏡|かがみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mirror",
+        "ja": "自分の顔や服が見える物",
+        "ms": "cermin"
+      }
+    },
+    {
+      "id": "ja-x08-019",
+      "text": "{緩|ゆる}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "loose",
+        "ja": "服などが、体より少し大きいようす",
+        "ms": "longgar"
+      }
+    },
+    {
+      "id": "ja-x08-020",
+      "text": "{紙袋|かみぶくろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "paper bag",
+        "ja": "紙で作ったふくろ",
+        "ms": "beg kertas"
+      }
+    },
+    {
+      "id": "ja-x08-021",
+      "text": "ぬいぐるみ",
+      "pos": "noun",
+      "meaning": {
+        "en": "soft toy, stuffed animal",
+        "ja": "布とわたで作った、動物などのおもちゃ",
+        "ms": "patung mainan lembut"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-x08-f01",
+      "pattern": "___を ___ ください。",
+      "decoys": [
+        "が"
+      ],
+      "sentences": [
+        {
+          "text": "ハンカチ‿を {三枚|さんまい} ください。",
+          "meaning": {
+            "en": "Three handkerchiefs, please.",
+            "ja": "四角い小さい布を買います",
+            "ms": "Tolong beri tiga helai sapu tangan."
+          }
+        },
+        {
+          "text": "{黒|くろ}い ベルト‿を {一本|いっぽん} ください。",
+          "meaning": {
+            "en": "One black belt, please.",
+            "ja": "ズボンにつける物を買います",
+            "ms": "Tolong beri seutas tali pinggang hitam."
+          }
+        },
+        {
+          "text": "{水玉|みずたま}‿の マフラー‿を {二|ふた}つ ください。",
+          "meaning": {
+            "en": "Two scarves with polka dots, please.",
+            "ja": "小さい丸の模様です。冬に首にまきます",
+            "ms": "Tolong beri dua helai skarf corak bintik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x08-f02",
+      "pattern": "___が ほしいです。",
+      "decoys": [
+        "を"
+      ],
+      "sentences": [
+        {
+          "text": "{長袖|ながそで}‿の ブラウス‿が ほしい‿です。",
+          "meaning": {
+            "en": "I'd like a long-sleeved blouse.",
+            "ja": "うでが見えない、女の人の服をさがします",
+            "ms": "Saya mahu blaus lengan panjang."
+          }
+        },
+        {
+          "text": "{誕生日|たんじょうび}‿に ぬいぐるみ‿が ほしい‿です。",
+          "meaning": {
+            "en": "I'd like a soft toy for my birthday.",
+            "ja": "小さい子どもが、プレゼントの話をします",
+            "ms": "Saya mahu patung mainan lembut untuk hari jadi."
+          }
+        },
+        {
+          "text": "{青|あお}い ジーンズ‿が ほしい‿です。サイズ‿は どれ‿が いい‿ですか。",
+          "meaning": {
+            "en": "I'd like blue jeans. Which size would be best?",
+            "ja": "ズボンのサイズがわかりません",
+            "ms": "Saya mahu seluar jean biru. Saiz mana yang sesuai?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x08-f03",
+      "pattern": "___を {探|さが}して います。",
+      "decoys": [
+        "に"
+      ],
+      "sentences": [
+        {
+          "text": "{花柄|はながら}‿の ワンピース‿を {探|さが}して います。",
+          "meaning": {
+            "en": "I'm looking for a floral dress.",
+            "ja": "花の絵がついた服を買いたいです",
+            "ms": "Saya mencari baju gaun corak bunga."
+          }
+        },
+        {
+          "text": "{白|しろ}い スニーカー‿を {探|さが}して います。",
+          "meaning": {
+            "en": "I'm looking for white trainers.",
+            "ja": "歩くときにはく、かるいくつです",
+            "ms": "Saya mencari kasut sukan putih."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿の パジャマ‿を {探|さが}して います。",
+          "meaning": {
+            "en": "I'm looking for children's pyjamas.",
+            "ja": "むすこが、夜寝るときに着ます",
+            "ms": "Saya mencari baju tidur kanak-kanak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x08-f04",
+      "pattern": "もう{少|すこ}し ___のは ありますか。",
+      "decoys": [
+        "だけ"
+      ],
+      "sentences": [
+        {
+          "text": "もう{少|すこ}し {袖|そで}‿が {長|なが}い‿のは あります‿か。",
+          "meaning": {
+            "en": "Do you have one with slightly longer sleeves?",
+            "ja": "うでを入れる所が短いです",
+            "ms": "Ada yang lengannya panjang sedikit lagi?"
+          }
+        },
+        {
+          "text": "この {上着|うわぎ}‿は {緩|ゆる}い‿です。もう{少|すこ}し {小|ちい}さい‿のは あります‿か。",
+          "meaning": {
+            "en": "This jacket is loose. Do you have a slightly smaller one?",
+            "ja": "体より大きい服です",
+            "ms": "Baju luar ini longgar. Ada yang kecil sedikit?"
+          }
+        },
+        {
+          "text": "もう{少|すこ}し {安|やす}い ブーツ‿は あります‿か。",
+          "meaning": {
+            "en": "Do you have slightly cheaper boots?",
+            "ja": "冬のくつの値段が高いです",
+            "ms": "Ada but yang murah sedikit?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x08-f05",
+      "pattern": "___ても いいですか。",
+      "decoys": [
+        "から"
+      ],
+      "sentences": [
+        {
+          "text": "この ジャケット‿を {着|き}て‿も いい‿ですか。",
+          "meaning": {
+            "en": "May I put this jacket on?",
+            "ja": "シャツの上に着る服です",
+            "ms": "Boleh saya cuba jaket ini?"
+          }
+        },
+        {
+          "text": "この サンダル‿を はいて‿も いい‿ですか。",
+          "meaning": {
+            "en": "May I try these sandals on?",
+            "ja": "夏のくつのサイズを知りたいです",
+            "ms": "Boleh saya cuba sandal ini?"
+          }
+        },
+        {
+          "text": "ここ‿の {鏡|かがみ}‿を {使|つか}って‿も いい‿ですか。",
+          "meaning": {
+            "en": "May I use this mirror?",
+            "ja": "自分の服を見たいです",
+            "ms": "Boleh saya guna cermin ini?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x08-f06",
+      "pattern": "___は いりません。",
+      "decoys": [
+        "ほしい"
+      ],
+      "sentences": [
+        {
+          "text": "{袋|ふくろ}‿は いりません。{紙袋|かみぶくろ}‿が あります。",
+          "meaning": {
+            "en": "I don't need a bag. I have a paper bag.",
+            "ja": "自分のふくろを持って来ました",
+            "ms": "Saya tidak perlu beg plastik. Saya ada beg kertas."
+          }
+        },
+        {
+          "text": "マフラー‿は いりません。{今日|きょう}‿は {暖|あたた}かい‿です。",
+          "meaning": {
+            "en": "I don't need a scarf. It's warm today.",
+            "ja": "寒くないので、首にまく物を使いません",
+            "ms": "Saya tidak perlu skarf. Hari ini hangat."
+          }
+        },
+        {
+          "text": "しま{模様|もよう}‿のは いりません。{水玉|みずたま}‿のを ください。",
+          "meaning": {
+            "en": "I don't want the striped one. The polka-dot one, please.",
+            "ja": "線ではなくて、小さい丸の模様がいいです",
+            "ms": "Saya tidak mahu yang berbelang. Beri yang berbintik."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A present for a little girl",
+      "ja": "女の子へのプレゼント",
+      "ms": "Hadiah untuk budak perempuan"
+    },
+    "lines": [
+      {
+        "id": "ja-x08-s01",
+        "speaker": "{店員|てんいん}",
+        "text": "いらっしゃいませ。{何|なに}か {探|さが}して います‿か。",
+        "meaning": {
+          "en": "Welcome. Are you looking for something?",
+          "ms": "Selamat datang. Cari apa-apa?"
+        }
+      },
+      {
+        "id": "ja-x08-s02",
+        "speaker": "メイ",
+        "text": "はい。{友|とも}だち‿の {娘|むすめ}さん‿の プレゼント‿を {探|さが}して います。",
+        "meaning": {
+          "en": "Yes. I'm looking for a present for my friend's daughter.",
+          "ms": "Ya. Saya mencari hadiah untuk anak perempuan kawan saya."
+        },
+        "wrong": [
+          {
+            "text": "はい。わたし‿の お{会計|かいけい}‿を {探|さが}して います。",
+            "why": {
+              "en": "The bill comes after you buy something.",
+              "ja": "お会計は、買う物が決まってからです。",
+              "ms": "Bil datang selepas membeli."
+            }
+          },
+          {
+            "text": "いいえ。プレゼント‿を {探|さが}して います。",
+            "why": {
+              "en": "Mei is looking for something, so the answer is はい.",
+              "ja": "さがしているので、答えは「はい」です。",
+              "ms": "Dia memang mencari sesuatu, jadi jawapannya はい."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x08-s03",
+        "speaker": "{店員|てんいん}",
+        "text": "{何歳|なんさい}‿ですか。",
+        "meaning": {
+          "en": "How old is she?",
+          "ms": "Berapa umurnya?"
+        }
+      },
+      {
+        "id": "ja-x08-s04",
+        "speaker": "メイ",
+        "text": "{五歳|ごさい}‿です。{花柄|はながら}‿の ワンピース‿は あります‿か。",
+        "meaning": {
+          "en": "She's five. Do you have a floral dress?",
+          "ms": "Lima tahun. Ada baju gaun corak bunga?"
+        },
+        "wrong": [
+          {
+            "text": "{五枚|ごまい}‿です。{花柄|はながら}‿の ワンピース‿は あります‿か。",
+            "why": {
+              "en": "{枚|まい} counts flat things. For age: {五歳|ごさい}.",
+              "ja": "「枚」は紙や服の数です。年は「五歳」です。",
+              "ms": "{枚|まい} untuk benda nipis. Untuk umur: {五歳|ごさい}."
+            }
+          },
+          {
+            "text": "{五歳|ごさい}‿です。{大人|おとな}‿の ジーンズ‿は あります‿か。",
+            "why": {
+              "en": "Adult jeans will not fit a five-year-old.",
+              "ja": "大人のズボンは、五歳の子どもには大きすぎます。",
+              "ms": "Seluar jean dewasa tidak muat untuk budak lima tahun."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x08-s05",
+        "speaker": "{店員|てんいん}",
+        "text": "すみません、{花柄|はながら}‿は {売|う}り{切|き}れ‿です。{水玉|みずたま}‿と しま{模様|もよう}‿が あります。",
+        "meaning": {
+          "en": "I'm sorry, the floral ones are sold out. We have dots and stripes.",
+          "ms": "Maaf, corak bunga sudah habis. Ada bintik dan belang."
+        }
+      },
+      {
+        "id": "ja-x08-s06",
+        "speaker": "メイ",
+        "text": "じゃあ、{水玉|みずたま}‿のを {見|み}て‿も いい‿ですか。",
+        "meaning": {
+          "en": "Then may I see the polka-dot one?",
+          "ms": "Kalau begitu, boleh saya tengok yang bintik?"
+        },
+        "wrong": [
+          {
+            "text": "じゃあ、{花柄|はながら}‿のを {二枚|にまい} ください。",
+            "why": {
+              "en": "The floral ones are sold out.",
+              "ja": "花柄は売り切れです。",
+              "ms": "Corak bunga sudah habis."
+            }
+          },
+          {
+            "text": "じゃあ、{水玉|みずたま}‿のを {食|た}べて‿も いい‿ですか。",
+            "why": {
+              "en": "It is a dress. You can look at it, not eat it.",
+              "ja": "服は食べられません。「見てもいいですか」と言います。",
+              "ms": "Itu baju. Boleh dilihat, bukan dimakan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x08-s07",
+        "speaker": "{店員|てんいん}",
+        "text": "はい、どうぞ。{袖|そで}‿は {長袖|ながそで}‿と {半袖|はんそで}‿が あります。",
+        "meaning": {
+          "en": "Of course, here you are. There are long sleeves and short sleeves.",
+          "ms": "Boleh, silakan. Ada lengan panjang dan lengan pendek."
+        }
+      },
+      {
+        "id": "ja-x08-s08",
+        "speaker": "メイ",
+        "text": "{今|いま}‿は {暑|あつ}い‿ですから、{半袖|はんそで}‿が いい‿です。",
+        "meaning": {
+          "en": "It's hot now, so short sleeves would be better.",
+          "ms": "Sekarang panas, jadi lengan pendek lebih baik."
+        },
+        "wrong": [
+          {
+            "text": "{今|いま}‿は {暑|あつ}い‿ですから、{長袖|ながそで}‿と マフラー‿が いい‿です。",
+            "why": {
+              "en": "A scarf and long sleeves are for cold weather.",
+              "ja": "マフラーや長袖は、寒いときに着ます。",
+              "ms": "Skarf dan lengan panjang untuk cuaca sejuk."
+            }
+          },
+          {
+            "text": "{今|いま}‿は {暑|あつ}い‿ですから、{鏡|かがみ}‿が いい‿です。",
+            "why": {
+              "en": "A mirror does not help with the heat. The question was about sleeves.",
+              "ja": "鏡は暑さに関係がありません。袖の話です。",
+              "ms": "Cermin tidak ada kaitan dengan panas. Soalannya tentang lengan baju."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x08-s09",
+        "speaker": "{店員|てんいん}",
+        "text": "ぬいぐるみ‿も いっしょに どう‿ですか。",
+        "meaning": {
+          "en": "How about a soft toy to go with it?",
+          "ms": "Bagaimana dengan patung mainan sekali?"
+        }
+      },
+      {
+        "id": "ja-x08-s10",
+        "speaker": "メイ",
+        "text": "いい‿ですね。じゃあ、{小|ちい}さい {猫|ねこ}‿のを {一|ひと}つ ください。",
+        "meaning": {
+          "en": "Good idea. Then the little cat, please.",
+          "ms": "Bagus juga. Kalau begitu, beri kucing yang kecil itu satu."
+        }
+      },
+      {
+        "id": "ja-x08-s11",
+        "speaker": "{店員|てんいん}",
+        "text": "ありがとうございます。きれい‿な {紙袋|かみぶくろ}‿も どうぞ。",
+        "meaning": {
+          "en": "Thank you. Here is a pretty paper bag as well.",
+          "ms": "Terima kasih. Ini beg kertas yang cantik juga."
+        }
+      }
+    ]
+  }
+}

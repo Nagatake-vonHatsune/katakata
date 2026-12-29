@@ -1,0 +1,658 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "stretch",
+  "id": "x04",
+  "chapter": 4,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{今|いま}、{何時|なんじ}‿ですか",
+    "ja": "時間とわたしの一日",
+    "ms": "Masa dan hari saya"
+  },
+  "cards": [
+    {
+      "id": "ja-x04-001",
+      "text": "{正午|しょうご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "noon, twelve o'clock sharp",
+        "ja": "昼の十二時",
+        "ms": "tepat pukul 12 tengah hari"
+      }
+    },
+    {
+      "id": "ja-x04-002",
+      "text": "{目覚|めざ}まし{時計|どけい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "alarm clock",
+        "ja": "朝、起きる時間に音が鳴る時計",
+        "ms": "jam loceng"
+      }
+    },
+    {
+      "id": "ja-x04-003",
+      "text": "{早起|はやお}き",
+      "pos": "noun",
+      "meaning": {
+        "en": "getting up early",
+        "ja": "朝早く起きること",
+        "ms": "bangun awal"
+      },
+      "note": {
+        "en": "Add します: {早起|はやお}きします.",
+        "ja": "「早起きします」と使います。",
+        "ms": "Tambah します: {早起|はやお}きします."
+      }
+    },
+    {
+      "id": "ja-x04-004",
+      "text": "{朝寝坊|あさねぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sleeping in, getting up late",
+        "ja": "朝遅くまで寝ていること",
+        "ms": "bangun lewat"
+      },
+      "note": {
+        "en": "Add します: {朝寝坊|あさねぼう}します.",
+        "ja": "「朝寝坊します」と使います。",
+        "ms": "Tambah します: {朝寝坊|あさねぼう}します."
+      },
+      "near": [
+        "ja-x04-003"
+      ]
+    },
+    {
+      "id": "ja-x04-005",
+      "text": "{朝食|ちょうしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "breakfast",
+        "ja": "「朝ごはん」の、少しかたい言い方",
+        "ms": "sarapan"
+      },
+      "near": [
+        "ja-c04-037"
+      ]
+    },
+    {
+      "id": "ja-x04-006",
+      "text": "{昼食|ちゅうしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lunch",
+        "ja": "「昼ごはん」の、少しかたい言い方",
+        "ms": "makan tengah hari"
+      },
+      "near": [
+        "ja-c04-038"
+      ]
+    },
+    {
+      "id": "ja-x04-007",
+      "text": "{夕飯|ゆうはん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dinner, evening meal",
+        "ja": "夕方か夜に食べるごはん",
+        "ms": "makan malam"
+      },
+      "near": [
+        "ja-c04-039"
+      ]
+    },
+    {
+      "id": "ja-x04-008",
+      "text": "おやつ",
+      "pos": "noun",
+      "meaning": {
+        "en": "afternoon snack",
+        "ja": "三時ごろに食べる、小さい食べ物",
+        "ms": "snek petang"
+      }
+    },
+    {
+      "id": "ja-x04-009",
+      "text": "{夜食|やしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "late-night snack",
+        "ja": "夜遅くに食べる、かるい食事",
+        "ms": "makanan lewat malam"
+      },
+      "near": [
+        "ja-x04-008"
+      ]
+    },
+    {
+      "id": "ja-x04-010",
+      "text": "{歯磨|はみが}き",
+      "pos": "noun",
+      "meaning": {
+        "en": "brushing your teeth",
+        "ja": "歯をきれいにすること",
+        "ms": "gosok gigi"
+      },
+      "note": {
+        "en": "Add します: {歯磨|はみが}きします.",
+        "ja": "「歯磨きします」と使います。",
+        "ms": "Tambah します: {歯磨|はみが}きします."
+      }
+    },
+    {
+      "id": "ja-x04-011",
+      "text": "{化粧|けしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "make-up",
+        "ja": "顔に色などをつけて、きれいにすること",
+        "ms": "solekan"
+      },
+      "note": {
+        "en": "Add します: {化粧|けしょう}します.",
+        "ja": "「化粧します」と使います。",
+        "ms": "Tambah します: {化粧|けしょう}します."
+      }
+    },
+    {
+      "id": "ja-x04-012",
+      "text": "{着替|きが}え",
+      "pos": "noun",
+      "meaning": {
+        "en": "changing clothes; a change of clothes",
+        "ja": "着ている服を、ほかの服に変えること",
+        "ms": "menukar pakaian; pakaian ganti"
+      },
+      "note": {
+        "en": "Add します: {着替|きが}えします.",
+        "ja": "「着替えします」と使います。",
+        "ms": "Tambah します: {着替|きが}えします."
+      }
+    },
+    {
+      "id": "ja-x04-013",
+      "text": "{居眠|いねむ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "dozing off",
+        "ja": "仕事や授業の間に、少し寝てしまうこと",
+        "ms": "tertidur, terlelap"
+      },
+      "note": {
+        "en": "Add します: {居眠|いねむ}りします.",
+        "ja": "「居眠りします」と使います。",
+        "ms": "Tambah します: {居眠|いねむ}りします."
+      }
+    },
+    {
+      "id": "ja-x04-014",
+      "text": "{塾|じゅく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cram school, tuition class",
+        "ja": "学校のあとで勉強するところ",
+        "ms": "pusat tuisyen"
+      }
+    },
+    {
+      "id": "ja-x04-015",
+      "text": "{放課後|ほうかご}",
+      "pos": "noun",
+      "meaning": {
+        "en": "after school",
+        "ja": "学校の授業が全部終わったあとの時間",
+        "ms": "selepas waktu sekolah"
+      }
+    },
+    {
+      "id": "ja-x04-016",
+      "text": "{部活|ぶかつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "school club",
+        "ja": "学校で、授業のあとにするスポーツや音楽など",
+        "ms": "kelab sekolah"
+      }
+    },
+    {
+      "id": "ja-x04-017",
+      "text": "{日課|にっか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "daily routine",
+        "ja": "毎日決まってすること",
+        "ms": "rutin harian"
+      }
+    },
+    {
+      "id": "ja-x04-018",
+      "text": "{開店|かいてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "opening (of a shop)",
+        "ja": "店が開くこと",
+        "ms": "waktu buka kedai"
+      },
+      "note": {
+        "en": "Add します: {開店|かいてん}します.",
+        "ja": "「開店します」と使います。",
+        "ms": "Tambah します: {開店|かいてん}します."
+      }
+    },
+    {
+      "id": "ja-x04-019",
+      "text": "カレンダー",
+      "pos": "noun",
+      "meaning": {
+        "en": "calendar",
+        "ja": "日と曜日が書いてある紙",
+        "ms": "kalendar"
+      }
+    },
+    {
+      "id": "ja-x04-020",
+      "text": "ドラマ",
+      "pos": "noun",
+      "meaning": {
+        "en": "TV drama",
+        "ja": "テレビで見る、続きのある話",
+        "ms": "drama"
+      }
+    },
+    {
+      "id": "ja-x04-021",
+      "text": "バイト",
+      "pos": "noun",
+      "meaning": {
+        "en": "part-time job (casual word)",
+        "ja": "学生などが、短い時間だけする仕事",
+        "ms": "kerja sambilan"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-x04-f01",
+      "pattern": "___は ___{時|じ}に ___ます。",
+      "decoys": [
+        "へ"
+      ],
+      "sentences": [
+        {
+          "text": "わたし‿は {毎日|まいにち} {五時|ごじ}{半|はん}‿に {起|お}きます。{早起|はやお}き‿です。",
+          "meaning": {
+            "en": "I get up at half past five every day. I'm an early riser.",
+            "ja": "朝早い人の話です",
+            "ms": "Saya bangun pukul 5:30 setiap hari. Saya bangun awal."
+          }
+        },
+        {
+          "text": "{息子|むすこ}‿は {三時|さんじ}‿に おやつ‿を {食|た}べます。",
+          "meaning": {
+            "en": "My son has a snack at three.",
+            "ja": "昼ごはんと晩ごはんの間に食べます",
+            "ms": "Anak lelaki saya makan snek pukul tiga."
+          }
+        },
+        {
+          "text": "いつも {七時|しちじ}‿に {朝食|ちょうしょく}‿を {食|た}べます。",
+          "meaning": {
+            "en": "I always have breakfast at seven.",
+            "ja": "朝のごはんの時間です",
+            "ms": "Saya selalu bersarapan pukul tujuh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x04-f02",
+      "pattern": "___から ___まで",
+      "decoys": [
+        "に"
+      ],
+      "sentences": [
+        {
+          "text": "{塾|じゅく}‿は {六時|ろくじ}‿から {八時|はちじ}‿までです。",
+          "meaning": {
+            "en": "The tuition class is from six to eight.",
+            "ja": "学校のあとの勉強の時間です",
+            "ms": "Kelas tuisyen dari pukul enam hingga lapan."
+          }
+        },
+        {
+          "text": "{放課後|ほうかご}‿から {五時|ごじ}‿まで {部活|ぶかつ}‿です。",
+          "meaning": {
+            "en": "I have club from after school until five.",
+            "ja": "授業のあとに、スポーツをします",
+            "ms": "Saya ada kelab dari selepas sekolah hingga pukul lima."
+          }
+        },
+        {
+          "text": "{月曜日|げつようび}‿から {木曜日|もくようび}‿まで バイト‿を します。",
+          "meaning": {
+            "en": "I work part-time from Monday to Thursday.",
+            "ja": "学生が、週に四日働きます",
+            "ms": "Saya bekerja sambilan dari Isnin hingga Khamis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x04-f03",
+      "pattern": "___ません。",
+      "decoys": [
+        "が"
+      ],
+      "sentences": [
+        {
+          "text": "わたし‿は {夜食|やしょく}‿を {食|た}べません。",
+          "meaning": {
+            "en": "I don't eat late at night.",
+            "ja": "寝る前には、何も食べたくないです",
+            "ms": "Saya tidak makan lewat malam."
+          }
+        },
+        {
+          "text": "{日曜日|にちようび}‿は {化粧|けしょう}‿を しません。",
+          "meaning": {
+            "en": "I don't wear make-up on Sundays.",
+            "ja": "休みの日は、顔に何もつけません",
+            "ms": "Saya tidak bersolek pada hari Ahad."
+          }
+        },
+        {
+          "text": "{土曜日|どようび}‿は {目覚|めざ}まし{時計|どけい}‿で {起|お}きません。",
+          "meaning": {
+            "en": "On Saturdays I don't get up with an alarm.",
+            "ja": "休みなので、音は鳴りません",
+            "ms": "Hari Sabtu saya tidak bangun dengan jam loceng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x04-f04",
+      "pattern": "___、それから ___。",
+      "decoys": [
+        "と"
+      ],
+      "sentences": [
+        {
+          "text": "{歯磨|はみが}き‿を します。それから {着替|きが}え‿を します。",
+          "meaning": {
+            "en": "I brush my teeth. Then I get dressed.",
+            "ja": "朝、出かける前にすることを順番に言います",
+            "ms": "Saya gosok gigi. Kemudian saya tukar pakaian."
+          }
+        },
+        {
+          "text": "{夕飯|ゆうはん}‿を {食|た}べます。それから ドラマ‿を {見|み}ます。",
+          "meaning": {
+            "en": "I have dinner. Then I watch a drama.",
+            "ja": "夜、うちですることを順番に言います",
+            "ms": "Saya makan malam. Kemudian saya menonton drama."
+          }
+        },
+        {
+          "text": "シャワー‿を {浴|あ}びます。それから {朝食|ちょうしょく}‿です。",
+          "meaning": {
+            "en": "I take a shower. Then it's breakfast.",
+            "ja": "体を洗って、朝のごはんを食べます",
+            "ms": "Saya mandi. Kemudian sarapan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x04-f05",
+      "pattern": "___は {何時|なんじ}ですか。",
+      "decoys": [
+        "いつも"
+      ],
+      "sentences": [
+        {
+          "text": "{開店|かいてん}‿は {何時|なんじ}‿ですか。",
+          "meaning": {
+            "en": "What time does the shop open?",
+            "ja": "店が開く時間を電話で聞きます",
+            "ms": "Kedai ini buka pukul berapa?"
+          }
+        },
+        {
+          "text": "{昼食|ちゅうしょく}‿は {正午|しょうご}‿ですか。",
+          "meaning": {
+            "en": "Is lunch at noon?",
+            "ja": "会議の日のごはんの時間を聞きます",
+            "ms": "Makan tengah hari pukul 12 tepatkah?"
+          }
+        },
+        {
+          "text": "カレンダー‿を {見|み}ます。{会議|かいぎ}‿は {何曜日|なんようび}‿ですか。",
+          "meaning": {
+            "en": "I'm looking at the calendar. What day is the meeting?",
+            "ja": "予定を書く紙を見て、日を聞きます",
+            "ms": "Saya tengok kalendar. Mesyuarat hari apa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x04-f06",
+      "pattern": "いつも・ときどき",
+      "decoys": [
+        "たいてい"
+      ],
+      "sentences": [
+        {
+          "text": "{会議|かいぎ}‿で ときどき {居眠|いねむ}り‿を します。",
+          "meaning": {
+            "en": "I sometimes doze off in meetings.",
+            "ja": "仕事の間に、少し寝てしまいます",
+            "ms": "Saya kadang-kadang terlelap dalam mesyuarat."
+          }
+        },
+        {
+          "text": "{日曜日|にちようび}‿は いつも {朝寝坊|あさねぼう}‿です。",
+          "meaning": {
+            "en": "On Sundays I always sleep in.",
+            "ja": "休みの日は、昼まで寝ます",
+            "ms": "Hari Ahad saya selalu bangun lewat."
+          }
+        },
+        {
+          "text": "わたし‿の {日課|にっか}‿は {読書|どくしょ}‿です。{夜|よる} いつも {読|よ}みます。",
+          "meaning": {
+            "en": "Reading is part of my daily routine. I always read at night.",
+            "ja": "毎日、寝る前に本を開きます",
+            "ms": "Membaca ialah rutin harian saya. Saya selalu membaca pada waktu malam."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Are you an early bird?",
+      "ja": "早起きですか",
+      "ms": "Awak bangun awal?"
+    },
+    "lines": [
+      {
+        "id": "ja-x04-s01",
+        "speaker": "{木村|きむら}",
+        "text": "メイさん、おはようございます。{毎日|まいにち} {早起|はやお}き‿ですね。",
+        "meaning": {
+          "en": "Good morning, Mei. You're up early every day.",
+          "ms": "Selamat pagi, Mei. Awak bangun awal setiap hari, ya."
+        }
+      },
+      {
+        "id": "ja-x04-s02",
+        "speaker": "メイ",
+        "text": "はい、{五時|ごじ}‿に {起|お}きます。{目覚|めざ}まし{時計|どけい}‿で {起|お}きます。",
+        "meaning": {
+          "en": "Yes, I get up at five. My alarm clock wakes me.",
+          "ms": "Ya, saya bangun pukul lima, dengan jam loceng."
+        },
+        "wrong": [
+          {
+            "text": "はい、{五時|ごじ}‿に {寝|ね}ます。それから {朝食|ちょうしょく}‿を {食|た}べます。",
+            "why": {
+              "en": "{寝|ね}ます is “go to bed”. Early birds get up at five.",
+              "ja": "「寝ます」は反対です。早起きの人は五時に起きます。",
+              "ms": "{寝|ね}ます bermaksud tidur. Orang yang bangun awal bangun pukul lima."
+            }
+          },
+          {
+            "text": "はい、{五時|ごじ}‿から {起|お}きます。{朝寝坊|あさねぼう}‿です。",
+            "why": {
+              "en": "{朝寝坊|あさねぼう} is getting up late, the opposite of {早起|はやお}き.",
+              "ja": "「朝寝坊」は朝遅くまで寝ることで、早起きの反対です。",
+              "ms": "{朝寝坊|あさねぼう} ialah bangun lewat, lawan {早起|はやお}き."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x04-s03",
+        "speaker": "{木村|きむら}",
+        "text": "わたし‿は ときどき {会議|かいぎ}‿で {居眠|いねむ}り‿を します。",
+        "meaning": {
+          "en": "I sometimes doze off in meetings.",
+          "ms": "Saya kadang-kadang terlelap dalam mesyuarat."
+        }
+      },
+      {
+        "id": "ja-x04-s04",
+        "speaker": "メイ",
+        "text": "お{疲|つか}れさまです。{夜|よる}‿は {何時|なんじ}‿に {寝|ね}ます‿か。",
+        "meaning": {
+          "en": "You must be tired. What time do you go to bed?",
+          "ms": "Tentu penat. Awak tidur pukul berapa?"
+        },
+        "wrong": [
+          {
+            "text": "お{疲|つか}れさまです。{夜|よる}‿は どこ‿で {寝|ね}ます‿か。",
+            "why": {
+              "en": "Kimura-san is tired from too little sleep. Ask the time, not the place.",
+              "ja": "寝る時間が短いから眠いのです。場所ではなく、時間を聞きます。",
+              "ms": "Dia mengantuk kerana kurang tidur. Tanya masanya, bukan tempatnya."
+            }
+          },
+          {
+            "text": "よろしくお{願|ねが}いします。{会議|かいぎ}‿は {何時|なんじ}‿ですか。",
+            "why": {
+              "en": "よろしくお{願|ねが}いします asks for a favour. Kimura-san has just said something about being tired.",
+              "ja": "「よろしくお願いします」はお願いのことばです。木村さんは疲れています。",
+              "ms": "よろしくお{願|ねが}いします untuk meminta bantuan. Dia baru berkata dia penat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x04-s05",
+        "speaker": "{木村|きむら}",
+        "text": "{一時|いちじ}ごろ‿です。ドラマ‿を {見|み}ます。それから {夜食|やしょく}‿を {食|た}べます。",
+        "meaning": {
+          "en": "Around one. I watch a drama. Then I have a late snack.",
+          "ms": "Sekitar pukul satu. Saya menonton drama. Kemudian saya makan lagi."
+        }
+      },
+      {
+        "id": "ja-x04-s06",
+        "speaker": "メイ",
+        "text": "{一時|いちじ}‿ですか。{夕飯|ゆうはん}‿は {何時|なんじ}‿ですか。",
+        "meaning": {
+          "en": "One o'clock? What time is dinner?",
+          "ms": "Pukul satu? Makan malam pukul berapa?"
+        }
+      },
+      {
+        "id": "ja-x04-s07",
+        "speaker": "{木村|きむら}",
+        "text": "{九時|くじ}‿です。{毎日|まいにち} {八時|はちじ}‿まで {働|はたら}きます。",
+        "meaning": {
+          "en": "Nine. I work until eight every day.",
+          "ms": "Pukul sembilan. Saya bekerja hingga pukul lapan setiap hari."
+        }
+      },
+      {
+        "id": "ja-x04-s08",
+        "speaker": "メイ",
+        "text": "そうです‿か。{土曜日|どようび}‿は {休|やす}み‿ですか。",
+        "meaning": {
+          "en": "I see. Are you off on Saturday?",
+          "ms": "Begitu. Hari Sabtu awak cuti?"
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。{正午|しょうご}‿は {土曜日|どようび}‿ですか。",
+            "why": {
+              "en": "Noon is a time of day, not a day of the week.",
+              "ja": "「正午」は昼の十二時です。曜日ではありません。",
+              "ms": "{正午|しょうご} ialah pukul 12 tengah hari, bukan hari dalam minggu."
+            }
+          },
+          {
+            "text": "そうです‿か。{土曜日|どようび}‿を {休|やす}み‿ですか。",
+            "why": {
+              "en": "The topic takes は: {土曜日|どようび}は {休|やす}みですか.",
+              "ja": "話したいことの後は「は」です。",
+              "ms": "Topik mengambil は: {土曜日|どようび}は {休|やす}みですか."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x04-s09",
+        "speaker": "{木村|きむら}",
+        "text": "はい。{土曜日|どようび}‿は いつも {正午|しょうご}‿まで {寝|ね}ます。",
+        "meaning": {
+          "en": "Yes. On Saturdays I always sleep until noon.",
+          "ms": "Ya. Hari Sabtu saya selalu tidur sampai tengah hari."
+        }
+      },
+      {
+        "id": "ja-x04-s10",
+        "speaker": "メイ",
+        "text": "{正午|しょうご}‿ですか！ {朝食|ちょうしょく}‿は {食|た}べません‿ね。",
+        "meaning": {
+          "en": "Noon! So you don't have breakfast.",
+          "ms": "Tengah hari! Jadi awak tidak bersarapan."
+        },
+        "wrong": [
+          {
+            "text": "{正午|しょうご}‿ですか！ {朝食|ちょうしょく}‿は いつも {六時|ろくじ}‿ですね。",
+            "why": {
+              "en": "Kimura-san is asleep at six on Saturdays, so there is no breakfast.",
+              "ja": "土曜日の六時は、まだ寝ています。",
+              "ms": "Pukul enam hari Sabtu dia masih tidur."
+            }
+          },
+          {
+            "text": "{正午|しょうご}‿ですか！ {毎日|まいにち} {早起|はやお}き‿ですね。",
+            "why": {
+              "en": "Someone who sleeps until noon is not an early bird.",
+              "ja": "正午まで寝る人は、早起きではありません。",
+              "ms": "Orang yang tidur sampai tengah hari bukan bangun awal."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x04-s11",
+        "speaker": "{木村|きむら}",
+        "text": "はい、{昼食|ちゅうしょく}‿からです。",
+        "meaning": {
+          "en": "That's right, I start with lunch.",
+          "ms": "Betul, saya mula dengan makan tengah hari."
+        }
+      }
+    ]
+  }
+}

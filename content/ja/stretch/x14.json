@@ -1,0 +1,639 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "stretch",
+  "id": "x14",
+  "chapter": 14,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{雨|あめ}‿が {降|ふ}ったら、どう します‿か",
+    "ja": "週末の予定と天気",
+    "ms": "Rancangan dan cuaca"
+  },
+  "cards": [
+    {
+      "id": "ja-x14-001",
+      "text": "{小雨|こさめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "light rain, drizzle",
+        "ja": "少しだけふる雨",
+        "ms": "hujan renyai-renyai"
+      }
+    },
+    {
+      "id": "ja-x14-002",
+      "text": "{大雪|おおゆき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "heavy snow",
+        "ja": "たくさんふる雪",
+        "ms": "salji lebat"
+      }
+    },
+    {
+      "id": "ja-x14-003",
+      "text": "{夕立|ゆうだち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sudden evening shower",
+        "ja": "夏の夕方に、急に強くふる雨",
+        "ms": "hujan lebat waktu petang"
+      },
+      "near": [
+        "ja-x14-001"
+      ]
+    },
+    {
+      "id": "ja-x14-004",
+      "text": "{霧|きり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fog",
+        "ja": "白くて、前がよく見えなくなる天気",
+        "ms": "kabus"
+      }
+    },
+    {
+      "id": "ja-x14-005",
+      "text": "{吹雪|ふぶき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "blizzard, snowstorm",
+        "ja": "強い風といっしょにふる雪",
+        "ms": "ribut salji"
+      },
+      "near": [
+        "ja-x14-002"
+      ]
+    },
+    {
+      "id": "ja-x14-006",
+      "text": "{最高気温|さいこうきおん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the day's high (temperature)",
+        "ja": "その日のいちばん高い気温",
+        "ms": "suhu tertinggi"
+      }
+    },
+    {
+      "id": "ja-x14-007",
+      "text": "{肌寒|はださむ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "chilly",
+        "ja": "少し寒く感じるようす",
+        "ms": "agak sejuk"
+      },
+      "near": [
+        "ja-c06-028",
+        "ja-c14-049"
+      ]
+    },
+    {
+      "id": "ja-x14-008",
+      "text": "{長靴|ながぐつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rain boots, wellingtons",
+        "ja": "雨の日にはく、長いくつ",
+        "ms": "but getah"
+      }
+    },
+    {
+      "id": "ja-x14-009",
+      "text": "レインコート",
+      "pos": "noun",
+      "meaning": {
+        "en": "raincoat",
+        "ja": "雨の日に、服の上に着る物",
+        "ms": "baju hujan"
+      }
+    },
+    {
+      "id": "ja-x14-010",
+      "text": "{折|お}り{畳|たた}み{傘|がさ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "folding umbrella",
+        "ja": "小さくして、かばんに入れられるかさ",
+        "ms": "payung lipat"
+      }
+    },
+    {
+      "id": "ja-x14-011",
+      "text": "{日傘|ひがさ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "parasol, sun umbrella",
+        "ja": "太陽の光が強い日にさすかさ",
+        "ms": "payung matahari"
+      },
+      "near": [
+        "ja-x14-010"
+      ]
+    },
+    {
+      "id": "ja-x14-012",
+      "text": "{雨宿|あまやど}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "sheltering from the rain",
+        "ja": "雨がやむまで、屋根の下などで待つこと",
+        "ms": "berteduh daripada hujan"
+      },
+      "note": {
+        "en": "Add します: {雨宿|あまやど}りします.",
+        "ja": "「雨宿りします」と使います。",
+        "ms": "Tambah します: {雨宿|あまやど}りします."
+      }
+    },
+    {
+      "id": "ja-x14-013",
+      "text": "{花見|はなみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cherry blossom viewing",
+        "ja": "桜の花を見て楽しむこと",
+        "ms": "melihat bunga sakura"
+      }
+    },
+    {
+      "id": "ja-x14-014",
+      "text": "{紅葉|こうよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "autumn leaves",
+        "ja": "秋に、木の葉が赤や黄色になること",
+        "ms": "daun musim luruh"
+      }
+    },
+    {
+      "id": "ja-x14-015",
+      "text": "{落|お}ち{葉|ば}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fallen leaves",
+        "ja": "木から地面に落ちた葉",
+        "ms": "daun gugur"
+      },
+      "near": [
+        "ja-x14-014"
+      ]
+    },
+    {
+      "id": "ja-x14-016",
+      "text": "{山登|やまのぼ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "mountain climbing",
+        "ja": "山にのぼること",
+        "ms": "mendaki gunung"
+      }
+    },
+    {
+      "id": "ja-x14-017",
+      "text": "{月見|つきみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "moon viewing",
+        "ja": "秋に、きれいな月を見て楽しむこと",
+        "ms": "melihat bulan purnama"
+      }
+    },
+    {
+      "id": "ja-x14-018",
+      "text": "{満月|まんげつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "full moon",
+        "ja": "丸い形に見える月",
+        "ms": "bulan purnama"
+      }
+    },
+    {
+      "id": "ja-x14-019",
+      "text": "{流|なが}れ{星|ぼし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shooting star",
+        "ja": "夜の空を、すっと走って消える光",
+        "ms": "tahi bintang"
+      }
+    },
+    {
+      "id": "ja-x14-020",
+      "text": "{蛍|ほたる}",
+      "pos": "noun",
+      "meaning": {
+        "en": "firefly",
+        "ja": "夏の夜に、川の近くで光る虫",
+        "ms": "kelip-kelip"
+      }
+    },
+    {
+      "id": "ja-x14-021",
+      "text": "テント",
+      "pos": "noun",
+      "meaning": {
+        "en": "tent",
+        "ja": "キャンプで、中に寝る布の家",
+        "ms": "khemah"
+      }
+    },
+    {
+      "id": "ja-x14-022",
+      "text": "バーベキュー",
+      "pos": "noun",
+      "meaning": {
+        "en": "barbecue",
+        "ja": "外で肉や野菜を焼いて食べること",
+        "ms": "barbeku"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-x14-f01",
+      "pattern": "___と {思|おも}います。",
+      "decoys": [
+        "つもり"
+      ],
+      "sentences": [
+        {
+          "text": "{明日|あした}‿の {朝|あさ}‿は {霧|きり}‿が {出|で}る‿と {思|おも}います。",
+          "meaning": {
+            "en": "I think there will be fog tomorrow morning.",
+            "ja": "白くて前が見えない天気になりそうです",
+            "ms": "Saya rasa esok pagi berkabus."
+          }
+        },
+        {
+          "text": "{夜|よる}‿は {肌寒|はださむ}い‿と {思|おも}います。{上着|うわぎ}‿を {持|も}って{行|い}きます。",
+          "meaning": {
+            "en": "I think it will be chilly at night. I'll take a jacket.",
+            "ja": "少し寒くなりそうなので、準備します",
+            "ms": "Saya rasa malam nanti agak sejuk. Saya bawa baju luar."
+          }
+        },
+        {
+          "text": "{今日|きょう}‿の {最高気温|さいこうきおん}‿は {35度|さんじゅうごど}‿だと {思|おも}います。",
+          "meaning": {
+            "en": "I think today's high will be 35 degrees.",
+            "ja": "いちばん暑いときの話です",
+            "ms": "Saya rasa suhu tertinggi hari ini 35 darjah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x14-f02",
+      "pattern": "___たら、___。",
+      "decoys": [
+        "から"
+      ],
+      "sentences": [
+        {
+          "text": "{夕立|ゆうだち}‿が {降|ふ}ったら、あ‿の {店|みせ}‿で {雨宿|あまやど}りしましょう。",
+          "meaning": {
+            "en": "If there's a sudden shower, let's shelter in that shop.",
+            "ja": "夏の夕方の、急な雨の話です",
+            "ms": "Kalau hujan lebat petang nanti, mari kita berteduh di kedai itu."
+          }
+        },
+        {
+          "text": "{吹雪|ふぶき}‿に なったら、{中止|ちゅうし}‿です。",
+          "meaning": {
+            "en": "If there's a blizzard, it's off.",
+            "ja": "雪と風が強い日の予定です",
+            "ms": "Kalau ribut salji, acara dibatalkan."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が やんだら、バーベキュー‿を {始|はじ}めます。",
+          "meaning": {
+            "en": "When the rain stops, we'll start the barbecue.",
+            "ja": "外で肉を焼いて食べたいです",
+            "ms": "Kalau hujan berhenti, kita mula barbeku."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x14-f03",
+      "pattern": "___つもりです。",
+      "decoys": [
+        "でしょう"
+      ],
+      "sentences": [
+        {
+          "text": "{秋|あき}‿に {京都|きょうと}‿で {紅葉|こうよう}‿を {見|み}る つもり‿です。",
+          "meaning": {
+            "en": "I'm planning to see the autumn leaves in Kyoto.",
+            "ja": "赤や黄色の葉を見に行きます",
+            "ms": "Saya bercadang melihat daun musim luruh di Kyoto."
+          }
+        },
+        {
+          "text": "キャンプ‿の {前|まえ}‿に、{新|あたら}しい テント‿を {買|か}う つもり‿です。",
+          "meaning": {
+            "en": "I'm planning to buy a new tent before we go camping.",
+            "ja": "外で寝るための物がいります",
+            "ms": "Saya bercadang membeli khemah baharu sebelum berkhemah."
+          }
+        },
+        {
+          "text": "{今年|ことし}‿は {友|とも}だち‿と {山登|やまのぼ}り‿を する つもり‿です。",
+          "meaning": {
+            "en": "This year I'm planning to climb a mountain with friends.",
+            "ja": "高い所まで歩きます",
+            "ms": "Tahun ini saya bercadang mendaki gunung dengan kawan-kawan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x14-f04",
+      "pattern": "___ので、___。",
+      "decoys": [
+        "けど"
+      ],
+      "sentences": [
+        {
+          "text": "{今日|きょう}‿は とても {暑|あつ}い‿ので、{日傘|ひがさ}‿を {使|つか}います。",
+          "meaning": {
+            "en": "It's very hot today, so I'm using a parasol.",
+            "ja": "太陽の光が強い日です",
+            "ms": "Hari ini sangat panas, jadi saya guna payung matahari."
+          }
+        },
+        {
+          "text": "{小雨|こさめ}‿なので、{折|お}り{畳|たた}み{傘|がさ}‿で {大丈夫|だいじょうぶ}‿です。",
+          "meaning": {
+            "en": "It's only drizzling, so a folding umbrella will do.",
+            "ja": "少しの雨です。小さいかさを持っています",
+            "ms": "Hujan renyai sahaja, jadi payung lipat sudah cukup."
+          }
+        },
+        {
+          "text": "{落|お}ち{葉|ば}‿が {多|おお}い‿ので、{外|そと}‿を {掃除|そうじ}します。",
+          "meaning": {
+            "en": "There are a lot of fallen leaves, so I'm sweeping outside.",
+            "ja": "木の葉が、道にたくさん落ちました",
+            "ms": "Banyak daun gugur, jadi saya menyapu di luar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x14-f05",
+      "pattern": "___ても、___。",
+      "decoys": [
+        "かもしれません"
+      ],
+      "sentences": [
+        {
+          "text": "{大雪|おおゆき}‿が {降|ふ}って‿も、{会社|かいしゃ}‿に {行|い}きます。",
+          "meaning": {
+            "en": "Even if it snows heavily, I'll go to work.",
+            "ja": "雪がたくさんふる日も、休みません",
+            "ms": "Walaupun salji lebat, saya tetap pergi kerja."
+          }
+        },
+        {
+          "text": "{雨|あめ}‿が {降|ふ}って‿も、レインコート‿と {長靴|ながぐつ}‿が ある‿ので、{大丈夫|だいじょうぶ}‿です。",
+          "meaning": {
+            "en": "Even if it rains, I have a raincoat and boots, so I'll be fine.",
+            "ja": "雨の日の服とくつを準備しました",
+            "ms": "Walaupun hujan, saya ada baju hujan dan but getah, jadi tidak apa."
+          }
+        },
+        {
+          "text": "{夜|よる} {遅|おそ}く なって‿も、{流|なが}れ{星|ぼし}‿を {待|ま}ちます。",
+          "meaning": {
+            "en": "Even if it gets late, I'll wait for a shooting star.",
+            "ja": "空を走る光が見たいです",
+            "ms": "Walaupun lewat malam, saya akan tunggu tahi bintang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x14-f06",
+      "pattern": "___に {行|い}きます。",
+      "decoys": [
+        "まで"
+      ],
+      "sentences": [
+        {
+          "text": "{夏|なつ}‿に なったら、{川|かわ}‿へ {蛍|ほたる}‿を {見|み}‿に {行|い}きます。",
+          "meaning": {
+            "en": "When summer comes, we go to the river to see the fireflies.",
+            "ja": "夜に光る虫を楽しみます",
+            "ms": "Apabila musim panas tiba, kami ke sungai untuk melihat kelip-kelip."
+          }
+        },
+        {
+          "text": "{春|はる}‿は みんな‿で {花見|はなみ}‿に {行|い}きます。",
+          "meaning": {
+            "en": "In spring we all go to see the cherry blossom.",
+            "ja": "桜の下で、お弁当を食べます",
+            "ms": "Pada musim bunga, kami semua pergi melihat bunga sakura."
+          }
+        },
+        {
+          "text": "{今晩|こんばん}‿は {満月|まんげつ}‿なので、{公園|こうえん}‿へ {月見|つきみ}‿に {行|い}きます。",
+          "meaning": {
+            "en": "There's a full moon tonight, so we're going to the park to look at it.",
+            "ja": "丸い月がきれいな、秋の夜です",
+            "ms": "Malam ini bulan purnama, jadi kami ke taman untuk melihatnya."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Will it rain on the campers?",
+      "ja": "キャンプは大丈夫？",
+      "ms": "Hujankah semasa berkhemah?"
+    },
+    "lines": [
+      {
+        "id": "ja-x14-s01",
+        "speaker": "{田中|たなか}",
+        "text": "アイナさん、{土曜日|どようび}‿の キャンプ、{楽|たの}しみ‿ですね。",
+        "meaning": {
+          "en": "Aina, I'm looking forward to camping on Saturday.",
+          "ms": "Aina, tak sabar rasanya nak berkhemah hari Sabtu ini."
+        }
+      },
+      {
+        "id": "ja-x14-s02",
+        "speaker": "アイナ",
+        "text": "はい！ でも、{天気予報|てんきよほう}‿では {雨|あめ}‿です。どう します‿か。",
+        "meaning": {
+          "en": "Yes! But the forecast says rain. What shall we do?",
+          "ms": "Ya! Tapi ramalan cuaca kata hujan. Macam mana?"
+        },
+        "wrong": [
+          {
+            "text": "はい！ でも、{天気予報|てんきよほう}‿では {晴|は}れ‿です。どう します‿か。",
+            "why": {
+              "en": "If the forecast is good, there is no “but” and nothing to decide.",
+              "ja": "晴れなら「でも」は合いません。心配もいりません。",
+              "ms": "Kalau cuaca cerah, tiada “tetapi” dan tiada masalah."
+            }
+          },
+          {
+            "text": "はい！ でも、{天気予報|てんきよほう}‿では {満月|まんげつ}‿です。{雨宿|あまやど}りしましょう。",
+            "why": {
+              "en": "You shelter from rain, not from a full moon.",
+              "ja": "満月のときに、雨宿りはしません。",
+              "ms": "Kita berteduh daripada hujan, bukan bulan purnama."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x14-s03",
+        "speaker": "{田中|たなか}",
+        "text": "{小雨|こさめ}‿だったら、{行|い}く つもり‿です。{大|おお}きい テント‿が あります。",
+        "meaning": {
+          "en": "If it's only drizzle, I still plan to go. I have a big tent.",
+          "ms": "Kalau hujan renyai sahaja, saya tetap pergi. Saya ada khemah besar."
+        }
+      },
+      {
+        "id": "ja-x14-s04",
+        "speaker": "アイナ",
+        "text": "そうです‿か。じゃあ、わたし‿は レインコート‿を {持|も}って{行|い}きます。",
+        "meaning": {
+          "en": "I see. Then I'll take a raincoat.",
+          "ms": "Begitu. Kalau begitu, saya bawa baju hujan."
+        },
+        "wrong": [
+          {
+            "text": "そうです‿か。じゃあ、わたし‿は {日傘|ひがさ}‿を {持|も}って{行|い}きます。",
+            "why": {
+              "en": "A parasol is for strong sun. They are talking about rain.",
+              "ja": "日傘は太陽の光が強い日に使います。雨の話です。",
+              "ms": "Payung matahari untuk hari panas terik. Mereka bercakap tentang hujan."
+            }
+          },
+          {
+            "text": "そうです‿か。じゃあ、わたし‿は {大雪|おおゆき}‿を {持|も}って{行|い}きます。",
+            "why": {
+              "en": "You can't pack heavy snow.",
+              "ja": "大雪は持って行くことができません。",
+              "ms": "Salji lebat tidak boleh dibawa."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x14-s05",
+        "speaker": "{田中|たなか}",
+        "text": "{長靴|ながぐつ}‿も あった ほう‿が いい‿ですよ。{夜|よる}‿は {川|かわ}‿へ {蛍|ほたる}‿を {見|み}‿に {行|い}きます‿から。",
+        "meaning": {
+          "en": "You'd better have rain boots too. We're going to the river at night to see the fireflies.",
+          "ms": "Lebih baik bawa but getah juga. Malam nanti kita ke sungai melihat kelip-kelip."
+        }
+      },
+      {
+        "id": "ja-x14-s06",
+        "speaker": "アイナ",
+        "text": "{蛍|ほたる}‿ですか！ {見|み}た こと‿が ありません。{楽|たの}しみ‿です。",
+        "meaning": {
+          "en": "Fireflies! I've never seen any. I can't wait.",
+          "ms": "Kelip-kelip! Saya tidak pernah melihatnya. Tak sabar rasanya."
+        },
+        "wrong": [
+          {
+            "text": "{蛍|ほたる}‿ですか！ とても おいしい‿ですね。{楽|たの}しみ‿です。",
+            "why": {
+              "en": "A firefly is an insect that glows. You look at it.",
+              "ja": "蛍は光る虫です。食べ物ではありません。",
+              "ms": "Kelip-kelip ialah serangga yang bercahaya, bukan makanan."
+            }
+          },
+          {
+            "text": "{蛍|ほたる}‿ですか！ {見|み}る こと‿が ありません。{楽|たの}しみ‿です。",
+            "why": {
+              "en": "For experience, use the た form: {見|み}た ことが ありません.",
+              "ja": "経験は「見たことがありません」と言います。",
+              "ms": "Untuk pengalaman, guna bentuk た: {見|み}た ことが ありません."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x14-s07",
+        "speaker": "{田中|たなか}",
+        "text": "{雨|あめ}‿が やんだら、{流|なが}れ{星|ぼし}‿も {出|で}る‿かもしれません。",
+        "meaning": {
+          "en": "If the rain stops, there might be shooting stars too.",
+          "ms": "Kalau hujan berhenti, mungkin ada tahi bintang juga."
+        }
+      },
+      {
+        "id": "ja-x14-s08",
+        "speaker": "アイナ",
+        "text": "すごい‿ですね。{晩|ばん}ごはん‿は どう します‿か。",
+        "meaning": {
+          "en": "Wow. What about dinner?",
+          "ms": "Hebatnya. Makan malam macam mana?"
+        }
+      },
+      {
+        "id": "ja-x14-s09",
+        "speaker": "{田中|たなか}",
+        "text": "バーベキュー‿の つもり‿です。でも、{雨|あめ}‿が {強|つよ}かったら…。",
+        "meaning": {
+          "en": "I'm planning a barbecue. But if the rain is heavy…",
+          "ms": "Saya bercadang buat barbeku. Tapi kalau hujan lebat…"
+        }
+      },
+      {
+        "id": "ja-x14-s10",
+        "speaker": "アイナ",
+        "text": "{大丈夫|だいじょうぶ}‿ですよ。{雨|あめ}‿が {降|ふ}って‿も、テント‿の {中|なか}‿で お{弁当|べんとう}‿を {食|た}べましょう。",
+        "meaning": {
+          "en": "Don't worry. Even if it rains, we can have packed food in the tent.",
+          "ms": "Jangan risau. Walaupun hujan, kita makan bekal di dalam khemah."
+        },
+        "wrong": [
+          {
+            "text": "{大丈夫|だいじょうぶ}‿ですよ。{雨|あめ}‿が {降|ふ}ったら、{外|そと}‿で バーベキュー‿を しましょう。",
+            "why": {
+              "en": "Nobody barbecues outside in heavy rain.",
+              "ja": "強い雨の日に、外で肉を焼くことはできません。",
+              "ms": "Tiada orang berbarbeku di luar semasa hujan lebat."
+            }
+          },
+          {
+            "text": "{大丈夫|だいじょうぶ}‿ですよ。{雨|あめ}‿が {降|ふ}って‿も、テント‿を {食|た}べましょう。",
+            "why": {
+              "en": "A tent is for sleeping in.",
+              "ja": "テントは中で寝る物です。食べられません。",
+              "ms": "Khemah untuk tidur, bukan untuk dimakan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x14-s11",
+        "speaker": "{田中|たなか}",
+        "text": "いい‿ですね。やっぱり {楽|たの}しみ‿です。",
+        "meaning": {
+          "en": "Good idea. I'm looking forward to it after all.",
+          "ms": "Bagus juga. Memang tak sabar rasanya."
+        }
+      }
+    ]
+  }
+}

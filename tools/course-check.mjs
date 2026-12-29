@@ -274,7 +274,7 @@ export function stretchProblems(lang, rules, stages, packs, homes, checker, root
         if (sentences.has(flat(s.text))) out.push(`${f}: «${s.text}» is there twice`);
         sentences.add(flat(s.text));
         if (flat(s.meaning[lang] ?? '') === flat(s.text)) out.push(`${f}: ${p.id} «${s.text}»: its ${lang} meaning is the sentence itself; give the situation`);
-        const tiles = s.text.split(/\s+/).map(flat);
+        const tiles = s.text.split(/[\s‿]+|(?<=[。、？！])/).map(flat);
         for (const d of p.decoys) {
           if (tiles.includes(flat(d))) out.push(`${f}: ${p.id} decoy «${d}» is a tile of «${s.text}»`);
           const miss = gate.unknown(d, x.chapter);

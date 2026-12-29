@@ -1,0 +1,613 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "stretch",
+  "id": "x03",
+  "chapter": 3,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "いくら‿ですか",
+    "ja": "数とお金",
+    "ms": "Nombor dan wang"
+  },
+  "cards": [
+    {
+      "id": "ja-x03-001",
+      "text": "{税込|ぜいこ}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "with tax included",
+        "ja": "値段の中に、税金も入っていること",
+        "ms": "termasuk cukai"
+      }
+    },
+    {
+      "id": "ja-x03-002",
+      "text": "{桁|けた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "digit (of a number)",
+        "ja": "数字がいくつ並ぶか。「100」は三つ",
+        "ms": "digit"
+      }
+    },
+    {
+      "id": "ja-x03-003",
+      "text": "{両替|りょうがえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "changing money",
+        "ja": "円をリンギットなどに変えること",
+        "ms": "pertukaran wang"
+      },
+      "note": {
+        "en": "Add します: {両替|りょうがえ}します.",
+        "ja": "「両替します」と使います。",
+        "ms": "Tambah します: {両替|りょうがえ}します."
+      }
+    },
+    {
+      "id": "ja-x03-004",
+      "text": "{消費税|しょうひぜい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sales tax",
+        "ja": "物を買うときに、値段といっしょに払う税金",
+        "ms": "cukai jualan"
+      }
+    },
+    {
+      "id": "ja-x03-005",
+      "text": "{割|わ}り{勘|かん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "splitting the bill",
+        "ja": "食事のお金を、人の数で分けて払うこと",
+        "ms": "bayar asing-asing, kongsi bil"
+      }
+    },
+    {
+      "id": "ja-x03-006",
+      "text": "{自動販売機|じどうはんばいき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "vending machine",
+        "ja": "お金を入れてボタンを押すと、飲み物などが出る機械",
+        "ms": "mesin layan diri"
+      }
+    },
+    {
+      "id": "ja-x03-007",
+      "text": "{本屋|ほんや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bookshop",
+        "ja": "本を売る店",
+        "ms": "kedai buku"
+      }
+    },
+    {
+      "id": "ja-x03-008",
+      "text": "{花屋|はなや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "flower shop",
+        "ja": "花を売る店",
+        "ms": "kedai bunga"
+      }
+    },
+    {
+      "id": "ja-x03-009",
+      "text": "パン{屋|や}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bakery",
+        "ja": "パンを作って売る店",
+        "ms": "kedai roti"
+      }
+    },
+    {
+      "id": "ja-x03-010",
+      "text": "{八百屋|やおや}",
+      "pos": "noun",
+      "meaning": {
+        "en": "greengrocer's",
+        "ja": "野菜や果物を売る店",
+        "ms": "kedai sayur"
+      }
+    },
+    {
+      "id": "ja-x03-011",
+      "text": "{切手|きって}",
+      "pos": "noun",
+      "meaning": {
+        "en": "postage stamp",
+        "ja": "手紙にはる、小さい紙。お金のかわりになります",
+        "ms": "setem"
+      }
+    },
+    {
+      "id": "ja-x03-012",
+      "text": "{葉書|はがき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "postcard",
+        "ja": "封筒に入れないで送る、一枚の手紙",
+        "ms": "poskad"
+      }
+    },
+    {
+      "id": "ja-x03-013",
+      "text": "はさみ",
+      "pos": "noun",
+      "meaning": {
+        "en": "scissors",
+        "ja": "紙などを切る道具",
+        "ms": "gunting"
+      }
+    },
+    {
+      "id": "ja-x03-014",
+      "text": "{消|け}しゴム",
+      "pos": "noun",
+      "meaning": {
+        "en": "eraser",
+        "ja": "えんぴつの字を消す物",
+        "ms": "pemadam"
+      }
+    },
+    {
+      "id": "ja-x03-015",
+      "text": "{定規|じょうぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ruler",
+        "ja": "まっすぐな線を引く道具。長さもわかります",
+        "ms": "pembaris"
+      }
+    },
+    {
+      "id": "ja-x03-016",
+      "text": "{手帳|てちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pocket diary, planner",
+        "ja": "予定などを書く、小さいノート",
+        "ms": "diari poket, buku perancang"
+      }
+    },
+    {
+      "id": "ja-x03-017",
+      "text": "{電卓|でんたく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "calculator",
+        "ja": "計算をする、小さい機械",
+        "ms": "kalkulator"
+      }
+    },
+    {
+      "id": "ja-x03-018",
+      "text": "{乾電池|かんでんち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "battery (AA, AAA)",
+        "ja": "時計やリモコンに入れる、小さい電気のもと",
+        "ms": "bateri"
+      }
+    },
+    {
+      "id": "ja-x03-019",
+      "text": "{赤|あか}ん{坊|ぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "baby",
+        "ja": "生まれて間もない子ども",
+        "ms": "bayi"
+      }
+    },
+    {
+      "id": "ja-x03-020",
+      "text": "{一人|ひとり}っ{子|こ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "only child",
+        "ja": "兄弟がいない子ども",
+        "ms": "anak tunggal"
+      }
+    },
+    {
+      "id": "ja-x03-021",
+      "text": "お{買|か}い{得|どく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "a good buy, a bargain",
+        "ja": "品物がいいのに値段が安いこと",
+        "ms": "harga berbaloi, tawaran murah"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-x03-f01",
+      "pattern": "___は ___{円|えん}です。",
+      "decoys": [
+        "に"
+      ],
+      "sentences": [
+        {
+          "text": "この {電卓|でんたく}‿は {千円|せんえん}‿です。",
+          "meaning": {
+            "en": "This calculator is 1,000 yen.",
+            "ja": "計算の機械の値段を言います",
+            "ms": "Kalkulator ini 1,000 yen."
+          }
+        },
+        {
+          "text": "{切手|きって}‿と {葉書|はがき}‿は {全部|ぜんぶ}‿で {八百円|はっぴゃくえん}‿です。",
+          "meaning": {
+            "en": "The stamps and postcards are 800 yen in all.",
+            "ja": "手紙の物を買います。店員が合計を言います",
+            "ms": "Setem dan poskad itu semuanya 800 yen."
+          }
+        },
+        {
+          "text": "{消費税|しょうひぜい}‿は {二百円|にひゃくえん}‿です。",
+          "meaning": {
+            "en": "The sales tax is 200 yen.",
+            "ja": "値段のほかに払うお金です",
+            "ms": "Cukai jualannya 200 yen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x03-f02",
+      "pattern": "___と ___を ください。",
+      "decoys": [
+        "は"
+      ],
+      "sentences": [
+        {
+          "text": "はさみ‿と {定規|じょうぎ}‿を ください。",
+          "meaning": {
+            "en": "Scissors and a ruler, please.",
+            "ja": "紙を切る物と、線を引く物を買います",
+            "ms": "Tolong beri gunting dan pembaris."
+          }
+        },
+        {
+          "text": "{消|け}しゴム‿と ペン‿を ください。",
+          "meaning": {
+            "en": "An eraser and a pen, please.",
+            "ja": "字を消す物と、書く物を買います",
+            "ms": "Tolong beri pemadam dan pen."
+          }
+        },
+        {
+          "text": "この {手帳|てちょう}‿と {乾電池|かんでんち}‿を ください。",
+          "meaning": {
+            "en": "This planner and batteries, please.",
+            "ja": "予定を書く物と、時計に入れる物を買います",
+            "ms": "Tolong beri diari ini dan bateri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x03-f03",
+      "pattern": "___は どこですか。",
+      "decoys": [
+        "が"
+      ],
+      "sentences": [
+        {
+          "text": "すみません、{八百屋|やおや}‿は どこ‿ですか。",
+          "meaning": {
+            "en": "Excuse me, where is the greengrocer's?",
+            "ja": "野菜を買いたいです",
+            "ms": "Maaf, kedai sayur di mana?"
+          }
+        },
+        {
+          "text": "すみません、{自動販売機|じどうはんばいき}‿は どこ‿ですか。",
+          "meaning": {
+            "en": "Excuse me, where is the vending machine?",
+            "ja": "ボタンを押して、飲み物を買いたいです",
+            "ms": "Maaf, mesin layan diri di mana?"
+          }
+        },
+        {
+          "text": "{花屋|はなや}‿と {本屋|ほんや}‿は どこ‿ですか。",
+          "meaning": {
+            "en": "Where are the flower shop and the bookshop?",
+            "ja": "店を二つ探しています",
+            "ms": "Kedai bunga dan kedai buku di mana?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x03-f04",
+      "pattern": "___は {何歳|なんさい}ですか。/ ___{歳|さい}です。",
+      "decoys": [
+        "を"
+      ],
+      "sentences": [
+        {
+          "text": "{赤|あか}ん{坊|ぼう}‿は ゼロ{歳|さい}‿です。",
+          "meaning": {
+            "en": "The baby is under one year old.",
+            "ja": "生まれて間もない子どもの話です",
+            "ms": "Bayi itu belum setahun."
+          }
+        },
+        {
+          "text": "{娘|むすめ}‿は {五歳|ごさい}‿です。{一人|ひとり}っ{子|こ}‿です。",
+          "meaning": {
+            "en": "My daughter is five. She's an only child.",
+            "ja": "子どもは一人だけです",
+            "ms": "Anak perempuan saya lima tahun. Dia anak tunggal."
+          }
+        },
+        {
+          "text": "パン{屋|や}‿の {店員|てんいん}さん‿は {何歳|なんさい}‿ですか。",
+          "meaning": {
+            "en": "How old is the assistant at the bakery?",
+            "ja": "若く見える人について聞きます",
+            "ms": "Berapa umur pekerja kedai roti itu?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x03-f05",
+      "pattern": "___で お{願|ねが}いします。",
+      "decoys": [
+        "が"
+      ],
+      "sentences": [
+        {
+          "text": "{割|わ}り{勘|かん}‿で お{願|ねが}いします。",
+          "meaning": {
+            "en": "We'd like to split the bill, please.",
+            "ja": "食事のお金を、みんなで分けて払います",
+            "ms": "Kami mahu bayar asing-asing."
+          }
+        },
+        {
+          "text": "{両替|りょうがえ}‿は この カード‿で お{願|ねが}いします。",
+          "meaning": {
+            "en": "I'd like to change money with this card, please.",
+            "ja": "外国のお金がほしいです。現金はありません",
+            "ms": "Saya mahu tukar wang dengan kad ini."
+          }
+        },
+        {
+          "text": "{全部|ぜんぶ} {現金|げんきん}‿で お{願|ねが}いします。レシート‿を ください。",
+          "meaning": {
+            "en": "All in cash, please. And a receipt.",
+            "ja": "お札を出します。紙もほしいです",
+            "ms": "Semuanya tunai. Tolong beri resit."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-x03-f06",
+      "pattern": "___は ___ですね。",
+      "decoys": [
+        "ください"
+      ],
+      "sentences": [
+        {
+          "text": "この かばん‿は お{買|か}い{得|どく}‿ですね。",
+          "meaning": {
+            "en": "This bag is a good buy, isn't it?",
+            "ja": "安くていいかばんです",
+            "ms": "Beg ini memang berbaloi, kan?"
+          }
+        },
+        {
+          "text": "{税込|ぜいこ}み‿で {千円|せんえん}‿ですね。",
+          "meaning": {
+            "en": "That's 1,000 yen with tax, isn't it?",
+            "ja": "税金も入った値段か、確かめます",
+            "ms": "Seribu yen termasuk cukai, ya?"
+          }
+        },
+        {
+          "text": "この {番号|ばんごう}‿は {三|さん}{桁|けた}‿ですね。",
+          "meaning": {
+            "en": "This number has three digits, doesn't it?",
+            "ja": "数字がいくつあるか、確かめます",
+            "ms": "Nombor ini tiga digit, ya?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the stationery counter",
+      "ja": "文房具の売り場で",
+      "ms": "Di kaunter alat tulis"
+    },
+    "lines": [
+      {
+        "id": "ja-x03-s01",
+        "speaker": "{店員|てんいん}",
+        "text": "こんにちは。どうぞ。",
+        "meaning": {
+          "en": "Hello. How can I help?",
+          "ms": "Selamat tengah hari. Boleh saya bantu?"
+        }
+      },
+      {
+        "id": "ja-x03-s02",
+        "speaker": "ラジ",
+        "text": "すみません。{手帳|てちょう}‿は どこ‿ですか。",
+        "meaning": {
+          "en": "Excuse me, where are the planners?",
+          "ms": "Maaf, diari di mana?"
+        }
+      },
+      {
+        "id": "ja-x03-s03",
+        "speaker": "{店員|てんいん}",
+        "text": "こちら‿です。この {手帳|てちょう}‿は お{買|か}い{得|どく}‿です。{五百円|ごひゃくえん}‿です。",
+        "meaning": {
+          "en": "Over here. This one is a good buy. It's 500 yen.",
+          "ms": "Di sini. Yang ini berbaloi. 500 yen."
+        }
+      },
+      {
+        "id": "ja-x03-s04",
+        "speaker": "ラジ",
+        "text": "{安|やす}い‿ですね。じゃあ、それ‿を ください。",
+        "meaning": {
+          "en": "That's cheap. I'll take it, please.",
+          "ms": "Murahnya. Kalau begitu, saya ambil yang itu."
+        },
+        "wrong": [
+          {
+            "text": "{高|たか}い‿ですね。じゃあ、それ‿を ください。",
+            "why": {
+              "en": "It is a good buy at 500 yen, so “expensive” does not fit.",
+              "ja": "お買い得なので、「高い」は合いません。",
+              "ms": "Harganya berbaloi, jadi “mahal” tidak sesuai."
+            }
+          },
+          {
+            "text": "{安|やす}い‿ですね。じゃあ、それ‿が ください。",
+            "why": {
+              "en": "ください takes を: それを ください.",
+              "ja": "「ください」の前は「を」です。",
+              "ms": "ください mengambil を: それを ください."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x03-s05",
+        "speaker": "{店員|てんいん}",
+        "text": "ありがとうございます。{消|け}しゴム‿も どうぞ。",
+        "meaning": {
+          "en": "Thank you. Would you like an eraser too?",
+          "ms": "Terima kasih. Pemadam juga?"
+        }
+      },
+      {
+        "id": "ja-x03-s06",
+        "speaker": "ラジ",
+        "text": "いいえ。はさみ‿は いくら‿ですか。",
+        "meaning": {
+          "en": "No, thank you. How much are the scissors?",
+          "ms": "Tidak, terima kasih. Gunting ini berapa?"
+        },
+        "wrong": [
+          {
+            "text": "いいえ。はさみ‿は {何歳|なんさい}‿ですか。",
+            "why": {
+              "en": "{何歳|なんさい} asks how old a person is. For a price: いくら.",
+              "ja": "「何歳」は人の年を聞きます。値段は「いくら」です。",
+              "ms": "{何歳|なんさい} bertanya umur orang. Untuk harga: いくら."
+            }
+          },
+          {
+            "text": "いいえ。はさみ‿は どこ‿ですか。{八百円|はっぴゃくえん}‿です。",
+            "why": {
+              "en": "Asking where they are and then naming the price yourself makes no sense.",
+              "ja": "場所を聞いて、自分で値段を言っています。",
+              "ms": "Dia bertanya tempat, kemudian menyebut harganya sendiri."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x03-s07",
+        "speaker": "{店員|てんいん}",
+        "text": "{千円|せんえん}‿です。{全部|ぜんぶ}‿で {千五百円|せんごひゃくえん}‿です。",
+        "meaning": {
+          "en": "1,000 yen. That's 1,500 yen in all.",
+          "ms": "1,000 yen. Semuanya 1,500 yen."
+        }
+      },
+      {
+        "id": "ja-x03-s08",
+        "speaker": "ラジ",
+        "text": "カード‿で お{願|ねが}いします。",
+        "meaning": {
+          "en": "By card, please.",
+          "ms": "Dengan kad, ya."
+        },
+        "wrong": [
+          {
+            "text": "{割|わ}り{勘|かん}‿で お{願|ねが}いします。",
+            "why": {
+              "en": "You split a bill with friends. Raj is shopping alone.",
+              "ja": "割り勘は友だちと分けて払うことです。ラジさんは一人です。",
+              "ms": "Kongsi bil adalah dengan kawan. Raj membeli seorang diri."
+            }
+          },
+          {
+            "text": "{切手|きって}‿で お{願|ねが}いします。",
+            "why": {
+              "en": "You can't pay with a stamp.",
+              "ja": "切手では払えません。",
+              "ms": "Setem tidak boleh digunakan untuk membayar."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x03-s09",
+        "speaker": "{店員|てんいん}",
+        "text": "はい、カード‿ですね。レシート‿です。",
+        "meaning": {
+          "en": "By card, certainly. Here's your receipt.",
+          "ms": "Baik, dengan kad. Ini resitnya."
+        }
+      },
+      {
+        "id": "ja-x03-s10",
+        "speaker": "ラジ",
+        "text": "どうも。すみません、{花屋|はなや}‿は どこ‿ですか。",
+        "meaning": {
+          "en": "Thanks. Excuse me, where is the flower shop?",
+          "ms": "Terima kasih. Maaf, kedai bunga di mana?"
+        },
+        "wrong": [
+          {
+            "text": "どうも。すみません、{花屋|はなや}‿は {何番|なんばん}‿ですか。{電話|でんわ}‿です。",
+            "why": {
+              "en": "The assistant can show you where the shop is; you have not asked for a phone number.",
+              "ja": "場所を聞きたいときは「どこですか」と言います。",
+              "ms": "Untuk bertanya tempat, guna どこですか."
+            }
+          },
+          {
+            "text": "どうも。すみません、{花屋|はなや}‿を ください。",
+            "why": {
+              "en": "That asks to buy the flower shop itself!",
+              "ja": "「花屋の店を買いたい」という意味になります。",
+              "ms": "Itu bermaksud hendak membeli kedai bunga itu!"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-x03-s11",
+        "speaker": "{店員|てんいん}",
+        "text": "あれ‿です。あ‿の {店|みせ}‿です。",
+        "meaning": {
+          "en": "That's it. That shop over there.",
+          "ms": "Yang itu. Kedai di sana itu."
+        }
+      }
+    ]
+  }
+}
