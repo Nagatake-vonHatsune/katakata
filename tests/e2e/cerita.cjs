@@ -1,7 +1,8 @@
 // End-to-end: the stories (#/cerita, src/views/cerita.ts), from the Home tile and from a chapter page.
 // Covers: the list with every story, a story's lines and their meanings (one, then all), the chapter's words, the listen view, a wrong and
 // the right answers with the page staying where it is, the finished story saved with its best score and nothing else in the saved state
-// changed, the next story, the three interface languages, every story of every open course opening whole, and an unknown story.
+// changed, the next story, the three interface languages, every story of every course opening whole (the Japanese
+// ones in teacher mode), and an unknown story.
 // Phone-size screenshots go to docs/cerita/ (or CERITA_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/cerita.cjs
 const { chromium, devices } = require('playwright');
@@ -26,21 +27,22 @@ function freshState(lang) {
   };
 }
 
-async function seed(page, state) {
+async function seed(page, state, teacher) {
   await page.goto(BASE);
   await page.evaluate(
-    (s) =>
+    ([s, tp]) =>
       new Promise((resolve, reject) => {
         const req = indexedDB.open('katakata', 1);
         req.onupgradeneeded = () => req.result.createObjectStore('kv');
         req.onsuccess = () => {
           const tx = req.result.transaction('kv', 'readwrite');
           tx.objectStore('kv').put(s, 'state');
+          if (tp) tx.objectStore('kv').put(tp, 'teacher');
           tx.oncomplete = () => resolve();
           tx.onerror = () => reject(tx.error);
         };
       }),
-    state,
+    [state, teacher],
   );
   await page.reload();
 }
@@ -162,6 +164,27 @@ const SAY = { en: { tile: 'Stories', next: 'Next story' }, ja: { tile: 'お話',
       assert(text.includes(s.title.text) && !/undefined|[{}]/.test(text), `${lang} ${s.id}: «${s.title.text}»`);
     }
     if (STORIES(lang).length) await shot(`last-${lang}`, { fullPage: true });
+  }
+
+  // the Japanese course, in teacher mode only: every story opens whole, with small kana over the kanji and nothing off the side
+  await seed(page, freshState('en'), { on: true });
+  await page.goto(BASE + '#/ja/cerita');
+  await page.waitForSelector('.screen.cerita-list');
+  const ja = STORIES('ja');
+  assert((await page.locator('.cerita-item').count()) === ja.length, `ja: the list has all ${ja.length} stories`);
+  await shot('list-course-ja', { fullPage: true });
+  for (const s of ja) {
+    await page.goto(`${BASE}#/ja/cerita/${s.id}`);
+    await page.waitForSelector(`.screen.cerita[data-story="${s.id}"] .cerita-line`);
+    const seen = await page.evaluate(() => {
+      const el = document.querySelector('.screen.cerita').cloneNode(true);
+      el.querySelectorAll('rt, rp').forEach((x) => x.remove());
+      return { text: el.textContent, ruby: document.querySelectorAll('.cerita-line ruby').length, over: document.documentElement.scrollWidth - document.documentElement.clientWidth };
+    });
+    const title = s.title.text.replace(/\{([^{}|]+)\|[^{}|]+\}/g, '$1').replaceAll('‿', '');
+    assert(seen.text.includes(title) && !/undefined|[{}|‿]/.test(seen.text), `ja ${s.id}: «${title}»`);
+    assert(seen.ruby > 3 && seen.over <= 0, `ja ${s.id}: small kana over the kanji, nothing runs off the side`);
+    if (s.chapter === 1 || s.chapter === 15) await shot(`story-course-ja-${s.id}`, { fullPage: true });
   }
 
   await page.goto(BASE + '#/cerita/c99');
