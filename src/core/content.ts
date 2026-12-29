@@ -1,4 +1,5 @@
 import { packs as livePacks } from 'virtual:katakata-content';
+import sharedCards from '../../content/bridge/shared-cards.json';
 import { chapterOpen, course, DEFAULT_COURSE, setCourseId, type Course } from './course';
 import type { Lang } from './i18n';
 import { plain } from './ja';
@@ -27,6 +28,11 @@ export interface Content {
   lines: Map<string, LineRef>;
   /** Dunia cards that recycle a live Kelas word share that word's schedule. */
   alias: Map<string, string>;
+  /**
+   * Words of a Dunia scene that a chapter from 19 on also teaches (chapter card -> scene). A learner meets them early, in the scene, so
+   * knowing one says nothing about the chapter the learner has reached (progress.ts, session.ts).
+   */
+  sceneHome: Map<string, string>;
   /** The order new words are introduced in. */
   path: string[];
   sceneName(sceneId: string, lang: Lang): string;
@@ -65,6 +71,9 @@ export function buildContent(allPacks: Pack[], open: (chapter: number) => boolea
       if (k) alias.set(c.id, k);
       if (k && !cards.has(k)) cards.set(k, { ...c, id: k });
     }
+  const later = new Set(Object.values(sharedCards as Record<string, string>));
+  const sceneHome = new Map<string, string>();
+  for (const s of scenes) for (const c of s.cards) if (later.has(alias.get(c.id) ?? '') && !sceneHome.has(alias.get(c.id)!)) sceneHome.set(alias.get(c.id)!, c.scene);
 
   // Learning path: each chapter's core words, then its primed scene, then the
   // rest of the chapter. Live scenes whose chapter is not live come last.
@@ -102,6 +111,7 @@ export function buildContent(allPacks: Pack[], open: (chapter: number) => boolea
     frames,
     lines,
     alias,
+    sceneHome,
     path,
     sceneName(sceneId, lang) {
       if (sceneId.startsWith('kelas-')) {

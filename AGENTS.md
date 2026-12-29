@@ -17,7 +17,8 @@
 6. **No new ledger rows without Sam.** If a word you need has no ledger row, or its row is placed in a later chapter, rewrite the
    line or list the word for Sam (and Claude) in your report. The ledger sheet is Sam's.
 7. **Malay is Malaysian standard as in Kamus Dewan, never Indonesian.** Standard forms first, spoken forms marked. Japanese is a
-   draft until a native speaker has reviewed it (`ja_review: "pending"`).
+   draft until a native speaker has reviewed it (`ja_review: "pending"`). A draft is still open to students: never lock a course or a
+   chapter behind teacher mode (Sam, 29 Dec 2026: «no need teacher mode lock let it be open keep this as a standing rule»).
 8. **Before you push:** `npm run check`, then the e2e scripts listed in HANDOFF.md ("Checks") against `npx vite preview --port 4173`.
    Do not commit regenerated screenshots unless the screen they show changed.
 9. Free, offline, no accounts, no analytics, no runtime services. Class runs and the Guru area never read or write learner data.

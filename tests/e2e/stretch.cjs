@@ -37,7 +37,7 @@ const replyIds = (n) => kelas[n].scenario.lines.slice(1).map((l) => l.id);
 const passed = (n) => ({ best: replyIds(n).length, total: replyIds(n).length, plays: 1, last: '2026-11-10T00:00:00Z' });
 // The first chapter from 10 on with no ⚡ pack: "⚡ soon" once its flames are lit. Build B2 (17 Nov 2026) gives every chapter
 // a ⚡ pack, so then there is none, and chapter 18 (LIT) is lit instead: it shows a real ⚡ chip, and no row shows "⚡ soon".
-// Of the chapters a learner sees: the Malay ones from 19 on show in teacher mode only (src/core/course.ts, `openTo`).
+// Of chapters 1 to 18: the ones from 19 on have no ⚡ stage.
 const SOON = Object.keys(kelas).map(Number).find((n) => n >= 10 && n <= 18 && !stretch.some((x) => x.chapter === n));
 const LIT = SOON ?? 18;
 

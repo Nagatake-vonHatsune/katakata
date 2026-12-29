@@ -1,8 +1,7 @@
 // End-to-end: the stories (#/cerita, src/views/cerita.ts), from the Home tile and from a chapter page.
 // Covers: the list with every story, a story's lines and their meanings (one, then all), the chapter's words, the listen view, a wrong and
 // the right answers with the page staying where it is, the finished story saved with its best score and nothing else in the saved state
-// changed, the next story, the three interface languages, every story of every course opening whole (the Japanese
-// ones in teacher mode), and an unknown story.
+// changed, the next story, the three interface languages, every story of every course opening whole for a student, and an unknown story.
 // Phone-size screenshots go to docs/cerita/ (or CERITA_SHOT_DIR).
 // Run against a preview server: npx vite build && npx vite preview --port 4173, then node tests/e2e/cerita.cjs
 const { chromium, devices } = require('playwright');
@@ -73,9 +72,7 @@ const SAY = { en: { tile: 'Stories', next: 'Next story' }, ja: { tile: 'お話',
   const errors = [];
   page.on('pageerror', (e) => errors.push(String(e)));
   const shot = (name, opts = {}) => page.screenshot({ path: path.join(OUT, name + '.png'), ...opts });
-  // A student's Malay course ends at chapter 18; the stories after it are in teacher mode, like their chapters (src/core/course.ts, openTo).
-  const later = STORIES('ms').filter((s) => s.chapter > 18);
-  const ms = STORIES('ms').filter((s) => s.chapter <= 18);
+  const ms = STORIES('ms');
   const s4 = ms.find((s) => s.chapter === 4);
   const lineCount = s4.parts.reduce((n, p) => n + p.lines.length, 0);
 
@@ -169,18 +166,9 @@ const SAY = { en: { tile: 'Stories', next: 'Next story' }, ja: { tile: 'お話',
   };
   await opensWhole('ms', '', ms);
   await opensWhole('en', 'en/', STORIES('en'));
-  if (later.length) {
-    await page.goto(`${BASE}#/cerita/${later[0].id}`);
-    await page.waitForSelector('.chapter-closed .course-turn-on');
-    assert((await page.locator('.cerita-line').count()) === 0, `a student who opens Malay ${later[0].id} is told that the chapter is in teacher mode`);
-  }
 
-  // the Japanese course, in teacher mode only: every story opens whole, with small kana over the kanji and nothing off the side
-  await seed(page, freshState('en'), { on: true });
-  await page.goto(BASE + '#/cerita');
-  await page.waitForSelector('.screen.cerita-list');
-  assert((await page.locator('.cerita-item').count()) === ms.length + later.length, `teacher mode: the Malay list has all ${ms.length + later.length} stories`);
-  await opensWhole('ms', '', later);
+  // the Japanese course: every story opens whole for a student, with small kana over the kanji and nothing off the side
+  await seed(page, freshState('en'));
   await page.goto(BASE + '#/ja/cerita');
   await page.waitForSelector('.screen.cerita-list');
   const ja = STORIES('ja');

@@ -70,7 +70,7 @@ const readState = (page) =>
   for (const [course, at, lang] of [['ms', '', 'en'], ['ms', '', 'ja'], ['en', 'en/', 'ms'], ['en', 'en/', 'en'], ['ja', 'ja/', 'en'], ['ja', 'ja/', 'ms']]) {
     const tag = `${course}-${lang}`;
     const say = (m) => `(${tag}) ${m}`;
-    await seed(page, freshState(lang), course === 'ja' ? { on: true } : null); // the Japanese course is in teacher mode only
+    await seed(page, freshState(lang), null);
     await page.waitForSelector('.home, .today');
     await page.goto(BASE + `#/${at}main`);
     await page.waitForSelector('.list-item');

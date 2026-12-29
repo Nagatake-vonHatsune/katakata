@@ -81,9 +81,9 @@ describe('marked Japanese text', () => {
 });
 
 describe('the Japanese course', () => {
-  it('is behind teacher mode, with its own addresses and its own progress', () => {
-    expect(courseInfo('ja').open).toBe(false);
-    expect([courseAvailable('ja', false), courseAvailable('ja', true)]).toEqual([false, true]);
+  it('is open to every learner, with its own addresses and its own progress', () => {
+    expect(courseInfo('ja').open).toBe(true); // Sam, 29 Dec 2026: «no need teacher mode lock let it be open»
+    expect([courseAvailable('ja', false), courseAvailable('ja', true)]).toEqual([true, true]);
     expect(readRoute('ja/latihan/c01/a', 'ms')).toEqual({ course: 'ja', route: 'latihan/c01/a', keep: false });
     expect(routeIn('ja', 'guru/1')).toBe('ja/guru/1');
     for (const id of [...japanese.cards.keys(), ...japanese.frames.keys(), ...japanese.lines.keys()]) expect(id.startsWith('ja-'), id).toBe(true);

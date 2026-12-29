@@ -11,7 +11,7 @@ import { nextStory, recordStory, shownText, STORIES, storiesFor, storyFor, story
 import { defaultState, migrate } from '../../src/core/state';
 import type { AppState } from '../../src/core/types';
 import { setTeacher } from '../../src/core/teacher';
-// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+// These tests cover every chapter, whether or not one is ever closed to students again (course.ts, `openTo`).
 void setTeacher({ on: true });
 
 

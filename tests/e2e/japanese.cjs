@@ -1,5 +1,5 @@
-// End-to-end: the Japanese course (Sam, 23 Dec 2026: «Proceed to address the gaps»). Teacher mode off: no switch, and #/ja offers to turn
-// teacher mode on. Teacher mode on: every chapter on disk opens with its own title, small kana over the kanji and romaji under a new word;
+// End-to-end: the Japanese course (Sam, 23 Dec 2026: «Proceed to address the gaps»). A student starts on Malay and opens the Japanese
+// course from the switch (Sam, 29 Dec 2026: «no need teacher mode lock let it be open»). Then every chapter on disk opens with its own title, small kana over the kanji and romaji under a new word;
 // the prep session, the dialogue (a wrong reply says why), the reading, every drill step, the class lesson, both booklets, the teacher page
 // and the timed test work; progress lands on Japanese cards only; no mark of the source text ever shows. Screenshots at 390×844 go to
 // docs/japanese/ (or JAPANESE_SHOT_DIR). Run against a preview server on 4173: node tests/e2e/japanese.cjs
@@ -95,14 +95,20 @@ const said = (loc) =>
     });
 
     await seed(page, 'en', STUDENT);
-    assert((await page.$$('.course-switch [data-course="ja"]')).length === 0, 'teacher mode off: the course switch does not show the Japanese course');
-    await page.goto(BASE + '#/ja');
-    await page.waitForSelector('.course-turn-on');
-    await clean(page, 'the closed course');
-    await shot(page, 'closed-en');
-    await page.click('.course-turn-on');
+    assert((await page.$$('.course-switch [data-course="ms"].on')).length === 1, 'a student starts on Malay');
+    assert((await page.$$('.course-preview')).length === 0, 'the course switch marks no course as a preview');
+    await page.click('.course-switch [data-course="ja"]');
+    await hashIs(page, '#/ja');
     await page.waitForSelector('.course-switch [data-course="ja"].on');
-    assert(true, '#/ja turns teacher mode on and opens the Japanese course');
+    assert((await page.locator('.launcher, .teacher-lessons, .teacher-guru').count()) === 0, 'a student on the Japanese course has no class launcher or teacher menu');
+    await clean(page, 'the Japanese Home of a student');
+    await shot(page, 'student-en');
+    for (const [route, sel] of [['sedia/1', '.chapter-can'], [`sedia/${LAST}`, '.chapter-can'], [`bacaan/${LAST}`, '.bacaan-line-play'], ['latihan/c01/a', '.silap-card'], [`cerita/c${LAST}`, '.cerita-line'], ['ujian', '.screen']]) {
+      await page.goto(BASE + '#/ja/' + route);
+      await page.waitForSelector(sel);
+      await hashIs(page, '#/ja/' + route);
+      assert((await page.locator('.course-closed').count()) === 0, `a student opens #/ja/${route}`);
+    }
 
     for (const lang of ['en', 'ms', 'ja']) {
       await seed(page, lang, TEACHER);
@@ -345,7 +351,7 @@ const said = (loc) =>
     await clean(page, 'the test results');
     await shot(page, 'test-results');
 
-    // The concept ladders list the Japanese course for a teacher; a student sees no Japanese block while the course is closed.
+    // The concept ladders list the Japanese course, for a teacher and for a student.
     for (const lang of ['ja', 'en', 'ms']) {
       await seed(page, lang, TEACHER);
       await page.goto(BASE + '#/konsep/place-direction');
@@ -360,8 +366,8 @@ const said = (loc) =>
     }
     await seed(page, 'en', STUDENT);
     await page.goto(BASE + '#/konsep/place-direction');
-    await page.waitForSelector('.konsep-block[data-lang="en"]');
-    assert((await page.locator('.konsep-block[data-lang="ja"]').count()) === 0, 'a student sees no Japanese block on a ladder yet');
+    await page.waitForSelector('.konsep-block[data-lang="ja"] a[href="#/ja/sedia/7"]');
+    assert(true, 'a student sees the Japanese course on a ladder');
     await seed(page, 'ja', TEACHER);
 
     // Back to Malay: every tile is there again.

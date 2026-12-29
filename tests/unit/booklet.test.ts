@@ -8,7 +8,7 @@ import { content, withCourse } from '../../src/core/content';
 import { drillPack, drillSteps } from '../../src/core/latihan';
 import { lessonPlan, STAGES, stepCount } from '../../src/core/lesson';
 import { setTeacher } from '../../src/core/teacher';
-// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+// These tests cover every chapter, whether or not one is ever closed to students again (course.ts, `openTo`).
 void setTeacher({ on: true });
 
 

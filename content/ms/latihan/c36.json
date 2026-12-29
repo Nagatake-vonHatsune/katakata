@@ -21,7 +21,13 @@
     "ch32": {"en": "Chapter 32: andai kata, jika tidak, berkat, bahkan.", "ja": "32課：andai kata、jika tidak、berkat、bahkan。", "ms": "Bab 32: andai kata, jika tidak, berkat, bahkan."},
     "ch33": {"en": "Chapter 33: sebanyak, kepada, berdasarkan, sehingga diberitahu kelak.", "ja": "33課：sebanyak、kepada、berdasarkan、sehingga diberitahu kelak。", "ms": "Bab 33: sebanyak, kepada, berdasarkan, sehingga diberitahu kelak."},
     "ch34": {"en": "Chapter 34: hendaklah, tertakluk kepada, selagi, melainkan.", "ja": "34課：hendaklah、tertakluk kepada、selagi、melainkan。", "ms": "Bab 34: hendaklah, tertakluk kepada, selagi, melainkan."},
-    "ch35": {"en": "Chapter 35: barulah, semenjak, konon, sempena.", "ja": "35課：barulah、semenjak、konon、sempena。", "ms": "Bab 35: barulah, semenjak, konon, sempena."}
+    "ch35": {"en": "Chapter 35: barulah, semenjak, konon, sempena.", "ja": "35課：barulah、semenjak、konon、sempena。", "ms": "Bab 35: barulah, semenjak, konon, sempena."},
+    "bahagian": {"en": "To name the parts of something: terdiri daripada.", "ja": "ある物の部分を言うとき：terdiri daripada。", "ms": "Untuk menyebut bahagian sesuatu: terdiri daripada."},
+    "pembuka_notis": {"en": "A notice opens with Dengan ini dimaklumkan bahawa.", "ja": "お知らせの始まりは Dengan ini dimaklumkan bahawa です。", "ms": "Notis bermula dengan Dengan ini dimaklumkan bahawa."},
+    "wakil": {"en": "You act for another person: bagi pihak.", "ja": "ほかの人の代わりにするとき：bagi pihak。", "ms": "Awak berbuat sesuatu untuk orang lain: bagi pihak."},
+    "daripada_keluarga": {"en": "Something that comes from your family: diwarisi daripada.", "ja": "家族から受け継いだ物：diwarisi daripada。", "ms": "Sesuatu yang datang daripada keluarga: diwarisi daripada."},
+    "tidak_sekali": {"en": "Never, whatever happens: dalam apa jua keadaan.", "ja": "どんな場合でも：dalam apa jua keadaan。", "ms": "Walau apa pun yang berlaku: dalam apa jua keadaan."},
+    "cukup_jika": {"en": "One condition is enough: asalkan.", "ja": "その条件さえ満たせばよいとき：asalkan。", "ms": "Satu syarat sudah cukup: asalkan."}
   },
   "steps": [
     {
@@ -92,8 +98,8 @@
         {"gap": ["", "Andai kata", " kapal ini tenggelam, baju keselamatan ada di sini."], "meaning": {"en": "If this ship should sink, there are life jackets here.", "ja": "万一この船が沈んだら、ここに救命胴衣があります。", "ms": "Seorang pekerja kapal bercakap dengan tenang kepada penumpang"}, "wrong": [["Berkat", "ch32"], ["Kian", "ch32"]]},
         {"gap": ["", "Berdasarkan", " soal selidik ini, majoriti berpuas hati."], "meaning": {"en": "Based on this questionnaire, the majority are satisfied.", "ja": "このアンケートによれば、過半数が満足しています。", "ms": "Awak menunjukkan graf kepada bos"}, "wrong": [["Andai kata", "ch33"], ["Jika tidak", "ch33"]]},
         {"gap": ["Dia pandai memasak, ", "bahkan", " pernah menulis buku resipi."], "meaning": {"en": "She is good at cooking; she has even written a recipe book.", "ja": "彼女は料理が上手で、レシピ本を書いたことさえあります。", "ms": "Tetamu bertanya siapa yang memasak"}, "wrong": [["jika tidak", "ch32"], ["berkat", "ch32"]]},
-        {"gap": ["Laporan ini ", "terdiri daripada", " tiga bab."], "meaning": {"en": "This report consists of three chapters.", "ja": "この報告書は三つの章から成ります。", "ms": "Awak membuka halaman pertama"}, "wrong": [["berdasarkan", "ch33"], ["mencecah", "ch33"]]},
-        {"gap": ["", "Dengan ini dimaklumkan bahawa", " kelas esok dibatalkan."], "meaning": {"en": "You are hereby informed that tomorrow's class is cancelled.", "ja": "明日のクラスは中止になりましたので、お知らせいたします。", "ms": "Baris pertama e-mel rasmi sekolah"}, "wrong": [["Seiring dengan", "ch33"], ["Andai kata", "ch33"]]}
+        {"gap": ["Laporan ini ", "terdiri daripada", " tiga bab."], "meaning": {"en": "This report consists of three chapters.", "ja": "この報告書は三つの章から成ります。", "ms": "Awak membuka halaman pertama"}, "wrong": [["berdasarkan", "bahagian"], ["mencecah", "bahagian"]]},
+        {"gap": ["", "Dengan ini dimaklumkan bahawa", " kelas esok dibatalkan."], "meaning": {"en": "You are hereby informed that tomorrow's class is cancelled.", "ja": "明日のクラスは中止になりましたので、お知らせいたします。", "ms": "Baris pertama e-mel rasmi sekolah"}, "wrong": [["Seiring dengan", "pembuka_notis"], ["Andai kata", "pembuka_notis"]]}
       ]
     },
     {
@@ -114,10 +120,10 @@
         {"gap": ["Kedai ini memberi diskaun ", "sempena", " Hari Kemerdekaan."], "meaning": {"en": "This shop is giving a discount for Independence Day.", "ja": "この店は独立記念日の割引をしています。", "ms": "Pemilik kedai memakai baju merah, putih, biru dan kuning"}, "wrong": [["semenjak", "ch35"], ["bagi pihak", "ch35"]]},
         {"gap": ["Saya tidak akan pergi ", "melainkan", " awak minta maaf."], "meaning": {"en": "I won't go unless you say sorry.", "ja": "あなたが謝らないなら、私は行きません。", "ms": "Dua orang kawan bergaduh sebelum majlis"}, "wrong": [["selagi", "ch34"], ["sempena", "ch34"]]},
         {"gap": ["", "Semenjak", " berhenti merokok, dia tidak batuk lagi."], "meaning": {"en": "Ever since he stopped smoking, he hasn't coughed.", "ja": "たばこをやめて以来、彼はせきをしません。", "ms": "Isterinya tidur dengan tenang sekarang"}, "wrong": [["Barulah", "ch35"], ["Melainkan", "ch35"]]},
-        {"gap": ["Saya menandatanganinya ", "bagi pihak", " ibu saya."], "meaning": {"en": "I'm signing it on behalf of my mother.", "ja": "母に代わって署名します。", "ms": "Ibu awak di hospital, dan borang mesti dihantar hari ini"}, "wrong": [["sempena", "ch34"], ["tertakluk kepada", "ch34"]]},
-        {"gap": ["Resipi ini ", "diwarisi", " daripada nenek saya."], "meaning": {"en": "This recipe was inherited from my grandmother.", "ja": "このレシピは祖母から受け継ぎました。", "ms": "Tetamu mahu tahu rahsia sup awak"}, "wrong": [["dikenakan", "ch35"], ["dimaklumkan", "ch35"]]},
-        {"gap": ["", "Dalam apa jua keadaan", ", jangan beri kata laluan anda."], "meaning": {"en": "Under no circumstances give your password.", "ja": "いかなる場合も、パスワードを教えないでください。", "ms": "Pesanan daripada bank selepas banyak kes penipuan"}, "wrong": [["Hanya selepas itu", "ch34"], ["Konon", "ch34"]]},
-        {"gap": ["Biar lambat, ", "asalkan", " selamat."], "meaning": {"en": "Better slow, as long as you are safe.", "ja": "遅くても、無事ならよし。", "ms": "Pemandu teksi melihat jalan yang licin"}, "wrong": [["melainkan", "ch35"], ["sempena", "ch35"]]}
+        {"gap": ["Saya menandatanganinya ", "bagi pihak", " ibu saya."], "meaning": {"en": "I'm signing it on behalf of my mother.", "ja": "母に代わって署名します。", "ms": "Ibu awak di hospital, dan borang mesti dihantar hari ini"}, "wrong": [["sempena", "wakil"], ["tertakluk kepada", "wakil"]]},
+        {"gap": ["Resipi ini ", "diwarisi", " daripada nenek saya."], "meaning": {"en": "This recipe was inherited from my grandmother.", "ja": "このレシピは祖母から受け継ぎました。", "ms": "Tetamu mahu tahu rahsia sup awak"}, "wrong": [["dikenakan", "daripada_keluarga"], ["dimaklumkan", "daripada_keluarga"]]},
+        {"gap": ["", "Dalam apa jua keadaan", ", jangan beri kata laluan anda."], "meaning": {"en": "Under no circumstances give your password.", "ja": "いかなる場合も、パスワードを教えないでください。", "ms": "Pesanan daripada bank selepas banyak kes penipuan"}, "wrong": [["Hanya selepas itu", "tidak_sekali"], ["Konon", "tidak_sekali"]]},
+        {"gap": ["Biar lambat, ", "asalkan", " selamat."], "meaning": {"en": "Better slow, as long as you are safe.", "ja": "遅くても、無事ならよし。", "ms": "Pemandu teksi melihat jalan yang licin"}, "wrong": [["melainkan", "cukup_jika"], ["sempena", "cukup_jika"]]}
       ]
     }
   ]

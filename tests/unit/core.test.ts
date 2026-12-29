@@ -80,7 +80,8 @@ describe('content', () => {
     const pool = content.scenes.find((s) => s.id === 'kata-biasa')!;
     expect(pool.cards.map((c) => c.term).sort()).toEqual(['bersukan', 'disemak', 'disimpan', 'giliran', 'hidup', 'menyapu']);
     expect(content.chapters.some((c) => c.sedia_kelas.scene === 'kata-biasa')).toBe(false);
-    const upTo18 = content.path.filter((id) => content.cards.get(id)!.chapter <= 18);
+    // A scene word that a later chapter also teaches keeps its place in the scene.
+    const upTo18 = content.path.filter((id) => content.sceneHome.has(id) || content.cards.get(id)!.chapter <= 18);
     const last = upTo18.slice(-pool.cards.length).sort();
     expect(last).toEqual(pool.cards.map((c) => srsKey(c.id)).sort());
   });

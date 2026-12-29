@@ -18,6 +18,7 @@
     "change_in": {"en": "A rise, a fall, a change in something.", "ja": "a rise in、a fall in：「〜の」は in です。", "ms": "A rise in, a fall in."},
     "small_big": {"en": "The size doesn't fit what you see.", "ja": "変化の大きさが状況と合いません。", "ms": "Saiz perubahan tidak sesuai dengan situasi."},
     "notice_voice": {"en": "A notice puts it politely in the passive: are requested to.", "ja": "お知らせは受け身で丁寧に：are requested to。", "ms": "Notis menggunakan bentuk pasif yang sopan: are requested to."},
+    "sorry_for": {"en": "To say sorry for something, a notice uses apologise for.", "ja": "お知らせでおわびするときは apologise for を使います。", "ms": "Untuk memohon maaf, notis menggunakan apologise for."},
     "is_to_be": {"en": "A formal order: is to be, are to be + “done” form.", "ja": "改まった指示：is to be + 過去分詞。", "ms": "Arahan rasmi: is to be + bentuk ketiga."},
     "no_end_date": {"en": "Nobody knows when it ends: until further notice.", "ja": "終わりが未定：until further notice。", "ms": "Tarikh tamat belum diketahui: until further notice."},
     "first_one": {"en": "The first of the two: the former.", "ja": "二つのうち先に言った方：the former。", "ms": "Yang pertama: the former."},
@@ -98,7 +99,7 @@
         {"gap": ["The restaurant will be closed ", "until further notice", "."], "meaning": {"en": "There was a fire in the kitchen last night", "ja": "レストランは追って通知があるまで休業します。", "ms": "Restoran akan ditutup sehingga diberitahu kelak."}, "wrong": [["in accordance with", "no_end_date"], ["by further notice", "no_end_date"]]},
         {"gap": ["Residents are ", "requested to", " keep the stairs clear."], "meaning": {"en": "There are nine bicycles on the third floor", "ja": "階段に物を置かないよう、住民の皆様にお願いします。", "ms": "Penduduk diminta memastikan tangga tidak terhalang."}, "wrong": [["request", "notice_voice"], ["to request", "notice_voice"]]},
         {"gap": ["This medicine is to ", "be taken", " twice a day."], "meaning": {"en": "The chemist writes on the box", "ja": "この薬は1日2回飲んでください。", "ms": "Ubat ini hendaklah diambil dua kali sehari."}, "wrong": [["take", "is_to_be"], ["taken", "is_to_be"]]},
-        {"gap": ["We ", "apologise for", " any inconvenience caused."], "meaning": {"en": "The last line of the paper on the broken lift", "ja": "ご不便をおかけしますことをおわびいたします。", "ms": "Kami memohon maaf atas segala kesulitan."}, "wrong": [["are requested to", "notice_voice"], ["notify", "notice_voice"]]},
+        {"gap": ["We ", "apologise for", " any inconvenience caused."], "meaning": {"en": "The last line of the paper on the broken lift", "ja": "ご不便をおかけしますことをおわびいたします。", "ms": "Kami memohon maaf atas segala kesulitan."}, "wrong": [["are requested to", "sorry_for"], ["notify", "sorry_for"]]},
         {"gap": ["The rubbish is to ", "be left", " outside before seven."], "meaning": {"en": "The truck came at five past, and your bag is still there", "ja": "ごみは7時までに外に出してください。", "ms": "Sampah hendaklah diletakkan di luar sebelum pukul tujuh."}, "wrong": [["leave", "is_to_be"], ["left", "is_to_be"]]}
       ]
     },

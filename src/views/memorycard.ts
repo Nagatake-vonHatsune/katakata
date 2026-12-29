@@ -60,7 +60,7 @@ export async function pickCard(): Promise<Savefile | null> {
 
 /** The preview: whose card, chapter, words known, date saved. */
 export function cardPreview(file: Savefile): HTMLElement {
-  const sum = summarise(file, (id) => content.cards.get(id)?.chapter);
+  const sum = summarise(file, (id) => (content.sceneHome.has(id) ? undefined : content.cards.get(id)?.chapter));
   return h(
     'div',
     { class: 'preview-box card-preview' },

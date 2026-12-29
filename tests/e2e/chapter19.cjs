@@ -1,6 +1,7 @@
 // End-to-end: the Malay chapters from 19 on (Sam, 24 Dec 2026: «Ok go ahead» to a trial chapter; 29 Dec: the rest), past the elementary level,
-// each with its drill and teacher page in the format of the other courses (content/ms/latihan, content/ms/guru). They show in teacher mode only
-// until a native reader has checked them (Sam, 24 and 29 Dec 2026). A learner reaches none of them and keeps what they had done in one.
+// each with its drill and teacher page in the format of the other courses (content/ms/latihan, content/ms/guru).
+// They are open to students, like every chapter (Sam, 29 Dec 2026: «no need teacher mode lock let it be open»), and a learner keeps what
+// they had done in one.
 // Teacher mode: the chapter page has its words, its drill button and both readings, the dialogue plays, every drill step plays to its
 // summary, the class lesson takes the page and the drill steps, the page hides its answers until the key, and the prints carry every label.
 // The English chapters are covered with the other English chapters in english.cjs. Screenshots at 390×844 (or C19_SHOT_DIR) in ja and en.
@@ -71,7 +72,7 @@ async function fits(page, what) {
   let N = 19;
   const shot = (name, o = {}) => page.screenshot({ path: path.join(OUT, `c${N}-${name}.png`), ...o });
   try {
-    // A learner who had already opened chapter 19: no list has it, every address says it is not open, and the record stays as it was.
+    // A learner, teacher mode off: every chapter is on the list, every address opens it, and the record stays as it was.
     const saved = () =>
       page.evaluate(
         () =>
@@ -90,29 +91,21 @@ async function fits(page, what) {
       assert(before && before.reps === 3, `the learner knows a word of chapter 19 (${lang})`);
       await page.goto(BASE + '#/sedia');
       await page.waitForSelector('.sedia-row');
-      assert((await page.locator('.sedia-row').count()) === 18, `a learner's list ends at chapter 18 (${lang})`);
-      for (const at of [`sedia/19`, `sedia/${LAST}`, 'bacaan/19', 'bacaan/19/2', 'latihan/c19', 'latihan/c19/a', 'guru/19', 'pelajaran/19']) {
+      assert((await page.locator('.sedia-row').count()) === LAST, `a learner's list has all ${LAST} chapters (${lang})`);
+      for (const [at, sel] of [['sedia/19', '.latihan-btn'], [`sedia/${LAST}`, '.latihan-btn'], ['bacaan/19', '.bacaan-line-play'], [`bacaan/${LAST}/2`, '.bacaan-line-play'], ['latihan/c19', '.silap-step-item'], ['latihan/c19/a', '.silap-card'], [`cerita/c${LAST}`, '.cerita-line']]) {
         await page.goto(BASE + '#/' + at);
-        await page.waitForSelector('.chapter-closed .course-turn-on');
-        assert(!(await page.locator('.chapter-closed').innerText()).includes('course.'), `#/${at} says the chapter is not open yet (${lang})`);
+        await page.waitForSelector(sel);
+        assert((await page.locator('.course-closed').count()) === 0, `#/${at} opens for a learner (${lang})`);
       }
-      await fits(page, `the closed chapter (${lang})`);
-      await shot(`closed-${lang}`);
+      await page.goto(BASE + '#/pelajaran/19');
+      await page.waitForSelector('.lesson-turn-on');
+      assert((await page.locator('.lesson-timeline').count()) === 0, `the class lesson stays a teacher's tool (${lang})`);
       await page.goto(BASE + '#/konsep/ms-affixes');
       await page.waitForSelector('.konsep-block');
       const late = await page.locator('.konsep-block a').evaluateAll((as) => as.map((a) => a.getAttribute('href') || '').filter((x) => /^#\/(sedia|latihan)\/c?(19|[23]\d)/.test(x)));
-      assert(late.length === 0, `the concept ladder has no link to such a chapter (${lang})`);
+      assert(late.length > 0, `the concept ladder links to the late chapters (${lang})`);
       assert(JSON.stringify((await saved()).srs[first.cards[0].id]) === JSON.stringify(before), `nothing the learner had done there is lost (${lang})`);
     }
-    // One tap turns teacher mode on and opens the chapter asked for; English 19 needs no teacher mode.
-    await page.goto(BASE + '#/sedia/19');
-    await page.click('.chapter-closed .course-turn-on');
-    await page.waitForSelector('.latihan-btn');
-    assert((await page.locator('.screen').innerText()).includes(first.title.ms), 'the button turns teacher mode on and opens the chapter');
-    await seed(page, 'en', STUDENT);
-    await page.goto(BASE + '#/en/sedia/19');
-    await page.waitForSelector('.latihan-btn');
-    assert((await page.locator('.chapter-closed').count()) === 0, 'English chapter 19 is open to a learner');
 
     for (N = 19; N <= LAST; N++) {
       const pack = read(`ms/kelas/c${N}.json`);

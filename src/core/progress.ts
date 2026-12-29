@@ -42,11 +42,12 @@ export function nextChapter(s: AppState = state): number {
 
 /**
  * The chapter a learner is working on (student slots, the progress report): the highest chapter whose class words they have
- * met, or the next one once its class prep is done; chapter 1 for a new learner.
+ * met, or the next one once its class prep is done; chapter 1 for a new learner. A word met in a Dunia scene that a later chapter also
+ * teaches does not count for that chapter.
  */
 export function currentChapter(s: AppState = state): number {
   let cur = 0;
-  for (const ch of content.chapters) if (ch.cards.some((c) => s.srs[srsKey(c.id)])) cur = ch.chapter;
+  for (const ch of content.chapters) if (ch.cards.some((c) => !content.sceneHome.has(c.id) && s.srs[srsKey(c.id)])) cur = ch.chapter;
   if (!cur) return content.chapters[0]?.chapter ?? 1;
   const after = content.chapters.find((c) => c.chapter > cur);
   return isReady(cur, s) && after ? after.chapter : cur;
