@@ -205,9 +205,16 @@ export class Checker {
   /**
    * The bare form of a meN- verb's ledger row: the verb without its prefix, with its -kan or -i («menyelesaikan» -> «selesaikan», «menulis» -> «tulis»,
    * «memperbaharui» -> «perbaharui»). Read from the row's own root, so a spelling that could come from two roots is never guessed. Null for any other row.
+   * A two-word verb changes in its first word only: «mengitar semula» -> «kitar semula» (Sam, 29 Dec 2026: «Yes, keep it in step»).
    */
   bareForm(term, row) {
-    if (term.includes(' ') || !/^meN-(\s|$)/.test(row['Affix tag'])) return null;
+    const [verb, ...rest] = term.split(' ');
+    if (rest.length) {
+      if (rest.length > 1 || !/^(chunk|meN-)/.test(row['Affix tag']) || !/verb/.test(row.POS ?? '')) return null;
+      const bare = this.bareForm(verb, { ...row, 'Affix tag': 'meN-' });
+      return bare && `${bare} ${rest[0]}`;
+    }
+    if (!/^meN-(\s|$)/.test(row['Affix tag'])) return null;
     const root = norm(row['Root (KD4)'] ?? '');
     if (root.length < 3) return null;
     const cut = [...this.bases(term)].filter((b) => b !== term);
@@ -218,6 +225,12 @@ export class Checker {
   /** The meN- verb whose bare form this is, when the verb is placed at or before the chapter and the chapter teaches the pattern; else null. */
   voiceBase(w, ch) {
     return ch >= this.voiceFrom ? (this.voice.get(w)?.find(([, at]) => at <= ch)?.[0] ?? null) : null;
+  }
+
+  /** The two-word meN- verb that «dikitar semula» or «kitar semula» is a form of, when it has no usable row of its own; else null. */
+  voicePhrase(term, ch) {
+    if (ch === null || !/^[^ ]+ [^ ]+$/.test(term) || this.placedBy(term, ch)) return null;
+    return this.voiceBase(term, ch) ?? (term.startsWith('di') ? this.voiceBase(term.slice(2), ch) : null);
   }
 
   /**
@@ -430,6 +443,8 @@ export class Checker {
       const exempt = new Set();
       for (const [phrase, first] of [...ck.chunks, ...ck.wholeWords])
         if (ch !== null && first <= ch && wordRe(phrase).test(text)) for (const t of tokens(phrase)) exempt.add(t);
+      // The two words of «dikitar semula» are read together, as «mengitar semula» (object_voice), so neither is checked alone.
+      for (let j = 0; j + 1 < tl.length; j++) if (ck.voicePhrase(`${tl[j]} ${tl[j + 1]}`, ch)) exempt.add(tl[j]).add(tl[j + 1]);
       for (const w of new Set(tl)) {
         if (ck.proper.has(w)) continue;
         if (ch !== null && !exempt.has(w)) {
@@ -475,6 +490,8 @@ export class Checker {
         let matched = null;
         for (let size = Math.min(ck.maxlen, tl.length - i); size > 0; size--) {
           const term = tl.slice(i, i + size).join(' ');
+          const whole = size === 2 ? ck.voicePhrase(term, ch) : null;
+          if (whole) { matched = [whole, size]; break; }
           // An unplaced multi-word row (a Hanashishou phrase such as «encik pula») is no entry in a unit with a chapter (rule 2): its words are checked one by one.
           if (ck.entries.has(term) && size > 1 && (ck.compositional(term, tl.slice(i, i + size)) || !ck.rowsFor(term, ch).length)) continue;
           if (ck.entries.has(term)) { matched = [term, size]; break; }

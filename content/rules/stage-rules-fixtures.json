@@ -1146,16 +1146,16 @@
   },
   {
    "id": "bridge-root-ter-form-stays-a-gap",
-   "why": "rule 2: «terakhir» is a Jambatan row with no chapter and its root «akhir» has none either; at chapter 17 it is still a ledger gap, and it opens no ter- family",
+   "why": "rule 2: «terganggu» is a row with no chapter and its root «ganggu» has none either; at chapter 17 it is still a ledger gap, and it opens no ter- family",
    "expect": "pass",
    "segments": [
     {
-     "text": "terakhir",
+     "text": "terganggu",
      "chapter": 17
     }
    ],
    "expect_gaps": [
-    "terakhir"
+    "terganggu"
    ]
   },
   {
@@ -1172,7 +1172,7 @@
      "chapter": 17
     },
     {
-     "text": "akhir",
+     "text": "senyap",
      "chapter": 17
     },
     {
@@ -1183,7 +1183,7 @@
    "expect_gaps": [
     "salah",
     "biasa",
-    "akhir",
+    "senyap",
     "lalu"
    ]
   },
@@ -3805,6 +3805,82 @@
     }
    ],
    "check": "affix"
+  },
+  {
+   "id": "object-voice-two-word-di-form-passes",
+   "why": "a two-word verb changes in its first word: «mengitar semula» is placed at 20, so «dikitar semula» is read as it (Sam, 29 Dec 2026)",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-OV-2",
+     "Malay": "mengitar semula",
+     "Kata-Kata place": "Ch20",
+     "POS": "verb",
+     "Affix tag": "chunk",
+     "Root (KD4)": "kitar"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Botol itu dikitar semula.",
+     "chapter": 20,
+     "extension": true
+    }
+   ],
+   "expect_no_gaps": [
+    "dikitar",
+    "semula"
+   ]
+  },
+  {
+   "id": "object-voice-two-word-later-verb-fails",
+   "why": "the two-word verb is placed at 28, so «dikitar semula» is not legal in chapter 20: «dikitar» is checked by itself and has no row",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-OV-2",
+     "Malay": "mengitar semula",
+     "Kata-Kata place": "Ch28",
+     "POS": "verb",
+     "Affix tag": "chunk",
+     "Root (KD4)": "kitar"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Botol itu dikitar semula.",
+     "chapter": 20,
+     "extension": true
+    }
+   ],
+   "expect_gaps": [
+    "dikitar"
+   ]
+  },
+  {
+   "id": "object-voice-two-word-ch18-stays-strict",
+   "why": "before chapter 19 a two-word verb gives no di- form either",
+   "expect": "pass",
+   "ledger_rows": [
+    {
+     "ID": "X-OV-2",
+     "Malay": "mengitar semula",
+     "Kata-Kata place": "Ch12",
+     "POS": "verb",
+     "Affix tag": "chunk",
+     "Root (KD4)": "kitar"
+    }
+   ],
+   "segments": [
+    {
+     "text": "Botol itu dikitar semula.",
+     "chapter": 18,
+     "extension": true
+    }
+   ],
+   "expect_gaps": [
+    "dikitar"
+   ]
   }
  ]
 }

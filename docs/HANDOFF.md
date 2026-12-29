@@ -407,6 +407,8 @@ Sam, 29 Dec 2026: «you may now resume everything full speed with my authorisati
 - **The di- form and the bare form of a taught meN- verb** need no row of their own from chapter 19 on (`object_voice` in `content/rules/stage-rules.json`; Sam, 29 Dec 2026:
   «Yes, accept them»): with «menyelesaikan» placed, «diselesaikan» and «yang kami selesaikan» pass. Chapters 1 to 18 are as strict as before. The bare form comes from the
   verb row's own root, so a new meN- row needs its Root (KD4) cell.
+  A two-word verb changes in its first word: «mengitar semula» gives «dikitar semula» (its row: POS verb, tag chunk, root kitar). For chapters 20 to 36 Claude keeps the rule file in
+  step without asking (Sam, 29 Dec 2026: «Yes, keep it in step»): a fixture's example word that a new chapter teaches is swapped, with a Journal row each; anything else is Sam's.
 - **Chapters 20 to 24** (`c20` to `c24`): 20 bills and spending at home, 21 a project at work, 22 a healthy lifestyle, 23 trouble on a trip, 24 money and choices.
   New English grammar: needs doing and passives with modals, so / such … that, the more … the more (20); will be doing, will have done, make / let / get, ask someone to,
   by / without / instead of + -ing (21); stop doing or to do, had better, supposed to, should have done, be used to (22); had done, reported speech and questions, if … had,
