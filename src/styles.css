@@ -4067,7 +4067,7 @@ rt { font-size: 0.55em; line-height: 1.1; font-weight: 500; letter-spacing: 0; u
 html[data-course='ja'] [lang='ja']:not(html) { word-break: keep-all; overflow-wrap: anywhere; line-height: 1.9; }
 html[data-course='ja'] .tile { line-height: 1.7; }
 /* Goes to the next line whole; wraps inside only where the box itself is narrower than the phrase (a drill card on a phone). */
-.ja-phrase { display: inline-block; }
+.ja-phrase { display: inline-block; max-width: 100%; }
 /* A line drawn through a wrong sentence doesn't reach inside an inline-block: there the phrases run on as plain text. */
 :is(s, del, .bacaan-option.wrong, .imb-struck) .ja-phrase { display: inline; }
 .romaji { letter-spacing: 0.02em; }
