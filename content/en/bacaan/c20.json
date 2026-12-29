@@ -1,0 +1,339 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 20,
+  "title": {
+    "text": "A notice about your energy bill",
+    "meaning": {
+      "ja": "電気料金のお知らせ",
+      "ms": "Notis tentang bil tenaga anda"
+    }
+  },
+  "setting": {
+    "en": "The energy company sends this letter to every home.",
+    "ja": "電力会社が各家庭に送った手紙です。",
+    "ms": "Syarikat tenaga menghantar surat ini ke setiap rumah."
+  },
+  "patterns": [
+    "en-c20-f02",
+    "en-c20-f03",
+    "en-c20-f04",
+    "en-c20-f06"
+  ],
+  "pools": {
+    "rise": [
+      {
+        "text": "five per cent",
+        "meaning": {
+          "ja": "5パーセント",
+          "ms": "lima peratus"
+        }
+      },
+      {
+        "text": "eight per cent",
+        "meaning": {
+          "ja": "8パーセント",
+          "ms": "lapan peratus"
+        }
+      },
+      {
+        "text": "ten per cent",
+        "meaning": {
+          "ja": "10パーセント",
+          "ms": "sepuluh peratus"
+        }
+      }
+    ],
+    "start": [
+      {
+        "text": "1 March",
+        "meaning": {
+          "ja": "3月1日",
+          "ms": "1 Mac"
+        }
+      },
+      {
+        "text": "1 April",
+        "meaning": {
+          "ja": "4月1日",
+          "ms": "1 April"
+        }
+      },
+      {
+        "text": "1 May",
+        "meaning": {
+          "ja": "5月1日",
+          "ms": "1 Mei"
+        }
+      }
+    ],
+    "fee": [
+      {
+        "text": "10 ringgit",
+        "meaning": {
+          "ja": "10リンギット",
+          "ms": "10 ringgit"
+        }
+      },
+      {
+        "text": "15 ringgit",
+        "meaning": {
+          "ja": "15リンギット",
+          "ms": "15 ringgit"
+        }
+      },
+      {
+        "text": "20 ringgit",
+        "meaning": {
+          "ja": "20リンギット",
+          "ms": "20 ringgit"
+        }
+      }
+    ],
+    "days": [
+      {
+        "text": "ten days",
+        "meaning": {
+          "ja": "10日",
+          "ms": "sepuluh hari"
+        }
+      },
+      {
+        "text": "fourteen days",
+        "meaning": {
+          "ja": "14日",
+          "ms": "empat belas hari"
+        }
+      },
+      {
+        "text": "twenty days",
+        "meaning": {
+          "ja": "20日",
+          "ms": "dua puluh hari"
+        }
+      }
+    ],
+    "free": [
+      {
+        "text": "a new bulb",
+        "meaning": {
+          "ja": "新しい電球",
+          "ms": "mentol baharu"
+        }
+      },
+      {
+        "text": "a strong bag",
+        "meaning": {
+          "ja": "丈夫なバッグ",
+          "ms": "beg yang tahan lasak"
+        }
+      },
+      {
+        "text": "a book of ideas",
+        "meaning": {
+          "ja": "アイデア集",
+          "ms": "buku idea"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Dear customer, the cost of gas and electricity has risen all over the world, and we can't ignore it. From {start}, the price per unit will rise by {rise}.",
+      "meaning": {
+        "ja": "お客様各位。ガスと電気のコストは世界中で上がっており、当社も無視できません。{start}から、1ユニット当たりの料金を{rise}引き上げます。",
+        "ms": "Pelanggan yang dihormati, kos gas dan elektrik telah naik di seluruh dunia, dan kami tidak dapat mengabaikannya. Mulai {start}, harga seunit akan naik {rise}."
+      }
+    },
+    {
+      "text": "What does this mean for you? A normal household uses 300 units per month on average. If your usage is below that, the change will be tiny.",
+      "meaning": {
+        "ja": "お客様への影響について。一般の家庭は、平均で月に300ユニット使います。それより少なければ、変化はごくわずかです。",
+        "ms": "Apakah maksudnya bagi anda? Isi rumah biasa menggunakan 300 unit sebulan secara purata. Kalau penggunaan anda di bawah angka itu, perubahannya sangat kecil."
+      }
+    },
+    {
+      "text": "If it is far above that, look at your aircon and your water heater first. Each of these two uses more energy than everything else in the house.",
+      "meaning": {
+        "ja": "それを大きく上回るなら、まずエアコンと温水器を見てください。どちらも、家のほかの物を全部合わせたより多く電気を使います。",
+        "ms": "Kalau jauh lebih tinggi, lihat dahulu penyaman udara dan pemanas air. Setiap satu menggunakan lebih banyak tenaga daripada semua alat lain di rumah."
+      }
+    },
+    {
+      "text": "The older they are, the more they waste. An old aircon that has never been cleaned can use twice as much as a new one.",
+      "meaning": {
+        "ja": "古いほど、無駄が多くなります。一度も掃除していない古いエアコンは、新しいものの2倍使うこともあります。",
+        "ms": "Semakin lama alat itu, semakin banyak pembazirannya. Penyaman udara lama yang tidak pernah dibersihkan boleh menggunakan dua kali ganda."
+      }
+    },
+    {
+      "text": "Please pay each bill in {days} or less. If a bill is overdue, a penalty of {fee} will be added to the next one.",
+      "meaning": {
+        "ja": "料金は{days}以内にお支払いください。期限を過ぎると、次回の請求に{fee}の違約金が加算されます。",
+        "ms": "Bil mesti dibayar dalam masa {days}. Kalau bil tertunggak, denda sebanyak {fee} akan ditambah pada bil berikutnya."
+      }
+    },
+    {
+      "text": "If you can't pay the whole amount at once, please don't wait. Call us, and the debt can be divided into small instalments.",
+      "meaning": {
+        "ja": "一度に全額を払えない場合は、そのままにせず、お電話ください。少額の分割払いにできます。",
+        "ms": "Kalau anda tidak mampu membayar semuanya sekali gus, jangan tunggu. Telefon kami, dan hutang itu boleh dibahagikan kepada ansuran kecil."
+      }
+    },
+    {
+      "text": "Do you think that your bill is wrong? Take a photo of the meter and send it to us. Every query is looked into, and you will receive an answer in five days.",
+      "meaning": {
+        "ja": "請求額が間違っていると思ったら、メーターの写真を撮ってお送りください。お問い合わせはすべて調査し、5日以内にお答えします。",
+        "ms": "Adakah bil anda salah? Ambil gambar meter dan hantar kepada kami. Setiap pertanyaan akan disiasat, dan anda akan menerima jawapan dalam lima hari."
+      }
+    },
+    {
+      "text": "We are also giving {free} to each household that visits a branch this month. Come and find out how to cut down on waste.",
+      "meaning": {
+        "ja": "今月支店にお越しの世帯には、{free}を差し上げています。無駄を減らす方法を、ぜひ見つけてください。",
+        "ms": "Kami juga memberi {free} kepada setiap isi rumah yang mengunjungi cawangan kami bulan ini. Datang dan ketahui cara mengurangkan pembaziran."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "rise",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much will the price rise?",
+          "ja": "料金はどのくらい上がりますか。",
+          "ms": "Berapakah kenaikan harganya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "start",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does the new price start?",
+          "ja": "新しい料金はいつからですか。",
+          "ms": "Bilakah harga baharu bermula?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "days",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long do customers have to pay a bill?",
+          "ja": "支払いの期限は何日ですか。",
+          "ms": "Berapa lamakah tempoh untuk membayar bil?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "free",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do visitors to the branch get?",
+          "ja": "支店に行くと何がもらえますか。",
+          "ms": "Apakah yang diberi kepada pengunjung cawangan?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "fee",
+      "q": {
+        "text": "The penalty for a late payment is {fee}.",
+        "meaning": {
+          "en": "It is {fee}, and it is added to the next bill.",
+          "ja": "支払いが遅れた時の違約金は{fee}です。",
+          "ms": "Denda untuk bayaran lewat ialah {fee}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who will hardly see a change?",
+          "ja": "変化がほとんどないのはだれですか。",
+          "ms": "Siapakah yang hampir tidak akan nampak perubahan?"
+        }
+      },
+      "options": [
+        {
+          "text": "A home that uses 200 units.",
+          "meaning": {
+            "en": "It is below average.",
+            "ja": "200ユニット使う家庭。",
+            "ms": "Rumah yang menggunakan 200 unit."
+          }
+        },
+        {
+          "text": "A home that uses 600 units.",
+          "meaning": {
+            "en": "It is far above average.",
+            "ja": "600ユニット使う家庭。",
+            "ms": "Rumah yang menggunakan 600 unit."
+          }
+        },
+        {
+          "text": "A home with an old aircon.",
+          "meaning": {
+            "en": "It wastes energy.",
+            "ja": "古いエアコンがある家庭。",
+            "ms": "Rumah dengan penyaman udara lama."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should you do if you can't pay everything?",
+          "ja": "全額を払えない時は、どうすればいいですか。",
+          "ms": "Apakah yang patut dibuat kalau tidak mampu membayar semuanya?"
+        }
+      },
+      "options": [
+        {
+          "text": "Wait for the next bill.",
+          "meaning": {
+            "en": "Then there is a penalty.",
+            "ja": "次の請求を待つ。",
+            "ms": "Tunggu bil berikutnya."
+          }
+        },
+        {
+          "text": "Send a photo of the meter.",
+          "meaning": {
+            "en": "That is for a wrong bill.",
+            "ja": "メーターの写真を送る。",
+            "ms": "Hantar gambar meter."
+          }
+        },
+        {
+          "text": "Phone and ask for instalments.",
+          "meaning": {
+            "en": "The debt can be divided.",
+            "ja": "電話して分割払いを頼む。",
+            "ms": "Telefon dan minta bayar secara ansuran."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

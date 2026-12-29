@@ -1,0 +1,239 @@
+{
+  "chapter": 23,
+  "title": {
+    "ms": "Surat tuntutan",
+    "en": "A claim letter",
+    "ja": "請求の手紙"
+  },
+  "setting": {
+    "en": "Emi writes to the airline.",
+    "ja": "エミさんが航空会社に手紙を書きました。"
+  },
+  "frames": [
+    "ms-c23-f01",
+    "ms-c23-f03",
+    "ms-c23-f06",
+    "ms-c23-f09",
+    "ms-c23-f10"
+  ],
+  "pools": {
+    "bandar": [
+      {
+        "ms": "Osaka",
+        "en": "Osaka",
+        "ja": "大阪"
+      },
+      {
+        "ms": "Sapporo",
+        "en": "Sapporo",
+        "ja": "札幌"
+      },
+      {
+        "ms": "Nagoya",
+        "en": "Nagoya",
+        "ja": "名古屋"
+      }
+    ],
+    "sebab": [
+      {
+        "ms": "ribut",
+        "en": "a storm",
+        "ja": "嵐"
+      },
+      {
+        "ms": "masalah enjin",
+        "en": "a problem with the engine",
+        "ja": "エンジンのトラブル"
+      },
+      {
+        "ms": "hujan lebat",
+        "en": "heavy rain",
+        "ja": "大雨"
+      }
+    ],
+    "hari": [
+      {
+        "ms": "dua hari",
+        "en": "two days",
+        "ja": "2日"
+      },
+      {
+        "ms": "tiga hari",
+        "en": "three days",
+        "ja": "3日"
+      },
+      {
+        "ms": "empat hari",
+        "en": "four days",
+        "ja": "4日"
+      }
+    ],
+    "barang": [
+      {
+        "ms": "komputer saya",
+        "en": "my computer",
+        "ja": "パソコン"
+      },
+      {
+        "ms": "hadiah untuk keluarga saya",
+        "en": "the presents for my family",
+        "ja": "家族へのお土産"
+      },
+      {
+        "ms": "kamera saya",
+        "en": "my camera",
+        "ja": "カメラ"
+      }
+    ],
+    "wang": [
+      {
+        "ms": "RM600",
+        "en": "RM600",
+        "ja": "600リンギット"
+      },
+      {
+        "ms": "RM850",
+        "en": "RM850",
+        "ja": "850リンギット"
+      },
+      {
+        "ms": "RM1,200",
+        "en": "RM1,200",
+        "ja": "1,200リンギット"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "ms": "Kepada pengurus, saya menulis tentang penerbangan saya dari {bandar} ke Penang pada 3 April. Saya ingin menuntut pampasan.",
+      "en": "To the manager: I am writing about my flight from {bandar} to Penang on 3 April. I would like to claim compensation.",
+      "ja": "部長様。4月3日の{bandar}からペナンへの便についてお便りします。補償を請求いたします。"
+    },
+    {
+      "ms": "Penerbangan itu tertunda selama lima jam kerana {sebab}. Saya bertanya di kaunter bila kami akan berlepas, tetapi tiada sesiapa dapat menjelaskan apa-apa.",
+      "en": "The flight was delayed for five hours because of {sebab}. I asked at the counter when we would take off, but nobody could explain anything.",
+      "ja": "便は{sebab}のため5時間遅れました。いつ出発するのかカウンターで聞きましたが、だれも説明できませんでした。"
+    },
+    {
+      "ms": "Apabila kami mendarat di Tokyo, penerbangan seterusnya sudah berlepas. Kakitangan memberitahu kami bahawa semua hotel penuh, jadi kami bermalam di lapangan terbang.",
+      "en": "When we landed in Tokyo, the next flight had left. The staff told us that all the hotels were full, so we spent the night at the airport.",
+      "ja": "東京に着陸した時には、次の便はもう出ていました。ホテルは満室だと言われ、空港で一夜を過ごしました。"
+    },
+    {
+      "ms": "Akhirnya saya tiba di Penang, tetapi beg pakaian saya tiada. Beg itu sampai {hari} kemudian, dan {barang} sudah hilang.",
+      "en": "In the end I arrived in Penang, but my suitcase wasn't there. It came {hari} later, and {barang} had disappeared.",
+      "ja": "ようやくペナンに着きましたが、スーツケースがありませんでした。{hari}後に届きましたが、{barang}がなくなっていました。"
+    },
+    {
+      "ms": "Meskipun begitu, saya ingin mengucapkan terima kasih kepada Cik Nora, seorang anak kapal. Dia tetap tenang, dan memberikan makanannya kepada seorang budak yang menangis.",
+      "en": "Even so, I would like to thank Miss Nora, one of the crew. She stayed calm, and she gave her food to a crying child.",
+      "ja": "それでも、乗務員のノラさんにはお礼を申し上げます。落ち着いていて、泣いている子どもに自分の食べ物をあげていました。"
+    },
+    {
+      "ms": "Saya sudah membayar {wang} kerana kelewatan ini. Saya lampirkan resit dan senarai barang yang hilang. Saya menunggu jawapan tuan selewat-lewatnya 30 April.",
+      "en": "I have paid {wang} because of this delay. I attach the receipts and a list of the missing things. I await your answer by 30 April at the latest.",
+      "ja": "この遅れで{wang}かかりました。領収書と紛失物のリストを添付いたします。遅くとも4月30日までにお返事をお願いいたします。"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Dari manakah Emi berlepas?",
+        "en": "Where did Emi fly from?",
+        "ja": "エミさんはどこから出発しましたか。"
+      },
+      "slot": "bandar"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Mengapakah penerbangan itu tertunda?",
+        "en": "Why was the flight delayed?",
+        "ja": "便はなぜ遅れましたか。"
+      },
+      "slot": "sebab"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Apakah yang hilang dari beg itu?",
+        "en": "What had disappeared from the bag?",
+        "ja": "スーツケースから何がなくなっていましたか。"
+      },
+      "slot": "barang"
+    },
+    {
+      "kind": "pick",
+      "q": {
+        "ms": "Berapakah yang sudah dibayar oleh Emi?",
+        "en": "How much has Emi paid?",
+        "ja": "エミさんはいくら払いましたか。"
+      },
+      "slot": "wang"
+    },
+    {
+      "kind": "truefalse",
+      "q": {
+        "ms": "Beg pakaian itu sampai {hari} kemudian.",
+        "en": "The suitcase came {hari} later.",
+        "ja": "スーツケースは{hari}後に届きました。"
+      },
+      "slot": "hari"
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Apakah kata Emi tentang Cik Nora?",
+        "en": "What does Emi say about Miss Nora?",
+        "ja": "エミさんはノラさんについて何と言っていますか。"
+      },
+      "options": [
+        {
+          "ms": "Dia tenang dan baik hati.",
+          "en": "She was calm and kind.",
+          "ja": "落ち着いていて親切だった。"
+        },
+        {
+          "ms": "Dia tidak menjelaskan apa-apa.",
+          "en": "She explained nothing.",
+          "ja": "何も説明しなかった。"
+        },
+        {
+          "ms": "Dia mencuri beg.",
+          "en": "She stole a bag.",
+          "ja": "かばんを盗んだ。"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "q": {
+        "ms": "Di manakah mereka tidur malam itu?",
+        "en": "Where did they sleep that night?",
+        "ja": "その夜、どこで寝ましたか。"
+      },
+      "options": [
+        {
+          "ms": "Di hotel.",
+          "en": "In a hotel.",
+          "ja": "ホテル。"
+        },
+        {
+          "ms": "Di dalam pesawat.",
+          "en": "On the plane.",
+          "ja": "飛行機の中。"
+        },
+        {
+          "ms": "Di lapangan terbang.",
+          "en": "At the airport.",
+          "ja": "空港。"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "ja_review": "pending",
+  "ask": 5
+}

@@ -1,0 +1,326 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 23,
+  "title": {
+    "text": "A letter to the airline",
+    "meaning": {
+      "ja": "航空会社への手紙",
+      "ms": "Surat kepada syarikat penerbangan"
+    }
+  },
+  "setting": {
+    "en": "Emi wants compensation, so she writes a claim.",
+    "ja": "エミさんは補償を求めて、請求の手紙を書きました。",
+    "ms": "Emi mahukan pampasan, jadi dia menulis tuntutan."
+  },
+  "patterns": [
+    "en-c23-f01",
+    "en-c23-f02",
+    "en-c23-f03",
+    "en-c23-f04",
+    "en-c23-f06"
+  ],
+  "pools": {
+    "flight": [
+      {
+        "text": "from Osaka to Penang",
+        "meaning": {
+          "ja": "大阪からペナン",
+          "ms": "dari Osaka ke Pulau Pinang"
+        }
+      },
+      {
+        "text": "from Sapporo to Penang",
+        "meaning": {
+          "ja": "札幌からペナン",
+          "ms": "dari Sapporo ke Pulau Pinang"
+        }
+      },
+      {
+        "text": "from Nagoya to Penang",
+        "meaning": {
+          "ja": "名古屋からペナン",
+          "ms": "dari Nagoya ke Pulau Pinang"
+        }
+      }
+    ],
+    "days": [
+      {
+        "text": "two days",
+        "meaning": {
+          "ja": "2日",
+          "ms": "dua hari"
+        }
+      },
+      {
+        "text": "three days",
+        "meaning": {
+          "ja": "3日",
+          "ms": "tiga hari"
+        }
+      },
+      {
+        "text": "four days",
+        "meaning": {
+          "ja": "4日",
+          "ms": "empat hari"
+        }
+      }
+    ],
+    "why": [
+      {
+        "text": "because of a storm",
+        "meaning": {
+          "ja": "嵐のため",
+          "ms": "kerana ribut"
+        }
+      },
+      {
+        "text": "because of a problem with the engine",
+        "meaning": {
+          "ja": "エンジンのトラブルのため",
+          "ms": "kerana masalah enjin"
+        }
+      },
+      {
+        "text": "because there was no crew",
+        "meaning": {
+          "ja": "乗務員がいなかったため",
+          "ms": "kerana tiada anak kapal"
+        }
+      }
+    ],
+    "lost": [
+      {
+        "text": "my wedding dress",
+        "meaning": {
+          "ja": "ウェディングドレス",
+          "ms": "gaun pengantin saya"
+        }
+      },
+      {
+        "text": "my laptop",
+        "meaning": {
+          "ja": "ノートパソコン",
+          "ms": "laptop saya"
+        }
+      },
+      {
+        "text": "the presents for my family",
+        "meaning": {
+          "ja": "家族へのお土産",
+          "ms": "hadiah untuk keluarga saya"
+        }
+      }
+    ],
+    "money": [
+      {
+        "text": "600 ringgit",
+        "meaning": {
+          "ja": "600リンギット",
+          "ms": "RM600"
+        }
+      },
+      {
+        "text": "850 ringgit",
+        "meaning": {
+          "ja": "850リンギット",
+          "ms": "RM850"
+        }
+      },
+      {
+        "text": "1,200 ringgit",
+        "meaning": {
+          "ja": "1,200リンギット",
+          "ms": "RM1,200"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Dear manager, I am writing about my flight {flight} on 3 April. It was the most stressful journey of my life, and I would like to claim compensation.",
+      "meaning": {
+        "ja": "ご担当者様。4月3日の{flight}行きの便についてお便りします。人生で最も大変な旅でしたので、補償を請求いたします。",
+        "ms": "Kepada tuan/puan, saya menulis tentang penerbangan saya {flight} pada 3 April. Itu perjalanan paling teruk dalam hidup saya, dan saya ingin menuntut pampasan."
+      }
+    },
+    {
+      "text": "First, we took off five hours late, {why}. When I asked at the gate how long we would have to wait, nobody could tell me. One person was even rude.",
+      "meaning": {
+        "ja": "まず、{why}、5時間遅れて離陸しました。搭乗口でどのくらい待つのか聞いても、だれも答えられませんでした。失礼な態度の人さえいました。",
+        "ms": "Pertama, kami berlepas lewat lima jam, {why}. Apabila saya bertanya di pintu berapa lama kami perlu menunggu, tiada sesiapa dapat memberitahu saya. Seorang daripada mereka malah biadab."
+      }
+    },
+    {
+      "text": "By the time we reached Tokyo, my next flight had left. Your staff told us that all the hotels were full, so we stayed at the airport overnight.",
+      "meaning": {
+        "ja": "東京に着いた時には、乗り継ぎ便はもう出ていました。ホテルは満室だと言われ、空港で一晩過ごしました。",
+        "ms": "Apabila kami sampai di Tokyo, penerbangan saya yang seterusnya sudah berlepas. Kakitangan anda memberitahu kami bahawa semua hotel penuh, jadi kami bermalam di lapangan terbang."
+      }
+    },
+    {
+      "text": "When I finally landed in Malaysia, my suitcase was missing. It arrived {days} later, and {lost} had disappeared. If you had put my bag on the right plane, this would not have happened.",
+      "meaning": {
+        "ja": "ようやくマレーシアに着くと、スーツケースがありませんでした。{days}後に届きましたが、{lost}がなくなっていました。正しい飛行機に載せていれば、こんなことにはなりませんでした。",
+        "ms": "Apabila akhirnya saya mendarat di Malaysia, beg saya hilang. Beg itu sampai {days} kemudian, dan {lost} sudah tiada. Kalau anda meletakkan beg saya dalam pesawat yang betul, perkara ini tidak akan berlaku."
+      }
+    },
+    {
+      "text": "Despite all this, I would like to thank one member of your crew, Miss Nora. She stayed calm, and she shared her own lunch with a child who was crying.",
+      "meaning": {
+        "ja": "それでも、乗務員のノラさんにはお礼を申し上げます。落ち着いていて、泣いている子どもに自分の昼食を分けてくれました。",
+        "ms": "Walaupun begitu, saya ingin mengucapkan terima kasih kepada seorang anak kapal, Cik Nora. Dia tetap tenang dan berkongsi makan tengah harinya dengan seorang kanak-kanak yang menangis."
+      }
+    },
+    {
+      "text": "I have spent {money} because of this delay. I attach the receipts, my boarding pass and a list of the missing things. I expect an answer within fourteen days. Yours, Emi Sato",
+      "meaning": {
+        "ja": "この遅れで{money}かかりました。領収書、搭乗券、紛失物のリストを添付します。14日以内のお返事をお待ちしています。佐藤エミ",
+        "ms": "Saya telah membelanjakan {money} kerana kelewatan ini. Saya lampirkan resit, pas masuk dan senarai barang yang hilang. Saya menunggu jawapan dalam masa empat belas hari. Yang benar, Emi Sato"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "flight",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which flight is the letter about?",
+          "ja": "どの便についての手紙ですか。",
+          "ms": "Surat ini tentang penerbangan yang mana?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "why",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did they take off late?",
+          "ja": "なぜ離陸が遅れましたか。",
+          "ms": "Mengapakah mereka berlepas lewat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "lost",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What had disappeared from the suitcase?",
+          "ja": "スーツケースから何がなくなっていましたか。",
+          "ms": "Apakah yang hilang dari beg itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "money",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much has Emi spent?",
+          "ja": "エミさんはいくら使いましたか。",
+          "ms": "Berapakah yang Emi belanjakan?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "days",
+      "q": {
+        "text": "The suitcase arrived {days} later.",
+        "meaning": {
+          "en": "It came {days} after Emi.",
+          "ja": "スーツケースは{days}後に届きました。",
+          "ms": "Beg itu sampai {days} kemudian."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Emi say about Nora?",
+          "ja": "エミさんはノラさんについて何と言っていますか。",
+          "ms": "Apakah kata Emi tentang Nora?"
+        }
+      },
+      "options": [
+        {
+          "text": "She was kind and calm.",
+          "meaning": {
+            "en": "She shared her food.",
+            "ja": "親切で落ち着いていた。",
+            "ms": "Dia baik dan tenang."
+          }
+        },
+        {
+          "text": "She was rude.",
+          "meaning": {
+            "en": "That was a person at the gate.",
+            "ja": "失礼だった。",
+            "ms": "Dia biadab."
+          }
+        },
+        {
+          "text": "She lost the suitcase.",
+          "meaning": {
+            "en": "Nobody says so.",
+            "ja": "スーツケースをなくした。",
+            "ms": "Dia menghilangkan beg itu."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where did Emi sleep that night?",
+          "ja": "その夜、エミさんはどこに泊まりましたか。",
+          "ms": "Di manakah Emi tidur malam itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "In a hotel.",
+          "meaning": {
+            "en": "They were full.",
+            "ja": "ホテル。",
+            "ms": "Di hotel."
+          }
+        },
+        {
+          "text": "On the plane.",
+          "meaning": {
+            "en": "The flight had left.",
+            "ja": "飛行機の中。",
+            "ms": "Di dalam pesawat."
+          }
+        },
+        {
+          "text": "At the airport.",
+          "meaning": {
+            "en": "All night.",
+            "ja": "空港。",
+            "ms": "Di lapangan terbang."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

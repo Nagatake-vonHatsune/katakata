@@ -27,8 +27,8 @@ describe('stage rules (maintained in Kata-Kata since 30 Nov 2026)', () => {
       for (const s of c.segments) expect(s.chapter === null || typeof s.chapter === 'number', c.id).toBe(true);
     }
   });
-  it('runs all 232 fixtures (including expect_gaps / expect_no_gaps, ledger_rows and extension) with the expected result', () => {
-    expect(cases).toHaveLength(232);
+  it('runs all 235 fixtures (including expect_gaps / expect_no_gaps, ledger_rows and extension) with the expected result', () => {
+    expect(cases).toHaveLength(235);
     const wrong = cases.filter((c: any) => !fixtureAgrees(c, runFixtureCase(checker, c))).map((c: any) => c.id);
     expect(wrong).toEqual([]);
   });

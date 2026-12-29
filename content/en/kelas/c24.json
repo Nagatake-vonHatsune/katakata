@@ -1,0 +1,2359 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c24",
+  "chapter": 24,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "Is it really worth it?",
+    "ja": "本当にその価値がありますか",
+    "ms": "Betulkah berbaloi?"
+  },
+  "can": {
+    "en": "Talk about money and choices, decide if something is worth the price, and notice a scam.",
+    "ja": "お金や選択について話し、値段に見合うか判断し、詐欺に気づくことができます。",
+    "ms": "Bercakap tentang wang dan pilihan, menilai sama ada sesuatu berbaloi, dan mengenali penipuan."
+  },
+  "cards": [
+    {
+      "id": "en-c24-001",
+      "text": "loan",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that a bank lends you.",
+        "ja": "ローン・融資",
+        "ms": "pinjaman"
+      },
+      "near": [
+        "interest",
+        "tax"
+      ]
+    },
+    {
+      "id": "en-c24-002",
+      "text": "interest",
+      "pos": "noun",
+      "meaning": {
+        "en": "Extra money that you pay for a loan. Also: when you want to know more.",
+        "ja": "利子・利息；興味",
+        "ms": "faedah; minat"
+      },
+      "near": [
+        "loan",
+        "tax"
+      ]
+    },
+    {
+      "id": "en-c24-003",
+      "text": "profit",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money that is left after you pay the costs.",
+        "ja": "利益",
+        "ms": "keuntungan"
+      },
+      "near": [
+        "loss"
+      ]
+    },
+    {
+      "id": "en-c24-004",
+      "text": "loss",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you lose money, or lose something.",
+        "ja": "損失・失うこと",
+        "ms": "kerugian, kehilangan"
+      },
+      "near": [
+        "profit"
+      ]
+    },
+    {
+      "id": "en-c24-005",
+      "text": "wealth",
+      "pos": "noun",
+      "meaning": {
+        "en": "A lot of money, land and so on.",
+        "ja": "富・財産",
+        "ms": "kekayaan"
+      },
+      "near": [
+        "wealthy",
+        "rich"
+      ]
+    },
+    {
+      "id": "en-c24-006",
+      "text": "tax",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that you pay to the government.",
+        "ja": "税金",
+        "ms": "cukai"
+      },
+      "near": [
+        "loan",
+        "interest"
+      ]
+    },
+    {
+      "id": "en-c24-007",
+      "text": "pension",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that you get every month when you are old.",
+        "ja": "年金",
+        "ms": "pencen"
+      },
+      "near": [
+        "wage",
+        "bonus",
+        "allowance"
+      ]
+    },
+    {
+      "id": "en-c24-008",
+      "text": "investment",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that you put into something so that it grows.",
+        "ja": "投資",
+        "ms": "pelaburan"
+      },
+      "near": [
+        "stock",
+        "fund"
+      ]
+    },
+    {
+      "id": "en-c24-009",
+      "text": "stock",
+      "pos": "noun",
+      "meaning": {
+        "en": "One small part of a company. Also: the things in a shop.",
+        "ja": "株；在庫",
+        "ms": "saham; stok"
+      },
+      "near": [
+        "investment",
+        "fund"
+      ]
+    },
+    {
+      "id": "en-c24-010",
+      "text": "fund",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money for one reason, such as an emergency fund.",
+        "ja": "資金・基金",
+        "ms": "dana, tabung"
+      },
+      "near": [
+        "investment",
+        "stock"
+      ]
+    },
+    {
+      "id": "en-c24-011",
+      "text": "percentage",
+      "pos": "noun",
+      "meaning": {
+        "en": "A part of a hundred.",
+        "ja": "割合・パーセンテージ",
+        "ms": "peratusan"
+      },
+      "near": [
+        "rate"
+      ]
+    },
+    {
+      "id": "en-c24-012",
+      "text": "rate",
+      "pos": "noun",
+      "meaning": {
+        "en": "How much in every hundred, or for every hour.",
+        "ja": "率・割合・料金",
+        "ms": "kadar"
+      },
+      "near": [
+        "percentage"
+      ]
+    },
+    {
+      "id": "en-c24-013",
+      "text": "bargain",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something good for a very low price.",
+        "ja": "お買い得品",
+        "ms": "barang murah (berbaloi)"
+      },
+      "near": [
+        "on sale"
+      ]
+    },
+    {
+      "id": "en-c24-014",
+      "text": "brand",
+      "pos": "noun",
+      "meaning": {
+        "en": "The name of the company on a product.",
+        "ja": "ブランド・銘柄",
+        "ms": "jenama"
+      }
+    },
+    {
+      "id": "en-c24-015",
+      "text": "quality",
+      "pos": "noun",
+      "meaning": {
+        "en": "How good something is.",
+        "ja": "質・品質",
+        "ms": "kualiti"
+      },
+      "near": [
+        "quantity",
+        "value"
+      ]
+    },
+    {
+      "id": "en-c24-016",
+      "text": "quantity",
+      "pos": "noun",
+      "meaning": {
+        "en": "How many or how much.",
+        "ja": "量・数量",
+        "ms": "kuantiti"
+      },
+      "near": [
+        "quality",
+        "value"
+      ]
+    },
+    {
+      "id": "en-c24-017",
+      "text": "value",
+      "pos": "noun",
+      "meaning": {
+        "en": "How much something is worth. Also a verb.",
+        "ja": "価値",
+        "ms": "nilai"
+      },
+      "forms": [
+        "values",
+        "valued"
+      ],
+      "near": [
+        "quality",
+        "quantity"
+      ]
+    },
+    {
+      "id": "en-c24-018",
+      "text": "sale",
+      "pos": "noun",
+      "meaning": {
+        "en": "When a shop sells at lower prices.",
+        "ja": "セール・販売",
+        "ms": "jualan (murah)"
+      },
+      "near": [
+        "purchase"
+      ]
+    },
+    {
+      "id": "en-c24-019",
+      "text": "purchase",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you buy. Also a verb.",
+        "ja": "購入（品）",
+        "ms": "pembelian"
+      },
+      "forms": [
+        "purchases",
+        "purchased"
+      ],
+      "near": [
+        "sale"
+      ]
+    },
+    {
+      "id": "en-c24-020",
+      "text": "consumer",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who buys and uses things.",
+        "ja": "消費者",
+        "ms": "pengguna"
+      }
+    },
+    {
+      "id": "en-c24-021",
+      "text": "advertisement",
+      "pos": "noun",
+      "meaning": {
+        "en": "A picture or film that says “Buy this!”. Short: ad.",
+        "ja": "広告",
+        "ms": "iklan"
+      },
+      "forms": [
+        "advertisements",
+        "ad",
+        "ads"
+      ]
+    },
+    {
+      "id": "en-c24-022",
+      "text": "voucher",
+      "pos": "noun",
+      "meaning": {
+        "en": "A paper or code that you use like money.",
+        "ja": "商品券・クーポン",
+        "ms": "baucar"
+      },
+      "near": [
+        "cheque",
+        "note"
+      ]
+    },
+    {
+      "id": "en-c24-023",
+      "text": "warranty",
+      "pos": "noun",
+      "meaning": {
+        "en": "A promise to repair it for free, for example for a year.",
+        "ja": "保証（書）",
+        "ms": "waranti, jaminan"
+      }
+    },
+    {
+      "id": "en-c24-024",
+      "text": "luxury",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something nice and expensive that you don't need.",
+        "ja": "ぜいたく（品）",
+        "ms": "kemewahan"
+      },
+      "near": [
+        "necessity"
+      ]
+    },
+    {
+      "id": "en-c24-025",
+      "text": "necessity",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you can't live without.",
+        "ja": "必需品",
+        "ms": "keperluan"
+      },
+      "near": [
+        "luxury"
+      ]
+    },
+    {
+      "id": "en-c24-026",
+      "text": "note",
+      "pos": "noun",
+      "meaning": {
+        "en": "Paper money. Also a short message.",
+        "ja": "紙幣；メモ",
+        "ms": "wang kertas; nota"
+      },
+      "forms": [
+        "notes"
+      ],
+      "near": [
+        "voucher",
+        "cheque"
+      ]
+    },
+    {
+      "id": "en-c24-027",
+      "text": "cheque",
+      "pos": "noun",
+      "meaning": {
+        "en": "A paper from the bank. You write an amount on it and sign it.",
+        "ja": "小切手",
+        "ms": "cek"
+      },
+      "near": [
+        "voucher",
+        "note"
+      ]
+    },
+    {
+      "id": "en-c24-028",
+      "text": "withdrawal",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you take money out of the bank.",
+        "ja": "引き出し",
+        "ms": "pengeluaran (wang)"
+      },
+      "near": [
+        "withdraw"
+      ]
+    },
+    {
+      "id": "en-c24-029",
+      "text": "transaction",
+      "pos": "noun",
+      "meaning": {
+        "en": "Every time when money moves in or out.",
+        "ja": "取引",
+        "ms": "transaksi, urus niaga"
+      }
+    },
+    {
+      "id": "en-c24-030",
+      "text": "wage",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money for work, often by the hour or the week.",
+        "ja": "賃金",
+        "ms": "upah"
+      },
+      "near": [
+        "bonus",
+        "allowance",
+        "pension"
+      ]
+    },
+    {
+      "id": "en-c24-031",
+      "text": "bonus",
+      "pos": "noun",
+      "meaning": {
+        "en": "Extra money from your employer, often once a year.",
+        "ja": "ボーナス",
+        "ms": "bonus"
+      },
+      "near": [
+        "wage",
+        "allowance",
+        "pension"
+      ]
+    },
+    {
+      "id": "en-c24-032",
+      "text": "allowance",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money for one thing, for example for food or travel. Also for children.",
+        "ja": "手当；お小遣い",
+        "ms": "elaun"
+      },
+      "near": [
+        "wage",
+        "bonus",
+        "pension"
+      ]
+    },
+    {
+      "id": "en-c24-033",
+      "text": "scam",
+      "pos": "noun",
+      "meaning": {
+        "en": "A trick to steal money or information.",
+        "ja": "詐欺",
+        "ms": "penipuan (scam)"
+      },
+      "near": [
+        "fraud",
+        "trick",
+        "cheat"
+      ]
+    },
+    {
+      "id": "en-c24-034",
+      "text": "fraud",
+      "pos": "noun",
+      "meaning": {
+        "en": "Lying to get money. The police word for a scam.",
+        "ja": "詐欺（罪）",
+        "ms": "penipuan"
+      },
+      "near": [
+        "scam",
+        "trick"
+      ]
+    },
+    {
+      "id": "en-c24-035",
+      "text": "victim",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who was cheated or hurt.",
+        "ja": "被害者",
+        "ms": "mangsa"
+      }
+    },
+    {
+      "id": "en-c24-036",
+      "text": "retirement",
+      "pos": "noun",
+      "meaning": {
+        "en": "The time after you stop working.",
+        "ja": "退職（後の生活）",
+        "ms": "persaraan"
+      }
+    },
+    {
+      "id": "en-c24-037",
+      "text": "lottery",
+      "pos": "noun",
+      "meaning": {
+        "en": "You buy a number, and a few people win.",
+        "ja": "宝くじ",
+        "ms": "loteri"
+      }
+    },
+    {
+      "id": "en-c24-038",
+      "text": "charity",
+      "pos": "noun",
+      "meaning": {
+        "en": "A group that helps people who need it.",
+        "ja": "慈善（団体）",
+        "ms": "badan amal"
+      },
+      "near": [
+        "donation"
+      ]
+    },
+    {
+      "id": "en-c24-039",
+      "text": "donation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that you give to help others.",
+        "ja": "寄付",
+        "ms": "derma"
+      },
+      "near": [
+        "charity"
+      ]
+    },
+    {
+      "id": "en-c24-040",
+      "text": "inflation",
+      "pos": "noun",
+      "meaning": {
+        "en": "When prices go up year after year.",
+        "ja": "インフレ・物価上昇",
+        "ms": "inflasi"
+      }
+    },
+    {
+      "id": "en-c24-041",
+      "text": "economy",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money, work and business of a country.",
+        "ja": "経済",
+        "ms": "ekonomi"
+      }
+    },
+    {
+      "id": "en-c24-042",
+      "text": "shopkeeper",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who has a small shop.",
+        "ja": "店主",
+        "ms": "pekedai"
+      }
+    },
+    {
+      "id": "en-c24-043",
+      "text": "basket",
+      "pos": "noun",
+      "meaning": {
+        "en": "You carry your shopping in it.",
+        "ja": "かご",
+        "ms": "bakul"
+      }
+    },
+    {
+      "id": "en-c24-044",
+      "text": "gadget",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small, clever machine, often electric.",
+        "ja": "（便利な）小型の機器",
+        "ms": "gajet"
+      }
+    },
+    {
+      "id": "en-c24-045",
+      "text": "jewellery",
+      "pos": "noun",
+      "meaning": {
+        "en": "Rings and so on, for your fingers, neck and ears.",
+        "ja": "宝石類・アクセサリー",
+        "ms": "barang kemas"
+      },
+      "note": {
+        "en": "No -s and no “a”. In America: jewelry.",
+        "ja": "数えられません。アメリカ式のつづりは jewelry。",
+        "ms": "Tidak boleh dibilang. Di Amerika: jewelry."
+      },
+      "near": [
+        "gold",
+        "silver",
+        "diamond"
+      ]
+    },
+    {
+      "id": "en-c24-046",
+      "text": "gold",
+      "pos": "noun",
+      "meaning": {
+        "en": "A yellow metal. Rings are often made of it.",
+        "ja": "金",
+        "ms": "emas"
+      },
+      "near": [
+        "silver",
+        "diamond",
+        "jewellery"
+      ]
+    },
+    {
+      "id": "en-c24-047",
+      "text": "silver",
+      "pos": "noun",
+      "meaning": {
+        "en": "A grey metal. It is cheaper than gold.",
+        "ja": "銀",
+        "ms": "perak"
+      },
+      "near": [
+        "gold",
+        "diamond",
+        "jewellery"
+      ]
+    },
+    {
+      "id": "en-c24-048",
+      "text": "diamond",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very hard and expensive stone.",
+        "ja": "ダイヤモンド",
+        "ms": "berlian"
+      },
+      "near": [
+        "gold",
+        "silver",
+        "jewellery"
+      ]
+    },
+    {
+      "id": "en-c24-049",
+      "text": "clothing",
+      "pos": "noun",
+      "meaning": {
+        "en": "All kinds of clothes.",
+        "ja": "衣類",
+        "ms": "pakaian"
+      }
+    },
+    {
+      "id": "en-c24-050",
+      "text": "shoe",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wear one on each foot.",
+        "ja": "靴",
+        "ms": "kasut"
+      },
+      "forms": [
+        "shoes"
+      ]
+    },
+    {
+      "id": "en-c24-051",
+      "text": "spending",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money that you use for things.",
+        "ja": "支出",
+        "ms": "perbelanjaan"
+      }
+    },
+    {
+      "id": "en-c24-052",
+      "text": "trick",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something clever that makes people believe a lie.",
+        "ja": "策略・手品・いたずら",
+        "ms": "helah, muslihat"
+      },
+      "near": [
+        "scam",
+        "fraud"
+      ]
+    },
+    {
+      "id": "en-c24-053",
+      "text": "temptation",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you want something that you shouldn't have.",
+        "ja": "誘惑",
+        "ms": "godaan"
+      },
+      "near": [
+        "tempting"
+      ]
+    },
+    {
+      "id": "en-c24-054",
+      "text": "comparison",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you look at two things and see what is different.",
+        "ja": "比較",
+        "ms": "perbandingan"
+      }
+    },
+    {
+      "id": "en-c24-055",
+      "text": "reward",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something nice for good work.",
+        "ja": "報酬・ご褒美",
+        "ms": "ganjaran"
+      }
+    },
+    {
+      "id": "en-c24-056",
+      "text": "dollar",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money in the US, in Singapore and in Australia.",
+        "ja": "ドル",
+        "ms": "dolar"
+      }
+    },
+    {
+      "id": "en-c24-057",
+      "text": "business",
+      "pos": "noun",
+      "meaning": {
+        "en": "Buying and selling. Also a company.",
+        "ja": "商売・会社",
+        "ms": "perniagaan"
+      },
+      "forms": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "en-c24-058",
+      "text": "product",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thing that a company makes and sells.",
+        "ja": "製品・商品",
+        "ms": "produk"
+      }
+    },
+    {
+      "id": "en-c24-059",
+      "text": "shopping",
+      "pos": "noun",
+      "meaning": {
+        "en": "Going to shops, or the things that you bought.",
+        "ja": "買い物",
+        "ms": "beli-belah"
+      }
+    },
+    {
+      "id": "en-c24-060",
+      "text": "machine",
+      "pos": "noun",
+      "meaning": {
+        "en": "It has moving parts and does a job for you.",
+        "ja": "機械",
+        "ms": "mesin"
+      }
+    },
+    {
+      "id": "en-c24-061",
+      "text": "clock",
+      "pos": "noun",
+      "meaning": {
+        "en": "It shows the time on a wall or a desk.",
+        "ja": "（掛け・置き）時計",
+        "ms": "jam"
+      }
+    },
+    {
+      "id": "en-c24-062",
+      "text": "stranger",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person that you don't know.",
+        "ja": "知らない人",
+        "ms": "orang yang tidak dikenali"
+      }
+    },
+    {
+      "id": "en-c24-063",
+      "text": "invest",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put money into something so that it grows.",
+        "ja": "投資する",
+        "ms": "melabur"
+      }
+    },
+    {
+      "id": "en-c24-064",
+      "text": "earn",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get money for your work.",
+        "ja": "稼ぐ",
+        "ms": "mendapat (gaji)"
+      },
+      "forms": [
+        "earns",
+        "earned",
+        "earning"
+      ]
+    },
+    {
+      "id": "en-c24-065",
+      "text": "donate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give money or things to help others.",
+        "ja": "寄付する",
+        "ms": "menderma"
+      }
+    },
+    {
+      "id": "en-c24-066",
+      "text": "withdraw",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take money out of the bank.",
+        "ja": "（お金を）引き出す",
+        "ms": "mengeluarkan (wang)"
+      },
+      "forms": [
+        "withdraws",
+        "withdrawing",
+        "withdrew",
+        "withdrawn"
+      ],
+      "near": [
+        "withdrawal"
+      ]
+    },
+    {
+      "id": "en-c24-067",
+      "text": "shop around",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look at the prices in many shops before you buy.",
+        "ja": "（値段を比べて）見て回る",
+        "ms": "membandingkan harga"
+      },
+      "forms": [
+        "shops around",
+        "shopping around",
+        "shopped around"
+      ]
+    },
+    {
+      "id": "en-c24-068",
+      "text": "wish",
+      "pos": "verb",
+      "meaning": {
+        "en": "To want something that isn't true or isn't possible.",
+        "ja": "〜だったらいいのにと思う・願う",
+        "ms": "berharap (kalaulah)"
+      },
+      "forms": [
+        "wishes",
+        "wished",
+        "wishing"
+      ]
+    },
+    {
+      "id": "en-c24-069",
+      "text": "tempt",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make you want something that isn't good for you.",
+        "ja": "誘惑する",
+        "ms": "menggoda"
+      },
+      "near": [
+        "attract"
+      ]
+    },
+    {
+      "id": "en-c24-070",
+      "text": "attract",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make people come or look.",
+        "ja": "引き付ける",
+        "ms": "menarik (perhatian)"
+      },
+      "near": [
+        "tempt"
+      ]
+    },
+    {
+      "id": "en-c24-071",
+      "text": "convince",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make someone believe it.",
+        "ja": "納得させる・信じさせる",
+        "ms": "meyakinkan"
+      },
+      "forms": [
+        "convinces",
+        "convinced",
+        "convincing"
+      ]
+    },
+    {
+      "id": "en-c24-072",
+      "text": "cheat",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get something by lying or by breaking the rules.",
+        "ja": "だます・ずるをする",
+        "ms": "menipu"
+      },
+      "near": [
+        "scam"
+      ]
+    },
+    {
+      "id": "en-c24-073",
+      "text": "protect",
+      "pos": "verb",
+      "meaning": {
+        "en": "To keep someone or something safe.",
+        "ja": "守る",
+        "ms": "melindungi"
+      }
+    },
+    {
+      "id": "en-c24-074",
+      "text": "trust",
+      "pos": "verb",
+      "meaning": {
+        "en": "To believe that someone is honest.",
+        "ja": "信頼する",
+        "ms": "mempercayai"
+      },
+      "near": [
+        "honest"
+      ]
+    },
+    {
+      "id": "en-c24-075",
+      "text": "doubt",
+      "pos": "verb",
+      "meaning": {
+        "en": "To think that it may not be true.",
+        "ja": "疑う",
+        "ms": "meragui"
+      },
+      "note": {
+        "en": "The b is silent: ‹dowt›.",
+        "ja": "b は読みません：‹ダウト›。",
+        "ms": "Huruf b senyap: ‹daut›."
+      },
+      "near": [
+        "suspect"
+      ]
+    },
+    {
+      "id": "en-c24-076",
+      "text": "suspect",
+      "pos": "verb",
+      "meaning": {
+        "en": "To think that something is wrong or that someone did it.",
+        "ja": "（怪しいと）疑う",
+        "ms": "mengesyaki"
+      },
+      "near": [
+        "doubt"
+      ]
+    },
+    {
+      "id": "en-c24-077",
+      "text": "prove",
+      "pos": "verb",
+      "meaning": {
+        "en": "To show that something is true.",
+        "ja": "証明する",
+        "ms": "membuktikan"
+      },
+      "forms": [
+        "proves",
+        "proved",
+        "proving"
+      ]
+    },
+    {
+      "id": "en-c24-078",
+      "text": "admit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say: “Yes, I did it.”",
+        "ja": "認める",
+        "ms": "mengaku"
+      },
+      "forms": [
+        "admits",
+        "admitting",
+        "admitted"
+      ],
+      "near": [
+        "deny"
+      ]
+    },
+    {
+      "id": "en-c24-079",
+      "text": "deny",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say: “No, I didn't do it.”",
+        "ja": "否定する",
+        "ms": "menafikan"
+      },
+      "forms": [
+        "denies",
+        "denying",
+        "denied"
+      ],
+      "near": [
+        "admit"
+      ]
+    },
+    {
+      "id": "en-c24-080",
+      "text": "pretend",
+      "pos": "verb",
+      "meaning": {
+        "en": "To act as if something is true when it isn't.",
+        "ja": "ふりをする",
+        "ms": "berpura-pura"
+      }
+    },
+    {
+      "id": "en-c24-081",
+      "text": "double",
+      "pos": "verb",
+      "meaning": {
+        "en": "Two of the same, said once (\"double eight\" = 88).",
+        "ja": "同じものが二つ（double eight＝88）。",
+        "ms": "menggandakan; dua kali ganda"
+      },
+      "forms": [
+        "doubles",
+        "doubled",
+        "doubling"
+      ],
+      "near": [
+        "multiply",
+        "count"
+      ]
+    },
+    {
+      "id": "en-c24-082",
+      "text": "multiply",
+      "pos": "verb",
+      "meaning": {
+        "en": "Three times four is twelve: to do this with numbers.",
+        "ja": "掛ける・増やす",
+        "ms": "mendarab"
+      },
+      "forms": [
+        "multiplies",
+        "multiplied",
+        "multiplying"
+      ],
+      "near": [
+        "double",
+        "count"
+      ]
+    },
+    {
+      "id": "en-c24-083",
+      "text": "count",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say one, two, three … to find out how many.",
+        "ja": "数える",
+        "ms": "mengira"
+      },
+      "near": [
+        "double",
+        "multiply"
+      ]
+    },
+    {
+      "id": "en-c24-084",
+      "text": "limit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say “not more than this”. Also a noun.",
+        "ja": "制限する・限度",
+        "ms": "menghadkan"
+      },
+      "forms": [
+        "limits",
+        "limited",
+        "limiting"
+      ]
+    },
+    {
+      "id": "en-c24-085",
+      "text": "set aside",
+      "pos": "verb",
+      "meaning": {
+        "en": "To keep some money for later.",
+        "ja": "取っておく・蓄えておく",
+        "ms": "mengetepikan"
+      },
+      "forms": [
+        "sets aside",
+        "setting aside"
+      ]
+    },
+    {
+      "id": "en-c24-086",
+      "text": "pay back",
+      "pos": "verb",
+      "meaning": {
+        "en": "To give back money that you borrowed.",
+        "ja": "返済する",
+        "ms": "membayar balik"
+      },
+      "forms": [
+        "pays back",
+        "paying back",
+        "paid back"
+      ]
+    },
+    {
+      "id": "en-c24-087",
+      "text": "be worth",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have this value: it's worth a hundred ringgit.",
+        "ja": "〜の価値がある",
+        "ms": "bernilai, berbaloi"
+      },
+      "forms": [
+        "is worth",
+        "are worth",
+        "worth",
+        "was worth",
+        "being"
+      ]
+    },
+    {
+      "id": "en-c24-088",
+      "text": "trade",
+      "pos": "verb",
+      "meaning": {
+        "en": "To buy and sell. Also a noun.",
+        "ja": "取引する・貿易",
+        "ms": "berdagang"
+      },
+      "forms": [
+        "trades",
+        "traded",
+        "trading"
+      ]
+    },
+    {
+      "id": "en-c24-089",
+      "text": "hide",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put something where nobody can see it.",
+        "ja": "隠す・隠れる",
+        "ms": "menyembunyikan"
+      },
+      "forms": [
+        "hides",
+        "hiding",
+        "hid",
+        "hidden"
+      ]
+    },
+    {
+      "id": "en-c24-090",
+      "text": "wealthy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a lot of money.",
+        "ja": "裕福な",
+        "ms": "kaya"
+      },
+      "near": [
+        "wealth",
+        "rich"
+      ]
+    },
+    {
+      "id": "en-c24-091",
+      "text": "poor",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With very little money. Also: “poor you!”",
+        "ja": "貧しい；かわいそうな",
+        "ms": "miskin; kasihan"
+      },
+      "near": [
+        "broke"
+      ]
+    },
+    {
+      "id": "en-c24-092",
+      "text": "rich",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a lot of money.",
+        "ja": "金持ちの",
+        "ms": "kaya"
+      },
+      "near": [
+        "wealth",
+        "wealthy"
+      ]
+    },
+    {
+      "id": "en-c24-093",
+      "text": "broke",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With no money at all just now. (casual)",
+        "ja": "（くだけた言い方で）金欠の",
+        "ms": "pokai, kering"
+      },
+      "near": [
+        "poor"
+      ]
+    },
+    {
+      "id": "en-c24-094",
+      "text": "generous",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Happy to give.",
+        "ja": "気前がいい",
+        "ms": "pemurah"
+      },
+      "near": [
+        "greedy"
+      ]
+    },
+    {
+      "id": "en-c24-095",
+      "text": "greedy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Always wanting more than you need.",
+        "ja": "欲張りな",
+        "ms": "tamak"
+      },
+      "near": [
+        "generous"
+      ]
+    },
+    {
+      "id": "en-c24-096",
+      "text": "wise",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a lot of experience, so you choose well.",
+        "ja": "賢明な",
+        "ms": "bijaksana"
+      },
+      "near": [
+        "foolish"
+      ]
+    },
+    {
+      "id": "en-c24-097",
+      "text": "foolish",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not wise at all.",
+        "ja": "愚かな",
+        "ms": "bodoh, tidak bijak"
+      },
+      "near": [
+        "wise"
+      ]
+    },
+    {
+      "id": "en-c24-098",
+      "text": "annual",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Once a year, or for one year.",
+        "ja": "年に一度の・年間の",
+        "ms": "tahunan"
+      },
+      "near": [
+        "annually"
+      ]
+    },
+    {
+      "id": "en-c24-099",
+      "text": "worthwhile",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Good enough for the time and money that you give.",
+        "ja": "やりがいのある・価値がある",
+        "ms": "berbaloi"
+      },
+      "near": [
+        "worth it"
+      ]
+    },
+    {
+      "id": "en-c24-100",
+      "text": "genuine",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Real, not a copy.",
+        "ja": "本物の",
+        "ms": "tulen, asli"
+      },
+      "near": [
+        "fake"
+      ]
+    },
+    {
+      "id": "en-c24-101",
+      "text": "fake",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not real, but it looks real.",
+        "ja": "偽物の",
+        "ms": "palsu, tiruan"
+      },
+      "near": [
+        "genuine"
+      ]
+    },
+    {
+      "id": "en-c24-102",
+      "text": "second-hand",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not new: another person had it before.",
+        "ja": "中古の",
+        "ms": "terpakai"
+      },
+      "near": [
+        "brand-new"
+      ]
+    },
+    {
+      "id": "en-c24-103",
+      "text": "brand-new",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Completely new.",
+        "ja": "新品の",
+        "ms": "serba baharu"
+      },
+      "near": [
+        "second-hand"
+      ]
+    },
+    {
+      "id": "en-c24-104",
+      "text": "suspicious",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It looks wrong, and you don't trust it.",
+        "ja": "怪しい・疑い深い",
+        "ms": "mencurigakan"
+      }
+    },
+    {
+      "id": "en-c24-105",
+      "text": "honest",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Truthful; saying what you really think.",
+        "ja": "正直な",
+        "ms": "jujur"
+      },
+      "note": {
+        "en": "The h is silent: ‹onnist›, so “an honest man”.",
+        "ja": "h は読みません：‹オネスト›。だから an honest man です。",
+        "ms": "Huruf h senyap: ‹onest›, jadi “an honest man”."
+      },
+      "near": [
+        "trust"
+      ]
+    },
+    {
+      "id": "en-c24-106",
+      "text": "tight",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With no extra room: tight shoes, a tight budget.",
+        "ja": "きつい・ぎりぎりの",
+        "ms": "ketat, sempit"
+      }
+    },
+    {
+      "id": "en-c24-107",
+      "text": "rare",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You don't see it often.",
+        "ja": "珍しい",
+        "ms": "jarang ditemui"
+      }
+    },
+    {
+      "id": "en-c24-108",
+      "text": "tempting",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You want it very much.",
+        "ja": "魅力的な・そそられる",
+        "ms": "menggoda"
+      },
+      "near": [
+        "temptation"
+      ]
+    },
+    {
+      "id": "en-c24-109",
+      "text": "steady",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not going up and down: a steady job.",
+        "ja": "安定した",
+        "ms": "stabil, tetap"
+      }
+    },
+    {
+      "id": "en-c24-110",
+      "text": "terrible",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very bad.",
+        "ja": "ひどい",
+        "ms": "teruk, dahsyat"
+      }
+    },
+    {
+      "id": "en-c24-111",
+      "text": "ill",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not well.",
+        "ja": "病気の・具合が悪い",
+        "ms": "sakit"
+      }
+    },
+    {
+      "id": "en-c24-112",
+      "text": "wisely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In a clever way: spend it wisely.",
+        "ja": "賢く",
+        "ms": "dengan bijak"
+      }
+    },
+    {
+      "id": "en-c24-113",
+      "text": "annually",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Every year.",
+        "ja": "毎年",
+        "ms": "setiap tahun"
+      },
+      "near": [
+        "annual"
+      ]
+    },
+    {
+      "id": "en-c24-114",
+      "text": "entirely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "A hundred per cent.",
+        "ja": "完全に・まったく",
+        "ms": "sepenuhnya"
+      }
+    },
+    {
+      "id": "en-c24-115",
+      "text": "merely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Only, and nothing more.",
+        "ja": "単に",
+        "ms": "sekadar"
+      }
+    },
+    {
+      "id": "en-c24-116",
+      "text": "surely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "You feel certain, and you want the other person to agree.",
+        "ja": "きっと・まさか",
+        "ms": "pasti, tentu"
+      }
+    },
+    {
+      "id": "en-c24-117",
+      "text": "though",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "Although. At the end of a sentence: but.",
+        "ja": "〜だけれども；（文末で）でもね",
+        "ms": "walaupun; tapi"
+      }
+    },
+    {
+      "id": "en-c24-118",
+      "text": "whatever",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "Anything at all. (Said alone, \"Whatever\" can sound as if you don't care.)",
+        "ja": "何でも。（単独で \"Whatever\" と言うと、どうでもいいと思っているように聞こえることがある。）",
+        "ms": "apa-apa pun"
+      }
+    },
+    {
+      "id": "en-c24-119",
+      "text": "whenever",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "It doesn't matter when, or every time.",
+        "ja": "いつ〜しても・〜する時はいつでも",
+        "ms": "bila-bila pun"
+      }
+    },
+    {
+      "id": "en-c24-120",
+      "text": "wherever",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "It doesn't matter where.",
+        "ja": "どこへ〜しても",
+        "ms": "di mana-mana pun"
+      }
+    },
+    {
+      "id": "en-c24-121",
+      "text": "whoever",
+      "pos": "pronoun",
+      "meaning": {
+        "en": "It doesn't matter who.",
+        "ja": "だれが〜しても",
+        "ms": "sesiapa pun"
+      }
+    },
+    {
+      "id": "en-c24-122",
+      "text": "rather than",
+      "pos": "phrase",
+      "meaning": {
+        "en": "This one, and not that one.",
+        "ja": "〜よりむしろ",
+        "ms": "daripada, bukannya"
+      }
+    },
+    {
+      "id": "en-c24-123",
+      "text": "not only",
+      "pos": "phrase",
+      "meaning": {
+        "en": "This, and more: not only cheap but also good.",
+        "ja": "〜だけでなく",
+        "ms": "bukan sahaja"
+      }
+    },
+    {
+      "id": "en-c24-124",
+      "text": "both of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The two together: both of us.",
+        "ja": "両方とも",
+        "ms": "kedua-dua"
+      }
+    },
+    {
+      "id": "en-c24-125",
+      "text": "in debt",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You must pay money back.",
+        "ja": "借金があって",
+        "ms": "berhutang"
+      }
+    },
+    {
+      "id": "en-c24-126",
+      "text": "no point",
+      "pos": "phrase",
+      "meaning": {
+        "en": "It won't help, so don't do it.",
+        "ja": "〜しても無駄",
+        "ms": "tiada gunanya"
+      }
+    },
+    {
+      "id": "en-c24-127",
+      "text": "for free",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You pay nothing.",
+        "ja": "無料で",
+        "ms": "secara percuma"
+      }
+    },
+    {
+      "id": "en-c24-128",
+      "text": "on sale",
+      "pos": "phrase",
+      "meaning": {
+        "en": "At a lower price this week.",
+        "ja": "セール中で",
+        "ms": "dijual murah"
+      },
+      "near": [
+        "for sale",
+        "bargain"
+      ]
+    },
+    {
+      "id": "en-c24-129",
+      "text": "for sale",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The owner wants to sell it.",
+        "ja": "売り出し中で",
+        "ms": "untuk dijual"
+      },
+      "near": [
+        "on sale"
+      ]
+    },
+    {
+      "id": "en-c24-130",
+      "text": "worth it",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Good enough for the price or the trouble.",
+        "ja": "それだけの価値がある",
+        "ms": "berbaloi"
+      },
+      "near": [
+        "worthwhile"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c24-f01",
+      "pattern": "I wish I ___. (past form)",
+      "sentences": [
+        {
+          "text": "I wish I had more time.",
+          "meaning": {
+            "en": "You love swimming, but you work ten hours a day.",
+            "ja": "もっと時間があったらいいのに。",
+            "ms": "Kalaulah saya ada lebih banyak masa."
+          }
+        },
+        {
+          "text": "I wish I hadn't bought this jacket.",
+          "meaning": {
+            "en": "It was expensive, and you never wear it.",
+            "ja": "この上着、買わなければよかった。",
+            "ms": "Kalaulah saya tidak beli jaket ini."
+          }
+        },
+        {
+          "text": "She wishes she could trust him.",
+          "meaning": {
+            "en": "He has lied to her twice.",
+            "ja": "彼女は、彼を信じられたらいいのにと思っています。",
+            "ms": "Dia berharap dia boleh mempercayai lelaki itu."
+          }
+        },
+        {
+          "text": "Don't you wish you were rich?",
+          "meaning": {
+            "en": "Two friends look at a boat in the harbour.",
+            "ja": "お金持ちだったらなあと思わない？",
+            "ms": "Awak tidak berharap awak kaya?"
+          }
+        },
+        {
+          "text": "We wish we had started saving earlier.",
+          "meaning": {
+            "en": "You are fifty-five, and your pension will be small.",
+            "ja": "もっと早く貯金を始めていればよかったと思います。",
+            "ms": "Kalaulah kami mula menyimpan lebih awal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c24-f02",
+      "pattern": "___ing ___ is ___.",
+      "sentences": [
+        {
+          "text": "Paying with a card is easy, and that's the problem.",
+          "meaning": {
+            "en": "You look at your bill, and you can't believe it.",
+            "ja": "カードで払うのは簡単で、そこが問題なんです。",
+            "ms": "Membayar dengan kad itu mudah, dan itulah masalahnya."
+          }
+        },
+        {
+          "text": "Borrowing money from friends can be dangerous.",
+          "meaning": {
+            "en": "Your grandfather gives you advice.",
+            "ja": "友達からお金を借りるのは危険なこともあります。",
+            "ms": "Meminjam wang daripada kawan boleh jadi bahaya."
+          }
+        },
+        {
+          "text": "Setting aside ten per cent every month isn't hard.",
+          "meaning": {
+            "en": "You explain your saving plan.",
+            "ja": "毎月1割を取っておくのは難しくありません。",
+            "ms": "Mengetepikan sepuluh peratus setiap bulan tidak susah."
+          }
+        },
+        {
+          "text": "Not reading the contract was a terrible mistake.",
+          "meaning": {
+            "en": "Now you must pay for two more years.",
+            "ja": "契約書を読まなかったのは大失敗でした。",
+            "ms": "Tidak membaca kontrak itu satu kesilapan besar."
+          }
+        },
+        {
+          "text": "Is buying a car cheaper than renting one?",
+          "meaning": {
+            "en": "You need a car only at the weekend.",
+            "ja": "車を買うのは、借りるより安いですか。",
+            "ms": "Adakah membeli kereta lebih murah daripada menyewa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c24-f03",
+      "pattern": "It's (not) worth ___ing. / There's no point (in) ___ing.",
+      "sentences": [
+        {
+          "text": "It's worth shopping around before you buy.",
+          "meaning": {
+            "en": "The same fridge is 300 ringgit cheaper in the next shop.",
+            "ja": "買う前に、いろいろな店を見て回る価値があります。",
+            "ms": "Berbaloi membandingkan harga sebelum membeli."
+          }
+        },
+        {
+          "text": "This old printer isn't worth repairing.",
+          "meaning": {
+            "en": "A new one costs the same as the repair.",
+            "ja": "この古いプリンターは、直す価値がありません。",
+            "ms": "Pencetak lama ini tidak berbaloi dibaiki."
+          }
+        },
+        {
+          "text": "There's no point in complaining now.",
+          "meaning": {
+            "en": "The shop has been closed for a month.",
+            "ja": "今、文句を言っても無駄です。",
+            "ms": "Tiada gunanya merungut sekarang."
+          }
+        },
+        {
+          "text": "There's no point waiting for the sale.",
+          "meaning": {
+            "en": "Your shoes have a hole, and it's raining.",
+            "ja": "セールを待っても意味がありません。",
+            "ms": "Tiada gunanya menunggu jualan murah."
+          }
+        },
+        {
+          "text": "Is the museum worth visiting?",
+          "meaning": {
+            "en": "You have only one afternoon in town.",
+            "ja": "その博物館は行く価値がありますか。",
+            "ms": "Berbaloikah melawat muzium itu?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c24-f04",
+      "pattern": "I'd rather ___ than ___. / ___ rather than ___",
+      "sentences": [
+        {
+          "text": "I'd rather save for a house than buy a car.",
+          "meaning": {
+            "en": "Your friend shows you an advertisement for a new model.",
+            "ja": "車を買うより、家のために貯金したいです。",
+            "ms": "Saya lebih suka menyimpan untuk rumah daripada membeli kereta."
+          }
+        },
+        {
+          "text": "Would you rather have a bonus or an extra holiday?",
+          "meaning": {
+            "en": "Your boss asks everyone in the team.",
+            "ja": "ボーナスと追加の休み、どちらがいいですか。",
+            "ms": "Awak lebih suka bonus atau cuti tambahan?"
+          }
+        },
+        {
+          "text": "I'd rather not say how much I earn.",
+          "meaning": {
+            "en": "A stranger on a bus asks about your salary.",
+            "ja": "いくら稼いでいるかは言いたくありません。",
+            "ms": "Saya lebih suka tidak memberitahu gaji saya."
+          }
+        },
+        {
+          "text": "He repairs his shoes rather than buying new ones.",
+          "meaning": {
+            "en": "His favourite pair is fifteen years old.",
+            "ja": "彼は新しい靴を買うより、直して履きます。",
+            "ms": "Dia membaiki kasutnya daripada membeli yang baharu."
+          }
+        },
+        {
+          "text": "Pay in cash rather than by card if your budget is tight.",
+          "meaning": {
+            "en": "You give advice to a student.",
+            "ja": "予算が厳しいなら、カードより現金で払いましょう。",
+            "ms": "Bayar tunai, bukan dengan kad, kalau bajet ketat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c24-f05",
+      "pattern": "whatever / whenever / wherever / whoever ___",
+      "sentences": [
+        {
+          "text": "Whatever they promise, don't give them your number.",
+          "meaning": {
+            "en": "Your mother has had three strange calls this week.",
+            "ja": "何を約束されても、番号を教えてはいけません。",
+            "ms": "Apa pun janji mereka, jangan beri nombor awak."
+          }
+        },
+        {
+          "text": "Whoever sent this message isn't from the bank.",
+          "meaning": {
+            "en": "There are six spelling mistakes in it.",
+            "ja": "このメッセージを送ったのがだれであれ、銀行の人ではありません。",
+            "ms": "Sesiapa pun yang menghantar mesej ini, dia bukan dari bank."
+          }
+        },
+        {
+          "text": "Whenever I get paid, I set aside some money first.",
+          "meaning": {
+            "en": "A friend asks how you saved so much.",
+            "ja": "給料が入るたびに、まずいくらか取っておきます。",
+            "ms": "Setiap kali dapat gaji, saya ketepikan sedikit wang dahulu."
+          }
+        },
+        {
+          "text": "Prices are going up wherever you shop.",
+          "meaning": {
+            "en": "Even the little shop on your street is more expensive now.",
+            "ja": "どこで買い物をしても、値段が上がっています。",
+            "ms": "Di mana-mana pun awak membeli-belah, harga naik."
+          }
+        },
+        {
+          "text": "Come whenever you like, though Sunday is best.",
+          "meaning": {
+            "en": "You invite someone to see the sofa that you are selling.",
+            "ja": "いつでも来てください。日曜が一番いいですけど。",
+            "ms": "Datanglah bila-bila pun, walaupun hari Ahad paling baik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c24-f06",
+      "pattern": "both ___ and ___ / not only ___ but also ___ / either ___ or ___",
+      "sentences": [
+        {
+          "text": "It's not only cheap but also strong.",
+          "meaning": {
+            "en": "You recommend a second-hand table.",
+            "ja": "安いだけでなく、丈夫でもあります。",
+            "ms": "Bukan sahaja murah, malah kuat."
+          }
+        },
+        {
+          "text": "Both the ring and the watch were fake.",
+          "meaning": {
+            "en": "A shopkeeper looks at them for one second.",
+            "ja": "指輪も時計も偽物でした。",
+            "ms": "Kedua-dua cincin dan jam tangan itu palsu."
+          }
+        },
+        {
+          "text": "You can either pay now or pay in six instalments.",
+          "meaning": {
+            "en": "The assistant shows you two buttons on the screen.",
+            "ja": "今払うか、6回の分割で払うか、どちらかを選べます。",
+            "ms": "Awak boleh bayar sekarang atau dalam enam ansuran."
+          }
+        },
+        {
+          "text": "He lost not only his savings but also his house.",
+          "meaning": {
+            "en": "He invested everything in one business.",
+            "ja": "彼は貯金だけでなく家も失いました。",
+            "ms": "Dia bukan sahaja kehilangan simpanannya, malah rumahnya."
+          }
+        },
+        {
+          "text": "Both of us work, but we're always broke.",
+          "meaning": {
+            "en": "A young couple talks to an adviser.",
+            "ja": "二人とも働いていますが、いつも金欠です。",
+            "ms": "Kami berdua bekerja, tetapi sentiasa kering."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c24-f07",
+      "pattern": "admit / deny ___ing · pretend to ___ · suspect that ___",
+      "sentences": [
+        {
+          "text": "He admitted cheating more than forty people.",
+          "meaning": {
+            "en": "The police showed him the messages.",
+            "ja": "彼は40人以上をだましたことを認めました。",
+            "ms": "Dia mengaku menipu lebih empat puluh orang."
+          }
+        },
+        {
+          "text": "The company denies selling fake products.",
+          "meaning": {
+            "en": "The story is in every newspaper today.",
+            "ja": "その会社は偽物の販売を否定しています。",
+            "ms": "Syarikat itu menafikan menjual produk palsu."
+          }
+        },
+        {
+          "text": "She pretended to be from the police.",
+          "meaning": {
+            "en": "A woman in uniform knocked on the door of an old man.",
+            "ja": "彼女は警察の人のふりをしました。",
+            "ms": "Dia berpura-pura menjadi polis."
+          }
+        },
+        {
+          "text": "I suspect that this advertisement is a scam.",
+          "meaning": {
+            "en": "A new phone for only 99 ringgit!",
+            "ja": "この広告は詐欺ではないかと思います。",
+            "ms": "Saya mengesyaki iklan ini satu penipuan."
+          }
+        },
+        {
+          "text": "Can you prove that it's genuine?",
+          "meaning": {
+            "en": "A stranger wants to sell you a gold ring.",
+            "ja": "本物だと証明できますか。",
+            "ms": "Boleh awak buktikan yang ini tulen?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A bargain on the internet",
+      "ja": "ネットの掘り出し物",
+      "ms": "Barang murah di internet"
+    },
+    "lines": [
+      {
+        "id": "en-c24-s01",
+        "speaker": "Hiro",
+        "text": "Look at this! A brand-new laptop for five hundred ringgit. I'm going to buy it.",
+        "meaning": {
+          "ja": "見て！新品のノートパソコンが500リンギット。買うつもりなんだ。",
+          "ms": "Tengok ini! Laptop baharu untuk lima ratus ringgit. Saya mahu beli."
+        }
+      },
+      {
+        "id": "en-c24-s02",
+        "speaker": "Aini",
+        "text": "Five hundred? That's suspicious. A genuine one is worth at least three thousand.",
+        "meaning": {
+          "ja": "500？怪しいよ。本物なら少なくとも3,000はするよ。",
+          "ms": "Lima ratus? Mencurigakan. Yang tulen sekurang-kurangnya tiga ribu."
+        },
+        "wrong": [
+          {
+            "text": "Five hundred? That's suspicious. A genuine one is worth of at least three thousand.",
+            "why": {
+              "en": "Worth + the price, with no “of”.",
+              "ja": "worth の後に of は要りません。",
+              "ms": "Worth + harga, tanpa “of”."
+            }
+          },
+          {
+            "text": "Five hundred? That's suspicious. A fake one is worth at least three thousand.",
+            "why": {
+              "en": "The real one is expensive, so “genuine”.",
+              "ja": "高いのは本物なので genuine です。",
+              "ms": "Yang mahal ialah yang asli, jadi “genuine”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c24-s03",
+        "speaker": "Hiro",
+        "text": "The owner says that it was a present, and he doesn't need it.",
+        "meaning": {
+          "ja": "持ち主は、プレゼントでもらったけど要らないって言ってる。",
+          "ms": "Pemiliknya kata laptop itu hadiah, dan dia tidak memerlukannya."
+        },
+        "wrong": [
+          {
+            "text": "The owner says that it was a present, and he isn't need it.",
+            "why": {
+              "en": "Need is a verb: doesn't need.",
+              "ja": "need は動詞なので doesn't need です。",
+              "ms": "Need ialah kata kerja: doesn't need."
+            }
+          },
+          {
+            "text": "The owner tells that it was a present, and he doesn't need it.",
+            "why": {
+              "en": "Tell needs a person: he tells me. Here: says.",
+              "ja": "tell には人が必要です。ここは says です。",
+              "ms": "Tell perlukan orang. Di sini: says."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c24-s04",
+        "speaker": "Aini",
+        "text": "Whoever he is, I wouldn't trust him. Can you see it before you pay?",
+        "meaning": {
+          "ja": "だれであれ、私なら信用しないな。払う前に実物を見られる？",
+          "ms": "Sesiapa pun dia, saya tidak akan percaya. Boleh awak tengok dahulu sebelum bayar?"
+        },
+        "wrong": [
+          {
+            "text": "Whatever he is, I wouldn't trust him. Can you see it before you pay?",
+            "why": {
+              "en": "For a person: whoever.",
+              "ja": "人なので whoever です。",
+              "ms": "Untuk orang: whoever."
+            }
+          },
+          {
+            "text": "Whoever he is, I wouldn't trust him. Can you see it before you will pay?",
+            "why": {
+              "en": "After before: “before you pay”, no will.",
+              "ja": "before の後に will は使いません。",
+              "ms": "Selepas before, tanpa will."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c24-s05",
+        "speaker": "Hiro",
+        "text": "No. He wants me either to send the money tonight or to forget it.",
+        "meaning": {
+          "ja": "だめなんだ。今夜送金するか、あきらめるか、どっちかだって。",
+          "ms": "Tidak. Dia mahu saya hantar wang malam ini atau lupakan sahaja."
+        },
+        "wrong": [
+          {
+            "text": "No. He wants me either to send the money tonight and to forget it.",
+            "why": {
+              "en": "Either … or …",
+              "ja": "either … or … です。",
+              "ms": "Either … or …"
+            }
+          },
+          {
+            "text": "No. He wants that I send the money tonight or forget it.",
+            "why": {
+              "en": "Want someone to do it: “wants me to send”.",
+              "ja": "want + 人 + to です。",
+              "ms": "Want + orang + to."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c24-s06",
+        "speaker": "Aini",
+        "text": "Then forget it! It's not worth taking the risk.",
+        "meaning": {
+          "ja": "じゃあ、あきらめて！危険を冒す価値はないよ。",
+          "ms": "Kalau begitu, lupakan! Tidak berbaloi mengambil risiko."
+        },
+        "wrong": [
+          {
+            "text": "Then forget it! It's not worth to take the risk.",
+            "why": {
+              "en": "Worth + -ing.",
+              "ja": "worth の後は -ing です。",
+              "ms": "Worth + -ing."
+            }
+          },
+          {
+            "text": "Then forget it! There's no point to take the risk.",
+            "why": {
+              "en": "No point (in) + -ing.",
+              "ja": "no point の後は (in) -ing です。",
+              "ms": "No point (in) + -ing."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c24-s07",
+        "speaker": "Hiro",
+        "text": "But I wish I had a better laptop. Mine takes ten minutes to start.",
+        "meaning": {
+          "ja": "でも、もっといいのが欲しいなあ。僕のは起動に10分もかかるんだ。",
+          "ms": "Tetapi kalaulah saya ada laptop yang lebih baik. Laptop saya ambil sepuluh minit untuk mula."
+        },
+        "wrong": [
+          {
+            "text": "But I wish I have a better laptop. Mine takes ten minutes to start.",
+            "why": {
+              "en": "After I wish, one step back: had.",
+              "ja": "I wish の後は一つ過去にして had です。",
+              "ms": "Selepas I wish: had."
+            }
+          },
+          {
+            "text": "But I wish I would have a better laptop. Mine takes ten minutes to start.",
+            "why": {
+              "en": "For something that isn't true now: “I wish I had”.",
+              "ja": "今の事実と違うことは I wish I had です。",
+              "ms": "Untuk sesuatu yang tidak benar sekarang: “I wish I had”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c24-s08",
+        "speaker": "Aini",
+        "text": "My cousin sells second-hand ones, with a warranty. I'd rather pay more than lose everything.",
+        "meaning": {
+          "ja": "いとこが中古を保証付きで売ってるよ。全部失うより、多めに払うほうがいいな。",
+          "ms": "Sepupu saya menjual yang terpakai, dengan jaminan. Saya lebih rela bayar lebih daripada hilang semuanya."
+        },
+        "wrong": [
+          {
+            "text": "My cousin sells second-hand ones, with a warranty. I'd rather to pay more than lose everything.",
+            "why": {
+              "en": "Would rather + short verb, without to.",
+              "ja": "would rather の後に to は付きません。",
+              "ms": "Would rather + kata kerja tanpa to."
+            }
+          },
+          {
+            "text": "My cousin sells second-hand ones, with a warranty. I'd rather pay more or lose everything.",
+            "why": {
+              "en": "Rather … than …",
+              "ja": "rather … than … です。",
+              "ms": "Rather … than …"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c24-s09",
+        "speaker": "Hiro",
+        "text": "You're right. If it looks too good to be true, it probably is!",
+        "meaning": {
+          "ja": "そうだね。話がうますぎる時は、たいてい裏があるもんね！",
+          "ms": "Betul. Kalau nampak terlalu bagus, selalunya tidak benar!"
+        },
+        "wrong": [
+          {
+            "text": "You're right. If it looks too good for be true, it probably is!",
+            "why": {
+              "en": "Too … to: “too good to be true”.",
+              "ja": "too … to の形です。",
+              "ms": "Too … to: “too good to be true”."
+            }
+          },
+          {
+            "text": "You're right. If it looks enough good to be true, it probably is!",
+            "why": {
+              "en": "Enough comes after the word, and here we need “too”.",
+              "ja": "enough は後ろに置きます。ここは too です。",
+              "ms": "Di sini perlu “too”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c24-001",
+      "en-c24-002",
+      "en-c24-003",
+      "en-c24-004",
+      "en-c24-005",
+      "en-c24-006",
+      "en-c24-008",
+      "en-c24-010",
+      "en-c24-012",
+      "en-c24-013",
+      "en-c24-014",
+      "en-c24-015",
+      "en-c24-016",
+      "en-c24-017",
+      "en-c24-018",
+      "en-c24-019",
+      "en-c24-020",
+      "en-c24-021",
+      "en-c24-022",
+      "en-c24-023",
+      "en-c24-024",
+      "en-c24-025",
+      "en-c24-026",
+      "en-c24-029",
+      "en-c24-030",
+      "en-c24-031",
+      "en-c24-033",
+      "en-c24-034",
+      "en-c24-035",
+      "en-c24-038",
+      "en-c24-041",
+      "en-c24-042",
+      "en-c24-045",
+      "en-c24-046",
+      "en-c24-049",
+      "en-c24-050",
+      "en-c24-051",
+      "en-c24-052",
+      "en-c24-054",
+      "en-c24-055",
+      "en-c24-056",
+      "en-c24-057",
+      "en-c24-058",
+      "en-c24-059",
+      "en-c24-060",
+      "en-c24-061",
+      "en-c24-062",
+      "en-c24-063",
+      "en-c24-064",
+      "en-c24-066",
+      "en-c24-067",
+      "en-c24-068",
+      "en-c24-071",
+      "en-c24-072",
+      "en-c24-073",
+      "en-c24-074",
+      "en-c24-075",
+      "en-c24-076",
+      "en-c24-077",
+      "en-c24-078",
+      "en-c24-079",
+      "en-c24-080",
+      "en-c24-081",
+      "en-c24-083",
+      "en-c24-084",
+      "en-c24-085",
+      "en-c24-086",
+      "en-c24-087",
+      "en-c24-089",
+      "en-c24-090",
+      "en-c24-091",
+      "en-c24-092",
+      "en-c24-093",
+      "en-c24-094",
+      "en-c24-095",
+      "en-c24-096",
+      "en-c24-100",
+      "en-c24-101",
+      "en-c24-102",
+      "en-c24-103",
+      "en-c24-104",
+      "en-c24-105",
+      "en-c24-106",
+      "en-c24-107",
+      "en-c24-110",
+      "en-c24-111",
+      "en-c24-114",
+      "en-c24-116",
+      "en-c24-117",
+      "en-c24-118",
+      "en-c24-119",
+      "en-c24-120",
+      "en-c24-121",
+      "en-c24-122",
+      "en-c24-123",
+      "en-c24-124",
+      "en-c24-125",
+      "en-c24-126",
+      "en-c24-127",
+      "en-c24-128",
+      "en-c24-130"
+    ],
+    "patterns": [
+      "en-c24-f01",
+      "en-c24-f02",
+      "en-c24-f03",
+      "en-c24-f04",
+      "en-c24-f06"
+    ]
+  }
+}

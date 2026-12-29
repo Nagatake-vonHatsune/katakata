@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The shared word sheet rows of an English course chapter (Sam, 22 Dec 2026: «Yes, add the words»; chapters 10 to 18, 24 Dec 2026: «Yes, add both»).
+"""The shared word sheet rows of an English course chapter (Sam, 22 Dec 2026: «Yes, add the words»; chapters 10 to 18, 24 Dec 2026: «Yes, add both»; chapters 20 to 36, 29 Dec 2026).
 
   python3 -I tools/ledger/en_batch.py plan N --e 415 --s 2896 --r 3485 --date 2026-12-22 --out plan.json
       One English row per card of content/en/kelas/cNN.json, a Senses row for each meaning the sheet does not have
@@ -41,7 +41,7 @@ def plan(a):
     english = {r[0]: r for r in read_csv('English')[1:]}
     out = {'English': [], 'Senses': [], 'Links': [], 'EnglishCells': []}
     e, s, r = a.e, a.s, a.r
-    origin = 'Sam asked 22 Dec' if a.chapter < 10 and a.first == 1 else 'Sam asked 24 Dec'
+    origin = 'Sam asked 22 Dec' if a.chapter < 10 and a.first == 1 else 'Sam asked 24 Dec' if a.chapter < 20 else 'Sam asked 29 Dec'
     place = f'En Ch{a.chapter}'
     for c in pack['cards'][a.first - 1:]:
         info = src[c['id']]

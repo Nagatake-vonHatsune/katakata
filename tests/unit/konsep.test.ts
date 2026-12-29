@@ -376,7 +376,8 @@ describe('«See the whole ladder» on the drill hubs', () => {
   it('Lanjutan: Simpulan Bahasa and Imbuhan list the concepts whose Malay B1 rungs point at them (Sam, 12 Dec 2026, «Add the links»)', () => {
     expect(ids('simpulan')).toEqual(['describing']);
     expect(ids('imbuhan')).toEqual(['comparison', 'passive', 'mishaps-apology', 'ms-affixes', 'word-building', 'giving-lending']);
-    const b1 = (id: string) => CONCEPTS.find((c) => c.id === id)!.rungs.ms!.B1;
+    // Without the patterns of the chapters from 19 on, which come after the trainers (Sam, 29 Dec 2026: «Yes, link it», and the later chapters).
+    const b1 = (id: string) => CONCEPTS.find((c) => c.id === id)!.rungs.ms!.B1.filter((p) => !/^f:c(19|[2-3]\d)/.test(p));
     expect(b1('ms-affixes')).toEqual([...IMB_PARTS.map((p) => `#/lanjut/imbuhan/${p}`), '#/lanjut/majmuk/eja', '#/lanjut/majmuk/rapat', 'focus:ms-change/pairs@2', 'focus:ms-change/cause@2']);
     // Kata Majmuk at B1 (23 Dec 2026, Sam left the call to Claude): spelling sets on the affix ladder, places on place-direction, family on greetings-self
     expect(b1('place-direction')).toEqual(['lf:precise_landmark', '#/lanjut/majmuk/bandar', '#/lanjut/majmuk/rumah']);
