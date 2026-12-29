@@ -62,13 +62,15 @@ async function seed(page, state, teacher) {
 /** Play a practice session to its summary, taking whatever answer comes first. */
 async function play(page) {
   for (let turn = 0; turn < 90; turn++) {
-    await page.waitForSelector('.summary, .opt:enabled, .tiles-bank .tile, .kad-show, .rate-row, .btn-next');
+    await page.waitForSelector('.summary, .opt:enabled, .cari-obj:enabled, .tiles-bank .tile, .kad-show, .rate-row, .btn-next');
     if (await page.locator('.summary').count()) return turn;
     if (await page.locator('.tiles-bank .tile').count()) {
       while (await page.locator('.tiles-bank .tile').count()) await page.locator('.tiles-bank .tile').first().click();
       await page.locator('.susun-check, .step-body .btn-primary').first().click();
     } else if (await page.locator('.kad-show').count()) {
       await page.locator('.kad-show').click();
+    } else if (await page.locator('.cari-obj:enabled').count()) {
+      await page.locator('.cari-obj:enabled').first().click();
     } else if (await page.locator('.opt:enabled').count()) {
       await page.locator('.opt:enabled').first().click();
     }
@@ -121,7 +123,12 @@ async function round(page, right) {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
     page.on('pageerror', (e) => errors.push(e.message));
     const shot = (name) => page.screenshot({ path: path.join(OUT, `${name}-390x844.png`), fullPage: true });
-    const open = (route) => page.goto(BASE + '#/' + route);
+    // Start afresh first: an address typed over a session is ignored.
+    const open = async (route) => {
+      await page.reload();
+      await page.waitForSelector('.screen');
+      await page.goto(BASE + '#/' + route);
+    };
 
     // A new learner after the first class prep: words are left, so more of them; the button starts it at once.
     await seed(page, learner('en', []));
@@ -145,7 +152,7 @@ async function round(page, right) {
       at = await card(page, `chapter 1, session ${i + 1}`);
       seen.push(at.next);
       if (i === 0) await shot('02-dialogue-ja');
-      if (!['prep', 'dialogue', 'words'].includes(at.next)) break;
+      if (i === 3 || !['prep', 'dialogue', 'words'].includes(at.next)) break;
       await page.click('.next-go');
       await page.waitForSelector('.step-body');
     }
@@ -177,7 +184,7 @@ async function round(page, right) {
     // A chapter with every 🔥 lit: it says so, offers its Hanashishou scene or phrases, and never sends the learner back to its words.
     await seed(page, complete('en', [1, 2]));
     await page.waitForSelector('.home');
-    await open('sedia/2/kata');
+    await open('sedia/2/bual');
     await play(page);
     at = await card(page, 'a complete chapter');
     assert(at.complete === 'yes' && (await page.locator('.next-complete').innerText()).includes('2'), 'a complete chapter says so');
@@ -185,7 +192,6 @@ async function round(page, right) {
     await shot('04-complete-en');
 
     // A story, and a reading once its questions are answered.
-    await open('');
     await seed(page, learner('en', [1, 2, 3, 4]));
     await page.waitForSelector('.home');
     await open('bacaan/4');
