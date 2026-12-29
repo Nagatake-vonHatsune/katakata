@@ -289,6 +289,17 @@ export interface AppState {
   ideas?: Record<string, string>;
   /** Revision (src/core/kaji.ts): the tests taken, by stretch of chapters: «1-3», «en:1-9». Optional: absent until the first test. */
   kaji?: Record<string, KajiRecord>;
+  /** What waits in Hanashishou's «Redo my mistakes», from its link (src/core/hslist.ts). Added 29 Dec 2026; absent until then. */
+  hs?: HsList;
+}
+
+/** Hanashishou's weak ideas, as its link named them (src/core/hslist.ts). */
+export interface HsList {
+  at: string;
+  /** «en.tenses.pp_ps»: learnt language, question set, topic. */
+  ideas: string[];
+  /** How many others wait there (scenes, lessons, emails, exam questions). */
+  more: number;
 }
 
 /** The tests of one stretch of chapters: the best result in per cent at each level (1 to 3). */

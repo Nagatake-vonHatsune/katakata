@@ -1,7 +1,8 @@
 // «Practise again» (#/semak; concept review, Sam 22 Dec 2026): the trainer ideas the learner missed. Each line opens its
 // trainer part, which asks fresh questions on that idea (review.ts steers it away from the sentences that were missed). An
 // idea is fixed after REVIEW_NEEDED right answers on other questions, then comes back for spaced checks days later
-// (SPACING_DAYS), listed under «Coming back later» until each is due. Reads state only; writes nothing.
+// (SPACING_DAYS), listed under «Coming back later» until each is due. Below it, what waits in Hanashishou (src/core/hslist.ts), so the
+// learner has one list. Reads state only; the one thing written is taking Hanashishou's list off.
 import { BANDING_PART_MS } from '../core/banding';
 import { BANDING_PART_MS2 } from '../core/banding2';
 import { t } from '../core/i18n';
@@ -9,10 +10,13 @@ import { EN_PART_TITLE } from '../core/kala-en';
 import { KALA_PART_MS } from '../core/kala';
 import { conceptDrill } from '../core/latihan';
 import { daysUntil, dueConcepts, inCourse, SPACING_DAYS, upcomingConcepts } from '../core/review';
+import { HS_REDO, hsIdeas, hsLabel, hsPractice } from '../core/hslist';
+import { getLang } from '../core/i18n';
 import { SAMBUNG_PART_MS } from '../core/sambung';
 import { SAMBUNG_PART_MS2 } from '../core/sambung2';
 import { SIFAT_PART_MS } from '../core/sifat';
 import { conceptSilap, SILAP_PACK_ICON, SILAP_PACK_MS, type SilapPackId } from '../core/silap';
+import { state, update } from '../core/state';
 import { button, h, mount } from '../core/ui';
 import { PART_MS as NOMBOR_PART_MS } from './nombor';
 import { topBar } from './widgets';
@@ -106,6 +110,39 @@ export function semakList(go: (r: string) => void): HTMLElement {
   );
 }
 
+/** What waits in Hanashishou, each with a round on its topic there; without a list yet, one line on how to bring it. */
+function hsSection(again: () => void): HTMLElement {
+  const list = state.hs;
+  const ideas = hsIdeas(state);
+  const out = (href: string, label: string, cls: string, aria?: string) => h('a', { class: cls, href, target: '_blank', rel: 'noopener', ...(aria ? { 'aria-label': aria } : {}) }, label + ' ↗');
+  if (!list || (!ideas.length && !list.more)) return h('p', { class: 'muted small semak-hs-how' }, t('semak.hs_how'), ' ', out(HS_REDO, 'Hanashishou 話匠', ''));
+  return h(
+    'section',
+    { class: 'card-box stack semak-hs' },
+    h('h2', { class: 'h3' }, '🦁 ', t('semak.hs')),
+    ideas.length
+      ? h(
+          'ul',
+          { class: 'word-list semak-list' },
+          ideas.map((x) =>
+            h(
+              'li',
+              { class: 'semak-item', 'data-hs': x.id },
+              h('div', { class: 'stack' }, h('b', null, hsLabel(x)), h('span', { class: 'small muted' }, t(`konsep.lang.${x.lang}`))),
+              out(hsPractice(x), t('semak.practise'), 'btn btn-small link-btn semak-go', `${t('semak.practise')}: ${hsLabel(x)}`),
+            ),
+          ),
+        )
+      : null,
+    list.more ? h('p', { class: 'small' }, t('semak.hs_more', { n: list.more }), ' ', out(HS_REDO, t('semak.hs_open'), '')) : null,
+    h('p', { class: 'small muted' }, t('semak.hs_at', { date: new Date(list.at).toLocaleDateString(getLang()) })),
+    button(t('semak.hs_off'), () => {
+      update((s) => void delete s.hs);
+      again();
+    }, 'btn btn-ghost btn-small semak-hs-off'),
+  );
+}
+
 export function renderSemak(root: HTMLElement, go: (r: string) => void): void {
   mount(
     root,
@@ -115,6 +152,7 @@ export function renderSemak(root: HTMLElement, go: (r: string) => void): void {
       topBar('🔁 ' + t('semak.title'), () => go('')),
       h('p', { class: 'lead' }, t('semak.lead')),
       semakList(go),
+      hsSection(() => renderSemak(root, go)),
     ),
   );
 }
