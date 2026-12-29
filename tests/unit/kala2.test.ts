@@ -202,7 +202,7 @@ describe('the Level 2 guard', () => {
     expect(guard(ch10, 9).join('\n')).toMatch(/bersenam|berenang|bertolak/);
     // Blocked words the drill leaves out.
     const blocked: Array<[string, RegExp]> = [
-      ['Saya sering berenang.', /ledger gap: sering/],
+      ['Saya sering berenang.', /ledger: sering/],
       ['Dia telah bertolak.', /ledger: telah/], // Ch17 (formal), ms-c17-026
     ];
     for (const [text, re] of blocked) expect(guard([{ text }], 11).join('\n'), text).toMatch(re);

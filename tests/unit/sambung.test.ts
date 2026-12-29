@@ -180,7 +180,9 @@ describe('word lists', () => {
 
   it('words left out really are later, Dunia-only or missing in the ledger (the report lists them)', () => {
     // Dunia scene words, no Kelas row: the Guru examples «Saya baca buku sebelum tidur», «Kerana hujan», «bos».
-    for (const w of ['hujan', 'baca', 'bos', 'sibuk', 'rehat', 'segar'])
+    // «sibuk» has a Kelas card since chapter 28 (ms-c28-065, 29 Dec 2026), so it is a later word now.
+    expect(forms('sibuk').map((r) => kelasPlaced(r.ID))).toEqual([28]);
+    for (const w of ['hujan', 'baca', 'bos', 'rehat', 'segar'])
       expect(forms(w).length > 0 && forms(w).every((r) => kelasPlaced(r.ID) === null), w).toBe(true);
     // «buku» is a Kelas row from chapter 8 (and a Dunia word before that).
     expect(forms('buku').map((r) => kelasPlaced(r.ID))).toEqual([8]);
