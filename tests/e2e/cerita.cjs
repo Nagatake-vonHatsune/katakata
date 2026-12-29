@@ -62,7 +62,7 @@ const STORIES = (lang) => {
   const dir = path.join(__dirname, '..', '..', 'content', 'cerita', lang);
   return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) : [];
 };
-const SAY = { en: { tile: 'Stories', next: 'Next story' }, ja: { tile: 'ストーリー', next: '次のお話' }, ms: { tile: 'Cerita', next: 'Cerita seterusnya' } };
+const SAY = { en: { tile: 'Stories', next: 'Next story' }, ja: { tile: 'お話', next: '次のお話' }, ms: { tile: 'Cerita', next: 'Cerita seterusnya' } };
 
 (async () => {
   const browser = await chromium.launch();
