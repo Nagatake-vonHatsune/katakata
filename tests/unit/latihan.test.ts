@@ -1,10 +1,15 @@
 // A course's own drills (src/core/latihan.ts): one pack per English chapter, run by the Jangan Silap engine. The words, the slips and
 // the format are held by tools/course-check.mjs (tests/unit/course-check.test.ts); here: the questions and rounds they make.
+import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
 import { contentFor } from '../../src/core/content';
 import { readRoute, routeIn } from '../../src/core/course';
 import { drillPack, drillPacks, drillSource, drillSteps } from '../../src/core/latihan';
 import { SILAP_STEPS, buildMatches, itemId, normal, silapPool, silapQuestion, silapRound } from '../../src/core/silap';
+import { setTeacher } from '../../src/core/teacher';
+// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+void setTeacher({ on: true });
+
 
 const rng = (seed: number) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
 const packs = drillPacks('en');

@@ -1,13 +1,19 @@
 // Bacaan (src/core/bacaan.ts, content/bacaan/cNN.json): the passages' shape, the guard (every Malay string a passage can
 // show or speak runs the stage checker at its own chapter, malaysian-form included, and must come out clean, with no ledger
 // gap), Sam's word rules, and the dynamic build (references filled, the right answer among the options, repeat visits differ).
+import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
 import Ajv from 'ajv';
 import { STAGE3_FROM } from '../../tools/affix-guard.mjs';
 import { Checker } from '../../tools/stage-rules.mjs';
 import schema from '../../content/schema/bacaan.schema.json';
 import { allMalay, askCount, build, PASSAGES, passageFor, refs, SECOND_PASSAGES, seeded, shapeProblems, type BPassage } from '../../src/core/bacaan';
+import { content } from '../../src/core/content';
 import { forgetRecent, freshPick } from '../../src/core/fresh';
+import { setTeacher } from '../../src/core/teacher';
+// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+void setTeacher({ on: true });
+
 
 /** Words Sam has dropped or ruled out (11 Dec 2026): «set», «lupakan», «fon»; no Arabic greeting in class material. */
 const BANNED = [/\bset\b/i, /\blupakan\b/i, /\bfon\b/i, /assalamualaikum/i];
@@ -26,12 +32,12 @@ function findings(p: BPassage): string[] {
 const ALL = [...PASSAGES, ...SECOND_PASSAGES];
 
 describe('bacaan passages', () => {
-  it('has one passage for every Kelas chapter, 1 to 19', () => {
-    expect(PASSAGES.map((p) => p.chapter)).toEqual(Array.from({ length: 19 }, (_, i) => i + 1));
+  it('has one passage for every Kelas chapter, in order', () => {
+    expect(PASSAGES.map((p) => p.chapter)).toEqual(content.chapters.map((c) => c.chapter));
   });
 
   it('has a second text for every chapter, of its own, with questions that go past the facts', () => {
-    expect(SECOND_PASSAGES.map((p) => p.chapter)).toEqual(Array.from({ length: 19 }, (_, i) => i + 1));
+    expect(SECOND_PASSAGES.map((p) => p.chapter)).toEqual(content.chapters.map((c) => c.chapter));
     for (const p of SECOND_PASSAGES) {
       expect(passageFor(p.chapter, 'ms', 2)).toBe(p);
       expect(passageFor(p.chapter, 'ms')?.title.ms).not.toBe(p.title.ms);

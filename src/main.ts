@@ -1,6 +1,6 @@
 import './styles.css';
-import { content, setCourse } from './core/content';
-import { course, courseAvailable, DEFAULT_COURSE, readRoute, routeIn, savedCourse } from './core/course';
+import { content, courseContent, setCourse } from './core/content';
+import { chapterOpen, course, courseAvailable, DEFAULT_COURSE, readRoute, routeChapter, routeIn, savedCourse } from './core/course';
 import { loadShared } from './core/shared';
 import { isLang, setLang, t } from './core/i18n';
 import { buildToday, buildUlang, type Session } from './core/session';
@@ -30,7 +30,7 @@ import { renderKonsep } from './views/konsep';
 import { renderLanjut } from './views/lanjut';
 import { renderTahap3 } from './views/tahap3';
 import { deepLink } from './core/route';
-import { renderCourseClosed } from './views/course';
+import { renderChapterClosed, renderCourseClosed } from './views/course';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
 import { loadTeacher } from './core/teacher';
@@ -150,6 +150,9 @@ function renderRoute(): void {
       if (at.course === DEFAULT_COURSE) delete s.profile.course;
       else s.profile.course = at.course;
     });
+  const inChapter = routeChapter(at.route);
+  if (inChapter !== null && !chapterOpen(inChapter) && courseContent(at.course).chapters.some((c) => c.chapter === inChapter))
+    return renderChapterClosed(root, go, inChapter, at.route);
   const [route, arg, sub, extra] = at.route.split('/');
   switch (route) {
     case 'sedia':

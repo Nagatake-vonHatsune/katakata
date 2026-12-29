@@ -9,7 +9,7 @@
 // The format is meant to carry exam-style reading later (SKBMW and the like): a passage with no slots and `choice` questions
 // with fixed options is a plain static text.
 
-import { course, type Course } from './course';
+import { chapterOpen, course, type Course } from './course';
 
 /** `ms` is the text in the language of the course (Malay in the Malay course, English in the English one); en, ja and `my` (Malay,
  *  another course's passages) are its meaning. An English line has an empty `en`. */
@@ -317,8 +317,9 @@ const courseFiles = import.meta.glob<CoursePassage>('../../content/*/bacaan/c*.j
 /** Every passage of the other courses. */
 export const COURSE_PASSAGES: BPassage[] = Object.values(courseFiles).map(readPassage).sort((a, b) => a.chapter - b.chapter);
 
-/** The passage of a chapter of the course on screen: the first, or its second text. */
+/** The passage of an open chapter of the course on screen: the first, or its second text. */
 export function passageFor(chapter: number, c: Course = course, part: 1 | 2 = 1): BPassage | undefined {
+  if (!chapterOpen(chapter, c)) return undefined;
   const from = c === 'ms' ? (part === 2 ? SECOND_PASSAGES : PASSAGES) : COURSE_PASSAGES.filter((p) => p.lang === c && (p.part ?? 1) === part);
   return from.find((p) => p.chapter === chapter);
 }

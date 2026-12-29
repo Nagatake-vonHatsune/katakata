@@ -1,5 +1,6 @@
 // Pelajaran (Sam, 22 Dec 2026): every chapter has a whole class lesson whose steps all exist and fit about two hours; the exit
 // check is built from the chapter; the teacher's place in the lesson moves and parses safely.
+import 'fake-indexeddb/auto';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -9,6 +10,10 @@ import { IMB_PARTS } from '../../src/core/imbuhan';
 import { DRILLS, goStage, lessonPlan, parsePlace, placeFor, STAGES, STAGE_MINUTES, stepCount } from '../../src/core/lesson';
 import { drillPack } from '../../src/core/latihan';
 import { silapStep } from '../../src/core/silap';
+import { setTeacher } from '../../src/core/teacher';
+// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+void setTeacher({ on: true });
+
 
 const ROOT = join(__dirname, '../..');
 const read = (p: string) => readFileSync(join(ROOT, p), 'utf8');
@@ -18,7 +23,7 @@ describe('lesson plans', () => {
     expect(Object.values(STAGE_MINUTES).reduce((a, b) => a + b, 0)).toBe(120);
   });
   it('every chapter has a lesson with all nine parts, each with at least one step that has something to show', () => {
-    expect(content.chapters.length).toBe(19);
+    expect(content.chapters.length).toBeGreaterThanOrEqual(19);
     for (const c of content.chapters) {
       const l = lessonPlan(c.chapter)!;
       expect(l, `chapter ${c.chapter}`).toBeTruthy();
@@ -30,7 +35,7 @@ describe('lesson plans', () => {
       }
     }
     expect(lessonPlan(0)).toBeNull();
-    expect(lessonPlan(20)).toBeNull();
+    expect(lessonPlan(content.chapters.length + 1)).toBeNull();
   });
   it('class steps build their slides, and a limit caps them', () => {
     for (const c of content.chapters)

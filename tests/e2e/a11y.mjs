@@ -329,7 +329,7 @@ const ACTS = {
       await tap(page, '.opt[data-right=true]');
       await tap(page, '.kedai-next');
       if (!i) {
-        await tap(page, '.kedai-purse .kedai-money');
+        await tap(page, '.kedai-purse .kedai-money:last-child'); // the smallest coin: no price is that low
         await tap(page, '.kedai-pay');
         await audit(page, where(`${name}-money`));
       }

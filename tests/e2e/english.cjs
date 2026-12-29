@@ -9,6 +9,8 @@ const fs = require('fs');
 const path = require('path');
 
 const BASE = process.env.BASE_URL || 'http://localhost:4173/';
+/** The last chapter of the course (one file a chapter, none left out). */
+const LAST = fs.readdirSync(path.join(__dirname, '..', '..', 'content', 'en', 'kelas')).filter((f) => /^c\d\d\.json$/.test(f)).length;
 const OUT = process.env.ENGLISH_SHOT_DIR || path.join(__dirname, '..', '..', 'docs', 'english');
 fs.mkdirSync(OUT, { recursive: true });
 const assert = (ok, msg) => {
@@ -214,9 +216,9 @@ async function fits(page, what) {
     await fits(page, 'the reading');
     await shot(page, 'reading-ms');
 
-    // Chapters 2 to 19: each opens under its own title, its dialogue runs to the end on right replies, and its reading asks its questions.
+    // Chapters 2 to the last: each opens under its own title, its dialogue runs to the end on right replies, and its reading asks its questions.
     await seed(page, 'ja', TEACHER);
-    for (let n = 2; n <= 19; n++) {
+    for (let n = 2; n <= LAST; n++) {
       const id = 'c' + String(n).padStart(2, '0');
       const p = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'en', 'kelas', `${id}.json`), 'utf8'));
       await page.goto(BASE + `#/en/sedia/${n}`);
@@ -258,13 +260,13 @@ async function fits(page, what) {
     await page.locator('.modes .mode', { hasText: 'ドリル' }).click();
     await page.waitForSelector('.latihan .silap-pack-item');
     await hashIs(page, '#/en/latihan');
-    assert((await page.locator('.silap-pack-item:not([disabled])').count()) === 19, 'the drills have a pack for each of the nineteen chapters');
+    assert((await page.locator('.silap-pack-item:not([disabled])').count()) === LAST, 'the drills have a pack for each chapter');
     await fits(page, 'the drill list');
     await shot(page, 'drills-ja');
     await page.waitForTimeout(500);
     const beforeDrills = JSON.stringify(await readState(page));
     const shots = new Set();
-    for (let n = 1; n <= 19; n++) {
+    for (let n = 1; n <= LAST; n++) {
       const id = 'c' + String(n).padStart(2, '0');
       const d = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'content', 'en', 'latihan', `${id}.json`), 'utf8'));
       for (const st of d.steps) {
@@ -314,7 +316,7 @@ async function fits(page, what) {
     await page.click('.teacher-lessons');
     await hashIs(page, '#/en/pelajaran');
     await page.waitForSelector('.lesson-item');
-    assert((await page.locator('.lesson-item').count()) === 19, 'a class lesson for each of the nineteen chapters');
+    assert((await page.locator('.lesson-item').count()) === LAST, 'a class lesson for each chapter');
     await fits(page, 'the lesson list');
     await page.click('.lesson-item[data-chapter="3"]');
     await page.waitForSelector('.lesson-run');
@@ -344,7 +346,7 @@ async function fits(page, what) {
     await page.click('.lesson-print-btn');
     await hashIs(page, '#/en/pelajaran/3/print');
     await page.waitForSelector('.bk-plan');
-    for (let n = 1; n <= 19; n++)
+    for (let n = 1; n <= LAST; n++)
       for (const kind of ['student', 'teacher']) {
         await page.goto(BASE + `#/en/pelajaran/${n}/print/${kind}`);
         await page.waitForSelector(`.lesson-print-doc[data-chapter="${n}"][data-kind="${kind}"] .bk-section[data-stage="check"]`);
@@ -366,8 +368,8 @@ async function fits(page, what) {
     await page.click('.teacher-guru');
     await hashIs(page, '#/en/guru');
     await page.waitForSelector('.cguru-item');
-    assert((await page.locator('.cguru-item').count()) === 19, 'a teacher page for each of the nineteen chapters');
-    for (let n = 1; n <= 19; n++) {
+    assert((await page.locator('.cguru-item').count()) === LAST, 'a teacher page for each chapter');
+    for (let n = 1; n <= LAST; n++) {
       await page.goto(BASE + `#/en/guru/${n}`);
       await page.waitForSelector(`.cguru[data-chapter="${n}"] #cg-test`);
       await fits(page, `teacher page ${n}`);
@@ -390,7 +392,7 @@ async function fits(page, what) {
     await page.locator('.modes .mode', { hasText: '模擬テスト' }).click();
     await page.waitForSelector('.ujian-size');
     await hashIs(page, '#/en/ujian');
-    assert((await page.locator('.ujian-scope').innerText()).includes('第19課'), 'the test says it draws on chapters 1 to 19');
+    assert((await page.locator('.ujian-scope').innerText()).includes(`第${LAST}課`), `the test says it draws on chapters 1 to ${LAST}`);
     await page.locator('.ujian-size').first().click();
     const testKinds = new Set();
     let wrongIdea = '';

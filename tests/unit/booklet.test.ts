@@ -1,11 +1,16 @@
 // Lesson booklets (Sam, 22 Dec 2026: «print out the lesson ala Cikgu Sensai»): every chapter's class lesson prints as a booklet;
 // a version is the same paper every time (so a student copy and the teacher key match), another version is a fresh paper, nothing
 // screen-only goes on paper, and the class runs' random draws are left as they were.
+import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
 import { bookletFor, bookletRoute, bookletSeed, BOOKLET_VERSIONS, onPaper, parseBookletArg, withSeed, type Booklet } from '../../src/core/booklet';
 import { content, withCourse } from '../../src/core/content';
 import { drillPack, drillSteps } from '../../src/core/latihan';
 import { lessonPlan, STAGES, stepCount } from '../../src/core/lesson';
+import { setTeacher } from '../../src/core/teacher';
+// Malay chapters from 19 on show in teacher mode only (course.ts, `openTo`): these tests cover every chapter.
+void setTeacher({ on: true });
+
 
 const all = (b: Booklet) => JSON.stringify(b);
 
@@ -59,7 +64,7 @@ describe('lesson booklets', () => {
 describe('the English course: class lessons and booklets', () => {
   it('every chapter has the nine parts in two hours, its drill split over grammar, drill and stretch', () =>
     withCourse('en', () => {
-      expect(content.chapters).toHaveLength(19);
+      expect(content.chapters.map((c) => c.chapter)).toEqual(content.chapters.map((_, i) => i + 1));
       for (const c of content.chapters) {
         const l = lessonPlan(c.chapter)!;
         expect(l.stages.map((s) => s.id), `chapter ${c.chapter}`).toEqual(STAGES);

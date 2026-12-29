@@ -49,3 +49,17 @@ export function renderCourseClosed(root: HTMLElement, go: (r: string) => void, c
     ),
   );
 }
+
+/** «#/sedia/19» while the chapter is in teacher mode only (course.ts, `openTo`): why, and a button that turns teacher mode on and opens it. */
+export function renderChapterClosed(root: HTMLElement, go: (r: string) => void, chapter: number, route: string): void {
+  mount(
+    root,
+    h(
+      'div',
+      { class: 'screen course-closed chapter-closed' },
+      topBar(t('common.chapter', { n: chapter }), () => go('')),
+      h('p', { class: 'lead' }, t('course.chapter_closed')),
+      button('🎓 ' + t('course.turn_on'), () => void setTeacherMode(true).then(() => go(route)), 'btn btn-primary btn-wide course-turn-on'),
+    ),
+  );
+}
