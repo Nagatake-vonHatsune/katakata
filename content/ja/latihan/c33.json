@@ -1,0 +1,1334 @@
+{
+ "slip_words": [
+  "{着|つ}く",
+  "{決|き}まる",
+  "{届|とど}く",
+  "{終|お}わる",
+  "{揃|そろ}う",
+  "{着|つ}い",
+  "{決|き}まっ",
+  "{終|お}わっ",
+  "{届|とど}い",
+  "{揃|そろ}っ"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c33",
+ "chapter": 33,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "📋",
+ "title": {
+  "text": "お{知|し}らせと {報告書|ほうこくしょ}",
+  "meaning": {
+   "en": "The words of notices, as soon as and except, fractions and figures",
+   "ja": "お知らせのことば、「次第」「を除いて」、割合と数字",
+   "ms": "Kata-kata notis, sebaik sahaja dan kecuali, pecahan dan angka"
+  }
+ },
+ "slips": {
+  "reason": {
+   "en": "In a notice, a short reason is noun + に つき.",
+   "ja": "お知らせで理由を短く書くときは「名詞＋につき」です。",
+   "ms": "Dalam notis, sebab ringkas ialah kata nama + に つき."
+  },
+  "when": {
+   "en": "“When” in formal language: の {際|さい}に, or a verb and {際|さい}に.",
+   "ja": "「とき」のかたい言い方は「の際に」です。",
+   "ms": "“Semasa” dalam bahasa formal: の {際|さい}に."
+  },
+  "soon": {
+   "en": "As soon as: the ます stem and {次第|しだい}.",
+   "ja": "「〜たら、すぐ」は「ます」の前＋「次第」です。",
+   "ms": "Sebaik sahaja: pangkal ます dan {次第|しだい}."
+  },
+  "except": {
+   "en": "Leaving one out: を {除|のぞ}いて.",
+   "ja": "それだけ入れないときは「を除いて」です。",
+   "ms": "Mengecualikan satu: を {除|のぞ}いて."
+  },
+  "base": {
+   "en": "The rule or data it stands on: に {基|もと}づいて.",
+   "ja": "規則やデータをもとにするときは「に基づいて」です。",
+   "ms": "Peraturan atau data yang menjadi asas: に {基|もと}づいて."
+  },
+  "frac": {
+   "en": "The whole comes first: {三|さん}{分|ぶん}の {一|いち}. Out of a group: の うち.",
+   "ja": "全体を先に言います：三分の一。全体の中のときは「のうち」です。",
+   "ms": "Keseluruhan dahulu: {三|さん}{分|ぶん}の {一|いち}. Daripada kumpulan: の うち."
+  },
+  "updown": {
+   "en": "{上回|うわまわ}ります is more, {下回|したまわ}ります is less, {達|たっ}します is reaching.",
+   "ja": "「上回ります」は多く、「下回ります」は少なく、「達します」はそこまで行くことです。",
+   "ms": "{上回|うわまわ}ります melebihi, {下回|したまわ}ります kurang, {達|たっ}します mencapai."
+  },
+  "word": {
+   "en": "Read the whole sentence: does the word fit what is happening?",
+   "ja": "文の全部を読んで、ことばが合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah perkataan itu sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{工事|こうじ}{中|ちゅう}に つき、お{申|もう}し{込|こ}みの {際|さい}に",
+   "about": {
+    "en": "The words on a notice",
+    "ja": "お知らせのことば",
+    "ms": "Kata-kata pada notis"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{工事|こうじ}{中|ちゅう} → {工事|こうじ}{中|ちゅう}に つき ・ {申|もう}し{込|こ}み → {申|もう}し{込|こ}みの {際|さい}に ・ {降|お}ります → お{降|お}りの {際|さい}は ・ {開始|かいし} → {開始|かいし}に あたって",
+   "example": 0,
+   "notes": [
+    {
+     "en": "These belong to signs, forms and announcements. At home nobody says {工事|こうじ}{中|ちゅう}に つき.",
+     "ja": "看板や放送のことばです。会話では使いません。",
+     "ms": "Ini milik papan tanda, borang dan pengumuman. Tiada orang menyebut {工事|こうじ}{中|ちゅう}に つき di rumah."
+    },
+    {
+     "en": "に あたって is for something important about to begin: a survey, a contract, a new year.",
+     "ja": "「にあたって」は、大切なことが始まる前に使います。",
+     "ms": "に あたって untuk sesuatu yang penting dan akan bermula: tinjauan, kontrak, tahun baharu."
+    }
+   ],
+   "decoys": [
+    "まで",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{工事|こうじ}{中|ちゅう}‿",
+      "に つき",
+      "、{通|とお}れません。"
+     ],
+     "meaning": {
+      "en": "Closed owing to roadworks.",
+      "ja": "道の看板です",
+      "ms": "Ditutup kerana kerja pembinaan."
+     },
+     "wrong": [
+      [
+       "の {際|さい}に",
+       "reason"
+      ],
+      [
+       "を {除|のぞ}いて",
+       "reason"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{申|もう}し{込|こ}み‿の ",
+      "{際|さい}に",
+      "、{写真|しゃしん}‿が {必要|ひつよう}‿です。"
+     ],
+     "meaning": {
+      "en": "You need a photo when you apply.",
+      "ja": "窓口で説明を聞きます",
+      "ms": "Gambar diperlukan semasa memohon."
+     },
+     "wrong": [
+      [
+       "うち",
+       "when"
+      ],
+      [
+       "に つき",
+       "when"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "お{降|お}り‿の ",
+      "{際|さい}は",
+      "、{前|まえ}‿の ドア‿を {使|つか}って ください。"
+     ],
+     "meaning": {
+      "en": "Please use the front door when you get off.",
+      "ja": "バスの放送です",
+      "ms": "Sila gunakan pintu depan semasa turun."
+     },
+     "wrong": [
+      [
+       "うち‿は",
+       "when"
+      ],
+      [
+       "までは",
+       "when"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{本日|ほんじつ}‿は {点検|てんけん}‿",
+      "に つき",
+      "、{休|やす}み‿です。"
+     ],
+     "meaning": {
+      "en": "Closed today for inspection.",
+      "ja": "駐車場の入り口に書いてあります",
+      "ms": "Tutup hari ini kerana pemeriksaan."
+     },
+     "wrong": [
+      [
+       "に {基|もと}づいて",
+       "reason"
+      ],
+      [
+       "を {除|のぞ}いて",
+       "reason"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{契約|けいやく}‿",
+      "に あたって",
+      "、{質問|しつもん}‿は あります‿か。"
+     ],
+     "meaning": {
+      "en": "Before we sign, do you have any questions?",
+      "ja": "不動産屋の人が聞きます",
+      "ms": "Sebelum membuat kontrak, ada soalan?"
+     },
+     "wrong": [
+      [
+       "に つき",
+       "when"
+      ],
+      [
+       "を {除|のぞ}いて",
+       "when"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{地震|じしん}‿の ",
+      "{際|さい}",
+      "は、{机|つくえ}‿の {下|した}‿に {入|はい}って ください。"
+     ],
+     "meaning": {
+      "en": "In an earthquake, get under the desk.",
+      "ja": "会社の訓練で言われます",
+      "ms": "Semasa gempa bumi, masuk ke bawah meja."
+     },
+     "wrong": [
+      [
+       "うち",
+       "when"
+      ],
+      [
+       "まま",
+       "when"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{臨時|りんじ}{休業|きゅうぎょう}‿",
+      "に つき",
+      "、ご{迷惑|めいわく}‿を おかけします。"
+     ],
+     "meaning": {
+      "en": "We are specially closed and are sorry for the trouble.",
+      "ja": "店のドアの紙です",
+      "ms": "Kedai ditutup sementara; kami mohon maaf."
+     },
+     "wrong": [
+      [
+       "の {際|さい}に",
+       "reason"
+      ],
+      [
+       "に {基|もと}づいて",
+       "reason"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{調査|ちょうさ}‿の {開始|かいし}‿",
+      "に あたり",
+      "、{目的|もくてき}‿を お{話|はな}しします。"
+     ],
+     "meaning": {
+      "en": "As we begin the survey, I will tell you its purpose.",
+      "ja": "部長が社員に話します",
+      "ms": "Sebelum memulakan tinjauan, saya akan jelaskan tujuannya."
+     },
+     "wrong": [
+      [
+       "を {除|のぞ}き",
+       "when"
+      ],
+      [
+       "に つき",
+       "when"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{見学|けんがく}‿の ",
+      "{際|さい}に",
+      "、{写真|しゃしん}‿を {撮|と}って‿も いい‿ですか。"
+     ],
+     "meaning": {
+      "en": "May we take photos during the visit?",
+      "ja": "工場の人に聞きます",
+      "ms": "Bolehkah kami mengambil gambar semasa lawatan?"
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "when"
+      ],
+      [
+       "ために",
+       "when"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{人気商品|にんきしょうひん}‿",
+      "に つき",
+      "、{一人|ひとり} {1個|いっこ}‿までです。"
+     ],
+     "meaning": {
+      "en": "Because it's so popular, it's one per person.",
+      "ja": "店の棚に貼ってあります",
+      "ms": "Kerana barang ini laris, seorang satu sahaja."
+     },
+     "wrong": [
+      [
+       "を {除|のぞ}いて",
+       "reason"
+      ],
+      [
+       "の {際|さい}に",
+       "reason"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{新|あたら}しい {仕事|しごと}‿を {始|はじ}める‿",
+      "に あたって",
+      "、{目標|もくひょう}‿を {決|き}めた。"
+     ],
+     "meaning": {
+      "en": "I set a goal on starting my new job.",
+      "ja": "転職した人が話します",
+      "ms": "Sebelum memulakan kerja baharu, saya menetapkan matlamat."
+     },
+     "wrong": [
+      [
+       "に つき",
+       "when"
+      ],
+      [
+       "の うち",
+       "when"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{書類|しょるい}‿を {出|だ}す ",
+      "{際|さい}に",
+      "、{日付|ひづけ}‿を {書|か}いて ください。"
+     ],
+     "meaning": {
+      "en": "Please write the date when you hand in the form.",
+      "ja": "役所の人が言います",
+      "ms": "Sila tulis tarikh semasa menyerahkan borang."
+     },
+     "wrong": [
+      [
+       "うち‿に",
+       "when"
+      ],
+      [
+       "あたって",
+       "when"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{決|き}まり{次第|しだい}、{土日|どにち}を {除|のぞ}いて",
+   "about": {
+    "en": "As soon as, except for",
+    "ja": "「次第」「を除いて」",
+    "ms": "Sebaik sahaja, kecuali"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{決|き}まります → {決|き}まり{次第|しだい} ・ {着|つ}きます → {着|つ}き{次第|しだい} ・ {土日|どにち} → {土日|どにち}を {除|のぞ}いて",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{次第|しだい} promises an action: ご{連絡|れんらく}します, {始|はじ}めます, {電話|でんわ}して ください. Never a past event.",
+     "ja": "「次第」の後ろは、これからすることです。過去のことには使いません。",
+     "ms": "{次第|しだい} menjanjikan tindakan: ご{連絡|れんらく}します, {始|はじ}めます. Tidak untuk perkara lampau."
+    },
+    {
+     "en": "を {除|のぞ}いて leaves one out; を {除|のぞ}く can stand before a noun: {土日|どにち}を {除|のぞ}く {毎日|まいにち}.",
+     "ja": "名詞の前では「土日を除く毎日」と使います。",
+     "ms": "を {除|のぞ}いて mengecualikan satu; を {除|のぞ}く boleh sebelum kata nama: {土日|どにち}を {除|のぞ}く {毎日|まいにち}."
+    }
+   ],
+   "decoys": [
+    "と",
+    "も"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{詳細|しょうさい}‿が ",
+      "{決|き}まり‿",
+      "{次第|しだい}、ご{連絡|れんらく}します。"
+     ],
+     "meaning": {
+      "en": "I'll contact you as soon as the details are decided.",
+      "ja": "仕事のメールの文です",
+      "ms": "Saya akan menghubungi anda sebaik sahaja butiran diputuskan."
+     },
+     "wrong": [
+      [
+       "{決|き}まる",
+       "soon"
+      ],
+      [
+       "{決|き}まって",
+       "soon"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{土日|どにち}‿",
+      "を {除|のぞ}いて",
+      "、{毎日|まいにち} {開|あ}いて います。"
+     ],
+     "meaning": {
+      "en": "We're open every day except weekends.",
+      "ja": "電話で営業日を聞かれました",
+      "ms": "Kami buka setiap hari kecuali hujung minggu."
+     },
+     "wrong": [
+      [
+       "に つき",
+       "except"
+      ],
+      [
+       "の うち",
+       "except"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{駅|えき}‿に ",
+      "{着|つ}き‿",
+      "{次第|しだい}、{電話|でんわ}します。"
+     ],
+     "meaning": {
+      "en": "I'll call as soon as I get to the station.",
+      "ja": "迎えに来てくれる人に言います",
+      "ms": "Saya akan telefon sebaik sahaja tiba di stesen."
+     },
+     "wrong": [
+      [
+       "{着|つ}く",
+       "soon"
+      ],
+      [
+       "{着|つ}いて",
+       "soon"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{書類|しょるい}‿が {揃|そろ}い‿",
+      "{次第|しだい}",
+      "、{始|はじ}めます。"
+     ],
+     "meaning": {
+      "en": "We'll start as soon as the papers are complete.",
+      "ja": "手続きの説明です",
+      "ms": "Kami akan mula sebaik sahaja dokumen lengkap."
+     },
+     "wrong": [
+      [
+       "の {際|さい}",
+       "soon"
+      ],
+      [
+       "に つき",
+       "soon"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{木村|きむら}さん‿",
+      "を {除|のぞ}いて",
+      "、{全員|ぜんいん} {来|き}ました。"
+     ],
+     "meaning": {
+      "en": "Everyone came except Kimura-san.",
+      "ja": "会議の前に、人数を数えました",
+      "ms": "Semua orang datang kecuali Kimura-san."
+     },
+     "wrong": [
+      [
+       "の {際|さい}に",
+       "except"
+      ],
+      [
+       "に {基|もと}づいて",
+       "except"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{会議|かいぎ}‿が ",
+      "{終|お}わり‿",
+      "{次第|しだい}、{行|い}きます。"
+     ],
+     "meaning": {
+      "en": "I'll go as soon as the meeting ends.",
+      "ja": "同僚が下で待っています",
+      "ms": "Saya akan pergi sebaik sahaja mesyuarat tamat."
+     },
+     "wrong": [
+      [
+       "{終|お}わる",
+       "soon"
+      ],
+      [
+       "{終|お}わって",
+       "soon"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{東京|とうきょう}‿",
+      "を {除|のぞ}く",
+      " {各地|かくち}‿で、{雨|あめ}‿が {降|ふ}る‿でしょう。"
+     ],
+     "meaning": {
+      "en": "It will rain everywhere except Tokyo.",
+      "ja": "天気予報です",
+      "ms": "Hujan akan turun di merata tempat kecuali Tokyo."
+     },
+     "wrong": [
+      [
+       "に {基|もと}づく",
+       "except"
+      ],
+      [
+       "の うち",
+       "except"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{商品|しょうひん}‿が ",
+      "{届|とど}き‿",
+      "{次第|しだい}、お{送|おく}りします。"
+     ],
+     "meaning": {
+      "en": "We'll send it as soon as the goods arrive.",
+      "ja": "店の人が客に答えます",
+      "ms": "Kami akan menghantarnya sebaik sahaja barang tiba."
+     },
+     "wrong": [
+      [
+       "{届|とど}く",
+       "soon"
+      ],
+      [
+       "{届|とど}いて",
+       "soon"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一部|いちぶ}‿の {項目|こうもく}‿",
+      "を {除|のぞ}き",
+      "、{記入|きにゅう}‿は {任意|にんい}‿です。"
+     ],
+     "meaning": {
+      "en": "Except for some items, filling in is optional.",
+      "ja": "アンケートの説明です",
+      "ms": "Kecuali beberapa butiran, pengisian adalah pilihan."
+     },
+     "wrong": [
+      [
+       "に つき",
+       "except"
+      ],
+      [
+       "に あたり",
+       "except"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{準備|じゅんび}‿が でき‿",
+      "{次第|しだい}",
+      "、お{呼|よ}びします。"
+     ],
+     "meaning": {
+      "en": "We'll call you as soon as we're ready.",
+      "ja": "病院の受付の人が言います",
+      "ms": "Kami akan memanggil anda sebaik sahaja siap."
+     },
+     "wrong": [
+      [
+       "の {際|さい}",
+       "soon"
+      ],
+      [
+       "うち",
+       "soon"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{結果|けっか}‿が わかり‿{次第|しだい}、",
+      "お{知|し}らせします",
+      "。"
+     ],
+     "meaning": {
+      "en": "We'll let you know as soon as we have the result.",
+      "ja": "試験の後の説明です",
+      "ms": "Kami akan memaklumkan sebaik sahaja keputusan diketahui."
+     },
+     "wrong": [
+      [
+       "お{知|し}らせしました",
+       "soon"
+      ],
+      [
+       "お{知|し}らせした はず‿です",
+       "soon"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{年末|ねんまつ}‿",
+      "を {除|のぞ}いて",
+      "、いつでも {予約|よやく}できます。"
+     ],
+     "meaning": {
+      "en": "You can book any time except at the end of the year.",
+      "ja": "温泉の旅館の案内です",
+      "ms": "Anda boleh menempah bila-bila masa kecuali hujung tahun."
+     },
+     "wrong": [
+      [
+       "の {際|さい}に",
+       "except"
+      ],
+      [
+       "に つき",
+       "except"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "{三|さん}{分|ぶん}の {一|いち}が、{統計|とうけい}に {基|もと}づいて",
+   "about": {
+    "en": "Shares, figures and what they rest on",
+    "ja": "割合と数字",
+    "ms": "Pecahan, angka dan asasnya"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{1|いち}/{3|さん} → {三|さん}{分|ぶん}の {一|いち} ・ {100人|ひゃくにん}の うち {60人|ろくじゅうにん} ・ {統計|とうけい} → {統計|とうけい}に {基|もと}づいて ・ {前年|ぜんねん}を {上回|うわまわ}る",
+   "example": 0,
+   "notes": [
+    {
+     "en": "Read a fraction from the bottom up: ３ then １, {三|さん}{分|ぶん}の {一|いち}.",
+     "ja": "分数は、下の数字から読みます。",
+     "ms": "Baca pecahan dari bawah ke atas: 3 dahulu, kemudian 1: {三|さん}{分|ぶん}の {一|いち}."
+    },
+    {
+     "en": "{以下|いか} and {以内|いない} count the number itself; {未満|みまん} does not.",
+     "ja": "「以下」「以内」はその数も入ります。「未満」は入りません。",
+     "ms": "{以下|いか} dan {以内|いない} termasuk nombor itu; {未満|みまん} tidak."
+    }
+   ],
+   "decoys": [
+    "へ",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{参加者|さんかしゃ}‿の ",
+      "{三|さん}{分|ぶん}の {一|いち}‿",
+      "が {学生|がくせい}‿です。"
+     ],
+     "meaning": {
+      "en": "One third of the participants are students.",
+      "ja": "30人の中の10人です",
+      "ms": "Satu pertiga peserta ialah pelajar."
+     },
+     "wrong": [
+      [
+       "{一|いち}{分|ぶん}の {三|さん}",
+       "frac"
+      ],
+      [
+       "{三|さん}‿の {一|いち}",
+       "frac"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{100人|ひゃくにん}‿",
+      "の うち",
+      "、{40人|よんじゅうにん}‿が {反対|はんたい}しました。"
+     ],
+     "meaning": {
+      "en": "Of a hundred people, forty were against.",
+      "ja": "アンケートの結果です",
+      "ms": "Daripada seratus orang, empat puluh membantah."
+     },
+     "wrong": [
+      [
+       "の {際|さい}",
+       "frac"
+      ],
+      [
+       "に つき",
+       "frac"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {報告|ほうこく}‿は、{統計|とうけい}‿",
+      "に {基|もと}づいて",
+      " います。"
+     ],
+     "meaning": {
+      "en": "This report is based on statistics.",
+      "ja": "数字について質問されました",
+      "ms": "Laporan ini berdasarkan statistik."
+     },
+     "wrong": [
+      [
+       "を {除|のぞ}いて",
+       "base"
+      ],
+      [
+       "に あたって",
+       "base"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{売|う}り{上|あ}げ‿が {前年|ぜんねん}‿を ",
+      "{上回|うわまわ}りました",
+      "。"
+     ],
+     "meaning": {
+      "en": "Sales were higher than last year.",
+      "ja": "うれしい報告です",
+      "ms": "Jualan melebihi tahun lepas."
+     },
+     "wrong": [
+      [
+       "{下回|したまわ}りました",
+       "updown"
+      ],
+      [
+       "{達|たっ}しました",
+       "updown"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{人口|じんこう}‿は {10,000人|いちまんにん}‿を ",
+      "{下回|したまわ}った",
+      "。"
+     ],
+     "meaning": {
+      "en": "The population fell below ten thousand.",
+      "ja": "人が減っている町の話です",
+      "ms": "Penduduk turun di bawah sepuluh ribu."
+     },
+     "wrong": [
+      [
+       "{上回|うわまわ}った",
+       "updown"
+      ],
+      [
+       "{揃|そろ}った",
+       "updown"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{応募者|おうぼしゃ}‿は {500人|ごひゃくにん}‿に ",
+      "{達|たっ}しました",
+      "。"
+     ],
+     "meaning": {
+      "en": "The number of applicants reached five hundred.",
+      "ja": "人気の講座の話です",
+      "ms": "Bilangan pemohon mencapai lima ratus."
+     },
+     "wrong": [
+      [
+       "{上回|うわまわ}りました",
+       "updown"
+      ],
+      [
+       "{加|くわ}えました",
+       "word"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{規則|きそく}‿",
+      "に {基|もと}づき",
+      "、{使用|しよう}‿を {禁止|きんし}します。"
+     ],
+     "meaning": {
+      "en": "Under the rules, use is prohibited.",
+      "ja": "管理室のお知らせです",
+      "ms": "Berdasarkan peraturan, penggunaan dilarang."
+     },
+     "wrong": [
+      [
+       "を {除|のぞ}き",
+       "base"
+      ],
+      [
+       "に あたり",
+       "base"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{18歳|じゅうはっさい}",
+      "{未満|みまん}‿",
+      "は {入|い}れません。"
+     ],
+     "meaning": {
+      "en": "Under-eighteens can't come in.",
+      "ja": "十七歳の人は入れません。十八歳は入れます",
+      "ms": "Bawah lapan belas tahun tidak boleh masuk."
+     },
+     "wrong": [
+      [
+       "{以上|いじょう}",
+       "word"
+      ],
+      [
+       "{以下|いか}",
+       "word"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{時間|じかん}‿の ",
+      "{四|よん}{分|ぶん}の {三|さん}‿",
+      "は {会議|かいぎ}‿です。"
+     ],
+     "meaning": {
+      "en": "Three quarters of the time is meetings.",
+      "ja": "忙しい部長の一日です",
+      "ms": "Tiga suku daripada masa ialah mesyuarat."
+     },
+     "wrong": [
+      [
+       "{三|さん}{分|ぶん}の {四|よん}",
+       "frac"
+      ],
+      [
+       "{四|よん}‿の {三|さん}{分|ぶん}",
+       "frac"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "データ‿",
+      "に {基|もと}づいて",
+      "、{計画|けいかく}‿を {直|なお}しましょう。"
+     ],
+     "meaning": {
+      "en": "Let's revise the plan on the basis of the data.",
+      "ja": "会議での提案です",
+      "ms": "Mari kita perbaiki rancangan berdasarkan data."
+     },
+     "wrong": [
+      [
+       "の うち",
+       "base"
+      ],
+      [
+       "を {除|のぞ}いて",
+       "base"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{1週間|いっしゅうかん}",
+      "{以内|いない}‿",
+      "に、{返事|へんじ}‿を ください。"
+     ],
+     "meaning": {
+      "en": "Please reply within a week.",
+      "ja": "締め切りを伝えます",
+      "ms": "Sila balas dalam masa seminggu."
+     },
+     "wrong": [
+      [
+       "{未満|みまん}",
+       "word"
+      ],
+      [
+       "{以外|いがい}",
+       "word"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{5人|ごにん}‿の うち、",
+      "{二人|ふたり}‿",
+      "が {遅|おく}れました。"
+     ],
+     "meaning": {
+      "en": "Of the five, two were late.",
+      "ja": "集合の時間の話です",
+      "ms": "Daripada lima orang, dua lewat."
+     },
+     "wrong": [
+      [
+       "{7人|しちにん}",
+       "frac"
+      ],
+      [
+       "{100人|ひゃくにん}",
+       "frac"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "お{知|し}らせに {書|か}いて ある {言葉|ことば}",
+   "about": {
+    "en": "The words of forms and notices",
+    "ja": "書類とお知らせのことば",
+    "ms": "Kata-kata borang dan notis"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "{募集|ぼしゅう} ・ {申|もう}し{込|こ}み ・ {当日|とうじつ} ・ {前日|ぜんじつ} ・ {必須|ひっす} ・ {任意|にんい} ・ あらかじめ ・ {引|ひ}き{続|つづ}き",
+   "example": 0,
+   "notes": [
+    {
+     "en": "{必須|ひっす} and {任意|にんい} are the first two words to look for on a form: must, and may.",
+     "ja": "書類で最初に見るのは「必須」と「任意」です。",
+     "ms": "{必須|ひっす} dan {任意|にんい} ialah dua perkataan pertama untuk dicari pada borang: wajib, dan pilihan."
+    },
+    {
+     "en": "{誠|まこと}に {申|もう}し{訳|わけ}ありません is as formal as an apology gets on a notice.",
+     "ja": "「誠に申し訳ありません」は、とてもかたい謝り方です。",
+     "ms": "{誠|まこと}に {申|もう}し{訳|わけ}ありません ialah permohonan maaf paling formal pada notis."
+    }
+   ],
+   "decoys": [
+    "を",
+    "で"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{参加者|さんかしゃ}‿を ",
+      "{募集|ぼしゅう}して",
+      " います。"
+     ],
+     "meaning": {
+      "en": "We're looking for participants.",
+      "ja": "ポスターを作りました",
+      "ms": "Kami mencari peserta."
+     },
+     "wrong": [
+      [
+       "{解散|かいさん}して",
+       "word"
+      ],
+      [
+       "{禁止|きんし}して",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You put up a poster for a club.",
+      "ja": "会のポスターを貼ります。",
+      "ms": "Anda menampal poster kelab."
+     }
+    },
+    {
+     "gap": [
+      "{電話番号|でんわばんごう}‿は ",
+      "{必須|ひっす}‿",
+      "です。{必|かなら}ず {書|か}いて ください。"
+     ],
+     "meaning": {
+      "en": "A phone number is required. Please be sure to write it.",
+      "ja": "書類の説明をします",
+      "ms": "Nombor telefon wajib. Pastikan ditulis."
+     },
+     "wrong": [
+      [
+       "{任意|にんい}",
+       "word"
+      ],
+      [
+       "{不要|ふよう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone asks whether they must fill it in.",
+      "ja": "書かなければならないか聞かれました。",
+      "ms": "Seseorang bertanya sama ada ia mesti diisi."
+     }
+    },
+    {
+     "gap": [
+      "{年齢|ねんれい}‿は ",
+      "{任意|にんい}‿",
+      "です。{書|か}かなくて‿も いい‿です。"
+     ],
+     "meaning": {
+      "en": "Your age is optional. You needn't write it.",
+      "ja": "アンケートの説明をします",
+      "ms": "Umur adalah pilihan. Tidak perlu ditulis."
+     },
+     "wrong": [
+      [
+       "{必須|ひっす}",
+       "word"
+      ],
+      [
+       "{正式|せいしき}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone doesn't want to write their age.",
+      "ja": "年齢を書きたくない人がいます。",
+      "ms": "Seseorang tidak mahu menulis umurnya."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "{前日|ぜんじつ}‿",
+      "までに、キャンセルして ください。"
+     ],
+     "meaning": {
+      "en": "Please cancel by the day before.",
+      "ja": "十日の予約なら、九日までです",
+      "ms": "Sila batalkan selewat-lewatnya sehari sebelumnya."
+     },
+     "wrong": [
+      [
+       "{翌日|よくじつ}",
+       "word"
+      ],
+      [
+       "{後日|ごじつ}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You explain the rule for cancelling.",
+      "ja": "キャンセルの決まりを説明します。",
+      "ms": "Anda menerangkan peraturan pembatalan."
+     }
+    },
+    {
+     "gap": [
+      "{席|せき}‿は、",
+      "あらかじめ",
+      " {予約|よやく}‿が {必要|ひつよう}‿です。"
+     ],
+     "meaning": {
+      "en": "You need to book your seat beforehand.",
+      "ja": "当日ではだめです",
+      "ms": "Tempat duduk perlu ditempah terlebih dahulu."
+     },
+     "wrong": [
+      [
+       "やや",
+       "word"
+      ],
+      [
+       "わずかに",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A guest wants to just turn up.",
+      "ja": "予約なしで来たい人がいます。",
+      "ms": "Seorang tetamu mahu datang tanpa tempahan."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "{誠|まこと}に",
+      " {申|もう}し{訳|わけ}ありません。{本日|ほんじつ}‿は {閉店|へいてん}しました。"
+     ],
+     "meaning": {
+      "en": "We are truly sorry. We have closed for today.",
+      "ja": "店の人のことばです",
+      "ms": "Kami sungguh memohon maaf. Kedai sudah ditutup hari ini."
+     },
+     "wrong": [
+      [
+       "やや",
+       "word"
+      ],
+      [
+       "{毎回|まいかい}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A customer comes after closing time.",
+      "ja": "閉店の後に、客が来ました。",
+      "ms": "Seorang pelanggan datang selepas kedai tutup."
+     }
+    },
+    {
+     "gap": [
+      "",
+      "{詳細|しょうさい}‿",
+      "は、ホームページ‿を {見|み}て ください。"
+     ],
+     "meaning": {
+      "en": "For details, please see our website.",
+      "ja": "もっと知りたい人に言います",
+      "ms": "Untuk butiran, sila lihat laman web kami."
+     },
+     "wrong": [
+      [
+       "{日付|ひづけ}",
+       "word"
+      ],
+      [
+       "{欄|らん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone wants to know more.",
+      "ja": "もっとくわしく知りたい人がいます。",
+      "ms": "Seseorang mahu tahu lebih lanjut."
+     }
+    },
+    {
+     "gap": [
+      "{今年|ことし}‿も、",
+      "{引|ひ}き{続|つづ}き",
+      " {頑張|がんば}ります。"
+     ],
+     "meaning": {
+      "en": "I will go on doing my best this year too.",
+      "ja": "新しい年のあいさつです",
+      "ms": "Tahun ini pun saya akan terus berusaha."
+     },
+     "wrong": [
+      [
+       "わずかに",
+       "word"
+      ],
+      [
+       "やや",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You write to a client in January.",
+      "ja": "一月に、取引先に書きます。",
+      "ms": "Anda menulis kepada pelanggan pada bulan Januari."
+     }
+    },
+    {
+     "gap": [
+      "{名前|なまえ}‿は、{上|うえ}‿の ",
+      "{欄|らん}‿",
+      "に {書|か}いて ください。"
+     ],
+     "meaning": {
+      "en": "Please write your name in the box at the top.",
+      "ja": "窓口で、書類を渡します",
+      "ms": "Sila tulis nama di ruangan atas."
+     },
+     "wrong": [
+      [
+       "{単位|たんい}",
+       "word"
+      ],
+      [
+       "{表紙|ひょうし}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone doesn't know where to write.",
+      "ja": "どこに書くかわからない人がいます。",
+      "ms": "Seseorang tidak tahu di mana hendak menulis."
+     }
+    },
+    {
+     "gap": [
+      "{建物|たてもの}‿の {中|なか}‿で たばこ‿を {吸|す}う‿のは ",
+      "{禁止|きんし}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "Smoking inside the building is forbidden.",
+      "ja": "たばこを吸う人に注意します",
+      "ms": "Merokok di dalam bangunan dilarang."
+     },
+     "wrong": [
+      [
+       "{開催|かいさい}",
+       "word"
+      ],
+      [
+       "{募集|ぼしゅう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone lights a cigarette indoors.",
+      "ja": "建物の中でたばこを吸う人がいます。",
+      "ms": "Seseorang merokok di dalam bangunan."
+     }
+    },
+    {
+     "gap": [
+      "{売|う}り{上|あ}げ‿は {前年|ぜんねん}‿より ",
+      "やや",
+      " {減|へ}りました。"
+     ],
+     "meaning": {
+      "en": "Sales are slightly down on last year.",
+      "ja": "百から九十八になりました",
+      "ms": "Jualan sedikit berkurang berbanding tahun lepas."
+     },
+     "wrong": [
+      [
+       "{誠|まこと}に",
+       "word"
+      ],
+      [
+       "{毎回|まいかい}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your manager asks about this year's sales.",
+      "ja": "部長が今年の売り上げを聞きます。",
+      "ms": "Ketua bertanya tentang jualan tahun ini."
+     }
+    },
+    {
+     "gap": [
+      "{駅|えき}‿の {前|まえ}‿に {9時|くじ}‿に ",
+      "{集合|しゅうごう}‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "We meet in front of the station at nine.",
+      "ja": "遅れないでください",
+      "ms": "Kita berkumpul di hadapan stesen pukul sembilan."
+     },
+     "wrong": [
+      [
+       "{解散|かいさん}",
+       "word"
+      ],
+      [
+       "{終了|しゅうりょう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You tell the group the plan for the trip.",
+      "ja": "旅行の予定を伝えます。",
+      "ms": "Anda memberitahu kumpulan rancangan lawatan."
+     }
+    }
+   ]
+  }
+ ]
+}

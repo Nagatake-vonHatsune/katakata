@@ -1,0 +1,2122 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c37",
+  "chapter": 37,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{土地|とち}‿の {味|あじ}、{家|いえ}‿の {味|あじ}",
+    "ja": "食文化と料理",
+    "ms": "Rasa daerah, rasa rumah"
+  },
+  "can": {
+    "en": "Follow a recipe, explain how a dish is made and why, talk about the food of a region, and say what a dish means to you.",
+    "ja": "レシピを読んで料理を作り、作り方と理由を説明し、地方の料理について話し、思い出の味を語ることができます。",
+    "ms": "Mengikuti resipi, menerangkan cara membuat hidangan dan sebabnya, bercakap tentang makanan sesuatu daerah, dan menyatakan makna sesuatu hidangan bagi anda."
+  },
+  "cards": [
+    {
+      "id": "ja-c37-001",
+      "text": "{調理|ちょうり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cooking (the work)",
+        "ja": "材料を切ったり、煮たりして、食べ物を作ること",
+        "ms": "penyediaan makanan"
+      },
+      "note": {
+        "en": "Add します: {調理|ちょうり}します.",
+        "ja": "「{調理|ちょうり}します」と使います。",
+        "ms": "Tambah します: {調理|ちょうり}します."
+      }
+    },
+    {
+      "id": "ja-c37-002",
+      "text": "{夕食|ゆうしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "evening meal",
+        "ja": "晩ご飯",
+        "ms": "makan malam"
+      }
+    },
+    {
+      "id": "ja-c37-003",
+      "text": "{菓子|かし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sweets, snacks",
+        "ja": "甘い食べ物など",
+        "ms": "kuih, manisan"
+      },
+      "forms": [
+        "お{菓子|かし}"
+      ]
+    },
+    {
+      "id": "ja-c37-004",
+      "text": "{紅茶|こうちゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "black tea",
+        "ja": "茶色や赤い色のお茶",
+        "ms": "teh"
+      }
+    },
+    {
+      "id": "ja-c37-005",
+      "text": "ワイン",
+      "pos": "noun",
+      "meaning": {
+        "en": "wine",
+        "ja": "果物から作る酒",
+        "ms": "wain"
+      }
+    },
+    {
+      "id": "ja-c37-006",
+      "text": "うどん",
+      "pos": "noun",
+      "meaning": {
+        "en": "udon (thick noodles)",
+        "ja": "小麦粉で作る、太くて白い麺",
+        "ms": "udon (mi tebal)"
+      }
+    },
+    {
+      "id": "ja-c37-007",
+      "text": "おにぎり",
+      "pos": "noun",
+      "meaning": {
+        "en": "rice ball",
+        "ja": "手で丸や三角の形にしたご飯",
+        "ms": "nasi kepal"
+      }
+    },
+    {
+      "id": "ja-c37-008",
+      "text": "{焼肉|やきにく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "grilled meat",
+        "ja": "肉を焼いて食べる料理",
+        "ms": "daging panggang"
+      }
+    },
+    {
+      "id": "ja-c37-009",
+      "text": "{和食|わしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Japanese food",
+        "ja": "日本の料理",
+        "ms": "makanan Jepun"
+      }
+    },
+    {
+      "id": "ja-c37-010",
+      "text": "{定食|ていしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "set meal",
+        "ja": "ご飯と汁とおかずが、いっしょに出る食事",
+        "ms": "hidangan set"
+      }
+    },
+    {
+      "id": "ja-c37-011",
+      "text": "{丼|どんぶり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rice bowl dish; big bowl",
+        "ja": "大きい器のご飯に、おかずをのせた料理",
+        "ms": "nasi mangkuk besar; mangkuk besar"
+      }
+    },
+    {
+      "id": "ja-c37-012",
+      "text": "{刺身|さしみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sliced raw fish",
+        "ja": "生の魚を、薄く切ったもの",
+        "ms": "hirisan ikan mentah"
+      }
+    },
+    {
+      "id": "ja-c37-013",
+      "text": "{天|てん}ぷら",
+      "pos": "noun",
+      "meaning": {
+        "en": "tempura",
+        "ja": "魚や野菜に粉をつけて、油で揚げた料理",
+        "ms": "tempura"
+      }
+    },
+    {
+      "id": "ja-c37-014",
+      "text": "{味噌|みそ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "miso",
+        "ja": "大豆から作る、茶色や白の調味料",
+        "ms": "miso (pes soya)"
+      }
+    },
+    {
+      "id": "ja-c37-015",
+      "text": "{味噌汁|みそしる}",
+      "pos": "noun",
+      "meaning": {
+        "en": "miso soup",
+        "ja": "味噌を入れた汁",
+        "ms": "sup miso"
+      }
+    },
+    {
+      "id": "ja-c37-016",
+      "text": "{醤油|しょうゆ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "soy sauce",
+        "ja": "大豆から作る、黒い調味料",
+        "ms": "kicap soya"
+      }
+    },
+    {
+      "id": "ja-c37-017",
+      "text": "{酢|す}",
+      "pos": "noun",
+      "meaning": {
+        "en": "vinegar",
+        "ja": "酸っぱい調味料",
+        "ms": "cuka"
+      }
+    },
+    {
+      "id": "ja-c37-018",
+      "text": "{胡椒|こしょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pepper",
+        "ja": "辛くて、香りのいい粉",
+        "ms": "lada"
+      }
+    },
+    {
+      "id": "ja-c37-019",
+      "text": "{調味料|ちょうみりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "seasoning",
+        "ja": "塩や醤油など、味をつけるもの",
+        "ms": "perasa"
+      }
+    },
+    {
+      "id": "ja-c37-020",
+      "text": "{出汁|だし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "stock, broth",
+        "ja": "魚などを煮て、うまみを出した水",
+        "ms": "air rebusan, stok"
+      }
+    },
+    {
+      "id": "ja-c37-021",
+      "text": "{味付|あじつ}け",
+      "pos": "noun",
+      "meaning": {
+        "en": "seasoning, flavouring",
+        "ja": "料理に味をつけること",
+        "ms": "perisa, pemberian rasa"
+      },
+      "note": {
+        "en": "Add します: {味付|あじつ}けします.",
+        "ja": "「{味付|あじつ}けします」と使います。",
+        "ms": "Tambah します: {味付|あじつ}けします."
+      }
+    },
+    {
+      "id": "ja-c37-022",
+      "text": "{酸味|さんみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sourness",
+        "ja": "酸っぱい味",
+        "ms": "rasa masam"
+      }
+    },
+    {
+      "id": "ja-c37-023",
+      "text": "{旨味|うまみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "savoury taste",
+        "ja": "出汁や肉などの、おいしい味",
+        "ms": "rasa umami"
+      }
+    },
+    {
+      "id": "ja-c37-024",
+      "text": "{香|かお}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "(pleasant) smell",
+        "ja": "いい匂い",
+        "ms": "aroma, bau harum"
+      }
+    },
+    {
+      "id": "ja-c37-025",
+      "text": "{食材|しょくざい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ingredient",
+        "ja": "料理に使う材料",
+        "ms": "bahan makanan"
+      }
+    },
+    {
+      "id": "ja-c37-026",
+      "text": "{旬|しゅん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "season (of a food)",
+        "ja": "魚や野菜が、一年でいちばんおいしい時期",
+        "ms": "musim (makanan)"
+      }
+    },
+    {
+      "id": "ja-c37-027",
+      "text": "{産地|さんち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "place of production",
+        "ja": "その物が作られた所、とれた所",
+        "ms": "tempat pengeluaran"
+      }
+    },
+    {
+      "id": "ja-c37-028",
+      "text": "{貝|かい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shellfish",
+        "ja": "海にいて、固い殻のある食べ物",
+        "ms": "kerang"
+      }
+    },
+    {
+      "id": "ja-c37-029",
+      "text": "{海老|えび}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prawn",
+        "ja": "煮ると赤くなる、海の食べ物",
+        "ms": "udang"
+      }
+    },
+    {
+      "id": "ja-c37-030",
+      "text": "{鮭|さけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "salmon",
+        "ja": "川で生まれて海へ行く、身が赤い魚",
+        "ms": "ikan salmon"
+      }
+    },
+    {
+      "id": "ja-c37-031",
+      "text": "{海苔|のり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "nori (dried seaweed)",
+        "ja": "おにぎりを巻く、黒くて薄い海の食べ物",
+        "ms": "rumpai laut kering"
+      }
+    },
+    {
+      "id": "ja-c37-032",
+      "text": "{豆腐|とうふ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tofu",
+        "ja": "大豆から作る、白くて柔らかい食べ物",
+        "ms": "tauhu"
+      }
+    },
+    {
+      "id": "ja-c37-033",
+      "text": "{納豆|なっとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "natto (fermented soybeans)",
+        "ja": "匂いの強い、大豆の食べ物",
+        "ms": "natto (kacang soya diperam)"
+      }
+    },
+    {
+      "id": "ja-c37-034",
+      "text": "{大豆|だいず}",
+      "pos": "noun",
+      "meaning": {
+        "en": "soybean",
+        "ja": "豆腐や味噌を作る豆",
+        "ms": "kacang soya"
+      }
+    },
+    {
+      "id": "ja-c37-035",
+      "text": "{豆|まめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bean",
+        "ja": "小さくて丸い、植物の食べる部分",
+        "ms": "kacang"
+      }
+    },
+    {
+      "id": "ja-c37-036",
+      "text": "{米|こめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rice (grain)",
+        "ja": "ご飯にする前のもの",
+        "ms": "beras"
+      }
+    },
+    {
+      "id": "ja-c37-037",
+      "text": "{小麦|こむぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "wheat",
+        "ja": "パンやうどんを作る植物",
+        "ms": "gandum"
+      }
+    },
+    {
+      "id": "ja-c37-038",
+      "text": "{粉|こな}",
+      "pos": "noun",
+      "meaning": {
+        "en": "powder, flour",
+        "ja": "とても細かいもの",
+        "ms": "serbuk, tepung"
+      }
+    },
+    {
+      "id": "ja-c37-039",
+      "text": "{人参|にんじん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "carrot",
+        "ja": "赤くて長い野菜",
+        "ms": "lobak merah"
+      }
+    },
+    {
+      "id": "ja-c37-040",
+      "text": "{大根|だいこん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "daikon radish",
+        "ja": "白くて太い、長い野菜",
+        "ms": "lobak putih"
+      }
+    },
+    {
+      "id": "ja-c37-041",
+      "text": "{芋|いも}",
+      "pos": "noun",
+      "meaning": {
+        "en": "potato, taro, yam",
+        "ja": "土の中にできる、丸い野菜",
+        "ms": "ubi"
+      }
+    },
+    {
+      "id": "ja-c37-042",
+      "text": "キャベツ",
+      "pos": "noun",
+      "meaning": {
+        "en": "cabbage",
+        "ja": "丸くて、葉が重なった野菜",
+        "ms": "kubis"
+      }
+    },
+    {
+      "id": "ja-c37-043",
+      "text": "ほうれん{草|そう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "spinach",
+        "ja": "葉が濃い緑の野菜",
+        "ms": "bayam"
+      }
+    },
+    {
+      "id": "ja-c37-044",
+      "text": "{桃|もも}",
+      "pos": "noun",
+      "meaning": {
+        "en": "peach",
+        "ja": "夏の、甘くて柔らかい果物",
+        "ms": "pic"
+      }
+    },
+    {
+      "id": "ja-c37-045",
+      "text": "{漬物|つけもの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pickles",
+        "ja": "野菜を塩などに漬けたもの",
+        "ms": "jeruk"
+      }
+    },
+    {
+      "id": "ja-c37-046",
+      "text": "{包丁|ほうちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "kitchen knife",
+        "ja": "料理で、物を切る道具",
+        "ms": "pisau dapur"
+      }
+    },
+    {
+      "id": "ja-c37-047",
+      "text": "{鍋|なべ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pot; hotpot",
+        "ja": "煮るときに使う、深い道具",
+        "ms": "periuk; hidangan stimbot"
+      }
+    },
+    {
+      "id": "ja-c37-048",
+      "text": "フライパン",
+      "pos": "noun",
+      "meaning": {
+        "en": "frying pan",
+        "ja": "焼いたり炒めたりする、平たい道具",
+        "ms": "kuali leper"
+      }
+    },
+    {
+      "id": "ja-c37-049",
+      "text": "{電子|でんし}レンジ",
+      "pos": "noun",
+      "meaning": {
+        "en": "microwave oven",
+        "ja": "食べ物を、早く温める機械",
+        "ms": "ketuhar gelombang mikro"
+      }
+    },
+    {
+      "id": "ja-c37-050",
+      "text": "オーブン",
+      "pos": "noun",
+      "meaning": {
+        "en": "oven",
+        "ja": "中を熱くして、焼く機械",
+        "ms": "ketuhar"
+      }
+    },
+    {
+      "id": "ja-c37-051",
+      "text": "{器|うつわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bowl, dish (for serving)",
+        "ja": "食べ物を入れる物",
+        "ms": "bekas hidangan"
+      }
+    },
+    {
+      "id": "ja-c37-052",
+      "text": "{食器|しょっき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tableware",
+        "ja": "皿や茶碗など",
+        "ms": "pinggan mangkuk"
+      }
+    },
+    {
+      "id": "ja-c37-053",
+      "text": "{茶碗|ちゃわん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rice bowl",
+        "ja": "ご飯を入れる器",
+        "ms": "mangkuk nasi"
+      }
+    },
+    {
+      "id": "ja-c37-054",
+      "text": "{箸|はし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chopsticks",
+        "ja": "食べるときに使う、二本の細い棒",
+        "ms": "penyepit"
+      }
+    },
+    {
+      "id": "ja-c37-055",
+      "text": "{作|つく}り{方|かた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "how to make",
+        "ja": "どうやって作るかということ",
+        "ms": "cara membuat"
+      }
+    },
+    {
+      "id": "ja-c37-056",
+      "text": "{手順|てじゅん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "procedure, steps",
+        "ja": "何を先に、何を後にするかという順番",
+        "ms": "langkah-langkah"
+      }
+    },
+    {
+      "id": "ja-c37-057",
+      "text": "{食卓|しょくたく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dining table",
+        "ja": "食事をするテーブル",
+        "ms": "meja makan"
+      }
+    },
+    {
+      "id": "ja-c37-058",
+      "text": "{外食|がいしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "eating out",
+        "ja": "店で食事をすること",
+        "ms": "makan di luar"
+      },
+      "note": {
+        "en": "Add します: {外食|がいしょく}します.",
+        "ja": "「{外食|がいしょく}します」と使います。",
+        "ms": "Tambah します: {外食|がいしょく}します."
+      }
+    },
+    {
+      "id": "ja-c37-059",
+      "text": "{自炊|じすい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cooking for oneself",
+        "ja": "自分で食事を作ること",
+        "ms": "memasak sendiri"
+      },
+      "note": {
+        "en": "Add します: {自炊|じすい}します.",
+        "ja": "「{自炊|じすい}します」と使います。",
+        "ms": "Tambah します: {自炊|じすい}します."
+      }
+    },
+    {
+      "id": "ja-c37-060",
+      "text": "{食|た}べ{放題|ほうだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "all you can eat",
+        "ja": "決まった料金で、好きなだけ食べられること",
+        "ms": "makan sepuas-puasnya"
+      }
+    },
+    {
+      "id": "ja-c37-061",
+      "text": "{好|す}き{嫌|きら}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "likes and dislikes (food)",
+        "ja": "好きな物と嫌いな物があること",
+        "ms": "suka memilih makanan"
+      }
+    },
+    {
+      "id": "ja-c37-062",
+      "text": "{好物|こうぶつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "favourite food",
+        "ja": "とても好きな食べ物",
+        "ms": "makanan kegemaran"
+      }
+    },
+    {
+      "id": "ja-c37-063",
+      "text": "お{代|か}わり",
+      "pos": "noun",
+      "meaning": {
+        "en": "second helping",
+        "ja": "同じ物を、もう一度もらうこと",
+        "ms": "tambahan (makanan)"
+      },
+      "note": {
+        "en": "Add します: お{代|か}わりします.",
+        "ja": "「お{代|か}わりします」と使います。",
+        "ms": "Tambah します: お{代|か}わりします."
+      }
+    },
+    {
+      "id": "ja-c37-064",
+      "text": "{一口|ひとくち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "one mouthful",
+        "ja": "一回で口に入る量",
+        "ms": "satu suap"
+      }
+    },
+    {
+      "id": "ja-c37-065",
+      "text": "{見|み}た{目|め}",
+      "pos": "noun",
+      "meaning": {
+        "en": "appearance, looks",
+        "ja": "外から見たようす",
+        "ms": "rupa luaran"
+      }
+    },
+    {
+      "id": "ja-c37-066",
+      "text": "{発酵|はっこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fermentation",
+        "ja": "味噌や納豆などが、時間をかけてできる、小さい生き物の働き",
+        "ms": "penapaian"
+      },
+      "note": {
+        "en": "Add します: {発酵|はっこう}します.",
+        "ja": "「{発酵|はっこう}します」と使います。",
+        "ms": "Tambah します: {発酵|はっこう}します."
+      }
+    },
+    {
+      "id": "ja-c37-067",
+      "text": "{冷凍|れいとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "freezing",
+        "ja": "長く置くために、凍らせること",
+        "ms": "pembekuan"
+      },
+      "note": {
+        "en": "Add します: {冷凍|れいとう}します.",
+        "ja": "「{冷凍|れいとう}します」と使います。",
+        "ms": "Tambah します: {冷凍|れいとう}します."
+      }
+    },
+    {
+      "id": "ja-c37-068",
+      "text": "{摂|と}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "take in (nutrition)",
+        "ja": "栄養などを、食べて体に入れること",
+        "ms": "mengambil (nutrisi)"
+      }
+    },
+    {
+      "id": "ja-c37-069",
+      "text": "{飽|あ}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get tired of",
+        "ja": "同じことが続いて、もうしたくなくなること",
+        "ms": "jemu"
+      },
+      "note": {
+        "en": "With に: {毎日|まいにち}の カレーに {飽|あ}きます.",
+        "ja": "「カレーに飽きます」と使います。",
+        "ms": "Dengan に: カレーに {飽|あ}きます."
+      }
+    },
+    {
+      "id": "ja-c37-070",
+      "text": "{焼|や}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be baked, be grilled",
+        "ja": "火で、食べられるようになること",
+        "ms": "masak (dibakar)"
+      }
+    },
+    {
+      "id": "ja-c37-071",
+      "text": "{煮込|にこ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "stew, simmer long",
+        "ja": "長い時間、ゆっくり煮ること",
+        "ms": "merebus lama"
+      }
+    },
+    {
+      "id": "ja-c37-072",
+      "text": "{炒|いた}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "stir-fry",
+        "ja": "少しの油で、混ぜながら焼くこと",
+        "ms": "menumis"
+      }
+    },
+    {
+      "id": "ja-c37-073",
+      "text": "{揚|あ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "deep-fry",
+        "ja": "たくさんの熱い油に入れること",
+        "ms": "menggoreng (minyak banyak)"
+      }
+    },
+    {
+      "id": "ja-c37-074",
+      "text": "{蒸|む}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "steam",
+        "ja": "熱い湯気で温めること",
+        "ms": "mengukus"
+      }
+    },
+    {
+      "id": "ja-c37-075",
+      "text": "{茹|ゆ}でます",
+      "pos": "verb",
+      "meaning": {
+        "en": "boil (in water)",
+        "ja": "熱いお湯に入れて、柔らかくすること",
+        "ms": "merebus"
+      }
+    },
+    {
+      "id": "ja-c37-076",
+      "text": "{炊|た}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "cook (rice)",
+        "ja": "米を、水といっしょに火にかけて、ご飯にすること",
+        "ms": "menanak (nasi)"
+      }
+    },
+    {
+      "id": "ja-c37-077",
+      "text": "{混|ま}ぜます",
+      "pos": "verb",
+      "meaning": {
+        "en": "mix, stir",
+        "ja": "二つ以上の物を、いっしょにすること",
+        "ms": "mencampur, mengacau"
+      }
+    },
+    {
+      "id": "ja-c37-078",
+      "text": "{混|ま}ざります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be mixed",
+        "ja": "二つ以上の物が、いっしょになること",
+        "ms": "bercampur"
+      }
+    },
+    {
+      "id": "ja-c37-079",
+      "text": "{刻|きざ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "chop finely",
+        "ja": "細かく切ること",
+        "ms": "mencincang halus"
+      }
+    },
+    {
+      "id": "ja-c37-080",
+      "text": "{剥|む}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "peel",
+        "ja": "皮を取ること",
+        "ms": "mengupas"
+      }
+    },
+    {
+      "id": "ja-c37-081",
+      "text": "{切|き}り{分|わ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "cut into portions",
+        "ja": "切って、いくつかに分けること",
+        "ms": "memotong dan membahagikan"
+      }
+    },
+    {
+      "id": "ja-c37-082",
+      "text": "{注|そそ}ぎます",
+      "pos": "verb",
+      "meaning": {
+        "en": "pour",
+        "ja": "水などを、器に入れること",
+        "ms": "menuang"
+      }
+    },
+    {
+      "id": "ja-c37-083",
+      "text": "{加熱|かねつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "heating",
+        "ja": "火などで、熱くすること",
+        "ms": "pemanasan"
+      },
+      "note": {
+        "en": "Add します: {加熱|かねつ}します.",
+        "ja": "「{加熱|かねつ}します」と使います。",
+        "ms": "Tambah します: {加熱|かねつ}します."
+      }
+    },
+    {
+      "id": "ja-c37-084",
+      "text": "{味|あじ}わいます",
+      "pos": "verb",
+      "meaning": {
+        "en": "taste, savour",
+        "ja": "ゆっくり食べて、味を楽しむこと",
+        "ms": "menikmati rasa"
+      }
+    },
+    {
+      "id": "ja-c37-085",
+      "text": "{漬|つ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "soak, pickle",
+        "ja": "味をつけるために、塩や醤油などに入れておくこと",
+        "ms": "memeram, merendam"
+      }
+    },
+    {
+      "id": "ja-c37-086",
+      "text": "{浸|ひた}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "soak, dip",
+        "ja": "水などの中に入れること",
+        "ms": "merendam"
+      }
+    },
+    {
+      "id": "ja-c37-087",
+      "text": "{冷|さ}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "get cold (food)",
+        "ja": "熱い物が、冷たくなること",
+        "ms": "menjadi sejuk (makanan)"
+      }
+    },
+    {
+      "id": "ja-c37-088",
+      "text": "{腐|くさ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "go bad, rot",
+        "ja": "古くなって、食べられなくなること",
+        "ms": "busuk, basi"
+      }
+    },
+    {
+      "id": "ja-c37-089",
+      "text": "{焦|こ}げます",
+      "pos": "verb",
+      "meaning": {
+        "en": "burn, get scorched",
+        "ja": "焼きすぎて、黒くなること",
+        "ms": "hangus"
+      }
+    },
+    {
+      "id": "ja-c37-090",
+      "text": "こぼします",
+      "pos": "verb",
+      "meaning": {
+        "en": "spill",
+        "ja": "入れ物の中の物を、外に出してしまうこと",
+        "ms": "menumpahkan"
+      }
+    },
+    {
+      "id": "ja-c37-091",
+      "text": "こぼれます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be spilled, overflow",
+        "ja": "入れ物の中の物が、外に出てしまうこと",
+        "ms": "tertumpah"
+      }
+    },
+    {
+      "id": "ja-c37-092",
+      "text": "{解凍|かいとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "thawing",
+        "ja": "冷凍した物を、元に戻すこと",
+        "ms": "penyahbekuan"
+      },
+      "note": {
+        "en": "Add します: {解凍|かいとう}します.",
+        "ja": "「{解凍|かいとう}します」と使います。",
+        "ms": "Tambah します: {解凍|かいとう}します."
+      }
+    },
+    {
+      "id": "ja-c37-093",
+      "text": "{酸|す}っぱい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "sour",
+        "ja": "酢のような味の",
+        "ms": "masam"
+      }
+    },
+    {
+      "id": "ja-c37-094",
+      "text": "{香|こう}ばしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "fragrant (roasted)",
+        "ja": "焼いた物の、いい匂いがする",
+        "ms": "harum (seperti dipanggang)"
+      }
+    },
+    {
+      "id": "ja-c37-095",
+      "text": "{濃|こ}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "strong, thick, dark",
+        "ja": "味や色が強い",
+        "ms": "pekat"
+      }
+    },
+    {
+      "id": "ja-c37-096",
+      "text": "{新鮮|しんせん}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "fresh",
+        "ja": "とったばかりで、おいしい",
+        "ms": "segar"
+      }
+    },
+    {
+      "id": "ja-c37-097",
+      "text": "{手頃|てごろ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "reasonable, handy",
+        "ja": "値段や大きさが、ちょうどいい",
+        "ms": "berpatutan"
+      }
+    },
+    {
+      "id": "ja-c37-098",
+      "text": "こってり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "rich, heavy (taste)",
+        "ja": "味が濃くて、油が多いようす",
+        "ms": "pekat dan berlemak"
+      },
+      "note": {
+        "en": "Add します: こってりします.",
+        "ja": "「こってりします」と使います。",
+        "ms": "Tambah します: こってりします."
+      }
+    },
+    {
+      "id": "ja-c37-099",
+      "text": "さっぱり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "light, refreshing",
+        "ja": "味が濃くなくて、気持ちがいいようす",
+        "ms": "ringan dan menyegarkan"
+      },
+      "note": {
+        "en": "Add します: さっぱりします.",
+        "ja": "「さっぱりします」と使います。",
+        "ms": "Tambah します: さっぱりします."
+      }
+    },
+    {
+      "id": "ja-c37-100",
+      "text": "たっぷり",
+      "pos": "adverb",
+      "meaning": {
+        "en": "plenty, generously",
+        "ja": "十分に、多く",
+        "ms": "dengan banyak"
+      }
+    },
+    {
+      "id": "ja-c37-101",
+      "text": "ざっと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "roughly, quickly",
+        "ja": "細かくなく、だいたい",
+        "ms": "secara ringkas, lebih kurang"
+      }
+    },
+    {
+      "id": "ja-c37-102",
+      "text": "さっと",
+      "pos": "adverb",
+      "meaning": {
+        "en": "quickly, lightly",
+        "ja": "短い時間で、すばやく",
+        "ms": "dengan pantas, sekejap"
+      }
+    },
+    {
+      "id": "ja-c37-103",
+      "text": "{適量|てきりょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the right amount",
+        "ja": "ちょうどいい量",
+        "ms": "sukatan secukupnya"
+      }
+    },
+    {
+      "id": "ja-c37-104",
+      "text": "{少々|しょうしょう}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "a little, a pinch",
+        "ja": "少し。レシピや、ていねいな話で使うことば",
+        "ms": "sedikit, secubit"
+      }
+    },
+    {
+      "id": "ja-c37-105",
+      "text": "{餅|もち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rice cake",
+        "ja": "米から作る、白くて伸びる食べ物",
+        "ms": "kuih pulut"
+      }
+    },
+    {
+      "id": "ja-c37-106",
+      "text": "{皮|かわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "skin, peel",
+        "ja": "物の外側の、薄い部分",
+        "ms": "kulit"
+      }
+    },
+    {
+      "id": "ja-c37-107",
+      "text": "{具|ぐ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "solid ingredients (in soup)",
+        "ja": "汁やおにぎりの中に入れる物",
+        "ms": "isi (dalam sup)"
+      }
+    },
+    {
+      "id": "ja-c37-108",
+      "text": "{汁|しる}",
+      "pos": "noun",
+      "meaning": {
+        "en": "soup, juice",
+        "ja": "出汁に具を入れた、温かい料理。物から出る水",
+        "ms": "kuah, sup"
+      }
+    },
+    {
+      "id": "ja-c37-109",
+      "text": "{匂|にお}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "smell",
+        "ja": "鼻で感じるもの",
+        "ms": "bau"
+      }
+    },
+    {
+      "id": "ja-c37-110",
+      "text": "{雑煮|ぞうに}",
+      "pos": "noun",
+      "meaning": {
+        "en": "New Year soup with rice cake",
+        "ja": "お正月に食べる、餅の入った汁",
+        "ms": "sup Tahun Baharu dengan kuih pulut"
+      }
+    },
+    {
+      "id": "ja-c37-111",
+      "text": "{正月|しょうがつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "New Year",
+        "ja": "一年の始めの、お祝いの時期",
+        "ms": "Tahun Baharu"
+      },
+      "forms": [
+        "お{正月|しょうがつ}"
+      ]
+    },
+    {
+      "id": "ja-c37-112",
+      "text": "てからでないと",
+      "pos": "particle",
+      "meaning": {
+        "en": "not until after",
+        "ja": "前のことが終わらないと、できないと言うとき",
+        "ms": "selagi belum … tidak boleh"
+      },
+      "forms": [
+        "からでないと"
+      ]
+    },
+    {
+      "id": "ja-c37-113",
+      "text": "きります",
+      "pos": "verb",
+      "meaning": {
+        "en": "do completely",
+        "ja": "「食べきります」：全部食べること",
+        "ms": "melakukan sampai habis"
+      },
+      "note": {
+        "en": "After ます-less verbs: {食|た}べきります. きれません: can't manage it all.",
+        "ja": "「ます」を取った動詞に付けます。「きれません」は、全部できないことです。",
+        "ms": "Selepas kata kerja tanpa ます: {食|た}べきります. きれません: tidak terhabiskan."
+      }
+    },
+    {
+      "id": "ja-c37-114",
+      "text": "〜かけ",
+      "pos": "suffix",
+      "meaning": {
+        "en": "half-done",
+        "ja": "「食べかけのパン」：途中まで食べたパン",
+        "ms": "separuh jalan"
+      },
+      "note": {
+        "en": "{食|た}べかけの パン: bread someone has begun to eat.",
+        "ja": "「食べかけのパン」と使います。",
+        "ms": "{食|た}べかけの パン: roti yang sudah dimakan separuh."
+      }
+    },
+    {
+      "id": "ja-c37-115",
+      "text": "だけあって",
+      "pos": "particle",
+      "meaning": {
+        "en": "as you'd expect of",
+        "ja": "期待したとおり、すばらしいと言うとき",
+        "ms": "memang sesuai dengan"
+      }
+    },
+    {
+      "id": "ja-c37-116",
+      "text": "〜{向|む}け",
+      "pos": "suffix",
+      "meaning": {
+        "en": "meant for",
+        "ja": "だれのために作ったかを言うとき",
+        "ms": "untuk, ditujukan kepada"
+      },
+      "note": {
+        "en": "{子|こ}ども{向|む}けの {本|ほん}: made for children. {向|む}き is «suits children», made for them or not.",
+        "ja": "「子ども向け」は子どものために作った物、「子ども向き」は子どもに合う物です。",
+        "ms": "{子|こ}ども{向|む}け: dibuat untuk kanak-kanak. {向|む}き: sesuai untuk kanak-kanak."
+      }
+    },
+    {
+      "id": "ja-c37-117",
+      "text": "ならではの",
+      "pos": "particle",
+      "meaning": {
+        "en": "that only … has",
+        "ja": "そこにしかない、よさを言うとき",
+        "ms": "yang hanya ada pada"
+      },
+      "forms": [
+        "ならでは"
+      ]
+    },
+    {
+      "id": "ja-c37-118",
+      "text": "ついでに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "while you're at it, on the way",
+        "ja": "一つのことをするとき、いっしょにほかのこともすること",
+        "ms": "sambil itu, alang-alang"
+      },
+      "note": {
+        "en": "{買|か}い{物|もの}の ついでに; {行|い}く ついでに.",
+        "ja": "「買い物のついでに」「行くついでに」と使います。",
+        "ms": "{買|か}い{物|もの}の ついでに; {行|い}く ついでに."
+      }
+    },
+    {
+      "id": "ja-c37-119",
+      "text": "{次第|しだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "it depends on",
+        "ja": "「〜で決まる」という意味のことば",
+        "ms": "bergantung pada"
+      },
+      "note": {
+        "en": "あなた{次第|しだい}です: it's up to you.",
+        "ja": "「あなた次第です」：あなたが決めることです。",
+        "ms": "あなた{次第|しだい}です: terpulang kepada anda."
+      }
+    },
+    {
+      "id": "ja-c37-120",
+      "text": "{好|この}み",
+      "pos": "noun",
+      "meaning": {
+        "en": "taste, liking",
+        "ja": "どんな物が好きかということ",
+        "ms": "cita rasa"
+      }
+    },
+    {
+      "id": "ja-c37-121",
+      "text": "{麺|めん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "noodles",
+        "ja": "うどんやそばなど、細くて長い食べ物",
+        "ms": "mi"
+      }
+    },
+    {
+      "id": "ja-c37-122",
+      "text": "{固|かた}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "hard, tough",
+        "ja": "力を入れても、形が変わらない",
+        "ms": "keras"
+      }
+    },
+    {
+      "id": "ja-c37-123",
+      "text": "{酒|さけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "alcohol, sake",
+        "ja": "ビールやワインなど。日本の米の酒",
+        "ms": "arak, sake"
+      }
+    },
+    {
+      "id": "ja-c37-124",
+      "text": "{蓋|ふた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "lid",
+        "ja": "鍋などの上を閉める物",
+        "ms": "penutup"
+      }
+    },
+    {
+      "id": "ja-c37-125",
+      "text": "{湯気|ゆげ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "steam",
+        "ja": "熱い物から出る、白いもの",
+        "ms": "wap"
+      }
+    },
+    {
+      "id": "ja-c37-126",
+      "text": "{土地|とち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "land, place",
+        "ja": "地面。その地方",
+        "ms": "tanah, tempat"
+      }
+    },
+    {
+      "id": "ja-c37-127",
+      "text": "{食文化|しょくぶんか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "food culture",
+        "ja": "食べ物についての、その国や地方の文化",
+        "ms": "budaya makanan"
+      }
+    },
+    {
+      "id": "ja-c37-128",
+      "text": "{楽|たの}しみます",
+      "pos": "verb",
+      "meaning": {
+        "en": "enjoy",
+        "ja": "楽しいと思ってすること",
+        "ms": "menikmati"
+      }
+    },
+    {
+      "id": "ja-c37-129",
+      "text": "ような",
+      "pos": "particle",
+      "meaning": {
+        "en": "like, as if",
+        "ja": "似ていることを表すことば",
+        "ms": "seperti, seakan-akan"
+      },
+      "forms": [
+        "ようだ"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c37-f01",
+      "pattern": "___てからでないと、",
+      "sentences": [
+        {
+          "text": "{手|て}‿を {洗|あら}って‿からでないと、{調理|ちょうり}‿を {始|はじ}めて‿は いけません。",
+          "meaning": {
+            "en": "You mustn't start cooking until you've washed your hands.",
+            "ja": "料理の教室で、先生が最初に言います",
+            "ms": "Anda tidak boleh mula memasak selagi belum membasuh tangan."
+          }
+        },
+        {
+          "text": "{味|あじ}‿を {見|み}て‿からでないと、{塩|しお}‿は {入|い}れられない。",
+          "meaning": {
+            "en": "I can't add salt until I've tasted it.",
+            "ja": "祖母の料理の決まりです",
+            "ms": "Saya tidak boleh menambah garam selagi belum merasanya."
+          }
+        },
+        {
+          "text": "お{湯|ゆ}‿が {沸|わ}いて‿からでないと、{麺|めん}‿を {入|い}れて‿も おいしく ない‿です。",
+          "meaning": {
+            "en": "Noodles aren't good unless you put them in after the water boils.",
+            "ja": "うどんの作り方です",
+            "ms": "Mi tidak sedap jika dimasukkan sebelum air mendidih."
+          }
+        },
+        {
+          "text": "{予約|よやく}‿を して‿からでないと、この {店|みせ}‿には {入|い}れません。",
+          "meaning": {
+            "en": "You can't get into this restaurant without booking first.",
+            "ja": "人気の和食の店です",
+            "ms": "Anda tidak boleh masuk ke restoran ini tanpa menempah dahulu."
+          }
+        },
+        {
+          "text": "よく {冷|さ}めて‿からでないと、{冷凍|れいとう}しないで ください。",
+          "meaning": {
+            "en": "Please don't freeze it until it has cooled well.",
+            "ja": "料理の本に書いてあります",
+            "ms": "Jangan bekukan selagi belum benar-benar sejuk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c37-f02",
+      "pattern": "___きります。/ ___きれません。",
+      "sentences": [
+        {
+          "text": "こんな‿に たくさん、{一人|ひとり}で‿は {食|た}べきれません。",
+          "meaning": {
+            "en": "I can't eat all this by myself.",
+            "ja": "大きい丼が来ました",
+            "ms": "Sebanyak ini, saya tidak terhabis seorang diri."
+          }
+        },
+        {
+          "text": "{開|あ}けた {牛乳|ぎゅうにゅう}‿は、{三日|みっか}‿で {飲|の}みきって ください。",
+          "meaning": {
+            "en": "Once opened, please finish the milk within three days.",
+            "ja": "紙の箱に書いてあります",
+            "ms": "Selepas dibuka, habiskan susu dalam masa tiga hari."
+          }
+        },
+        {
+          "text": "{冷蔵庫|れいぞうこ}‿の {野菜|やさい}‿を、{今週|こんしゅう}{中|ちゅう}‿に {使|つか}いきる つもり‿です。",
+          "meaning": {
+            "en": "I mean to use up the vegetables in the fridge this week.",
+            "ja": "旅行に行く前です",
+            "ms": "Saya bercadang menghabiskan sayur dalam peti sejuk minggu ini."
+          }
+        },
+        {
+          "text": "{数|かぞ}えきれない‿ほどの {種類|しゅるい}‿の {漬物|つけもの}‿が {並|なら}んで いる。",
+          "meaning": {
+            "en": "There are more kinds of pickle on show than you can count.",
+            "ja": "京都の市場の記事です",
+            "ms": "Pelbagai jeruk yang tidak terkira banyaknya dipamerkan."
+          }
+        },
+        {
+          "text": "{手順|てじゅん}‿は {長|なが}い‿ですが、{覚|おぼ}えきれない こと‿は ありません。",
+          "meaning": {
+            "en": "The steps are long, but not impossible to remember.",
+            "ja": "難しい料理を習っています",
+            "ms": "Langkahnya panjang, tetapi bukannya tidak boleh diingat semua."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c37-f03",
+      "pattern": "___かけの ___",
+      "sentences": [
+        {
+          "text": "{食|た}べかけ‿の パン‿が {机|つくえ}‿の {上|うえ}‿に あります。",
+          "meaning": {
+            "en": "There's a half-eaten piece of bread on the desk.",
+            "ja": "弟が急いで出かけました",
+            "ms": "Ada roti yang dimakan separuh di atas meja."
+          }
+        },
+        {
+          "text": "テーブル‿に、{飲|の}みかけ‿の {紅茶|こうちゃ}‿が {残|のこ}って いた。",
+          "meaning": {
+            "en": "A half-drunk cup of tea was left on the table.",
+            "ja": "さっきまで、だれかがいました",
+            "ms": "Secawan teh yang separuh diminum tertinggal di atas meja."
+          }
+        },
+        {
+          "text": "{焦|こ}げかけ‿の {肉|にく}‿を、{急|いそ}いで {皿|さら}‿に {取|と}りました。",
+          "meaning": {
+            "en": "I hurried the meat, which was starting to burn, onto a plate.",
+            "ja": "電話で話していました",
+            "ms": "Saya cepat-cepat memindahkan daging yang hampir hangus ke pinggan."
+          }
+        },
+        {
+          "text": "{腐|くさ}りかけ‿の {野菜|やさい}‿は、{捨|す}てた ほう‿が いい‿です。",
+          "meaning": {
+            "en": "Vegetables that are going off are better thrown away.",
+            "ja": "冷蔵庫の掃除をしています",
+            "ms": "Sayur yang mula busuk lebih baik dibuang."
+          }
+        },
+        {
+          "text": "{作|つく}りかけ‿の {料理|りょうり}‿が ある‿ので、{後|あと}で {電話|でんわ}します。",
+          "meaning": {
+            "en": "I'm in the middle of cooking, so I'll call you later.",
+            "ja": "友だちから電話が来ました",
+            "ms": "Saya sedang memasak separuh jalan, jadi saya akan telefon nanti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c37-f04",
+      "pattern": "___だけあって、",
+      "sentences": [
+        {
+          "text": "{京都|きょうと}‿で {習|なら}った‿だけあって、{出汁|だし}‿の {取|と}り{方|かた}‿が {上手|じょうず}‿です。",
+          "meaning": {
+            "en": "He learned in Kyoto, and it shows in the way he makes stock.",
+            "ja": "新しい料理人の話です",
+            "ms": "Memang patut, dia belajar di Kyoto, jadi cara membuat stoknya hebat."
+          }
+        },
+        {
+          "text": "{高|たか}い‿だけあって、この {包丁|ほうちょう}‿は よく {切|き}れる。",
+          "meaning": {
+            "en": "It was expensive, and rightly so: this knife cuts well.",
+            "ja": "誕生日に、いい包丁をもらいました",
+            "ms": "Memang berbaloi dengan harganya, pisau ini tajam."
+          }
+        },
+        {
+          "text": "{産地|さんち}‿だけあって、{米|こめ}‿が {本当|ほんとう}‿に おいしい‿です。",
+          "meaning": {
+            "en": "As you'd expect of the place where it's grown, the rice is delicious.",
+            "ja": "新潟へ旅行に来ました",
+            "ms": "Memang patut, ini tempat pengeluarannya, berasnya sungguh sedap."
+          }
+        },
+        {
+          "text": "{人気|にんき}‿の {店|みせ}‿だけあって、いつも {行列|ぎょうれつ}‿が できて います。",
+          "meaning": {
+            "en": "It's a popular place, so of course there's always a queue.",
+            "ja": "駅前のうどんの店です",
+            "ms": "Memang patut, kedai popular, sentiasa ada barisan."
+          }
+        },
+        {
+          "text": "{毎日|まいにち} {自炊|じすい}して いる‿だけあって、{手順|てじゅん}‿が {早|はや}い‿ですね。",
+          "meaning": {
+            "en": "You cook every day, and it shows: you're so quick.",
+            "ja": "友だちの家で、いっしょに作ります",
+            "ms": "Memang patut, awak masak setiap hari, cepat betul."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c37-f05",
+      "pattern": "___{向|む}けの ___",
+      "sentences": [
+        {
+          "text": "これ‿は {子|こ}ども{向|む}け‿の カレー‿なので、{辛|から}く ない‿です。",
+          "meaning": {
+            "en": "This is a curry for children, so it isn't hot.",
+            "ja": "スーパーで、箱を見ています",
+            "ms": "Ini kari untuk kanak-kanak, jadi tidak pedas."
+          }
+        },
+        {
+          "text": "{外国人|がいこくじん}{向|む}け‿の {料理|りょうり}{教室|きょうしつ}‿が {人気|にんき}‿を {集|あつ}めて いる。",
+          "meaning": {
+            "en": "Cooking classes for foreigners are drawing people in.",
+            "ja": "観光の記事です",
+            "ms": "Kelas memasak untuk orang asing semakin popular."
+          }
+        },
+        {
+          "text": "{一人暮|ひとりぐ}らし‿の {人|ひと}{向|む}け‿の {小|ちい}さい {鍋|なべ}‿を {買|か}いました。",
+          "meaning": {
+            "en": "I bought a small pot made for people living alone.",
+            "ja": "初めて自炊します",
+            "ms": "Saya membeli periuk kecil untuk orang yang tinggal sendirian."
+          }
+        },
+        {
+          "text": "{高齢者|こうれいしゃ}{向|む}け‿に、{柔|やわ}らかい {食事|しょくじ}‿を {届|とど}けて います。",
+          "meaning": {
+            "en": "We deliver soft meals for older people.",
+            "ja": "会社の仕事を説明します",
+            "ms": "Kami menghantar makanan lembut untuk warga emas."
+          }
+        },
+        {
+          "text": "この {本|ほん}‿は、{料理|りょうり}‿が {初|はじ}めて‿の {人|ひと}{向|む}け‿に {書|か}かれて いる。",
+          "meaning": {
+            "en": "This book is written for people cooking for the first time.",
+            "ja": "本屋で、店員に聞きました",
+            "ms": "Buku ini ditulis untuk orang yang baru belajar memasak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c37-f06",
+      "pattern": "___ならではの ___",
+      "sentences": [
+        {
+          "text": "これ‿は、{海|うみ}‿の {近|ちか}く‿の {町|まち}‿ならではの {味|あじ}‿です。",
+          "meaning": {
+            "en": "This is a taste you only get in a town by the sea.",
+            "ja": "新鮮な貝の汁を飲みました",
+            "ms": "Rasa ini hanya ada di bandar tepi laut."
+          }
+        },
+        {
+          "text": "{旅館|りょかん}‿ならではの {朝|あさ}ごはん‿を {楽|たの}しみ‿に して います。",
+          "meaning": {
+            "en": "I'm looking forward to the kind of breakfast only an inn gives you.",
+            "ja": "週末の旅行の話です",
+            "ms": "Saya tidak sabar menikmati sarapan yang hanya ada di rumah tamu tradisional."
+          }
+        },
+        {
+          "text": "{手作|てづく}り‿ならではの よさ‿が あります。",
+          "meaning": {
+            "en": "It has the charm that only home-made things have.",
+            "ja": "祖母の菓子を食べています",
+            "ms": "Ia ada keistimewaan yang hanya ada pada buatan tangan."
+          }
+        },
+        {
+          "text": "{秋|あき}‿ならではの {食材|しょくざい}‿を、たっぷり {使|つか}いました。",
+          "meaning": {
+            "en": "I used plenty of ingredients you only get in autumn.",
+            "ja": "定食の説明です",
+            "ms": "Saya menggunakan banyak bahan yang hanya ada pada musim luruh."
+          }
+        },
+        {
+          "text": "{小|ちい}さい {店|みせ}‿ならではの {温|あたた}かい サービス‿が {好|す}き‿だ。",
+          "meaning": {
+            "en": "I like the warm service that only a small place can give.",
+            "ja": "よく行く店の話です",
+            "ms": "Saya suka layanan mesra yang hanya ada di kedai kecil."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c37-f07",
+      "pattern": "___ついでに、",
+      "sentences": [
+        {
+          "text": "{買|か}い{物|もの}‿の ついでに、{醤油|しょうゆ}‿も {買|か}って きて くれる？",
+          "meaning": {
+            "en": "While you're out shopping, could you get some soy sauce too?",
+            "ja": "家族が出かけます",
+            "ms": "Alang-alang membeli-belah, boleh belikan kicap sekali?"
+          }
+        },
+        {
+          "text": "{自分|じぶん}‿の {昼|ひる}ご{飯|はん}‿を {作|つく}る ついでに、{弟|おとうと}‿の {分|ぶん}‿も {作|つく}った。",
+          "meaning": {
+            "en": "While I was making my own lunch I made my brother's too.",
+            "ja": "土曜日の昼の話です",
+            "ms": "Sambil membuat makan tengah hari sendiri, saya buat untuk adik juga."
+          }
+        },
+        {
+          "text": "{京都|きょうと}‿へ {行|い}った ついでに、{漬物|つけもの}‿を {買|か}って きました。",
+          "meaning": {
+            "en": "I bought some pickles while I was in Kyoto.",
+            "ja": "お土産を渡します",
+            "ms": "Alang-alang ke Kyoto, saya membeli jeruk."
+          }
+        },
+        {
+          "text": "{散歩|さんぽ}‿の ついでに、パン{屋|や}‿に {寄|よ}ります。",
+          "meaning": {
+            "en": "I drop in at the baker's on my walk.",
+            "ja": "毎朝の習慣です",
+            "ms": "Sambil bersiar-siar, saya singgah di kedai roti."
+          }
+        },
+        {
+          "text": "{鍋|なべ}‿を {洗|あら}う ついでに、{台所|だいどころ}‿も きれい‿に した。",
+          "meaning": {
+            "en": "While washing the pot, I cleaned up the kitchen too.",
+            "ja": "夕食の後です",
+            "ms": "Alang-alang membasuh periuk, saya bersihkan dapur juga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c37-f08",
+      "pattern": "___{次第|しだい}です。",
+      "sentences": [
+        {
+          "text": "どのぐらい {辛|から}く する‿かは、{好|この}み‿{次第|しだい}です。",
+          "meaning": {
+            "en": "How hot you make it depends on your taste.",
+            "ja": "レシピの最後の文です",
+            "ms": "Sepedas mana, terpulang kepada cita rasa."
+          }
+        },
+        {
+          "text": "おいしく なる‿か どうかは、{火|ひ}‿の {強|つよ}さ‿{次第|しだい}です。",
+          "meaning": {
+            "en": "Whether it turns out well depends on the heat.",
+            "ja": "魚を焼いています",
+            "ms": "Sedap atau tidak, bergantung pada kekuatan api."
+          }
+        },
+        {
+          "text": "{値段|ねだん}‿は、その {日|ひ}‿の {魚|さかな}‿{次第|しだい}です。",
+          "meaning": {
+            "en": "The price depends on the fish that day.",
+            "ja": "刺身の店のメニューです",
+            "ms": "Harganya bergantung pada ikan hari itu."
+          }
+        },
+        {
+          "text": "{何|なに}‿を {作|つく}る‿かは、{冷蔵庫|れいぞうこ}‿に ある {物|もの}‿{次第|しだい}だ。",
+          "meaning": {
+            "en": "What I make depends on what's in the fridge.",
+            "ja": "今日の夕食を考えています",
+            "ms": "Apa yang dimasak bergantung pada apa yang ada dalam peti sejuk."
+          }
+        },
+        {
+          "text": "{明日|あした} {外|そと}‿で {食|た}べる‿か どうかは、{天気|てんき}‿{次第|しだい}です。",
+          "meaning": {
+            "en": "Whether we eat outside tomorrow depends on the weather.",
+            "ja": "ピクニックの相談です",
+            "ms": "Sama ada makan di luar esok, bergantung pada cuaca."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A cooking lesson",
+      "ja": "料理教室で",
+      "ms": "Dalam kelas memasak"
+    },
+    "lines": [
+      {
+        "id": "ja-c37-s01",
+        "speaker": "{先生|せんせい}",
+        "text": "{今日|きょう}‿は、{鮭|さけ}‿と {大根|だいこん}‿の {汁|しる}‿を {作|つく}ります。まず、{手|て}‿を {洗|あら}って ください。",
+        "meaning": {
+          "en": "Today we're making salmon and daikon soup. First, please wash your hands.",
+          "ms": "Hari ini kita buat sup salmon dan lobak putih. Mula-mula, sila basuh tangan."
+        }
+      },
+      {
+        "id": "ja-c37-s02",
+        "speaker": "ファラ",
+        "text": "はい。{鮭|さけ}‿は、すぐ‿に {鍋|なべ}‿に {入|い}れて‿も いい‿ですか。",
+        "meaning": {
+          "en": "Yes. Can I put the salmon in the pot right away?",
+          "ms": "Baik. Boleh saya terus masukkan salmon ke dalam periuk?"
+        },
+        "wrong": [
+          {
+            "text": "はい。{鮭|さけ}‿は、もう {食|た}べかけ‿ですか。",
+            "why": {
+              "en": "{食|た}べかけ means someone has begun eating it.",
+              "ja": "「食べかけ」は、だれかが途中まで食べた物です。",
+              "ms": "{食|た}べかけ bermaksud sudah dimakan separuh."
+            }
+          },
+          {
+            "text": "はい。{鮭|さけ}‿は、{手|て}‿を {洗|あら}いました‿か。",
+            "why": {
+              "en": "Fish don't wash their hands.",
+              "ja": "鮭は、手を洗いません。",
+              "ms": "Ikan tidak membasuh tangan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c37-s03",
+        "speaker": "{先生|せんせい}",
+        "text": "いいえ。{大根|だいこん}‿が {柔|やわ}らかく なって‿からでないと、{鮭|さけ}‿が {固|かた}く なって しまいます。",
+        "meaning": {
+          "en": "No. If the daikon isn't soft first, the salmon will go tough.",
+          "ms": "Tidak. Selagi lobak belum lembut, salmon akan menjadi keras."
+        },
+        "wrong": [
+          {
+            "text": "いいえ。{大根|だいこん}‿が {柔|やわ}らかく なる‿からでないと、{固|かた}い‿です。",
+            "why": {
+              "en": "Use the て form: なってからでないと.",
+              "ja": "「て」の形です：なってからでないと。",
+              "ms": "Guna bentuk て: なってからでないと."
+            }
+          },
+          {
+            "text": "はい、{入|い}れて ください。でも、{入|い}れないで ください。",
+            "why": {
+              "en": "That gives two opposite orders.",
+              "ja": "反対のことを二つ言っています。",
+              "ms": "Itu dua arahan yang bertentangan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c37-s04",
+        "speaker": "ファラ",
+        "text": "わかりました。{大根|だいこん}‿は、どのぐらい‿の {大|おお}きさ‿に {切|き}ります‿か。",
+        "meaning": {
+          "en": "I see. How big should I cut the daikon?",
+          "ms": "Faham. Berapa besar lobak perlu dipotong?"
+        },
+        "wrong": [
+          {
+            "text": "わかりました。{大根|だいこん}‿は、どのぐらい‿の {高|たか}さ‿に {登|のぼ}ります‿か。",
+            "why": {
+              "en": "You cut a daikon, you don't climb it.",
+              "ja": "大根は登りません。",
+              "ms": "Lobak dipotong, bukan dipanjat."
+            }
+          },
+          {
+            "text": "わかりました。{大根|だいこん}‿は、もう {切|き}りきれません。",
+            "why": {
+              "en": "きれません says you can't manage it all.",
+              "ja": "「きれません」は、全部できないという意味です。",
+              "ms": "きれません bermaksud tidak terhabis semua."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c37-s05",
+        "speaker": "{先生|せんせい}",
+        "text": "{一口|ひとくち}‿で {食|た}べられる {大|おお}きさ‿です。{皮|かわ}‿を {剥|む}いた ついでに、{薄|うす}く {刻|きざ}んで おく‿と、{後|あと}で {使|つか}えます‿よ。",
+        "meaning": {
+          "en": "Small enough for one bite. While you're peeling, chop the skin finely, and you can use it later.",
+          "ms": "Saiz satu suap. Alang-alang mengupas, cincang halus kulitnya, boleh digunakan nanti."
+        },
+        "wrong": [
+          {
+            "text": "{一口|ひとくち}‿で {食|た}べられる {大|おお}きさ‿です。{皮|かわ}‿の つい‿で、{捨|す}てません。",
+            "why": {
+              "en": "ついでに goes after a verb or noun の.",
+              "ja": "「ついでに」の形が違います。",
+              "ms": "Bentuk ついでに tidak betul."
+            }
+          },
+          {
+            "text": "{一口|ひとくち}‿で {食|た}べられる {大|おお}きさ‿です。だから、{丸|まる}い まま {入|い}れます。",
+            "why": {
+              "en": "A whole daikon isn't one bite.",
+              "ja": "丸いままでは、一口で食べられません。",
+              "ms": "Lobak utuh bukan satu suap."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c37-s06",
+        "speaker": "ファラ",
+        "text": "{皮|かわ}‿も {食|た}べる‿んですか。{先生|せんせい}‿は、{店|みせ}‿で {料理|りょうり}‿を して いただけあって、{無駄|むだ}‿が ない‿ですね。",
+        "meaning": {
+          "en": "You eat the skin too? You used to cook in a restaurant, and it shows: nothing is wasted.",
+          "ms": "Kulitnya pun dimakan? Memang patut, cikgu dulu memasak di restoran, tiada yang membazir."
+        },
+        "wrong": [
+          {
+            "text": "{皮|かわ}‿も {食|た}べる‿んですか。{先生|せんせい}‿は、{店|みせ}‿で {料理|りょうり}‿を して いただけ‿ですね。",
+            "why": {
+              "en": "That says “you only cooked in a restaurant”.",
+              "ja": "「〜ていただけですね」は、失礼です。",
+              "ms": "Itu bermaksud “cuma memasak di restoran”."
+            }
+          },
+          {
+            "text": "{皮|かわ}‿も {食|た}べる‿んですか。{料理|りょうり}‿が {下手|へた}‿なだけあって、おいしい‿です。",
+            "why": {
+              "en": "だけあって praises; {下手|へた} doesn't fit.",
+              "ja": "「だけあって」は、ほめるときに使います。",
+              "ms": "だけあって untuk memuji; {下手|へた} tidak sesuai."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c37-s07",
+        "speaker": "{先生|せんせい}",
+        "text": "ありがとうございます。{皮|かわ}‿は {炒|いた}める‿と おいしい‿ですよ。{味噌|みそ}‿を {入|い}れましょう。",
+        "meaning": {
+          "en": "Thank you. The skin is good stir-fried. Now, let's put in the miso.",
+          "ms": "Terima kasih. Kulitnya sedap kalau ditumis. Mari, masukkan miso."
+        },
+        "wrong": [
+          {
+            "text": "どういたしまして。{皮|かわ}‿は まずい‿です。{食|た}べて ください。",
+            "why": {
+              "en": "He has just been praised, and wouldn't offer bad food.",
+              "ja": "まずい物を勧めるのは変です。",
+              "ms": "Pelik menghidangkan makanan yang tidak sedap."
+            }
+          },
+          {
+            "text": "ありがとうございます。{味噌|みそ}‿は、{冷|さ}めて‿からでないと {食|た}べられません。",
+            "why": {
+              "en": "The miso goes in while the soup is hot.",
+              "ja": "味噌は、熱い汁に入れます。",
+              "ms": "Miso dimasukkan semasa sup panas."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c37-s08",
+        "speaker": "ファラ",
+        "text": "どのぐらい {入|い}れれば いい‿ですか。",
+        "meaning": {
+          "en": "How much should I put in?",
+          "ms": "Berapa banyak patut saya masukkan?"
+        },
+        "wrong": [
+          {
+            "text": "どのぐらい {飲|の}めば いい‿ですか。",
+            "why": {
+              "en": "Nobody drinks miso from the jar.",
+              "ja": "味噌をそのまま飲みません。",
+              "ms": "Miso tidak diminum begitu sahaja."
+            }
+          },
+          {
+            "text": "どのぐらい {入|い}れて‿も、{同|おな}じ {味|あじ}‿ですね。",
+            "why": {
+              "en": "More miso makes it stronger.",
+              "ja": "たくさん入れれば、濃くなります。",
+              "ms": "Lebih banyak miso, lebih pekat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c37-s09",
+        "speaker": "{先生|せんせい}",
+        "text": "それ‿は {好|この}み‿{次第|しだい}です。{少|すこ}しずつ {入|い}れて、{味|あじ}‿を {見|み}て ください。",
+        "meaning": {
+          "en": "That depends on your taste. Add it little by little and try it.",
+          "ms": "Itu bergantung pada cita rasa. Masukkan sedikit demi sedikit dan rasa."
+        },
+        "wrong": [
+          {
+            "text": "それ‿は {好|この}み‿ならでは です。{全部|ぜんぶ} {入|い}れて ください。",
+            "why": {
+              "en": "ならでは is for what only one place or person has.",
+              "ja": "「ならでは」は、そこにしかないよさのことです。",
+              "ms": "ならでは untuk keistimewaan yang hanya ada pada sesuatu."
+            }
+          },
+          {
+            "text": "それ‿は {天気|てんき}‿{次第|しだい}です。{明日|あした} {入|い}れて ください。",
+            "why": {
+              "en": "Weather has nothing to do with miso.",
+              "ja": "味噌と天気は、関係ありません。",
+              "ms": "Cuaca tiada kaitan dengan miso."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c37-s10",
+        "speaker": "ファラ",
+        "text": "いい {香|かお}り‿ですね。たくさん できました‿が、{食|た}べきれる‿でしょうか。",
+        "meaning": {
+          "en": "It smells wonderful. We've made a lot. Can we finish it?",
+          "ms": "Wanginya. Banyak yang siap. Bolehkah kita habiskan?"
+        },
+        "wrong": [
+          {
+            "text": "いい {香|かお}り‿ですね。もう {腐|くさ}りました‿か。",
+            "why": {
+              "en": "A good smell doesn't mean it's gone bad.",
+              "ja": "いい香りなら、腐っていません。",
+              "ms": "Bau yang harum bukan tanda busuk."
+            }
+          },
+          {
+            "text": "いい {香|かお}り‿ですね。たくさん できました‿が、{食|た}べかける‿でしょうか。",
+            "why": {
+              "en": "{食|た}べかける is to begin eating; she means “finish”.",
+              "ja": "「全部食べる」は「食べきる」です。",
+              "ms": "{食|た}べかける = mula makan; maksudnya “habiskan” ialah {食|た}べきる."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c37-001",
+      "ja-c37-003",
+      "ja-c37-009",
+      "ja-c37-014",
+      "ja-c37-016",
+      "ja-c37-019",
+      "ja-c37-020",
+      "ja-c37-024",
+      "ja-c37-025",
+      "ja-c37-027",
+      "ja-c37-032",
+      "ja-c37-034",
+      "ja-c37-036",
+      "ja-c37-038",
+      "ja-c37-040",
+      "ja-c37-046",
+      "ja-c37-047",
+      "ja-c37-051",
+      "ja-c37-054",
+      "ja-c37-055",
+      "ja-c37-056",
+      "ja-c37-057",
+      "ja-c37-064",
+      "ja-c37-068",
+      "ja-c37-069",
+      "ja-c37-070",
+      "ja-c37-071",
+      "ja-c37-072",
+      "ja-c37-073",
+      "ja-c37-075",
+      "ja-c37-076",
+      "ja-c37-077",
+      "ja-c37-079",
+      "ja-c37-080",
+      "ja-c37-082",
+      "ja-c37-084",
+      "ja-c37-085",
+      "ja-c37-087",
+      "ja-c37-088",
+      "ja-c37-089",
+      "ja-c37-090",
+      "ja-c37-095",
+      "ja-c37-096",
+      "ja-c37-097",
+      "ja-c37-099",
+      "ja-c37-100",
+      "ja-c37-102",
+      "ja-c37-104",
+      "ja-c37-108",
+      "ja-c37-109",
+      "ja-c37-111",
+      "ja-c37-112",
+      "ja-c37-113",
+      "ja-c37-114",
+      "ja-c37-115",
+      "ja-c37-116",
+      "ja-c37-117",
+      "ja-c37-118",
+      "ja-c37-119",
+      "ja-c37-120",
+      "ja-c37-122",
+      "ja-c37-123",
+      "ja-c37-126",
+      "ja-c37-128"
+    ],
+    "patterns": [
+      "ja-c37-f01",
+      "ja-c37-f02",
+      "ja-c37-f03",
+      "ja-c37-f04",
+      "ja-c37-f05",
+      "ja-c37-f06",
+      "ja-c37-f07",
+      "ja-c37-f08"
+    ]
+  }
+}

@@ -1,0 +1,2161 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c36",
+  "chapter": 36,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{賛成|さんせい}‿か、{反対|はんたい}‿か",
+    "ja": "議論する",
+    "ms": "Setuju atau membantah"
+  },
+  "can": {
+    "en": "Follow a debate, give your view with a reason and an example, answer the other side politely, and find a middle way.",
+    "ja": "討論を聞いて理解し、理由と例を挙げて意見を言い、相手にていねいに答え、間を取ることができます。",
+    "ms": "Mengikuti perbahasan, memberi pendapat dengan sebab dan contoh, menjawab pihak lain dengan sopan, dan mencari jalan tengah."
+  },
+  "cards": [
+    {
+      "id": "ja-c36-001",
+      "text": "{討論|とうろん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "debate",
+        "ja": "意見の違う人が、理由を挙げて言い合うこと",
+        "ms": "perbahasan"
+      },
+      "note": {
+        "en": "Add します: {討論|とうろん}します.",
+        "ja": "「{討論|とうろん}します」と使います。",
+        "ms": "Tambah します: {討論|とうろん}します."
+      }
+    },
+    {
+      "id": "ja-c36-002",
+      "text": "{方針|ほうしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "policy, course of action",
+        "ja": "これからどう進めるかという考え",
+        "ms": "dasar, hala tuju"
+      }
+    },
+    {
+      "id": "ja-c36-003",
+      "text": "{政策|せいさく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(government) policy",
+        "ja": "政府が決めて行う方針",
+        "ms": "dasar kerajaan"
+      }
+    },
+    {
+      "id": "ja-c36-004",
+      "text": "{反応|はんのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reaction, response",
+        "ja": "何かを見たり聞いたりしたときの、相手の動き",
+        "ms": "reaksi"
+      },
+      "note": {
+        "en": "Add します: {反応|はんのう}します.",
+        "ja": "「{反応|はんのう}します」と使います。",
+        "ms": "Tambah します: {反応|はんのう}します."
+      }
+    },
+    {
+      "id": "ja-c36-005",
+      "text": "{前者|ぜんしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the former",
+        "ja": "二つのうち、先に言ったほう",
+        "ms": "yang pertama (antara dua)"
+      }
+    },
+    {
+      "id": "ja-c36-006",
+      "text": "{後者|こうしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the latter",
+        "ja": "二つのうち、後で言ったほう",
+        "ms": "yang kedua (antara dua)"
+      }
+    },
+    {
+      "id": "ja-c36-007",
+      "text": "{両者|りょうしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "both sides, both of them",
+        "ja": "二人、二つの両方",
+        "ms": "kedua-dua pihak"
+      }
+    },
+    {
+      "id": "ja-c36-008",
+      "text": "{反発|はんぱつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "backlash, resistance",
+        "ja": "相手の言うことを、受け入れたくないという反応",
+        "ms": "bantahan, tentangan"
+      },
+      "note": {
+        "en": "Add します: {反発|はんぱつ}します.",
+        "ja": "「{反発|はんぱつ}します」と使います。",
+        "ms": "Tambah します: {反発|はんぱつ}します."
+      }
+    },
+    {
+      "id": "ja-c36-009",
+      "text": "{対話|たいわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "dialogue",
+        "ja": "向かい合って話すこと",
+        "ms": "dialog"
+      },
+      "note": {
+        "en": "Add します: {対話|たいわ}します.",
+        "ja": "「{対話|たいわ}します」と使います。",
+        "ms": "Tambah します: {対話|たいわ}します."
+      }
+    },
+    {
+      "id": "ja-c36-010",
+      "text": "{思考|しこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "thinking, thought",
+        "ja": "頭で考えること",
+        "ms": "pemikiran"
+      },
+      "note": {
+        "en": "Add します: {思考|しこう}します.",
+        "ja": "「{思考|しこう}します」と使います。",
+        "ms": "Tambah します: {思考|しこう}します."
+      }
+    },
+    {
+      "id": "ja-c36-011",
+      "text": "{意義|いぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "significance, worth",
+        "ja": "そのことをする価値",
+        "ms": "erti, kepentingan"
+      }
+    },
+    {
+      "id": "ja-c36-012",
+      "text": "{論理|ろんり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "logic",
+        "ja": "話の正しい続き方",
+        "ms": "logik"
+      }
+    },
+    {
+      "id": "ja-c36-013",
+      "text": "{論争|ろんそう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "controversy, dispute",
+        "ja": "意見の違う人が、強く言い合うこと",
+        "ms": "pertikaian pendapat"
+      },
+      "note": {
+        "en": "Add します: {論争|ろんそう}します.",
+        "ja": "「{論争|ろんそう}します」と使います。",
+        "ms": "Tambah します: {論争|ろんそう}します."
+      }
+    },
+    {
+      "id": "ja-c36-014",
+      "text": "{司会|しかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "chair, MC",
+        "ja": "会を進める人",
+        "ms": "pengerusi majlis, pengacara"
+      },
+      "note": {
+        "en": "Add します: {司会|しかい}します.",
+        "ja": "「{司会|しかい}します」と使います。",
+        "ms": "Tambah します: {司会|しかい}します."
+      }
+    },
+    {
+      "id": "ja-c36-015",
+      "text": "{発言|はつげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "remark, speaking up",
+        "ja": "会議などで意見を言うこと",
+        "ms": "ucapan, kata-kata"
+      },
+      "note": {
+        "en": "Add します: {発言|はつげん}します.",
+        "ja": "「{発言|はつげん}します」と使います。",
+        "ms": "Tambah します: {発言|はつげん}します."
+      }
+    },
+    {
+      "id": "ja-c36-016",
+      "text": "{主題|しゅだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "main theme",
+        "ja": "話や作品の、いちばん大切な内容",
+        "ms": "tema utama"
+      }
+    },
+    {
+      "id": "ja-c36-017",
+      "text": "{肯定|こうてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "affirmation",
+        "ja": "「そうだ」と認めること",
+        "ms": "pengiyaan"
+      },
+      "note": {
+        "en": "Add します: {肯定|こうてい}します.",
+        "ja": "「{肯定|こうてい}します」と使います。",
+        "ms": "Tambah します: {肯定|こうてい}します."
+      }
+    },
+    {
+      "id": "ja-c36-018",
+      "text": "{否定|ひてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "denial",
+        "ja": "「そうではない」と言うこと",
+        "ms": "penafian"
+      },
+      "note": {
+        "en": "Add します: {否定|ひてい}します.",
+        "ja": "「{否定|ひてい}します」と使います。",
+        "ms": "Tambah します: {否定|ひてい}します."
+      }
+    },
+    {
+      "id": "ja-c36-019",
+      "text": "{反論|はんろん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "counter-argument",
+        "ja": "相手の意見に、違うと言うこと",
+        "ms": "hujah balas"
+      },
+      "note": {
+        "en": "Add します: {反論|はんろん}します.",
+        "ja": "「{反論|はんろん}します」と使います。",
+        "ms": "Tambah します: {反論|はんろん}します."
+      }
+    },
+    {
+      "id": "ja-c36-020",
+      "text": "{異議|いぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "objection",
+        "ja": "決まりそうなことに反対する意見",
+        "ms": "bantahan"
+      }
+    },
+    {
+      "id": "ja-c36-021",
+      "text": "{聞|き}き{手|て}",
+      "pos": "noun",
+      "meaning": {
+        "en": "listener",
+        "ja": "話を聞く人",
+        "ms": "pendengar"
+      }
+    },
+    {
+      "id": "ja-c36-022",
+      "text": "{話|はな}し{手|て}",
+      "pos": "noun",
+      "meaning": {
+        "en": "speaker",
+        "ja": "話をする人",
+        "ms": "penutur"
+      }
+    },
+    {
+      "id": "ja-c36-023",
+      "text": "{聴衆|ちょうしゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "audience",
+        "ja": "話や音楽を聞きに集まった人たち",
+        "ms": "hadirin"
+      }
+    },
+    {
+      "id": "ja-c36-024",
+      "text": "{審査|しんさ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "judging, screening",
+        "ja": "よく調べて、いいかどうか決めること",
+        "ms": "penilaian, saringan"
+      },
+      "note": {
+        "en": "Add します: {審査|しんさ}します.",
+        "ja": "「{審査|しんさ}します」と使います。",
+        "ms": "Tambah します: {審査|しんさ}します."
+      }
+    },
+    {
+      "id": "ja-c36-025",
+      "text": "{判定|はんてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "verdict, judgment",
+        "ja": "どちらが勝ちか、よいかを決めること",
+        "ms": "keputusan"
+      },
+      "note": {
+        "en": "Add します: {判定|はんてい}します.",
+        "ja": "「{判定|はんてい}します」と使います。",
+        "ms": "Tambah します: {判定|はんてい}します."
+      }
+    },
+    {
+      "id": "ja-c36-026",
+      "text": "{世論|よろん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "public opinion",
+        "ja": "社会の多くの人が持つ意見",
+        "ms": "pendapat umum"
+      }
+    },
+    {
+      "id": "ja-c36-027",
+      "text": "{社説|しゃせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "editorial",
+        "ja": "新聞社の意見を書いた記事",
+        "ms": "lidah pengarang"
+      }
+    },
+    {
+      "id": "ja-c36-028",
+      "text": "{筆者|ひっしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the writer (of this text)",
+        "ja": "その文を書いた人",
+        "ms": "penulis (teks ini)"
+      }
+    },
+    {
+      "id": "ja-c36-029",
+      "text": "{読者|どくしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reader",
+        "ja": "本や新聞を読む人",
+        "ms": "pembaca"
+      }
+    },
+    {
+      "id": "ja-c36-030",
+      "text": "{投書|とうしょ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "letter to the editor",
+        "ja": "読者が新聞などに送る意見",
+        "ms": "surat pembaca"
+      },
+      "note": {
+        "en": "Add します: {投書|とうしょ}します.",
+        "ja": "「{投書|とうしょ}します」と使います。",
+        "ms": "Tambah します: {投書|とうしょ}します."
+      }
+    },
+    {
+      "id": "ja-c36-031",
+      "text": "{見解|けんかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "view, opinion (formal)",
+        "ja": "物事についての考え",
+        "ms": "pandangan"
+      }
+    },
+    {
+      "id": "ja-c36-032",
+      "text": "{見方|みかた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "way of seeing",
+        "ja": "物事をどう見るかということ",
+        "ms": "cara pandang"
+      }
+    },
+    {
+      "id": "ja-c36-033",
+      "text": "{相違|そうい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "difference (formal)",
+        "ja": "違い",
+        "ms": "perbezaan"
+      },
+      "note": {
+        "en": "Add します: {相違|そうい}します.",
+        "ja": "「{相違|そうい}します」と使います。",
+        "ms": "Tambah します: {相違|そうい}します."
+      }
+    },
+    {
+      "id": "ja-c36-034",
+      "text": "{共通点|きょうつうてん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "point in common",
+        "ja": "どちらにもある、同じところ",
+        "ms": "persamaan"
+      }
+    },
+    {
+      "id": "ja-c36-035",
+      "text": "{類似|るいじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "similarity",
+        "ja": "よく似ていること",
+        "ms": "keserupaan"
+      },
+      "note": {
+        "en": "Add します: {類似|るいじ}します.",
+        "ja": "「{類似|るいじ}します」と使います。",
+        "ms": "Tambah します: {類似|るいじ}します."
+      }
+    },
+    {
+      "id": "ja-c36-036",
+      "text": "{矛盾|むじゅん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "contradiction",
+        "ja": "前に言ったことと、後のことが合わないこと",
+        "ms": "percanggahan"
+      },
+      "note": {
+        "en": "Add します: {矛盾|むじゅん}します.",
+        "ja": "「{矛盾|むじゅん}します」と使います。",
+        "ms": "Tambah します: {矛盾|むじゅん}します."
+      }
+    },
+    {
+      "id": "ja-c36-037",
+      "text": "{妥協|だきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "compromise",
+        "ja": "両方が少しずつ譲って、決めること",
+        "ms": "tolak ansur"
+      },
+      "note": {
+        "en": "Add します: {妥協|だきょう}します.",
+        "ja": "「{妥協|だきょう}します」と使います。",
+        "ms": "Tambah します: {妥協|だきょう}します."
+      }
+    },
+    {
+      "id": "ja-c36-038",
+      "text": "{代案|だいあん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "alternative plan",
+        "ja": "代わりの案",
+        "ms": "cadangan alternatif"
+      }
+    },
+    {
+      "id": "ja-c36-039",
+      "text": "{導入|どうにゅう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "introduction (of a system)",
+        "ja": "新しい制度や機械を使い始めること",
+        "ms": "pengenalan (sistem)"
+      },
+      "note": {
+        "en": "Add します: {導入|どうにゅう}します.",
+        "ja": "「{導入|どうにゅう}します」と使います。",
+        "ms": "Tambah します: {導入|どうにゅう}します."
+      }
+    },
+    {
+      "id": "ja-c36-040",
+      "text": "{廃止|はいし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "abolition",
+        "ja": "今までの制度などをやめること",
+        "ms": "pemansuhan"
+      },
+      "note": {
+        "en": "Add します: {廃止|はいし}します.",
+        "ja": "「{廃止|はいし}します」と使います。",
+        "ms": "Tambah します: {廃止|はいし}します."
+      }
+    },
+    {
+      "id": "ja-c36-041",
+      "text": "{改正|かいせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "revision (of a law)",
+        "ja": "法律や規則を直すこと",
+        "ms": "pindaan"
+      },
+      "note": {
+        "en": "Add します: {改正|かいせい}します.",
+        "ja": "「{改正|かいせい}します」と使います。",
+        "ms": "Tambah します: {改正|かいせい}します."
+      }
+    },
+    {
+      "id": "ja-c36-042",
+      "text": "{改善|かいぜん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "improvement",
+        "ja": "悪いところを直して、よくすること",
+        "ms": "penambahbaikan"
+      },
+      "note": {
+        "en": "Add します: {改善|かいぜん}します.",
+        "ja": "「{改善|かいぜん}します」と使います。",
+        "ms": "Tambah します: {改善|かいぜん}します."
+      }
+    },
+    {
+      "id": "ja-c36-043",
+      "text": "{改革|かいかく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reform",
+        "ja": "制度などを大きく変えて、よくすること",
+        "ms": "reformasi"
+      },
+      "note": {
+        "en": "Add します: {改革|かいかく}します.",
+        "ja": "「{改革|かいかく}します」と使います。",
+        "ms": "Tambah します: {改革|かいかく}します."
+      }
+    },
+    {
+      "id": "ja-c36-044",
+      "text": "{維持|いじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "upkeep, maintaining",
+        "ja": "そのままの状態を続けること",
+        "ms": "pengekalan"
+      },
+      "note": {
+        "en": "Add します: {維持|いじ}します.",
+        "ja": "「{維持|いじ}します」と使います。",
+        "ms": "Tambah します: {維持|いじ}します."
+      }
+    },
+    {
+      "id": "ja-c36-045",
+      "text": "{実現|じつげん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "realization",
+        "ja": "考えていたことが、本当になること",
+        "ms": "perealisasian"
+      },
+      "note": {
+        "en": "Add します: {実現|じつげん}します.",
+        "ja": "「{実現|じつげん}します」と使います。",
+        "ms": "Tambah します: {実現|じつげん}します."
+      }
+    },
+    {
+      "id": "ja-c36-046",
+      "text": "{実行|じっこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "carrying out",
+        "ja": "決めたことを、本当に行うこと",
+        "ms": "pelaksanaan"
+      },
+      "note": {
+        "en": "Add します: {実行|じっこう}します.",
+        "ja": "「{実行|じっこう}します」と使います。",
+        "ms": "Tambah します: {実行|じっこう}します."
+      }
+    },
+    {
+      "id": "ja-c36-047",
+      "text": "{実例|じつれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "actual example",
+        "ja": "本当にあった例",
+        "ms": "contoh sebenar"
+      }
+    },
+    {
+      "id": "ja-c36-048",
+      "text": "{事例|じれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "case, instance",
+        "ja": "前にあったことの例",
+        "ms": "kes, contoh kejadian"
+      }
+    },
+    {
+      "id": "ja-c36-049",
+      "text": "{比喩|ひゆ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "metaphor, figure of speech",
+        "ja": "ほかの物を使って、わかりやすく言うこと",
+        "ms": "kiasan"
+      }
+    },
+    {
+      "id": "ja-c36-050",
+      "text": "{証明|しょうめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "proof",
+        "ja": "本当だということを、はっきり見せること",
+        "ms": "pembuktian"
+      },
+      "note": {
+        "en": "Add します: {証明|しょうめい}します.",
+        "ja": "「{証明|しょうめい}します」と使います。",
+        "ms": "Tambah します: {証明|しょうめい}します."
+      }
+    },
+    {
+      "id": "ja-c36-051",
+      "text": "{裏付|うらづ}け",
+      "pos": "noun",
+      "meaning": {
+        "en": "backing, evidence",
+        "ja": "話が正しいと示す資料など",
+        "ms": "bukti sokongan"
+      }
+    },
+    {
+      "id": "ja-c36-052",
+      "text": "{公共|こうきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "public",
+        "ja": "社会のみんなのもの",
+        "ms": "awam"
+      }
+    },
+    {
+      "id": "ja-c36-053",
+      "text": "{制服|せいふく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "uniform",
+        "ja": "学校や会社で決められた服",
+        "ms": "pakaian seragam"
+      }
+    },
+    {
+      "id": "ja-c36-054",
+      "text": "{給食|きゅうしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "school lunch",
+        "ja": "学校で出される昼ご飯",
+        "ms": "makanan sekolah"
+      }
+    },
+    {
+      "id": "ja-c36-055",
+      "text": "{校則|こうそく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "school rule",
+        "ja": "学校の規則",
+        "ms": "peraturan sekolah"
+      }
+    },
+    {
+      "id": "ja-c36-056",
+      "text": "{飲食|いんしょく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "eating and drinking",
+        "ja": "食べたり飲んだりすること",
+        "ms": "makan minum"
+      },
+      "note": {
+        "en": "Add します: {飲食|いんしょく}します.",
+        "ja": "「{飲食|いんしょく}します」と使います。",
+        "ms": "Tambah します: {飲食|いんしょく}します."
+      }
+    },
+    {
+      "id": "ja-c36-057",
+      "text": "{規制|きせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "regulation, restriction",
+        "ja": "規則で、してはいけないと決めること",
+        "ms": "kawalan, sekatan"
+      },
+      "note": {
+        "en": "Add します: {規制|きせい}します.",
+        "ja": "「{規制|きせい}します」と使います。",
+        "ms": "Tambah します: {規制|きせい}します."
+      }
+    },
+    {
+      "id": "ja-c36-058",
+      "text": "{緩和|かんわ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "easing, relaxation",
+        "ja": "厳しい決まりなどを、少し緩くすること",
+        "ms": "kelonggaran"
+      },
+      "note": {
+        "en": "Add します: {緩和|かんわ}します.",
+        "ja": "「{緩和|かんわ}します」と使います。",
+        "ms": "Tambah します: {緩和|かんわ}します."
+      }
+    },
+    {
+      "id": "ja-c36-059",
+      "text": "{強化|きょうか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "strengthening",
+        "ja": "今より強くすること",
+        "ms": "pengukuhan"
+      },
+      "note": {
+        "en": "Add します: {強化|きょうか}します.",
+        "ja": "「{強化|きょうか}します」と使います。",
+        "ms": "Tambah します: {強化|きょうか}します."
+      }
+    },
+    {
+      "id": "ja-c36-060",
+      "text": "{是非|ぜひ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "right or wrong",
+        "ja": "いいか悪いかということ",
+        "ms": "betul atau salah"
+      },
+      "note": {
+        "en": "As an adverb, ぜひ in kana means “by all means”.",
+        "ja": "副詞の「ぜひ」は、ひらがなで書きます。",
+        "ms": "Sebagai kata keterangan, ぜひ dalam kana bermaksud “sudilah”."
+      }
+    },
+    {
+      "id": "ja-c36-061",
+      "text": "{善悪|ぜんあく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "good and evil",
+        "ja": "よいことと悪いこと",
+        "ms": "baik dan buruk"
+      }
+    },
+    {
+      "id": "ja-c36-062",
+      "text": "{正義|せいぎ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "justice",
+        "ja": "人として正しいこと",
+        "ms": "keadilan"
+      }
+    },
+    {
+      "id": "ja-c36-063",
+      "text": "{倫理|りんり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ethics",
+        "ja": "人として守るべきこと",
+        "ms": "etika"
+      }
+    },
+    {
+      "id": "ja-c36-064",
+      "text": "{道徳|どうとく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "morals",
+        "ja": "よいことと悪いことを考える、心の決まり",
+        "ms": "moral"
+      }
+    },
+    {
+      "id": "ja-c36-065",
+      "text": "{溝|みぞ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ditch; gap between people",
+        "ja": "道の横の、水が流れる所。人の間の離れた気持ち",
+        "ms": "parit; jurang"
+      }
+    },
+    {
+      "id": "ja-c36-066",
+      "text": "{歩|あゆ}み{寄|よ}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "concession, meeting halfway",
+        "ja": "両方が少しずつ近づくこと",
+        "ms": "sikap bertolak ansur"
+      }
+    },
+    {
+      "id": "ja-c36-067",
+      "text": "{前進|ぜんしん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "progress, moving forward",
+        "ja": "前へ進むこと",
+        "ms": "kemajuan"
+      },
+      "note": {
+        "en": "Add します: {前進|ぜんしん}します.",
+        "ja": "「{前進|ぜんしん}します」と使います。",
+        "ms": "Tambah します: {前進|ぜんしん}します."
+      }
+    },
+    {
+      "id": "ja-c36-068",
+      "text": "{後退|こうたい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "retreat, step back",
+        "ja": "後ろへ下がること",
+        "ms": "kemunduran"
+      },
+      "note": {
+        "en": "Add します: {後退|こうたい}します.",
+        "ja": "「{後退|こうたい}します」と使います。",
+        "ms": "Tambah します: {後退|こうたい}します."
+      }
+    },
+    {
+      "id": "ja-c36-069",
+      "text": "{分|わ}かれ{道|みち}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fork in the road",
+        "ja": "道が二つに分かれる所",
+        "ms": "simpang"
+      }
+    },
+    {
+      "id": "ja-c36-070",
+      "text": "{展望|てんぼう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "outlook, view ahead",
+        "ja": "これからどうなるかという見方",
+        "ms": "prospek, pandangan ke hadapan"
+      },
+      "note": {
+        "en": "Add します: {展望|てんぼう}します.",
+        "ja": "「{展望|てんぼう}します」と使います。",
+        "ms": "Tambah します: {展望|てんぼう}します."
+      }
+    },
+    {
+      "id": "ja-c36-071",
+      "text": "{冒頭|ぼうとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "opening (of a text or speech)",
+        "ja": "文や話の、いちばん初め",
+        "ms": "permulaan (teks atau ucapan)"
+      }
+    },
+    {
+      "id": "ja-c36-072",
+      "text": "{反映|はんえい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "reflection (of opinion)",
+        "ja": "意見などが、結果に現れること",
+        "ms": "pencerminan"
+      },
+      "note": {
+        "en": "Add します: {反映|はんえい}します.",
+        "ja": "「{反映|はんえい}します」と使います。",
+        "ms": "Tambah します: {反映|はんえい}します."
+      }
+    },
+    {
+      "id": "ja-c36-073",
+      "text": "{冗談|じょうだん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "joke",
+        "ja": "人を笑わせるために言うこと",
+        "ms": "gurauan"
+      }
+    },
+    {
+      "id": "ja-c36-074",
+      "text": "{不満|ふまん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "complaint, dissatisfaction",
+        "ja": "満足できない気持ち",
+        "ms": "rasa tidak puas hati"
+      }
+    },
+    {
+      "id": "ja-c36-075",
+      "text": "{職員|しょくいん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "staff member (of an office, a school)",
+        "ja": "市役所や学校などで働く人",
+        "ms": "kakitangan"
+      }
+    },
+    {
+      "id": "ja-c36-076",
+      "text": "{混乱|こんらん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "confusion, disorder",
+        "ja": "どうしたらいいかわからない、乱れた状態",
+        "ms": "kekeliruan, keadaan kelam-kabut"
+      },
+      "note": {
+        "en": "Add します: {混乱|こんらん}します.",
+        "ja": "「{混乱|こんらん}します」と使います。",
+        "ms": "Tambah します: {混乱|こんらん}します."
+      }
+    },
+    {
+      "id": "ja-c36-077",
+      "text": "{隣|となり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "next door, the one beside",
+        "ja": "すぐ横にある所や人",
+        "ms": "sebelah"
+      }
+    },
+    {
+      "id": "ja-c36-078",
+      "text": "{元|もと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "origin, former state",
+        "ja": "前の状態。初めの所",
+        "ms": "asal, keadaan asal"
+      }
+    },
+    {
+      "id": "ja-c36-079",
+      "text": "{気|き}",
+      "pos": "noun",
+      "meaning": {
+        "en": "feeling, mind",
+        "ja": "心の動き",
+        "ms": "perasaan, hati"
+      },
+      "note": {
+        "en": "{気|き}に なります: it bothers or interests you.",
+        "ja": "「気になります」：心配だ、もっと知りたい。",
+        "ms": "{気|き}に なります: merisaukan atau menarik minat."
+      }
+    },
+    {
+      "id": "ja-c36-080",
+      "text": "{論|ろん}じます",
+      "pos": "verb",
+      "meaning": {
+        "en": "argue, discuss (in writing)",
+        "ja": "理由を挙げて、意見を述べること",
+        "ms": "membahaskan"
+      }
+    },
+    {
+      "id": "ja-c36-081",
+      "text": "{認|みと}め{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "accept each other",
+        "ja": "お互いに、いいところや違いを認めること",
+        "ms": "saling menerima"
+      }
+    },
+    {
+      "id": "ja-c36-082",
+      "text": "{指摘|してき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pointing out",
+        "ja": "大切な点や間違いを、取り上げて言うこと",
+        "ms": "teguran, penunjukan"
+      },
+      "note": {
+        "en": "Add します: {指摘|してき}します.",
+        "ja": "「{指摘|してき}します」と使います。",
+        "ms": "Tambah します: {指摘|してき}します."
+      }
+    },
+    {
+      "id": "ja-c36-083",
+      "text": "{強調|きょうちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "emphasis",
+        "ja": "大切なところを、強く言うこと",
+        "ms": "penekanan"
+      },
+      "note": {
+        "en": "Add します: {強調|きょうちょう}します.",
+        "ja": "「{強調|きょうちょう}します」と使います。",
+        "ms": "Tambah します: {強調|きょうちょう}します."
+      }
+    },
+    {
+      "id": "ja-c36-084",
+      "text": "{訴|うった}え{続|つづ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "keep appealing",
+        "ja": "長い間、強く言うこと",
+        "ms": "terus menyeru"
+      }
+    },
+    {
+      "id": "ja-c36-085",
+      "text": "{問|と}いかけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "ask, put a question to",
+        "ja": "相手に質問すること",
+        "ms": "bertanya kepada"
+      }
+    },
+    {
+      "id": "ja-c36-086",
+      "text": "{譲|ゆず}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "give way, yield",
+        "ja": "自分の物や意見を、相手のために渡したり、変えたりすること",
+        "ms": "mengalah, memberi laluan"
+      }
+    },
+    {
+      "id": "ja-c36-087",
+      "text": "{譲|ゆず}り{合|あ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "give way to each other",
+        "ja": "お互いに譲ること",
+        "ms": "saling mengalah"
+      }
+    },
+    {
+      "id": "ja-c36-088",
+      "text": "{歩|あゆ}み{寄|よ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "meet halfway",
+        "ja": "両方が、少しずつ考えを変えて近づくこと",
+        "ms": "bertolak ansur"
+      }
+    },
+    {
+      "id": "ja-c36-089",
+      "text": "{押|お}し{付|つ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "force on (someone)",
+        "ja": "したくない人に、無理にさせること",
+        "ms": "memaksakan"
+      }
+    },
+    {
+      "id": "ja-c36-090",
+      "text": "{決|き}めつけます",
+      "pos": "verb",
+      "meaning": {
+        "en": "jump to a verdict, label",
+        "ja": "よく調べないで、そうだと言うこと",
+        "ms": "menghukum terburu-buru"
+      }
+    },
+    {
+      "id": "ja-c36-091",
+      "text": "{遮|さえぎ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "cut off, block",
+        "ja": "相手の話や光などを、途中で止めること",
+        "ms": "memotong, menghalang"
+      }
+    },
+    {
+      "id": "ja-c36-092",
+      "text": "{割|わ}り{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "cut in",
+        "ja": "話や列の途中に、無理に入ること",
+        "ms": "mencelah"
+      }
+    },
+    {
+      "id": "ja-c36-093",
+      "text": "{言|い}い{張|は}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "insist",
+        "ja": "自分が正しいと、強く言い続けること",
+        "ms": "berkeras mengatakan"
+      }
+    },
+    {
+      "id": "ja-c36-094",
+      "text": "{黙|だま}り{込|こ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "fall silent",
+        "ja": "急に何も言わなくなること",
+        "ms": "terdiam"
+      }
+    },
+    {
+      "id": "ja-c36-095",
+      "text": "{裏付|うらづ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "back up, support",
+        "ja": "正しいことを、資料などで示すこと",
+        "ms": "menyokong dengan bukti"
+      }
+    },
+    {
+      "id": "ja-c36-096",
+      "text": "{導|みちび}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "lead, guide",
+        "ja": "正しい方へ連れていくこと",
+        "ms": "memimpin, membawa"
+      }
+    },
+    {
+      "id": "ja-c36-097",
+      "text": "{試|ため}します",
+      "pos": "verb",
+      "meaning": {
+        "en": "try out, test",
+        "ja": "うまくいくかどうか、やってみること",
+        "ms": "mencuba"
+      }
+    },
+    {
+      "id": "ja-c36-098",
+      "text": "{優|すぐ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be better, excel",
+        "ja": "ほかの物より、よいこと",
+        "ms": "lebih baik, cemerlang"
+      },
+      "note": {
+        "en": "Mostly in the form {優|すぐ}れて います.",
+        "ja": "「優れています」の形でよく使います。",
+        "ms": "Kebanyakannya dalam bentuk {優|すぐ}れて います."
+      }
+    },
+    {
+      "id": "ja-c36-099",
+      "text": "{至|いた}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "reach, arrive at (formal)",
+        "ja": "ある所や結果に着くこと",
+        "ms": "sampai, mencapai"
+      }
+    },
+    {
+      "id": "ja-c36-100",
+      "text": "{締|し}めくくります",
+      "pos": "verb",
+      "meaning": {
+        "en": "wrap up, conclude",
+        "ja": "話などを、まとめて終わること",
+        "ms": "mengakhiri"
+      }
+    },
+    {
+      "id": "ja-c36-101",
+      "text": "{疑|うたが}わしい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "doubtful, suspicious",
+        "ja": "本当かどうか、信じられない",
+        "ms": "meragukan"
+      }
+    },
+    {
+      "id": "ja-c36-102",
+      "text": "{好|この}ましい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "desirable",
+        "ja": "そうなったらいいと思える",
+        "ms": "wajar, elok"
+      }
+    },
+    {
+      "id": "ja-c36-103",
+      "text": "{不可欠|ふかけつ}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "indispensable",
+        "ja": "絶対に必要な",
+        "ms": "sangat diperlukan"
+      }
+    },
+    {
+      "id": "ja-c36-104",
+      "text": "{不可能|ふかのう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "impossible",
+        "ja": "できない",
+        "ms": "mustahil"
+      }
+    },
+    {
+      "id": "ja-c36-105",
+      "text": "{明|あき}らか",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "clear, obvious",
+        "ja": "だれが見てもわかる",
+        "ms": "jelas"
+      }
+    },
+    {
+      "id": "ja-c36-106",
+      "text": "{早急|さっきゅう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "urgent, prompt",
+        "ja": "とても急いでする",
+        "ms": "segera"
+      }
+    },
+    {
+      "id": "ja-c36-107",
+      "text": "{同様|どうよう}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "the same, similar",
+        "ja": "同じような",
+        "ms": "serupa, sama"
+      }
+    },
+    {
+      "id": "ja-c36-108",
+      "text": "もっとも",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "then again, although",
+        "ja": "前の話に、少し違うことを足すことば",
+        "ms": "namun begitu"
+      }
+    },
+    {
+      "id": "ja-c36-109",
+      "text": "{他方|たほう}",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "on the other hand",
+        "ja": "もう一つの面から言うと",
+        "ms": "sebaliknya"
+      }
+    },
+    {
+      "id": "ja-c36-110",
+      "text": "したがって",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "therefore",
+        "ja": "だから。書くときのことば",
+        "ms": "oleh itu"
+      }
+    },
+    {
+      "id": "ja-c36-111",
+      "text": "{何|なに}より",
+      "pos": "adverb",
+      "meaning": {
+        "en": "above all",
+        "ja": "ほかの何よりも",
+        "ms": "lebih daripada segalanya"
+      }
+    },
+    {
+      "id": "ja-c36-112",
+      "text": "むやみに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "recklessly, without thought",
+        "ja": "よく考えないで",
+        "ms": "membuta tuli"
+      }
+    },
+    {
+      "id": "ja-c36-113",
+      "text": "あくまで",
+      "pos": "adverb",
+      "meaning": {
+        "en": "to the end; strictly",
+        "ja": "最後まで。または、どこまでも、ただそれだけだと言うとき",
+        "ms": "sehingga akhir; semata-mata"
+      }
+    },
+    {
+      "id": "ja-c36-114",
+      "text": "{言|い}うまでもなく",
+      "pos": "adverb",
+      "meaning": {
+        "en": "needless to say",
+        "ja": "言わなくても、みんなが知っているとおり",
+        "ms": "tidak perlu dikatakan"
+      }
+    },
+    {
+      "id": "ja-c36-115",
+      "text": "とはいえ",
+      "pos": "particle",
+      "meaning": {
+        "en": "although, that said",
+        "ja": "前のことを認めて、でも違う面もあると言うとき",
+        "ms": "walaupun begitu"
+      },
+      "forms": [
+        "とは"
+      ]
+    },
+    {
+      "id": "ja-c36-116",
+      "text": "としたら",
+      "pos": "particle",
+      "meaning": {
+        "en": "if it is that, supposing",
+        "ja": "もしそうだと考えるとき",
+        "ms": "sekiranya"
+      },
+      "forms": [
+        "とすれば"
+      ]
+    },
+    {
+      "id": "ja-c36-117",
+      "text": "どころか",
+      "pos": "particle",
+      "meaning": {
+        "en": "far from; let alone",
+        "ja": "思っていたことと、反対だと言うとき",
+        "ms": "jangankan; malah sebaliknya"
+      }
+    },
+    {
+      "id": "ja-c36-118",
+      "text": "どころではありません",
+      "pos": "particle",
+      "meaning": {
+        "en": "in no position to",
+        "ja": "忙しくて、そんなことはできないとき",
+        "ms": "bukan masanya untuk"
+      },
+      "forms": [
+        "どころではない",
+        "どころでは",
+        "どころで"
+      ]
+    },
+    {
+      "id": "ja-c36-119",
+      "text": "にせよ",
+      "pos": "particle",
+      "meaning": {
+        "en": "whether … or; even if",
+        "ja": "どちらでも、同じだと言うとき",
+        "ms": "sama ada … atau; walaupun"
+      },
+      "forms": [
+        "にしろ"
+      ]
+    },
+    {
+      "id": "ja-c36-120",
+      "text": "ではないだろうか",
+      "pos": "particle",
+      "meaning": {
+        "en": "isn't it perhaps …?",
+        "ja": "自分の意見を、やわらかく言うとき",
+        "ms": "bukankah …?"
+      },
+      "note": {
+        "en": "In speech: では ないでしょうか.",
+        "ja": "話すときは「ではないでしょうか」です。",
+        "ms": "Dalam pertuturan: では ないでしょうか."
+      },
+      "forms": [
+        "ないだろうか",
+        "ないでしょうか"
+      ]
+    },
+    {
+      "id": "ja-c36-121",
+      "text": "{制|せい}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "system of",
+        "ja": "制度を表すことば",
+        "ms": "sistem"
+      }
+    },
+    {
+      "id": "ja-c36-122",
+      "text": "{体育館|たいいくかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "gymnasium, sports hall",
+        "ja": "運動をするための、大きい建物",
+        "ms": "dewan sukan"
+      }
+    },
+    {
+      "id": "ja-c36-123",
+      "text": "{高校生|こうこうせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "high school student",
+        "ja": "高校で勉強している生徒",
+        "ms": "pelajar sekolah menengah atas"
+      }
+    },
+    {
+      "id": "ja-c36-124",
+      "text": "{不公平|ふこうへい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unfair",
+        "ja": "公平ではない",
+        "ms": "tidak adil"
+      }
+    },
+    {
+      "id": "ja-c36-125",
+      "text": "こそ",
+      "pos": "particle",
+      "meaning": {
+        "en": "(stresses the word before it) this very",
+        "ja": "前のことばを強く言うとき",
+        "ms": "justeru, inilah"
+      }
+    },
+    {
+      "id": "ja-c36-126",
+      "text": "だという",
+      "pos": "particle",
+      "meaning": {
+        "en": "(that) … is, they say it is",
+        "ja": "名詞や「な形容詞」の後で、「そうだ」と伝えることば",
+        "ms": "(bahawa) … ialah, dikatakan …"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c36-f01",
+      "pattern": "{確|たし}かに ___が、",
+      "sentences": [
+        {
+          "text": "{確|たし}かに {便利|べんり}‿ですが、{危険|きけん}‿も あります。",
+          "meaning": {
+            "en": "It is certainly handy, but there are dangers too.",
+            "ja": "新しい機械の話をしています",
+            "ms": "Memang mudah, tetapi ada juga bahayanya."
+          }
+        },
+        {
+          "text": "{確|たし}かに {制服|せいふく}‿は {高|たか}い‿が、{毎日|まいにち}‿の {服|ふく}‿には {困|こま}らない。",
+          "meaning": {
+            "en": "Uniforms are expensive, it's true, but you never wonder what to wear.",
+            "ja": "制服に賛成の人が書きました",
+            "ms": "Memang pakaian seragam mahal, tetapi kita tidak pening memikirkan baju harian."
+          }
+        },
+        {
+          "text": "{確|たし}かに {彼|かれ}‿の {発言|はつげん}‿は {正|ただ}しい‿が、{言|い}い{方|かた}‿が よく なかった。",
+          "meaning": {
+            "en": "What he said was right, certainly, but he said it badly.",
+            "ja": "会議の後で、同僚と話します",
+            "ms": "Memang kata-katanya betul, tetapi caranya kurang baik."
+          }
+        },
+        {
+          "text": "{確|たし}かに {時間|じかん}‿は かかります‿が、{対話|たいわ}‿は {不可欠|ふかけつ}‿です。",
+          "meaning": {
+            "en": "It does take time, but dialogue is essential.",
+            "ja": "町の計画についての意見です",
+            "ms": "Memang memakan masa, tetapi dialog amat diperlukan."
+          }
+        },
+        {
+          "text": "{確|たし}かに {反対|はんたい}‿は {少|すく}なかった‿が、いなかった わけ‿では ない。",
+          "meaning": {
+            "en": "There were few objections, certainly, but it is not that there were none.",
+            "ja": "アンケートの結果を説明します",
+            "ms": "Memang bantahan sedikit, tetapi bukan tiada langsung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c36-f02",
+      "pattern": "___とはいえ、",
+      "sentences": [
+        {
+          "text": "{春|はる}‿とはいえ、{朝|あさ}‿は まだ {寒|さむ}い‿です。",
+          "meaning": {
+            "en": "It may be spring, but the mornings are still cold.",
+            "ja": "四月の天気の話です",
+            "ms": "Walaupun musim bunga, waktu pagi masih sejuk."
+          }
+        },
+        {
+          "text": "{規則|きそく}‿とはいえ、{理由|りゆう}‿は {説明|せつめい}する べきだ。",
+          "meaning": {
+            "en": "A rule is a rule, but the reason should be explained.",
+            "ja": "校則についての投書です",
+            "ms": "Walaupun peraturan, sebabnya patut dijelaskan."
+          }
+        },
+        {
+          "text": "{学生|がくせい}‿とはいえ、{責任|せきにん}‿は あります。",
+          "meaning": {
+            "en": "You may be a student, but you still have responsibilities.",
+            "ja": "アルバイトの店で、店長が言います",
+            "ms": "Walaupun pelajar, anda tetap ada tanggungjawab."
+          }
+        },
+        {
+          "text": "{問題|もんだい}‿が {減|へ}った‿とはいえ、なくなって‿は いない。",
+          "meaning": {
+            "en": "The problems have become fewer, but they have not gone.",
+            "ja": "社説の最後の部分です",
+            "ms": "Walaupun masalah berkurang, ia belum hilang."
+          }
+        },
+        {
+          "text": "{仕事|しごと}‿とはいえ、{休|やす}み‿の {日|ひ}‿に {電話|でんわ}‿を かける‿のは {好|この}ましく ない。",
+          "meaning": {
+            "en": "It may be work, but phoning on a day off is not desirable.",
+            "ja": "働き方についての記事です",
+            "ms": "Walaupun urusan kerja, menelefon pada hari cuti tidak elok."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c36-f03",
+      "pattern": "___としたら、",
+      "sentences": [
+        {
+          "text": "{廃止|はいし}するとしたら、いつ‿が いい‿でしょうか。",
+          "meaning": {
+            "en": "If we were to abolish it, when would be best?",
+            "ja": "古い制度について話しています",
+            "ms": "Sekiranya dimansuhkan, bilakah masa yang sesuai?"
+          }
+        },
+        {
+          "text": "{一|ひと}つ‿だけ {変|か}える‿としたら、{何|なに}‿を {変|か}えます‿か。",
+          "meaning": {
+            "en": "If you could change just one thing, what would it be?",
+            "ja": "学校のアンケートの質問です",
+            "ms": "Sekiranya boleh mengubah satu perkara sahaja, apa yang anda ubah?"
+          }
+        },
+        {
+          "text": "この {数字|すうじ}‿が {正|ただ}しい‿とすれば、{方針|ほうしん}‿を {変|か}える {必要|ひつよう}‿が ある。",
+          "meaning": {
+            "en": "If this figure is right, we need to change our policy.",
+            "ja": "資料を見ながら、部長が言います",
+            "ms": "Jika angka ini betul, dasar perlu diubah."
+          }
+        },
+        {
+          "text": "あなた‿が {市|し}{長|ちょう}‿だとしたら、まず {何|なに}‿を します‿か。",
+          "meaning": {
+            "en": "Supposing you were the mayor, what would you do first?",
+            "ja": "討論の授業の問題です",
+            "ms": "Sekiranya anda datuk bandar, apa yang anda buat dahulu?"
+          }
+        },
+        {
+          "text": "{全員|ぜんいん}‿が {反対|はんたい}‿だとすれば、この {案|あん}‿は {実現|じつげん}しない。",
+          "meaning": {
+            "en": "If everyone is against it, this plan will not happen.",
+            "ja": "会議の前に、心配しています",
+            "ms": "Jika semua orang membantah, cadangan ini tidak akan terlaksana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c36-f04",
+      "pattern": "___どころか、",
+      "sentences": [
+        {
+          "text": "ごみ‿は {減|へ}る‿どころか、{増|ふ}えて います。",
+          "meaning": {
+            "en": "Far from falling, the amount of rubbish is growing.",
+            "ja": "新しい規則の結果です",
+            "ms": "Sampah bukannya berkurang, malah bertambah."
+          }
+        },
+        {
+          "text": "{彼|かれ}‿は {謝|あやま}る‿どころか、{怒|おこ}り{出|だ}した。",
+          "meaning": {
+            "en": "Far from apologising, he got angry.",
+            "ja": "割り込んだ人の話です",
+            "ms": "Jangankan minta maaf, dia pula yang marah."
+          }
+        },
+        {
+          "text": "この {町|まち}‿には、{映画館|えいがかん}‿どころか、{本|ほん}{屋|や}‿も ない。",
+          "meaning": {
+            "en": "This town hasn't even a bookshop, let alone a cinema.",
+            "ja": "小さな町に引っ越しました",
+            "ms": "Bandar ini tiada kedai buku pun, apatah lagi pawagam."
+          }
+        },
+        {
+          "text": "{忙|いそが}しくて、{旅行|りょこう}‿どころではありません。",
+          "meaning": {
+            "en": "I'm so busy that travel is out of the question.",
+            "ja": "友だちに旅行に誘われました",
+            "ms": "Saya terlalu sibuk, langsung tak boleh fikir pasal melancong."
+          }
+        },
+        {
+          "text": "{校則|こうそく}‿は {緩和|かんわ}される‿どころか、{厳|きび}しく なった。",
+          "meaning": {
+            "en": "Far from being relaxed, the school rules became stricter.",
+            "ja": "生徒が不満を言います",
+            "ms": "Peraturan sekolah bukannya dilonggarkan, malah semakin ketat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c36-f05",
+      "pattern": "___ない ことは ありません。",
+      "sentences": [
+        {
+          "text": "できない こと‿は ありません‿が、{時間|じかん}‿が かかります。",
+          "meaning": {
+            "en": "It's not that we can't do it, but it will take time.",
+            "ja": "急な仕事を頼まれました",
+            "ms": "Bukannya tidak boleh, tetapi memakan masa."
+          }
+        },
+        {
+          "text": "その {気持|きも}ち‿は、わからない こと‿は ない。",
+          "meaning": {
+            "en": "I can understand the feeling, in a way.",
+            "ja": "反対の人の話を聞きました",
+            "ms": "Bukannya saya tidak faham perasaan itu."
+          }
+        },
+        {
+          "text": "お{酒|さけ}‿は {飲|の}まない こと‿は ありません‿が、{好|す}き‿では ありません。",
+          "meaning": {
+            "en": "I do drink now and then, but I don't care for it.",
+            "ja": "飲み会に誘われました",
+            "ms": "Bukannya saya tidak minum arak, tetapi saya tidak suka."
+          }
+        },
+        {
+          "text": "{高|たか}い‿ですが、{買|か}えない こと‿は ありません。",
+          "meaning": {
+            "en": "It's expensive, but I could buy it if I had to.",
+            "ja": "店で、家具を見ています",
+            "ms": "Mahal, tetapi bukannya tidak mampu."
+          }
+        },
+        {
+          "text": "この {案|あん}‿に {問題|もんだい}‿が ない こと‿は ない‿が、いちばん {現実|げんじつ}{的|てき}‿だ。",
+          "meaning": {
+            "en": "It isn't that this plan has no problems, but it is the most realistic.",
+            "ja": "三つの案を比べました",
+            "ms": "Bukannya cadangan ini tiada masalah, tetapi ia paling realistik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c36-f06",
+      "pattern": "___にせよ、",
+      "sentences": [
+        {
+          "text": "{賛成|さんせい}‿にせよ {反対|はんたい}‿にせよ、{理由|りゆう}‿を {言|い}って ください。",
+          "meaning": {
+            "en": "Whether you are for or against, please give a reason.",
+            "ja": "討論の司会が言います",
+            "ms": "Sama ada setuju atau membantah, sila beri sebab."
+          }
+        },
+        {
+          "text": "{行|い}く‿にせよ {行|い}かない‿にせよ、{早|はや}く {返事|へんじ}‿を する べきだ。",
+          "meaning": {
+            "en": "Whether you go or not, you ought to answer soon.",
+            "ja": "パーティーに誘われた友だちに言います",
+            "ms": "Sama ada pergi atau tidak, patut jawab segera."
+          }
+        },
+        {
+          "text": "{冗談|じょうだん}‿にせよ、その {発言|はつげん}‿は よく ない。",
+          "meaning": {
+            "en": "Even as a joke, that remark was not good.",
+            "ja": "会議で、だれかが失礼なことを言いました",
+            "ms": "Walaupun gurauan, kata-kata itu tidak elok."
+          }
+        },
+        {
+          "text": "どちら‿を {選|えら}ぶ‿にしろ、{後|あと}で {後悔|こうかい}したく ない。",
+          "meaning": {
+            "en": "Whichever I choose, I don't want to regret it later.",
+            "ja": "大学か就職か、迷っています",
+            "ms": "Walau mana pun yang dipilih, saya tidak mahu menyesal kemudian."
+          }
+        },
+        {
+          "text": "{小|ちい}さい {会社|かいしゃ}‿にしろ、{規則|きそく}‿は {必要|ひつよう}‿です。",
+          "meaning": {
+            "en": "Even a small company needs rules.",
+            "ja": "新しい会社の社長に言います",
+            "ms": "Walaupun syarikat kecil, peraturan tetap perlu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c36-f07",
+      "pattern": "___{点|てん}で、",
+      "sentences": [
+        {
+          "text": "{値段|ねだん}‿が {安|やす}い {点|てん}‿で、この {案|あん}‿は {優|すぐ}れて います。",
+          "meaning": {
+            "en": "This plan is better in that it is cheap.",
+            "ja": "二つの案を比べています",
+            "ms": "Cadangan ini lebih baik dari segi harganya yang murah."
+          }
+        },
+        {
+          "text": "{両者|りょうしゃ}‿は、{環境|かんきょう}‿を {守|まも}りたいという {点|てん}‿で {同|おな}じ‿だ。",
+          "meaning": {
+            "en": "The two sides agree in that both want to protect the environment.",
+            "ja": "論争の共通点を指摘します",
+            "ms": "Kedua-dua pihak sama dari segi mahu melindungi alam sekitar."
+          }
+        },
+        {
+          "text": "{安全|あんぜん}という {点|てん}‿から、{反対|はんたい}します。",
+          "meaning": {
+            "en": "I am against it from the point of view of safety.",
+            "ja": "子どもの多い道の話です",
+            "ms": "Saya membantah dari segi keselamatan."
+          }
+        },
+        {
+          "text": "だれでも {使|つか}える {点|てん}‿で、{公共|こうきょう}‿の {図書館|としょかん}‿は {大切|たいせつ}‿だ。",
+          "meaning": {
+            "en": "Public libraries matter in that anyone can use them.",
+            "ja": "図書館についての社説です",
+            "ms": "Perpustakaan awam penting kerana sesiapa pun boleh menggunakannya."
+          }
+        },
+        {
+          "text": "{費|ひ}{用|よう}という {点|てん}‿から {見|み}る‿と、{後者|こうしゃ}‿の ほう‿が いい。",
+          "meaning": {
+            "en": "From the point of view of cost, the latter is better.",
+            "ja": "前者はとても高いです",
+            "ms": "Dari segi kos, yang kedua lebih baik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c36-f08",
+      "pattern": "___では ないだろうか。",
+      "sentences": [
+        {
+          "text": "もっと {対話|たいわ}‿が {必要|ひつよう}‿では ないだろうか。",
+          "meaning": {
+            "en": "Isn't more dialogue needed?",
+            "ja": "社説の最後の一文です",
+            "ms": "Bukankah dialog yang lebih banyak diperlukan?"
+          }
+        },
+        {
+          "text": "これ‿は {差別|さべつ}‿では ないだろうか。",
+          "meaning": {
+            "en": "Is this not discrimination?",
+            "ja": "読者が、新聞に問いかけます",
+            "ms": "Bukankah ini diskriminasi?"
+          }
+        },
+        {
+          "text": "{問題|もんだい}‿は、{規則|きそく}‿では なく、{説明|せつめい}‿の {不足|ふそく}‿では ないでしょうか。",
+          "meaning": {
+            "en": "Isn't the problem not the rule but the lack of explanation?",
+            "ja": "会議で、意見を言います",
+            "ms": "Bukankah masalahnya bukan peraturan, tetapi kurangnya penjelasan?"
+          }
+        },
+        {
+          "text": "{若|わか}い {人|ひと}‿に {任|まか}せて‿も いい‿のでは ないだろうか。",
+          "meaning": {
+            "en": "Might we not leave it to the young?",
+            "ja": "祭りの準備の話です",
+            "ms": "Bukankah kita boleh menyerahkannya kepada orang muda?"
+          }
+        },
+        {
+          "text": "みんな‿が {少|すこ}しずつ {譲|ゆず}れば、{実現|じつげん}できる‿のでは ないでしょうか。",
+          "meaning": {
+            "en": "If everyone gives way a little, couldn't it be done?",
+            "ja": "討論を締めくくります",
+            "ms": "Jika semua orang mengalah sedikit, bukankah ia boleh dilaksanakan?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Phones at school",
+      "ja": "学校でスマホを使ってもいいか",
+      "ms": "Telefon di sekolah"
+    },
+    "lines": [
+      {
+        "id": "ja-c36-s01",
+        "speaker": "{司会|しかい}",
+        "text": "では、{始|はじ}めます。{賛成|さんせい}‿にせよ {反対|はんたい}‿にせよ、まず {理由|りゆう}‿を {言|い}って ください。",
+        "meaning": {
+          "en": "Let's begin. Whether you're for or against, please give your reason first.",
+          "ms": "Baiklah, mari mulakan. Sama ada setuju atau membantah, sila beri sebab dahulu."
+        }
+      },
+      {
+        "id": "ja-c36-s02",
+        "speaker": "アイナ",
+        "text": "{私|わたし}‿は {賛成|さんせい}‿です。すぐ‿に {調|しら}べられるという {点|てん}‿で、{勉強|べんきょう}‿に {役立|やくだ}ちます。",
+        "meaning": {
+          "en": "I'm for it. It helps with studying in that you can look things up at once.",
+          "ms": "Saya setuju. Dari segi boleh mencari maklumat segera, ia membantu pelajaran."
+        },
+        "wrong": [
+          {
+            "text": "{私|わたし}‿は {賛成|さんせい}‿です。でも、{使|つか}って‿は いけない‿と {思|おも}います。",
+            "why": {
+              "en": "That contradicts itself.",
+              "ja": "前と後が矛盾しています。",
+              "ms": "Itu bercanggah."
+            }
+          },
+          {
+            "text": "{私|わたし}‿は {賛成|さんせい}‿です。{理由|りゆう}‿は ありません。",
+            "why": {
+              "en": "The chair asked for a reason.",
+              "ja": "司会は、理由を聞きました。",
+              "ms": "Pengerusi meminta sebab."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c36-s03",
+        "speaker": "{木村|きむら}",
+        "text": "{確|たし}かに {便利|べんり}‿ですが、{授業中|じゅぎょうちゅう}‿に {遊|あそ}ぶ {人|ひと}‿も いる‿のでは ないでしょうか。",
+        "meaning": {
+          "en": "It's certainly handy, but won't some people play during class?",
+          "ms": "Memang mudah, tetapi bukankah ada yang akan bermain semasa kelas?"
+        },
+        "wrong": [
+          {
+            "text": "{確|たし}かに {便利|べんり}‿ですから、{絶対|ぜったい}に {反対|はんたい}‿です。",
+            "why": {
+              "en": "After {確|たし}かに, turn with が: agree first, then object.",
+              "ja": "「確かに〜が」で、反対の意見に続けます。",
+              "ms": "Selepas {確|たし}かに, beralih dengan が."
+            }
+          },
+          {
+            "text": "あなた‿の {意見|いけん}‿は、{全部|ぜんぶ} {間違|まちが}って います。",
+            "why": {
+              "en": "That attacks the person's view with no reason.",
+              "ja": "理由がなくて、失礼です。",
+              "ms": "Itu menyerang tanpa sebab."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c36-s04",
+        "speaker": "アイナ",
+        "text": "その {心配|しんぱい}‿は わからない こと‿は ありません。でも、{規則|きそく}‿を {決|き}めれば いい‿と {思|おも}います。",
+        "meaning": {
+          "en": "I do see the worry. But I think we can just set rules.",
+          "ms": "Bukannya saya tidak faham kebimbangan itu. Tetapi saya rasa kita boleh tetapkan peraturan."
+        },
+        "wrong": [
+          {
+            "text": "その {心配|しんぱい}‿は わかりません。{黙|だま}って ください。",
+            "why": {
+              "en": "You never tell the other side to be quiet.",
+              "ja": "相手に「黙ってください」は、とても失礼です。",
+              "ms": "Jangan menyuruh pihak lain diam."
+            }
+          },
+          {
+            "text": "その {心配|しんぱい}‿は わからない はず‿です。でも、{規則|きそく}‿を {決|き}めます。",
+            "why": {
+              "en": "That says the worry can't be understood.",
+              "ja": "「わかるはずがない」という意味に近いです。",
+              "ms": "Itu bermaksud kebimbangan itu tidak dapat difahami."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c36-s05",
+        "speaker": "{木村|きむら}",
+        "text": "{規則|きそく}‿が ある‿とはいえ、{守|まも}らない {人|ひと}‿は {必|かなら}ず います。{前|まえ}‿の {学校|がっこう}‿では、{成績|せいせき}‿が {上|あ}がる‿どころか、{下|さ}がりました。",
+        "meaning": {
+          "en": "Even with rules, there are always people who don't keep them. At my last school, far from rising, marks fell.",
+          "ms": "Walaupun ada peraturan, pasti ada yang melanggarnya. Di sekolah lama saya, gred bukannya naik, malah turun."
+        },
+        "wrong": [
+          {
+            "text": "{規則|きそく}‿が ある‿から、だれ‿も {使|つか}いません。{成績|せいせき}‿が {上|あ}がる‿どころか、{上|あ}がりました。",
+            "why": {
+              "en": "どころか needs the opposite after it.",
+              "ja": "「どころか」の後ろは、反対のことです。",
+              "ms": "Selepas どころか mesti perkara yang bertentangan."
+            }
+          },
+          {
+            "text": "{規則|きそく}‿が ある‿にせよ ない‿にせよ、{私|わたし}‿は {帰|かえ}ります。",
+            "why": {
+              "en": "Leaving is not an argument.",
+              "ja": "帰ることは、意見ではありません。",
+              "ms": "Balik bukan hujah."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c36-s06",
+        "speaker": "{司会|しかい}",
+        "text": "{両者|りょうしゃ}‿の {意見|いけん}‿が {出|で}ました。では、もし {使|つか}う‿としたら、どんな {規則|きそく}‿が {必要|ひつよう}‿ですか。",
+        "meaning": {
+          "en": "We've heard both sides. So, if phones were to be allowed, what rules would we need?",
+          "ms": "Kita sudah mendengar kedua-dua pihak. Jadi, sekiranya dibenarkan, peraturan apa yang perlu?"
+        },
+        "wrong": [
+          {
+            "text": "{両者|りょうしゃ}‿の {意見|いけん}‿が {出|で}ました。{木村|きむら}さん‿の {負|ま}け‿です。",
+            "why": {
+              "en": "The chair must be fair to both.",
+              "ja": "司会は、両方に公平でなければなりません。",
+              "ms": "Pengerusi mesti adil kepada kedua-dua pihak."
+            }
+          },
+          {
+            "text": "{両者|りょうしゃ}‿の {意見|いけん}‿が {出|で}ました。もし {使|つか}ったら、どんな {天気|てんき}‿でしたか。",
+            "why": {
+              "en": "The weather has nothing to do with it.",
+              "ja": "天気の話ではありません。",
+              "ms": "Cuaca tiada kaitan."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c36-s07",
+        "speaker": "{木村|きむら}",
+        "text": "{使|つか}う‿としたら、{先生|せんせい}‿が いい‿と {言|い}った {時間|じかん}‿だけに する べきです。",
+        "meaning": {
+          "en": "If they are used, it should only be when the teacher says so.",
+          "ms": "Sekiranya digunakan, ia patut terhad pada masa yang dibenarkan guru."
+        },
+        "wrong": [
+          {
+            "text": "{使|つか}う‿としたら、{先生|せんせい}‿が いい‿と {言|い}った {時間|じかん}‿だけどころか。",
+            "why": {
+              "en": "どころか can't end the sentence like that.",
+              "ja": "「どころか」で終わると、意味がわかりません。",
+              "ms": "どころか tidak boleh menamatkan ayat begitu."
+            }
+          },
+          {
+            "text": "{使|つか}う‿としたら、{私|わたし}‿の だけに して ください。",
+            "why": {
+              "en": "A rule for one person is not fair.",
+              "ja": "一人だけの規則は、公平ではありません。",
+              "ms": "Peraturan untuk seorang sahaja tidak adil."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c36-s08",
+        "speaker": "アイナ",
+        "text": "それなら {納得|なっとく}できます。お{互|たが}いに {歩|あゆ}み{寄|よ}れました‿ね。",
+        "meaning": {
+          "en": "I can agree to that. We've met each other halfway.",
+          "ms": "Kalau begitu saya boleh terima. Kita berjaya bertolak ansur."
+        },
+        "wrong": [
+          {
+            "text": "それなら {納得|なっとく}できません。お{互|たが}いに {歩|あゆ}み{寄|よ}れました‿ね。",
+            "why": {
+              "en": "Meeting halfway means you can agree.",
+              "ja": "「歩み寄れた」なら、納得できます。",
+              "ms": "Jika sudah bertolak ansur, tentu boleh terima."
+            }
+          },
+          {
+            "text": "それなら、{私|わたし}‿の {勝|か}ち‿ですね。",
+            "why": {
+              "en": "They found a middle way; nobody won.",
+              "ja": "勝ち負けの話ではありません。",
+              "ms": "Ini bukan soal menang kalah."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c36-001",
+      "ja-c36-002",
+      "ja-c36-004",
+      "ja-c36-007",
+      "ja-c36-009",
+      "ja-c36-014",
+      "ja-c36-015",
+      "ja-c36-018",
+      "ja-c36-019",
+      "ja-c36-021",
+      "ja-c36-026",
+      "ja-c36-028",
+      "ja-c36-029",
+      "ja-c36-032",
+      "ja-c36-034",
+      "ja-c36-036",
+      "ja-c36-038",
+      "ja-c36-039",
+      "ja-c36-040",
+      "ja-c36-042",
+      "ja-c36-044",
+      "ja-c36-045",
+      "ja-c36-046",
+      "ja-c36-050",
+      "ja-c36-052",
+      "ja-c36-053",
+      "ja-c36-055",
+      "ja-c36-057",
+      "ja-c36-071",
+      "ja-c36-072",
+      "ja-c36-073",
+      "ja-c36-074",
+      "ja-c36-075",
+      "ja-c36-077",
+      "ja-c36-079",
+      "ja-c36-081",
+      "ja-c36-082",
+      "ja-c36-083",
+      "ja-c36-085",
+      "ja-c36-086",
+      "ja-c36-089",
+      "ja-c36-090",
+      "ja-c36-092",
+      "ja-c36-097",
+      "ja-c36-098",
+      "ja-c36-100",
+      "ja-c36-102",
+      "ja-c36-103",
+      "ja-c36-104",
+      "ja-c36-105",
+      "ja-c36-107",
+      "ja-c36-110",
+      "ja-c36-111",
+      "ja-c36-113",
+      "ja-c36-115",
+      "ja-c36-116",
+      "ja-c36-117",
+      "ja-c36-118",
+      "ja-c36-119",
+      "ja-c36-120"
+    ],
+    "patterns": [
+      "ja-c36-f01",
+      "ja-c36-f02",
+      "ja-c36-f03",
+      "ja-c36-f04",
+      "ja-c36-f06",
+      "ja-c36-f07",
+      "ja-c36-f08"
+    ]
+  }
+}

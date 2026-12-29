@@ -1,0 +1,2093 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "ja",
+  "kind": "kelas",
+  "id": "c35",
+  "chapter": 35,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "{昔|むかし}‿から {伝|つた}わる {物|もの}",
+    "ja": "文化と歴史",
+    "ms": "Warisan zaman silam"
+  },
+  "can": {
+    "en": "Describe an old building, a craft or a festival, tell a legend in your own words, and say where a name or a custom comes from.",
+    "ja": "古い建物や工芸、祭りについて説明し、昔話を自分のことばで話し、名前や習慣の由来を言うことができます。",
+    "ms": "Menerangkan bangunan lama, kraf atau pesta, menceritakan lagenda dengan kata-kata sendiri, dan menyatakan asal usul nama atau adat."
+  },
+  "cards": [
+    {
+      "id": "ja-c35-001",
+      "text": "{伝統|でんとう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tradition",
+        "ja": "昔から受け継がれてきたこと",
+        "ms": "tradisi"
+      }
+    },
+    {
+      "id": "ja-c35-002",
+      "text": "{伝説|でんせつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "legend",
+        "ja": "昔から人々が話してきた、不思議な話",
+        "ms": "lagenda"
+      },
+      "near": [
+        "{昔話|むかしばなし}"
+      ]
+    },
+    {
+      "id": "ja-c35-003",
+      "text": "{昔話|むかしばなし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "folk tale",
+        "ja": "昔から、子どもたちに話してきた話",
+        "ms": "cerita rakyat"
+      },
+      "near": [
+        "{伝説|でんせつ}"
+      ]
+    },
+    {
+      "id": "ja-c35-004",
+      "text": "{物語|ものがたり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "story, tale",
+        "ja": "人が作った、長い話",
+        "ms": "cerita, hikayat"
+      }
+    },
+    {
+      "id": "ja-c35-005",
+      "text": "{主人公|しゅじんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hero, main character",
+        "ja": "物語の中心になる人",
+        "ms": "watak utama"
+      }
+    },
+    {
+      "id": "ja-c35-006",
+      "text": "{英雄|えいゆう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "hero",
+        "ja": "強くて、みんなのために戦った人",
+        "ms": "wira"
+      }
+    },
+    {
+      "id": "ja-c35-007",
+      "text": "{魔法|まほう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "magic",
+        "ja": "ふつうはできないことをする、不思議な力",
+        "ms": "sihir"
+      }
+    },
+    {
+      "id": "ja-c35-008",
+      "text": "{王|おう}{様|さま}",
+      "pos": "noun",
+      "meaning": {
+        "en": "king",
+        "ja": "国をいちばん上で治める男の人",
+        "ms": "raja"
+      },
+      "forms": [
+        "{王|おう}"
+      ]
+    },
+    {
+      "id": "ja-c35-009",
+      "text": "{女王|じょおう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "queen",
+        "ja": "国をいちばん上で治める女の人",
+        "ms": "ratu, permaisuri"
+      }
+    },
+    {
+      "id": "ja-c35-010",
+      "text": "{王子|おうじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "prince",
+        "ja": "王様の息子",
+        "ms": "putera raja"
+      }
+    },
+    {
+      "id": "ja-c35-011",
+      "text": "{姫|ひめ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "princess",
+        "ja": "王様や偉い人の娘",
+        "ms": "puteri"
+      },
+      "forms": [
+        "お{姫|ひめ}{様|さま}"
+      ]
+    },
+    {
+      "id": "ja-c35-012",
+      "text": "{皇帝|こうてい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "emperor (of other countries)",
+        "ja": "大きい国の、いちばん上の王",
+        "ms": "maharaja"
+      }
+    },
+    {
+      "id": "ja-c35-013",
+      "text": "{天皇|てんのう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the Emperor (of Japan)",
+        "ja": "日本の国の象徴である人",
+        "ms": "Maharaja Jepun"
+      }
+    },
+    {
+      "id": "ja-c35-014",
+      "text": "{将軍|しょうぐん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "shogun, general",
+        "ja": "昔、侍のいちばん上にいた人",
+        "ms": "syogun, jeneral"
+      }
+    },
+    {
+      "id": "ja-c35-015",
+      "text": "{侍|さむらい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "samurai",
+        "ja": "昔、刀を持って戦った人",
+        "ms": "samurai"
+      }
+    },
+    {
+      "id": "ja-c35-016",
+      "text": "{商人|しょうにん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "merchant",
+        "ja": "物を売り買いする仕事の人",
+        "ms": "pedagang"
+      }
+    },
+    {
+      "id": "ja-c35-017",
+      "text": "{象徴|しょうちょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "symbol",
+        "ja": "形のないものを、形で表すもの",
+        "ms": "simbol, lambang"
+      },
+      "note": {
+        "en": "Add します: {象徴|しょうちょう}します.",
+        "ja": "「{象徴|しょうちょう}します」と使います。",
+        "ms": "Tambah します: {象徴|しょうちょう}します."
+      }
+    },
+    {
+      "id": "ja-c35-018",
+      "text": "{奈良|なら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Nara",
+        "ja": "京都より前に、日本の首都だった町",
+        "ms": "Nara"
+      }
+    },
+    {
+      "id": "ja-c35-019",
+      "text": "{鎌倉|かまくら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Kamakura",
+        "ja": "昔、侍の政府があった、海の近くの町",
+        "ms": "Kamakura"
+      }
+    },
+    {
+      "id": "ja-c35-020",
+      "text": "{古代|こだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ancient times",
+        "ja": "とても古い時代",
+        "ms": "zaman purba"
+      }
+    },
+    {
+      "id": "ja-c35-021",
+      "text": "{中世|ちゅうせい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the Middle Ages",
+        "ja": "古代と近代の間の時代",
+        "ms": "zaman pertengahan"
+      }
+    },
+    {
+      "id": "ja-c35-022",
+      "text": "{近代|きんだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "modern times (from the 19th century)",
+        "ja": "今の時代に近い、少し前の時代",
+        "ms": "zaman moden awal"
+      }
+    },
+    {
+      "id": "ja-c35-023",
+      "text": "{西洋|せいよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the West",
+        "ja": "ヨーロッパやアメリカ",
+        "ms": "Barat"
+      }
+    },
+    {
+      "id": "ja-c35-024",
+      "text": "{東洋|とうよう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the East, Asia",
+        "ja": "アジアの国々",
+        "ms": "Timur"
+      }
+    },
+    {
+      "id": "ja-c35-025",
+      "text": "{屋敷|やしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "mansion, large old house",
+        "ja": "昔の偉い人の、大きい家",
+        "ms": "rumah agam"
+      }
+    },
+    {
+      "id": "ja-c35-026",
+      "text": "{遺跡|いせき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ruins, remains",
+        "ja": "昔の建物などが残っている所",
+        "ms": "tapak purba, runtuhan"
+      }
+    },
+    {
+      "id": "ja-c35-027",
+      "text": "{発掘|はっくつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "excavation",
+        "ja": "土の中から、昔の物を掘って出すこと",
+        "ms": "ekskavasi"
+      },
+      "note": {
+        "en": "Add します: {発掘|はっくつ}します.",
+        "ja": "「{発掘|はっくつ}します」と使います。",
+        "ms": "Tambah します: {発掘|はっくつ}します."
+      }
+    },
+    {
+      "id": "ja-c35-028",
+      "text": "{仏教|ぶっきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Buddhism",
+        "ja": "昔のインドで始まり、日本に伝わった宗教",
+        "ms": "agama Buddha"
+      }
+    },
+    {
+      "id": "ja-c35-029",
+      "text": "{城|しろ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "castle",
+        "ja": "昔、王様や侍の偉い人が住んでいた、大きくて強い建物",
+        "ms": "istana, kota"
+      },
+      "forms": [
+        "お{城|しろ}"
+      ]
+    },
+    {
+      "id": "ja-c35-030",
+      "text": "{江戸時代|えどじだい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the Edo period (1603 to 1868)",
+        "ja": "将軍の政府が今の東京にあった、二百六十年ほどの時代",
+        "ms": "zaman Edo (1603 hingga 1868)"
+      }
+    },
+    {
+      "id": "ja-c35-031",
+      "text": "{戸|と}",
+      "pos": "noun",
+      "meaning": {
+        "en": "door (of a house)",
+        "ja": "家に入る所にある板",
+        "ms": "pintu"
+      }
+    },
+    {
+      "id": "ja-c35-032",
+      "text": "{皿|さら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "plate, dish",
+        "ja": "料理をのせる、平たい物",
+        "ms": "pinggan"
+      },
+      "forms": [
+        "お{皿|さら}"
+      ]
+    },
+    {
+      "id": "ja-c35-033",
+      "text": "{晩|ばん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "evening, night",
+        "ja": "夕方から、寝るころまで",
+        "ms": "malam"
+      }
+    },
+    {
+      "id": "ja-c35-034",
+      "text": "{笛|ふえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "flute, whistle",
+        "ja": "口で吹いて音を出す楽器",
+        "ms": "seruling"
+      }
+    },
+    {
+      "id": "ja-c35-035",
+      "text": "{楽器|がっき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "musical instrument",
+        "ja": "音楽のための道具",
+        "ms": "alat muzik"
+      }
+    },
+    {
+      "id": "ja-c35-036",
+      "text": "{坂|さか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "slope, hill",
+        "ja": "上がったり下がったりしている道",
+        "ms": "cerun"
+      }
+    },
+    {
+      "id": "ja-c35-037",
+      "text": "{池|いけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pond",
+        "ja": "庭や公園にある、小さい水の場所",
+        "ms": "kolam"
+      }
+    },
+    {
+      "id": "ja-c35-038",
+      "text": "{狐|きつね}",
+      "pos": "noun",
+      "meaning": {
+        "en": "fox",
+        "ja": "茶色で、尾の長い、山の動物。昔話によく出る",
+        "ms": "musang"
+      }
+    },
+    {
+      "id": "ja-c35-039",
+      "text": "{宗教|しゅうきょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "religion",
+        "ja": "神や仏などを信じること",
+        "ms": "agama"
+      }
+    },
+    {
+      "id": "ja-c35-040",
+      "text": "{信仰|しんこう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "faith, worship",
+        "ja": "神や仏を信じる気持ち",
+        "ms": "kepercayaan, keimanan"
+      },
+      "note": {
+        "en": "Add します: {信仰|しんこう}します.",
+        "ja": "「{信仰|しんこう}します」と使います。",
+        "ms": "Tambah します: {信仰|しんこう}します."
+      }
+    },
+    {
+      "id": "ja-c35-041",
+      "text": "{神|かみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "god, deity",
+        "ja": "人より大きい力を持つと信じられているもの",
+        "ms": "tuhan, dewa"
+      },
+      "forms": [
+        "{神|かみ}{様|さま}"
+      ]
+    },
+    {
+      "id": "ja-c35-042",
+      "text": "{仏|ほとけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Buddha",
+        "ja": "仏教で、いちばん尊いもの",
+        "ms": "Buddha"
+      }
+    },
+    {
+      "id": "ja-c35-043",
+      "text": "{鬼|おに}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ogre, demon",
+        "ja": "昔話に出てくる、頭に角のある怖いもの",
+        "ms": "gergasi, syaitan"
+      }
+    },
+    {
+      "id": "ja-c35-044",
+      "text": "{幽霊|ゆうれい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ghost",
+        "ja": "死んだ人が、この世に現れたもの",
+        "ms": "hantu"
+      }
+    },
+    {
+      "id": "ja-c35-045",
+      "text": "{妖怪|ようかい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "strange creature of folklore",
+        "ja": "昔話に出てくる、不思議な生き物",
+        "ms": "makhluk ajaib"
+      }
+    },
+    {
+      "id": "ja-c35-046",
+      "text": "{魂|たましい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "soul, spirit",
+        "ja": "体の中にあると信じられている、心のもと",
+        "ms": "roh, jiwa"
+      }
+    },
+    {
+      "id": "ja-c35-047",
+      "text": "{儀式|ぎしき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ceremony, ritual",
+        "ja": "決まったやり方で行う、大切な会",
+        "ms": "upacara"
+      }
+    },
+    {
+      "id": "ja-c35-048",
+      "text": "{祈|いの}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "prayer",
+        "ja": "神や仏にお願いすること",
+        "ms": "doa"
+      }
+    },
+    {
+      "id": "ja-c35-049",
+      "text": "{守|まも}り",
+      "pos": "noun",
+      "meaning": {
+        "en": "charm, amulet",
+        "ja": "悪いことから守ってくれる小さい袋",
+        "ms": "tangkal, azimat"
+      },
+      "forms": [
+        "お{守|まも}り"
+      ]
+    },
+    {
+      "id": "ja-c35-050",
+      "text": "{太鼓|たいこ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "drum",
+        "ja": "たたいて音を出す楽器",
+        "ms": "gendang"
+      }
+    },
+    {
+      "id": "ja-c35-051",
+      "text": "{相撲|すもう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "sumo",
+        "ja": "二人が土の上で戦う、日本のスポーツ",
+        "ms": "sumo"
+      }
+    },
+    {
+      "id": "ja-c35-052",
+      "text": "{書道|しょどう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "calligraphy",
+        "ja": "筆で、美しい字を書くこと",
+        "ms": "kaligrafi"
+      }
+    },
+    {
+      "id": "ja-c35-053",
+      "text": "{浮世絵|うきよえ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "ukiyo-e print",
+        "ja": "江戸時代の人々の生活などをかいた絵",
+        "ms": "cetakan ukiyo-e"
+      }
+    },
+    {
+      "id": "ja-c35-054",
+      "text": "{焼|や}き{物|もの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pottery",
+        "ja": "土を焼いて作った皿や茶碗",
+        "ms": "tembikar"
+      }
+    },
+    {
+      "id": "ja-c35-055",
+      "text": "{刀|かたな}",
+      "pos": "noun",
+      "meaning": {
+        "en": "Japanese sword",
+        "ja": "侍が持っていた、長い武器",
+        "ms": "pedang Jepun"
+      }
+    },
+    {
+      "id": "ja-c35-056",
+      "text": "{弓|ゆみ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bow (for arrows)",
+        "ja": "矢を遠くへ飛ばす道具",
+        "ms": "busur"
+      }
+    },
+    {
+      "id": "ja-c35-057",
+      "text": "{矢|や}",
+      "pos": "noun",
+      "meaning": {
+        "en": "arrow",
+        "ja": "弓で飛ばす、細くて長い物",
+        "ms": "anak panah"
+      }
+    },
+    {
+      "id": "ja-c35-058",
+      "text": "{布|ぬの}",
+      "pos": "noun",
+      "meaning": {
+        "en": "cloth",
+        "ja": "服などを作る材料",
+        "ms": "kain"
+      }
+    },
+    {
+      "id": "ja-c35-059",
+      "text": "{糸|いと}",
+      "pos": "noun",
+      "meaning": {
+        "en": "thread",
+        "ja": "布を作ったり、縫ったりする細い物",
+        "ms": "benang"
+      }
+    },
+    {
+      "id": "ja-c35-060",
+      "text": "{針|はり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "needle",
+        "ja": "糸を付けて使う、細い金属",
+        "ms": "jarum"
+      }
+    },
+    {
+      "id": "ja-c35-061",
+      "text": "{竹|たけ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "bamboo",
+        "ja": "細くて長く、中が空いている植物",
+        "ms": "buluh"
+      }
+    },
+    {
+      "id": "ja-c35-062",
+      "text": "{建築|けんちく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "architecture, building",
+        "ja": "建物を作ること。その技術",
+        "ms": "seni bina, pembinaan"
+      },
+      "note": {
+        "en": "Add します: {建築|けんちく}します.",
+        "ja": "「{建築|けんちく}します」と使います。",
+        "ms": "Tambah します: {建築|けんちく}します."
+      }
+    },
+    {
+      "id": "ja-c35-063",
+      "text": "{塔|とう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "tower, pagoda",
+        "ja": "高くて細い建物",
+        "ms": "menara, pagoda"
+      }
+    },
+    {
+      "id": "ja-c35-064",
+      "text": "{展示|てんじ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "display, exhibit",
+        "ja": "物を並べて、大勢の人に見せること",
+        "ms": "pameran"
+      },
+      "note": {
+        "en": "Add します: {展示|てんじ}します.",
+        "ja": "「{展示|てんじ}します」と使います。",
+        "ms": "Tambah します: {展示|てんじ}します."
+      }
+    },
+    {
+      "id": "ja-c35-065",
+      "text": "{作品|さくひん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "work (of art)",
+        "ja": "絵や小説など、人が作ったもの",
+        "ms": "karya"
+      }
+    },
+    {
+      "id": "ja-c35-066",
+      "text": "{作者|さくしゃ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the author, the maker",
+        "ja": "その作品を作った人",
+        "ms": "pengarang, pencipta"
+      }
+    },
+    {
+      "id": "ja-c35-067",
+      "text": "{作家|さっか}",
+      "pos": "noun",
+      "meaning": {
+        "en": "writer",
+        "ja": "小説などを書く仕事の人",
+        "ms": "penulis"
+      }
+    },
+    {
+      "id": "ja-c35-068",
+      "text": "{弟子|でし}",
+      "pos": "noun",
+      "meaning": {
+        "en": "pupil, apprentice",
+        "ja": "師匠に教えてもらう人",
+        "ms": "murid, perantis"
+      }
+    },
+    {
+      "id": "ja-c35-069",
+      "text": "{師匠|ししょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "master, teacher (of a craft)",
+        "ja": "弟子に技を教える人",
+        "ms": "guru, mahaguru"
+      }
+    },
+    {
+      "id": "ja-c35-070",
+      "text": "{技|わざ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "skill, technique",
+        "ja": "長い練習で身につけた、上手なやり方",
+        "ms": "kemahiran"
+      }
+    },
+    {
+      "id": "ja-c35-071",
+      "text": "{泊|と}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "put (someone) up for the night",
+        "ja": "客を、自分の家で一晩寝かせること",
+        "ms": "menumpangkan bermalam"
+      }
+    },
+    {
+      "id": "ja-c35-072",
+      "text": "{敷|し}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "lay out, spread",
+        "ja": "布団などを、床の上に広げること",
+        "ms": "membentangkan"
+      }
+    },
+    {
+      "id": "ja-c35-073",
+      "text": "{博物館|はくぶつかん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "museum",
+        "ja": "歴史の物や珍しい物を展示する建物",
+        "ms": "muzium"
+      }
+    },
+    {
+      "id": "ja-c35-074",
+      "text": "{寺|てら}",
+      "pos": "noun",
+      "meaning": {
+        "en": "temple (in writing)",
+        "ja": "「お寺」の、書くときの言い方",
+        "ms": "rumah ibadat Buddha (dalam tulisan)"
+      }
+    },
+    {
+      "id": "ja-c35-075",
+      "text": "{体験|たいけん}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(first-hand) experience",
+        "ja": "自分で、本当にやってみること",
+        "ms": "pengalaman sendiri"
+      },
+      "note": {
+        "en": "Add します: {体験|たいけん}します.",
+        "ja": "「{体験|たいけん}します」と使います。",
+        "ms": "Tambah します: {体験|たいけん}します."
+      }
+    },
+    {
+      "id": "ja-c35-076",
+      "text": "{由来|ゆらい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "origin, history",
+        "ja": "そのものが、どうして始まったかということ",
+        "ms": "asal usul"
+      },
+      "note": {
+        "en": "Add します: {由来|ゆらい}します.",
+        "ja": "「{由来|ゆらい}します」と使います。",
+        "ms": "Tambah します: {由来|ゆらい}します."
+      }
+    },
+    {
+      "id": "ja-c35-077",
+      "text": "{四季|しき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "the four seasons",
+        "ja": "春、夏、秋、冬",
+        "ms": "empat musim"
+      }
+    },
+    {
+      "id": "ja-c35-078",
+      "text": "{行列|ぎょうれつ}",
+      "pos": "noun",
+      "meaning": {
+        "en": "queue, procession",
+        "ja": "大勢の人が並んだもの",
+        "ms": "barisan, perarakan"
+      }
+    },
+    {
+      "id": "ja-c35-079",
+      "text": "{貿易|ぼうえき}",
+      "pos": "noun",
+      "meaning": {
+        "en": "(foreign) trade",
+        "ja": "外国と物を売り買いすること",
+        "ms": "perdagangan antarabangsa"
+      },
+      "note": {
+        "en": "Add します: {貿易|ぼうえき}します.",
+        "ja": "「{貿易|ぼうえき}します」と使います。",
+        "ms": "Tambah します: {貿易|ぼうえき}します."
+      }
+    },
+    {
+      "id": "ja-c35-080",
+      "text": "{支配|しはい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "rule, control",
+        "ja": "人や国を、自分の力で動かすこと",
+        "ms": "pemerintahan, penguasaan"
+      },
+      "note": {
+        "en": "Add します: {支配|しはい}します.",
+        "ja": "「{支配|しはい}します」と使います。",
+        "ms": "Tambah します: {支配|しはい}します."
+      }
+    },
+    {
+      "id": "ja-c35-081",
+      "text": "{革命|かくめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "revolution",
+        "ja": "国や社会を、急に大きく変えること",
+        "ms": "revolusi"
+      }
+    },
+    {
+      "id": "ja-c35-082",
+      "text": "{戦|たたか}い",
+      "pos": "noun",
+      "meaning": {
+        "en": "battle, fight",
+        "ja": "戦うこと",
+        "ms": "pertempuran"
+      }
+    },
+    {
+      "id": "ja-c35-083",
+      "text": "{勝利|しょうり}",
+      "pos": "noun",
+      "meaning": {
+        "en": "victory",
+        "ja": "勝つこと",
+        "ms": "kemenangan"
+      },
+      "note": {
+        "en": "Add します: {勝利|しょうり}します.",
+        "ja": "「{勝利|しょうり}します」と使います。",
+        "ms": "Tambah します: {勝利|しょうり}します."
+      }
+    },
+    {
+      "id": "ja-c35-084",
+      "text": "{掘|ほ}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "dig",
+        "ja": "土に穴を開けること",
+        "ms": "menggali"
+      }
+    },
+    {
+      "id": "ja-c35-085",
+      "text": "{登場|とうじょう}",
+      "pos": "noun",
+      "meaning": {
+        "en": "appearance (in a story, on stage)",
+        "ja": "物語や社会に、出てくること",
+        "ms": "kemunculan"
+      },
+      "note": {
+        "en": "Add します: {登場|とうじょう}します.",
+        "ja": "「{登場|とうじょう}します」と使います。",
+        "ms": "Tambah します: {登場|とうじょう}します."
+      }
+    },
+    {
+      "id": "ja-c35-086",
+      "text": "{伝|つた}わります",
+      "pos": "verb",
+      "meaning": {
+        "en": "be handed down, be passed on",
+        "ja": "話や物が、人から人へ行くこと",
+        "ms": "diwarisi, tersebar"
+      }
+    },
+    {
+      "id": "ja-c35-087",
+      "text": "{建|た}てます",
+      "pos": "verb",
+      "meaning": {
+        "en": "build",
+        "ja": "家や塔などを作ること",
+        "ms": "membina"
+      }
+    },
+    {
+      "id": "ja-c35-088",
+      "text": "{築|きず}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "build up, establish",
+        "ja": "時間をかけて、しっかりした物を作ること",
+        "ms": "membina, membangunkan"
+      }
+    },
+    {
+      "id": "ja-c35-089",
+      "text": "{描|えが}きます",
+      "pos": "verb",
+      "meaning": {
+        "en": "draw, paint; depict",
+        "ja": "絵や文で表すこと",
+        "ms": "melukis; menggambarkan"
+      }
+    },
+    {
+      "id": "ja-c35-090",
+      "text": "{織|お}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "weave",
+        "ja": "糸で布を作ること",
+        "ms": "menenun"
+      }
+    },
+    {
+      "id": "ja-c35-091",
+      "text": "{編|あ}みます",
+      "pos": "verb",
+      "meaning": {
+        "en": "knit, braid",
+        "ja": "糸や竹などを組んで、物を作ること",
+        "ms": "mengait, menganyam"
+      }
+    },
+    {
+      "id": "ja-c35-092",
+      "text": "{染|そ}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "dye",
+        "ja": "布などに色を付けること",
+        "ms": "mencelup warna"
+      }
+    },
+    {
+      "id": "ja-c35-093",
+      "text": "{祈|いの}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "pray, wish",
+        "ja": "神や仏にお願いすること",
+        "ms": "berdoa"
+      }
+    },
+    {
+      "id": "ja-c35-094",
+      "text": "{祝|いわ}います",
+      "pos": "verb",
+      "meaning": {
+        "en": "celebrate",
+        "ja": "いいことを、みんなで喜ぶこと",
+        "ms": "meraikan"
+      }
+    },
+    {
+      "id": "ja-c35-095",
+      "text": "{修復|しゅうふく}",
+      "pos": "noun",
+      "meaning": {
+        "en": "restoration",
+        "ja": "古い物を、元のように直すこと",
+        "ms": "pemulihan"
+      },
+      "note": {
+        "en": "Add します: {修復|しゅうふく}します.",
+        "ja": "「{修復|しゅうふく}します」と使います。",
+        "ms": "Tambah します: {修復|しゅうふく}します."
+      }
+    },
+    {
+      "id": "ja-c35-096",
+      "text": "{滅|ほろ}ぼします",
+      "pos": "verb",
+      "meaning": {
+        "en": "destroy (a country)",
+        "ja": "国などを、なくしてしまうこと",
+        "ms": "memusnahkan"
+      }
+    },
+    {
+      "id": "ja-c35-097",
+      "text": "{攻|せ}めます",
+      "pos": "verb",
+      "meaning": {
+        "en": "attack",
+        "ja": "相手の所へ行って戦うこと",
+        "ms": "menyerang"
+      }
+    },
+    {
+      "id": "ja-c35-098",
+      "text": "{勝|か}ちます",
+      "pos": "verb",
+      "meaning": {
+        "en": "win",
+        "ja": "戦いや試合で、相手より強いこと",
+        "ms": "menang"
+      },
+      "note": {
+        "en": "With に: {相手|あいて}に {勝|か}ちます.",
+        "ja": "「相手に勝ちます」と使います。",
+        "ms": "Dengan に: {相手|あいて}に {勝|か}ちます."
+      }
+    },
+    {
+      "id": "ja-c35-099",
+      "text": "{負|ま}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "lose",
+        "ja": "戦いや試合で、相手より弱いこと",
+        "ms": "kalah"
+      }
+    },
+    {
+      "id": "ja-c35-100",
+      "text": "{敗|やぶ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "be defeated (formal)",
+        "ja": "「負けます」の、かたい言い方",
+        "ms": "tewas"
+      },
+      "near": [
+        "{負|ま}けます"
+      ]
+    },
+    {
+      "id": "ja-c35-101",
+      "text": "{名付|なづ}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "name, call",
+        "ja": "名前を付けること",
+        "ms": "menamakan"
+      }
+    },
+    {
+      "id": "ja-c35-102",
+      "text": "{語|かた}ります",
+      "pos": "verb",
+      "meaning": {
+        "en": "tell, narrate",
+        "ja": "物語や思いを、ゆっくり話すこと",
+        "ms": "bercerita, menceritakan"
+      }
+    },
+    {
+      "id": "ja-c35-103",
+      "text": "{化|ば}けます",
+      "pos": "verb",
+      "meaning": {
+        "en": "turn into, take the shape of",
+        "ja": "動物などが、別の姿になること",
+        "ms": "menjelma"
+      }
+    },
+    {
+      "id": "ja-c35-104",
+      "text": "{現|あらわ}れます",
+      "pos": "verb",
+      "meaning": {
+        "en": "appear, come out",
+        "ja": "見えなかったものが、見えるようになること",
+        "ms": "muncul"
+      }
+    },
+    {
+      "id": "ja-c35-105",
+      "text": "{姿|すがた}",
+      "pos": "noun",
+      "meaning": {
+        "en": "figure, form, appearance",
+        "ja": "人や物の、目に見える形",
+        "ms": "rupa, sosok"
+      }
+    },
+    {
+      "id": "ja-c35-106",
+      "text": "{尊|とうと}い",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "precious, noble",
+        "ja": "とても大切で、立派な",
+        "ms": "mulia"
+      }
+    },
+    {
+      "id": "ja-c35-107",
+      "text": "{盛大|せいだい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "grand, on a large scale",
+        "ja": "行事などが、大きくて立派な",
+        "ms": "meriah, besar-besaran"
+      }
+    },
+    {
+      "id": "ja-c35-108",
+      "text": "{華|はな}やか",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "gorgeous, colourful",
+        "ja": "美しくて、明るくて、目立つ",
+        "ms": "berwarna-warni, gemilang"
+      }
+    },
+    {
+      "id": "ja-c35-109",
+      "text": "{独特|どくとく}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "unique, distinctive",
+        "ja": "そのものだけが持っている",
+        "ms": "unik, tersendiri"
+      }
+    },
+    {
+      "id": "ja-c35-110",
+      "text": "{偉大|いだい}",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "great (person, work)",
+        "ja": "とても立派で、力がある",
+        "ms": "agung"
+      }
+    },
+    {
+      "id": "ja-c35-111",
+      "text": "{貧|まず}しい",
+      "pos": "i-adjective",
+      "meaning": {
+        "en": "poor",
+        "ja": "お金や物が少なくて、生活が大変な",
+        "ms": "miskin"
+      }
+    },
+    {
+      "id": "ja-c35-112",
+      "text": "{巧|たく}み",
+      "pos": "na-adjective",
+      "meaning": {
+        "en": "skilful",
+        "ja": "とても上手な",
+        "ms": "mahir, cekap"
+      }
+    },
+    {
+      "id": "ja-c35-113",
+      "text": "ついに",
+      "pos": "adverb",
+      "meaning": {
+        "en": "at last, finally",
+        "ja": "長い時間がかかって、とうとう",
+        "ms": "akhirnya"
+      }
+    },
+    {
+      "id": "ja-c35-114",
+      "text": "{代々|だいだい}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "for generations",
+        "ja": "親から子へ、続いて",
+        "ms": "turun-temurun"
+      }
+    },
+    {
+      "id": "ja-c35-115",
+      "text": "やがて",
+      "pos": "adverb",
+      "meaning": {
+        "en": "before long, in time",
+        "ja": "しばらくすると",
+        "ms": "tidak lama kemudian"
+      }
+    },
+    {
+      "id": "ja-c35-116",
+      "text": "{長年|ながねん}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "for many years",
+        "ja": "長い間、何年も",
+        "ms": "bertahun-tahun"
+      }
+    },
+    {
+      "id": "ja-c35-117",
+      "text": "{元々|もともと}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "originally",
+        "ja": "初めから",
+        "ms": "asalnya"
+      }
+    },
+    {
+      "id": "ja-c35-118",
+      "text": "{本来|ほんらい}",
+      "pos": "adverb",
+      "meaning": {
+        "en": "originally, by nature",
+        "ja": "もとの、正しいようす",
+        "ms": "pada asalnya, sepatutnya"
+      }
+    },
+    {
+      "id": "ja-c35-119",
+      "text": "をもとに",
+      "pos": "particle",
+      "meaning": {
+        "en": "based on, using as a base",
+        "ja": "何かを材料にして、新しいものを作るとき",
+        "ms": "berdasarkan, bersumberkan"
+      },
+      "note": {
+        "en": "A story, a tune, an experience. For rules and data: に {基|もと}づいて.",
+        "ja": "話や体験に使います。規則やデータには「に基づいて」です。",
+        "ms": "Cerita, lagu, pengalaman. Untuk peraturan dan data: に {基|もと}づいて."
+      },
+      "forms": [
+        "もとに"
+      ]
+    },
+    {
+      "id": "ja-c35-120",
+      "text": "といった",
+      "pos": "particle",
+      "meaning": {
+        "en": "such as",
+        "ja": "例をいくつか出すとき",
+        "ms": "seperti"
+      },
+      "note": {
+        "en": "{着物|きもの}や {刀|かたな}と いった {物|もの}: things such as kimono and swords.",
+        "ja": "「着物や刀といった物」と使います。",
+        "ms": "{着物|きもの}や {刀|かたな}と いった {物|もの}: barang seperti kimono dan pedang."
+      }
+    },
+    {
+      "id": "ja-c35-121",
+      "text": "て {以来|いらい}",
+      "pos": "particle",
+      "meaning": {
+        "en": "ever since",
+        "ja": "その時から、今までずっと",
+        "ms": "sejak"
+      },
+      "note": {
+        "en": "After the て form: {日本|にほん}に {来|き}て {以来|いらい}.",
+        "ja": "「て」の形に付けます：日本に来て以来。",
+        "ms": "Selepas bentuk て: {日本|にほん}に {来|き}て {以来|いらい}."
+      }
+    },
+    {
+      "id": "ja-c35-122",
+      "text": "ことから",
+      "pos": "particle",
+      "meaning": {
+        "en": "from the fact that (hence the name)",
+        "ja": "名前や考えの、理由を言うとき",
+        "ms": "kerana (asal nama)"
+      }
+    },
+    {
+      "id": "ja-c35-123",
+      "text": "と {同時|どうじ}に",
+      "pos": "particle",
+      "meaning": {
+        "en": "at the same time as; as well as",
+        "ja": "二つのことが、いっしょに起こるとき",
+        "ms": "serentak dengan; dan juga"
+      }
+    },
+    {
+      "id": "ja-c35-124",
+      "text": "を {中心|ちゅうしん}に",
+      "pos": "particle",
+      "meaning": {
+        "en": "centred on, mainly",
+        "ja": "いちばん多い所や、大切な所を言うとき",
+        "ms": "berpusatkan, terutamanya"
+      }
+    },
+    {
+      "id": "ja-c35-125",
+      "text": "に わたって",
+      "pos": "particle",
+      "meaning": {
+        "en": "over, throughout (a span)",
+        "ja": "長い時間や、広い所に続くとき",
+        "ms": "selama, sepanjang"
+      }
+    },
+    {
+      "id": "ja-c35-126",
+      "text": "{史|し}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "history of",
+        "ja": "歴史を表すことば",
+        "ms": "sejarah"
+      }
+    },
+    {
+      "id": "ja-c35-127",
+      "text": "{風|ふう}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "in the style of",
+        "ja": "「〜のような形」という意味のことば",
+        "ms": "gaya"
+      }
+    },
+    {
+      "id": "ja-c35-128",
+      "text": "{製|せい}",
+      "pos": "suffix",
+      "meaning": {
+        "en": "made in, made of",
+        "ja": "どこで、何で作ったかを表すことば",
+        "ms": "buatan"
+      }
+    },
+    {
+      "id": "ja-c35-129",
+      "text": "{地名|ちめい}",
+      "pos": "noun",
+      "meaning": {
+        "en": "place name",
+        "ja": "土地の名前",
+        "ms": "nama tempat"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ja-c35-f01",
+      "pattern": "___をもとに、",
+      "sentences": [
+        {
+          "text": "この {映画|えいが}‿は、{本当|ほんとう}‿の {話|はなし}‿をもとに {作|つく}られました。",
+          "meaning": {
+            "en": "This film was made from a true story.",
+            "ja": "映画の始めに、字が出ます",
+            "ms": "Filem ini dibuat berdasarkan kisah benar."
+          }
+        },
+        {
+          "text": "{昔|むかし}‿の {絵|え}‿をもとに、お{城|しろ}‿を {修復|しゅうふく}しました。",
+          "meaning": {
+            "en": "They restored the castle on the basis of old pictures.",
+            "ja": "案内の人の説明です",
+            "ms": "Istana itu dipulihkan berdasarkan lukisan lama."
+          }
+        },
+        {
+          "text": "{自分|じぶん}‿の {体験|たいけん}‿をもとに、{物語|ものがたり}‿を {書|か}いた。",
+          "meaning": {
+            "en": "I wrote a story based on my own experience.",
+            "ja": "作家がラジオで話します",
+            "ms": "Saya menulis cerita berdasarkan pengalaman sendiri."
+          }
+        },
+        {
+          "text": "{祖母|そぼ}‿の {料理|りょうり}‿をもとに、{新|あたら}しい メニュー‿を {考|かんが}えました。",
+          "meaning": {
+            "en": "Starting from my grandmother's cooking, I thought up a new dish.",
+            "ja": "店の人気メニューの話です",
+            "ms": "Berdasarkan masakan nenek, saya mencipta hidangan baharu."
+          }
+        },
+        {
+          "text": "この {町|まち}‿の {伝説|でんせつ}‿をもとに、{祭|まつ}り‿が {始|はじ}まった。",
+          "meaning": {
+            "en": "The festival grew out of a legend of this town.",
+            "ja": "旅行の本に書いてあります",
+            "ms": "Pesta itu bermula berdasarkan lagenda bandar ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c35-f02",
+      "pattern": "___といった ___",
+      "sentences": [
+        {
+          "text": "{着物|きもの}‿や {刀|かたな}‿といった {古|ふる}い {物|もの}‿を {展示|てんじ}して います。",
+          "meaning": {
+            "en": "Old things such as kimono and swords are on display.",
+            "ja": "博物館の案内です",
+            "ms": "Barang lama seperti kimono dan pedang dipamerkan."
+          }
+        },
+        {
+          "text": "{京都|きょうと}‿や {奈良|なら}‿といった {古|ふる}い {町|まち}‿が {好|す}き‿です。",
+          "meaning": {
+            "en": "I like old towns such as Kyoto and Nara.",
+            "ja": "旅行の話をしています",
+            "ms": "Saya suka bandar lama seperti Kyoto dan Nara."
+          }
+        },
+        {
+          "text": "{相撲|すもう}‿や {書道|しょどう}‿といった {日本|にほん}‿の {文化|ぶんか}‿を {体験|たいけん}できます。",
+          "meaning": {
+            "en": "You can try Japanese culture such as sumo and calligraphy.",
+            "ja": "留学生のためのチラシです",
+            "ms": "Anda boleh mengalami budaya Jepun seperti sumo dan kaligrafi."
+          }
+        },
+        {
+          "text": "{鬼|おに}‿や {妖怪|ようかい}‿といった ものは、{昔話|むかしばなし}‿に よく {登場|とうじょう}する。",
+          "meaning": {
+            "en": "Things such as ogres and strange creatures often appear in folk tales.",
+            "ja": "子どもの本についての文です",
+            "ms": "Makhluk seperti gergasi dan makhluk ajaib sering muncul dalam cerita rakyat."
+          }
+        },
+        {
+          "text": "「{入|はい}りにくい」といった {意見|いけん}‿も ありました。",
+          "meaning": {
+            "en": "There were also opinions such as “it's hard to go in”.",
+            "ja": "美術館のアンケートの結果です",
+            "ms": "Ada juga pendapat seperti “susah hendak masuk”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c35-f03",
+      "pattern": "___て {以来|いらい}、",
+      "sentences": [
+        {
+          "text": "{日本|にほん}‿に {来|き}て {以来|いらい}、{毎年|まいとし} この {祭|まつ}り‿に {行|い}って います。",
+          "meaning": {
+            "en": "Ever since I came to Japan I have gone to this festival every year.",
+            "ja": "夏の楽しみの話です",
+            "ms": "Sejak datang ke Jepun, saya pergi ke pesta ini setiap tahun."
+          }
+        },
+        {
+          "text": "この {塔|とう}‿は、{建|た}てられて {以来|いらい}、{一度|いちど}も {倒|たお}れて いません。",
+          "meaning": {
+            "en": "This tower has never once fallen since it was built.",
+            "ja": "1,300年前の建物です",
+            "ms": "Menara ini tidak pernah tumbang sejak dibina."
+          }
+        },
+        {
+          "text": "{大学|だいがく}‿を {卒業|そつぎょう}して {以来|いらい}、{彼|かれ}‿に {会|あ}って いない。",
+          "meaning": {
+            "en": "I haven't seen him since we graduated from university.",
+            "ja": "写真を見て、思い出しました",
+            "ms": "Saya tidak berjumpa dengannya sejak tamat universiti."
+          }
+        },
+        {
+          "text": "{弟子|でし}‿に なって {以来|いらい}、{休|やす}まず {技|わざ}‿を {学|まな}んで きました。",
+          "meaning": {
+            "en": "Since becoming an apprentice I have studied the craft without a break.",
+            "ja": "若い職人が話します",
+            "ms": "Sejak menjadi perantis, saya belajar kemahiran ini tanpa henti."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿が {生|う}まれて {以来|いらい}、{旅行|りょこう}‿を して いません。",
+          "meaning": {
+            "en": "We haven't travelled since our child was born.",
+            "ja": "友だちに旅行に誘われました",
+            "ms": "Kami tidak melancong sejak anak kami lahir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c35-f04",
+      "pattern": "___ ことから、",
+      "sentences": [
+        {
+          "text": "{富士山|ふじさん}‿が {見|み}える ことから、この {坂|さか}‿は「{富士山|ふじさん}‿の {坂|さか}」と {名付|なづ}けられた。",
+          "meaning": {
+            "en": "It was named “Fuji slope” because Mount Fuji can be seen from it.",
+            "ja": "東京にある坂の名前の由来です",
+            "ms": "Cerun ini dinamakan “cerun Fuji” kerana Gunung Fuji kelihatan dari situ."
+          }
+        },
+        {
+          "text": "{形|かたち}‿が {船|ふね}‿に {似|に}て いる ことから、「{船|ふね}‿の {山|やま}」と {呼|よ}ばれて います。",
+          "meaning": {
+            "en": "It is called “ship mountain”, because its shape is like a ship.",
+            "ja": "山の名前を聞かれました",
+            "ms": "Ia dipanggil “gunung kapal” kerana bentuknya seperti kapal."
+          }
+        },
+        {
+          "text": "{竹|たけ}‿が {多|おお}かった ことから、「{竹|たけ}‿の {町|まち}」という {名前|なまえ}‿に なった。",
+          "meaning": {
+            "en": "It came to be called “the bamboo town” because there was so much bamboo.",
+            "ja": "町の歴史の本に書いてあります",
+            "ms": "Ia dipanggil “bandar buluh” kerana banyak buluh di situ."
+          }
+        },
+        {
+          "text": "{昔|むかし}‿の {皿|さら}‿が {見|み}つかった ことから、ここ‿に {村|むら}‿が あった‿と {考|かんが}えられて いる。",
+          "meaning": {
+            "en": "Since old dishes were found, it is thought that there was a village here.",
+            "ja": "遺跡の説明の文です",
+            "ms": "Oleh sebab pinggan lama dijumpai, dipercayai ada kampung di sini."
+          }
+        },
+        {
+          "text": "{声|こえ}‿が {大|おお}きい ことから、{彼|かれ}‿は「{太鼓|たいこ}」という {名前|なまえ}‿で {呼|よ}ばれた。",
+          "meaning": {
+            "en": "Because his voice was loud, he was given the nickname “Drum”.",
+            "ja": "学校の友だちの話です",
+            "ms": "Kerana suaranya kuat, dia diberi nama panggilan “Gendang”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c35-f05",
+      "pattern": "___と {同時|どうじ}に、",
+      "sentences": [
+        {
+          "text": "{太鼓|たいこ}‿の {音|おと}‿と {同時|どうじ}に、{行列|ぎょうれつ}‿が {動|うご}き{始|はじ}めました。",
+          "meaning": {
+            "en": "The procession began to move at the sound of the drum.",
+            "ja": "お祭りを見ています",
+            "ms": "Perarakan mula bergerak serentak dengan bunyi gendang."
+          }
+        },
+        {
+          "text": "この {建物|たてもの}‿は、{寺|てら}‿で ある‿と {同時|どうじ}に、{学校|がっこう}でも あった。",
+          "meaning": {
+            "en": "This building was a temple and at the same time a school.",
+            "ja": "江戸時代の説明です",
+            "ms": "Bangunan ini rumah ibadat dan pada masa yang sama sebuah sekolah."
+          }
+        },
+        {
+          "text": "{戦争|せんそう}‿が {終|お}わる‿と {同時|どうじ}に、{町|まち}‿の {修復|しゅうふく}‿が {始|はじ}まった。",
+          "meaning": {
+            "en": "As soon as the war ended, the rebuilding of the town began.",
+            "ja": "町の歴史を話しています",
+            "ms": "Sebaik sahaja perang tamat, pemulihan bandar bermula."
+          }
+        },
+        {
+          "text": "{新|あたら}しい {物|もの}‿を {作|つく}る‿と {同時|どうじ}に、{古|ふる}い {物|もの}‿も {守|まも}る べきだ。",
+          "meaning": {
+            "en": "While making new things we should also look after the old.",
+            "ja": "新聞の意見の文です",
+            "ms": "Sambil mencipta yang baharu, kita patut menjaga yang lama."
+          }
+        },
+        {
+          "text": "うれしい‿と {同時|どうじ}に、{少|すこ}し {寂|さび}しい‿です。",
+          "meaning": {
+            "en": "I'm happy and a little sad at the same time.",
+            "ja": "弟子が独立する日の、師匠のことばです",
+            "ms": "Saya gembira dan pada masa yang sama sedikit sedih."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c35-f06",
+      "pattern": "___ものです。",
+      "sentences": [
+        {
+          "text": "{人|ひと}‿は、{年|とし}‿を {取|と}る‿ほど {昔|むかし}‿の {話|はなし}‿を したがる ものです。",
+          "meaning": {
+            "en": "The older people get, the more they like to talk about the past.",
+            "ja": "祖父の長い話の後で、母が言います",
+            "ms": "Semakin tua, orang semakin suka bercerita tentang masa lalu."
+          }
+        },
+        {
+          "text": "{技|わざ}‿は、すぐ‿には {覚|おぼ}えられない ものです。",
+          "meaning": {
+            "en": "A skill is not something you pick up at once.",
+            "ja": "師匠が若い弟子に教えます",
+            "ms": "Kemahiran bukanlah sesuatu yang diperoleh dengan segera."
+          }
+        },
+        {
+          "text": "だれでも、{一度|いちど}‿は {失敗|しっぱい}する ものだ。",
+          "meaning": {
+            "en": "Everybody fails once.",
+            "ja": "失敗した後輩に言います",
+            "ms": "Semua orang pasti pernah gagal."
+          }
+        },
+        {
+          "text": "{時間|じかん}‿が たつ‿のは {早|はや}い ものですね。",
+          "meaning": {
+            "en": "How quickly time passes!",
+            "ja": "十年ぶりの友だちに会いました",
+            "ms": "Cepat sungguh masa berlalu."
+          }
+        },
+        {
+          "text": "{伝統|でんとう}‿は、{変|か}わりながら {続|つづ}いて いく ものだ。",
+          "meaning": {
+            "en": "A tradition lives on by changing.",
+            "ja": "祭りの本の最後の一文です",
+            "ms": "Tradisi terus hidup sambil berubah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c35-f07",
+      "pattern": "___を {中心|ちゅうしん}に、",
+      "sentences": [
+        {
+          "text": "この {祭|まつ}り‿は、{若|わか}い {人|ひと}‿を {中心|ちゅうしん}に {準備|じゅんび}して います。",
+          "meaning": {
+            "en": "This festival is prepared mainly by young people.",
+            "ja": "町の人が説明します",
+            "ms": "Pesta ini disediakan terutamanya oleh orang muda."
+          }
+        },
+        {
+          "text": "{仏教|ぶっきょう}‿は、{奈良|なら}‿を {中心|ちゅうしん}に {広|ひろ}まった。",
+          "meaning": {
+            "en": "Buddhism spread out from Nara.",
+            "ja": "古代の歴史の授業です",
+            "ms": "Agama Buddha tersebar dengan Nara sebagai pusatnya."
+          }
+        },
+        {
+          "text": "{日本|にほん}‿では、{京都|きょうと}‿を {中心|ちゅうしん}に、{焼|や}き{物|もの}‿の {文化|ぶんか}‿が {発達|はったつ}した。",
+          "meaning": {
+            "en": "In Japan the culture of pottery developed with Kyoto as its centre.",
+            "ja": "展示の説明の文です",
+            "ms": "Di Jepun, budaya tembikar berkembang dengan Kyoto sebagai pusatnya."
+          }
+        },
+        {
+          "text": "{江戸時代|えどじだい}‿の {作品|さくひん}‿を {中心|ちゅうしん}に、{300点|さんびゃくてん}‿を {展示|てんじ}します。",
+          "meaning": {
+            "en": "Three hundred pieces, mainly from the Edo period, will be on show.",
+            "ja": "美術館のポスターです",
+            "ms": "Tiga ratus karya, terutamanya dari zaman Edo, akan dipamerkan."
+          }
+        },
+        {
+          "text": "{駅|えき}‿を {中心|ちゅうしん}に、{町|まち}‿は {発展|はってん}して きました。",
+          "meaning": {
+            "en": "The town has grown up around the station.",
+            "ja": "古い地図と新しい地図を比べます",
+            "ms": "Bandar ini berkembang di sekitar stesen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-c35-f08",
+      "pattern": "___に わたって、",
+      "sentences": [
+        {
+          "text": "この {技|わざ}‿は、{300年|さんびゃくねん}‿に わたって {受|う}け{継|つ}がれて きた。",
+          "meaning": {
+            "en": "This skill has been handed down over three hundred years.",
+            "ja": "刀を作る家の話です",
+            "ms": "Kemahiran ini diwarisi selama tiga ratus tahun."
+          }
+        },
+        {
+          "text": "{祭|まつ}り‿は、{三日|みっか}{間|あいだ}‿に わたって {行|おこな}われます。",
+          "meaning": {
+            "en": "The festival goes on over three days.",
+            "ja": "観光の案内です",
+            "ms": "Pesta ini berlangsung selama tiga hari."
+          }
+        },
+        {
+          "text": "{戦|たたか}い‿は、{国|くに}‿の {全体|ぜんたい}‿に わたって {広|ひろ}がった。",
+          "meaning": {
+            "en": "The fighting spread over the whole country.",
+            "ja": "中世の歴史の本です",
+            "ms": "Pertempuran merebak ke seluruh negara."
+          }
+        },
+        {
+          "text": "{長年|ながねん}‿に わたって、{寺|てら}‿を {守|まも}って くださった {方|かた}‿です。",
+          "meaning": {
+            "en": "This is the person who has looked after the temple for many years.",
+            "ja": "式で、ある人を紹介します",
+            "ms": "Inilah orang yang menjaga rumah ibadat ini selama bertahun-tahun."
+          }
+        },
+        {
+          "text": "{先生|せんせい}‿は、{二|に}{時間|じかん}‿に わたって {由来|ゆらい}‿を {語|かた}って くれました。",
+          "meaning": {
+            "en": "The teacher told us of its origins for two whole hours.",
+            "ja": "歴史の講座に行きました",
+            "ms": "Cikgu menceritakan asal usulnya selama dua jam."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "In the potter's workshop",
+      "ja": "焼き物の職人を訪ねて",
+      "ms": "Di bengkel tembikar"
+    },
+    "lines": [
+      {
+        "id": "ja-c35-s01",
+        "speaker": "アイナ",
+        "text": "{素敵|すてき}‿な お{皿|さら}‿ですね。この {色|いろ}‿は、どう やって {出|だ}す‿んですか。",
+        "meaning": {
+          "en": "What lovely plates. How do you get this colour?",
+          "ms": "Cantiknya pinggan ini. Bagaimana warna ini dihasilkan?"
+        }
+      },
+      {
+        "id": "ja-c35-s02",
+        "speaker": "{職人|しょくにん}",
+        "text": "この {山|やま}‿の {土|つち}‿をもとに、{竹|たけ}‿の {葉|は}‿を {使|つか}って {色|いろ}‿を {作|つく}ります。",
+        "meaning": {
+          "en": "We start from the clay of this mountain and make the colour with bamboo leaves.",
+          "ms": "Kami menggunakan tanah gunung ini dan membuat warna dengan daun buluh."
+        },
+        "wrong": [
+          {
+            "text": "この {山|やま}‿の {土|つち}‿に わたって、{竹|たけ}‿の {葉|は}‿を {使|つか}います。",
+            "why": {
+              "en": "に わたって is for a span of time or space.",
+              "ja": "「にわたって」は、時間や場所の長さに使います。",
+              "ms": "に わたって untuk jangka masa atau kawasan."
+            }
+          },
+          {
+            "text": "{色|いろ}‿は、デパート‿で {買|か}って ください。",
+            "why": {
+              "en": "She asked how it is made.",
+              "ja": "作り方を聞かれました。",
+              "ms": "Dia bertanya cara membuatnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c35-s03",
+        "speaker": "アイナ",
+        "text": "こちら‿の お{店|みせ}‿は、いつ‿から {続|つづ}いて いる‿んですか。",
+        "meaning": {
+          "en": "How long has this workshop been going?",
+          "ms": "Sejak bila bengkel ini wujud?"
+        },
+        "wrong": [
+          {
+            "text": "こちら‿の お{店|みせ}‿は、いつ なくなる‿んですか。",
+            "why": {
+              "en": "That is very rude.",
+              "ja": "とても失礼な質問です。",
+              "ms": "Itu sangat biadab."
+            }
+          },
+          {
+            "text": "こちら‿の お{店|みせ}‿は、いつ‿まで {始|はじ}まる‿んですか。",
+            "why": {
+              "en": "まで needs something that lasts; {始|はじ}まる is a moment.",
+              "ja": "「まで」と「始まる」は合いません。",
+              "ms": "まで tidak sesuai dengan {始|はじ}まる."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c35-s04",
+        "speaker": "{職人|しょくにん}",
+        "text": "{江戸時代|えどじだい}‿に {始|はじ}まって {以来|いらい}、{200年|にひゃくねん}‿に わたって、{代々|だいだい} {受|う}け{継|つ}いで きました。",
+        "meaning": {
+          "en": "Since it began in the Edo period we have handed it down for two hundred years, generation after generation.",
+          "ms": "Sejak bermula pada zaman Edo, kami mewariskannya turun-temurun selama dua ratus tahun."
+        },
+        "wrong": [
+          {
+            "text": "{江戸時代|えどじだい}‿に {始|はじ}まった {以来|いらい}、{200年|にひゃくねん}‿が あります。",
+            "why": {
+              "en": "て {以来|いらい}: {始|はじ}まって {以来|いらい}.",
+              "ja": "「始まって以来」です。",
+              "ms": "て {以来|いらい}: {始|はじ}まって {以来|いらい}."
+            }
+          },
+          {
+            "text": "{江戸時代|えどじだい}‿に {終|お}わって {以来|いらい}、{毎日|まいにち} {作|つく}って います。",
+            "why": {
+              "en": "If it ended then, nobody makes them now.",
+              "ja": "終わったら、今は作っていません。",
+              "ms": "Jika sudah berakhir, tiada orang membuatnya sekarang."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c35-s05",
+        "speaker": "アイナ",
+        "text": "{200年|にひゃくねん}‿ですか。「{月|つき}‿の {皿|さら}」という {名前|なまえ}‿には、どんな {由来|ゆらい}‿が ある‿んですか。",
+        "meaning": {
+          "en": "Two hundred years! And what is the story behind the name “moon plate”?",
+          "ms": "Dua ratus tahun! Apakah asal usul nama “pinggan bulan”?"
+        },
+        "wrong": [
+          {
+            "text": "{200年|にひゃくねん}‿ですか。では、もう {時代遅|じだいおく}れ‿ですね。",
+            "why": {
+              "en": "That calls the work out of date.",
+              "ja": "相手の仕事を悪く言っています。",
+              "ms": "Itu mengatakan kerjanya ketinggalan zaman."
+            }
+          },
+          {
+            "text": "{200年|にひゃくねん}‿ですか。この {皿|さら}‿は {何歳|なんさい}‿に なりたい‿ですか。",
+            "why": {
+              "en": "A plate has no wishes.",
+              "ja": "皿に「なりたい」は使えません。",
+              "ms": "Pinggan tiada kehendak."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c35-s06",
+        "speaker": "{職人|しょくにん}",
+        "text": "{丸|まる}くて、{月|つき}‿の ように {明|あか}るい ことから、{昔|むかし}‿の {姫|ひめ}‿が そう {名付|なづ}けた‿と {言|い}われて います。",
+        "meaning": {
+          "en": "It is round and shines like the moon, so a princess of old gave it that name, they say.",
+          "ms": "Ia bulat dan bersinar seperti bulan, jadi seorang puteri zaman dahulu menamakannya begitu, kata orang."
+        },
+        "wrong": [
+          {
+            "text": "{丸|まる}くて、{月|つき}‿の ように {明|あか}るい‿にも かかわらず、「{月|つき}‿の {皿|さら}」と {言|い}います。",
+            "why": {
+              "en": "The shape is the reason, not an obstacle.",
+              "ja": "形は理由なので、「にもかかわらず」は合いません。",
+              "ms": "Bentuk itulah sebabnya, bukan halangan."
+            }
+          },
+          {
+            "text": "{四角|しかく}い‿ので、「{月|つき}‿の {皿|さら}」と {言|い}います。",
+            "why": {
+              "en": "The moon is not square.",
+              "ja": "月は四角くないです。",
+              "ms": "Bulan tidak segi empat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c35-s07",
+        "speaker": "アイナ",
+        "text": "{物語|ものがたり}‿の ようですね。{私|わたし}‿も {作|つく}って みたい‿んですが、{難|むずか}しい‿ですか。",
+        "meaning": {
+          "en": "It's like a story. I'd like to try making one. Is it hard?",
+          "ms": "Macam cerita dongeng. Saya mahu cuba membuatnya. Susahkah?"
+        },
+        "wrong": [
+          {
+            "text": "{物語|ものがたり}‿の ようですね。{私|わたし}‿は {作|つく}りたがります。",
+            "why": {
+              "en": "たがります is for other people's wishes.",
+              "ja": "「たがります」は、ほかの人の気持ちに使います。",
+              "ms": "たがります untuk kehendak orang lain."
+            }
+          },
+          {
+            "text": "{物語|ものがたり}‿の ようですね。{私|わたし}‿が {作|つく}った ものです。",
+            "why": {
+              "en": "That claims the plate is hers.",
+              "ja": "自分が作ったという意味になります。",
+              "ms": "Itu mendakwa dia yang membuatnya."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c35-s08",
+        "speaker": "{職人|しょくにん}",
+        "text": "{最初|さいしょ}‿は だれでも {失敗|しっぱい}する ものですよ。でも、{楽|たの}しい‿ですよ。",
+        "meaning": {
+          "en": "Everybody fails at first. But it's fun.",
+          "ms": "Semua orang gagal pada mulanya. Tetapi ia menyeronokkan."
+        },
+        "wrong": [
+          {
+            "text": "{最初|さいしょ}‿は だれ‿も {失敗|しっぱい}した こと‿が ありません。",
+            "why": {
+              "en": "That would frighten a beginner, and it isn't true.",
+              "ja": "初めての人には難しいです。本当ではありません。",
+              "ms": "Itu tidak benar dan menakutkan orang baharu."
+            }
+          },
+          {
+            "text": "{最初|さいしょ}‿は だれでも {失敗|しっぱい}した ものですが、{今日|きょう}‿は {休|やす}み‿です。",
+            "why": {
+              "en": "た ものです looks back at old habits.",
+              "ja": "「たものです」は、昔の習慣に使います。",
+              "ms": "た ものです untuk kebiasaan lama."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ja-c35-s09",
+        "speaker": "アイナ",
+        "text": "じゃあ、{今日|きょう} {体験|たいけん}できる‿と {同時|どうじ}に、{歴史|れきし}‿も {学|まな}べる‿んですね。うれしい‿です。",
+        "meaning": {
+          "en": "So today I can try it and learn the history at the same time. I'm so glad.",
+          "ms": "Jadi hari ini saya boleh mencuba dan belajar sejarahnya serentak. Gembiranya."
+        },
+        "wrong": [
+          {
+            "text": "じゃあ、{今日|きょう} {体験|たいけん}できる‿を {中心|ちゅうしん}に、うれしい‿です。",
+            "why": {
+              "en": "を {中心|ちゅうしん}に follows a noun.",
+              "ja": "「を中心に」の前は名詞です。",
+              "ms": "を {中心|ちゅうしん}に selepas kata nama."
+            }
+          },
+          {
+            "text": "じゃあ、{帰|かえ}ります。さようなら。",
+            "why": {
+              "en": "He has just encouraged her.",
+              "ja": "職人は「楽しいですよ」と言いました。",
+              "ms": "Dia baru sahaja menggalakkannya."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "ja-c35-001",
+      "ja-c35-002",
+      "ja-c35-003",
+      "ja-c35-004",
+      "ja-c35-008",
+      "ja-c35-015",
+      "ja-c35-020",
+      "ja-c35-026",
+      "ja-c35-028",
+      "ja-c35-030",
+      "ja-c35-032",
+      "ja-c35-035",
+      "ja-c35-039",
+      "ja-c35-041",
+      "ja-c35-047",
+      "ja-c35-051",
+      "ja-c35-054",
+      "ja-c35-058",
+      "ja-c35-061",
+      "ja-c35-062",
+      "ja-c35-064",
+      "ja-c35-065",
+      "ja-c35-070",
+      "ja-c35-074",
+      "ja-c35-075",
+      "ja-c35-076",
+      "ja-c35-078",
+      "ja-c35-079",
+      "ja-c35-083",
+      "ja-c35-086",
+      "ja-c35-087",
+      "ja-c35-089",
+      "ja-c35-093",
+      "ja-c35-094",
+      "ja-c35-095",
+      "ja-c35-098",
+      "ja-c35-099",
+      "ja-c35-101",
+      "ja-c35-102",
+      "ja-c35-104",
+      "ja-c35-105",
+      "ja-c35-108",
+      "ja-c35-109",
+      "ja-c35-110",
+      "ja-c35-111",
+      "ja-c35-113",
+      "ja-c35-115",
+      "ja-c35-119",
+      "ja-c35-120",
+      "ja-c35-121",
+      "ja-c35-122",
+      "ja-c35-123",
+      "ja-c35-124",
+      "ja-c35-125"
+    ],
+    "patterns": [
+      "ja-c35-f01",
+      "ja-c35-f02",
+      "ja-c35-f03",
+      "ja-c35-f05",
+      "ja-c35-f07",
+      "ja-c35-f08"
+    ]
+  }
+}

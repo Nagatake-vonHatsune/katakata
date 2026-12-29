@@ -1,0 +1,1339 @@
+{
+ "slip_words": [
+  "{笑|わら}う",
+  "{笑|わら}わず",
+  "{泣|な}く",
+  "{泣|な}かず",
+  "{心配|しんぱい}で",
+  "{会|あ}いたくて",
+  "{信|しん}じ",
+  "{忘|わす}れ",
+  "{悲|かな}しい",
+  "{楽|たの}しい"
+ ],
+ "schema": "katakata.latihan/1",
+ "lang": "ja",
+ "id": "c42",
+ "chapter": 42,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "icon": "💌",
+ "title": {
+  "text": "{心|こころ}の {動|うご}き",
+  "meaning": {
+   "en": "Can't stop feeling, can't help doing, never!, with a sad look, hard to believe, from too much, as if, what with",
+   "ja": "「てなりません」「ずにはいられません」「ものですか」「げ」「がたい」「あまり」「かのように」「やら」",
+   "ms": "Perasaan tidak tertahan, tidak dapat menahan diri, mana mungkin, dengan wajah, sukar untuk, kerana terlalu, seolah-olah, macam-macam"
+  }
+ },
+ "slips": {
+  "strong": {
+   "en": "A feeling that comes by itself and won't go: て なりません.",
+   "ja": "自然に出る強い気持ちは「てなりません」です。",
+   "ms": "Perasaan yang datang sendiri: て なりません."
+  },
+  "must": {
+   "en": "You can't stop yourself doing it: ずには いられません.",
+   "ja": "がまんできなくて、してしまうときは「ずにはいられません」です。",
+   "ms": "Tidak dapat menahan diri: ずには いられません."
+  },
+  "never": {
+   "en": "A strong “no way”: ものですか.",
+   "ja": "強い「絶対に〜ない」は「ものですか」です。",
+   "ms": "“Tidak sekali-kali” yang kuat: ものですか."
+  },
+  "look": {
+   "en": "How someone looks: {悲|かな}しげ, {楽|たの}しげ.",
+   "ja": "人のようすは「悲しげ」「楽しげ」です。",
+   "ms": "Rupa seseorang: {悲|かな}しげ, {楽|たの}しげ."
+  },
+  "hard": {
+   "en": "The heart finds it hard: {信|しん}じがたい, {忘|わす}れがたい.",
+   "ja": "気持ちの上でできないときは「がたい」です。",
+   "ms": "Hati berasa sukar: がたい."
+  },
+  "too": {
+   "en": "The feeling was too strong, and so: の あまり.",
+   "ja": "気持ちが強すぎてそうなったら「のあまり」です。",
+   "ms": "Perasaan terlalu kuat: の あまり."
+  },
+  "asif": {
+   "en": "It isn't so, but it looks so: かのように.",
+   "ja": "本当は違うけれど、そう見えるときは「かのように」です。",
+   "ms": "Bukan begitu, tetapi nampak begitu: かのように."
+  },
+  "both": {
+   "en": "Mixed things, one after another: やら 〜やら.",
+   "ja": "いろいろ混ざっているときは「やら〜やら」です。",
+   "ms": "Perkara yang bercampur-baur: やら 〜やら."
+  },
+  "word": {
+   "en": "Read the whole sentence: does the word fit what is happening?",
+   "ja": "文の全部を読んで、ことばが合うか考えます。",
+   "ms": "Baca seluruh ayat: adakah perkataan itu sesuai?"
+  }
+ },
+ "steps": [
+  {
+   "id": "a",
+   "text": "{悲|かな}しげな {顔|かお}。{信|しん}じがたい {話|はなし}。",
+   "about": {
+    "en": "How it looks, how hard it is, as if",
+    "ja": "「げ」「がたい」「かのように」",
+    "ms": "Rupanya, sukarnya, seolah-olah"
+   },
+   "round": [
+    "read",
+    "gap",
+    "build",
+    "gap",
+    "fix"
+   ],
+   "pattern": "{悲|かな}しい → {悲|かな}しげ ・ {信|しん}じます → {信|しん}じがたい ・ なかった → なかったかのように",
+   "example": 0,
+   "notes": [
+    {
+     "en": "げ is mostly for reading and stories. In talk people say {悲|かな}しそう.",
+     "ja": "「げ」は物語などで読むことが多いです。話すときは「悲しそう」です。",
+     "ms": "げ kebanyakannya dalam cerita. Dalam pertuturan: {悲|かな}しそう."
+    },
+    {
+     "en": "がたい is for the heart (believe, forgive, forget); にくい is for hands, eyes and feet.",
+     "ja": "「がたい」は気持ち、「にくい」は「読みにくい」「歩きにくい」などに使います。",
+     "ms": "がたい untuk hati (percaya, maaf, lupa); にくい untuk tangan, mata dan kaki."
+    }
+   ],
+   "decoys": [
+    "で",
+    "から"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{彼女|かのじょ}‿は ",
+      "{悲|かな}しげ‿に",
+      " {笑|わら}った。"
+     ],
+     "meaning": {
+      "en": "She smiled sadly.",
+      "ja": "別れの場面です",
+      "ms": "Dia tersenyum sedih."
+     },
+     "wrong": [
+      [
+       "{悲|かな}しい‿に",
+       "look"
+      ],
+      [
+       "{悲|かな}しく‿に",
+       "look"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "それ‿は、",
+      "{信|しん}じがたい",
+      " {話|はなし}‿です。"
+     ],
+     "meaning": {
+      "en": "That's a story hard to believe.",
+      "ja": "本当だとは思えません",
+      "ms": "Itu cerita yang sukar dipercayai."
+     },
+     "wrong": [
+      [
+       "{信|しん}じるがたい",
+       "hard"
+      ],
+      [
+       "{信|しん}じてがたい",
+       "hard"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{何|なに}‿も なかった‿",
+      "かのように",
+      "、{話|はな}し{続|つづ}けた。"
+     ],
+     "meaning": {
+      "en": "She went on talking as if nothing had happened.",
+      "ja": "さっき、けんかしました",
+      "ms": "Dia terus bercakap seolah-olah tiada apa-apa berlaku."
+     },
+     "wrong": [
+      [
+       "あげく‿に",
+       "asif"
+      ],
+      [
+       "やらで",
+       "asif"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}どもたち‿が、",
+      "{楽|たの}しげ‿に",
+      " {遊|あそ}んで いる。"
+     ],
+     "meaning": {
+      "en": "The children are playing happily.",
+      "ja": "公園の絵を見ています",
+      "ms": "Kanak-kanak bermain dengan riang."
+     },
+     "wrong": [
+      [
+       "{楽|たの}しい‿に",
+       "look"
+      ],
+      [
+       "{楽|たの}しく‿に",
+       "look"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あ‿の {日|ひ}‿の こと‿は、",
+      "{忘|わす}れがたい",
+      "。"
+     ],
+     "meaning": {
+      "en": "That day is hard to forget.",
+      "ja": "大切な思い出です",
+      "ms": "Hari itu sukar dilupakan."
+     },
+     "wrong": [
+      [
+       "{忘|わす}れるがたい",
+       "hard"
+      ],
+      [
+       "{忘|わす}れてがたい",
+       "hard"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{自分|じぶん}‿が {悪|わる}い‿",
+      "かのように",
+      "、{謝|あやま}った。"
+     ],
+     "meaning": {
+      "en": "He apologised as if he were to blame.",
+      "ja": "本当は、悪くないです",
+      "ms": "Dia meminta maaf seolah-olah dia bersalah."
+     },
+     "wrong": [
+      [
+       "あげく‿に",
+       "asif"
+      ],
+      [
+       "やらで",
+       "asif"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "",
+      "{寂|さび}しげ‿な",
+      " {後|うし}ろ{姿|すがた}‿が {見|み}えました。"
+     ],
+     "meaning": {
+      "en": "I saw a lonely-looking figure from behind.",
+      "ja": "駅で、父と別れました",
+      "ms": "Saya ternampak susuk belakang yang kelihatan sunyi."
+     },
+     "wrong": [
+      [
+       "{寂|さび}しい‿な",
+       "look"
+      ],
+      [
+       "{寂|さび}しく‿な",
+       "look"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿の {行動|こうどう}‿は、",
+      "{許|ゆる}しがたい",
+      "。"
+     ],
+     "meaning": {
+      "en": "His behaviour is hard to forgive.",
+      "ja": "約束を何度も破りました",
+      "ms": "Tingkah lakunya sukar dimaafkan."
+     },
+     "wrong": [
+      [
+       "{許|ゆる}すがたい",
+       "hard"
+      ],
+      [
+       "{許|ゆる}してがたい",
+       "hard"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{春|はる}‿が {来|き}た‿",
+      "かのように",
+      " {暖|あたた}かい‿です。"
+     ],
+     "meaning": {
+      "en": "It's as warm as if spring had come.",
+      "ja": "まだ一月です",
+      "ms": "Panas seolah-olah musim bunga sudah tiba."
+     },
+     "wrong": [
+      [
+       "あげく‿に",
+       "asif"
+      ],
+      [
+       "やらで",
+       "asif"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{弟|おとうと}‿は、",
+      "{苦|くる}しげ‿な",
+      " {息|いき}‿を して いる。"
+     ],
+     "meaning": {
+      "en": "My brother’s breathing sounds painful.",
+      "ja": "熱が高いです",
+      "ms": "Nafas adik kedengaran susah."
+     },
+     "wrong": [
+      [
+       "{苦|くる}しい‿な",
+       "look"
+      ],
+      [
+       "{苦|くる}しく‿な",
+       "look"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "これ‿は、",
+      "{理解|りかい}しがたい",
+      " {文|ぶん}‿ですね。"
+     ],
+     "meaning": {
+      "en": "This is a sentence that's hard to grasp.",
+      "ja": "意味がよくわかりません",
+      "ms": "Ini ayat yang sukar difahami."
+     },
+     "wrong": [
+      [
+       "{理解|りかい}するがたい",
+       "hard"
+      ],
+      [
+       "{理解|りかい}してがたい",
+       "hard"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{時間|じかん}‿が {止|と}まった‿",
+      "かのように",
+      "、{静|しず}か‿でした。"
+     ],
+     "meaning": {
+      "en": "It was as quiet as if time had stopped.",
+      "ja": "雪の朝の町です",
+      "ms": "Sunyi seolah-olah masa terhenti."
+     },
+     "wrong": [
+      [
+       "あげく‿に",
+       "asif"
+      ],
+      [
+       "やらで",
+       "asif"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "text": "{気|き}に なって なりません。{笑|わら}わずには いられません。",
+   "about": {
+    "en": "A feeling that won't go, and an act you can't stop",
+    "ja": "「てなりません」「ずにはいられません」",
+    "ms": "Perasaan yang tidak hilang, perbuatan yang tidak tertahan"
+   },
+   "round": [
+    "hear",
+    "gap",
+    "hear",
+    "fix",
+    "hear"
+   ],
+   "pattern": "{気|き}に なります → {気|き}に なって なりません ・ {笑|わら}います → {笑|わら}わずには いられません ・ します → せずには いられません",
+   "example": 0,
+   "notes": [
+    {
+     "en": "て なりません is a feeling ({心配|しんぱい}で, {会|あ}いたくて); ずには いられません is an action ({泣|な}く, {笑|わら}う, {電話|でんわ}する).",
+     "ja": "「てなりません」は気持ち、「ずにはいられません」はすることです。",
+     "ms": "て なりません untuk perasaan; ずには いられません untuk perbuatan."
+    },
+    {
+     "en": "For another person's heart add ようです: {会|あ}いたくて ならない ようです.",
+     "ja": "ほかの人の気持ちには「ようです」を付けます。",
+     "ms": "Untuk hati orang lain, tambah ようです."
+    }
+   ],
+   "decoys": [
+    "を",
+    "へ"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{結果|けっか}‿が {気|き}‿に ",
+      "なって",
+      " なりません。"
+     ],
+     "meaning": {
+      "en": "I can't stop wondering about the result.",
+      "ja": "明日、手紙が来ます",
+      "ms": "Saya asyik terfikir tentang keputusannya."
+     },
+     "wrong": [
+      [
+       "なる",
+       "strong"
+      ],
+      [
+       "なった",
+       "strong"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "おかしくて、",
+      "{笑|わら}わずに‿は",
+      " いられません。"
+     ],
+     "meaning": {
+      "en": "It's so funny I can't help laughing.",
+      "ja": "友だちの話を聞いています",
+      "ms": "Lucu sangat, saya tidak dapat menahan ketawa."
+     },
+     "wrong": [
+      [
+       "{笑|わら}う‿には",
+       "must"
+      ],
+      [
+       "{笑|わら}って‿には",
+       "must"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{母|はは}‿に ",
+      "{会|あ}いたくて",
+      " なりません。"
+     ],
+     "meaning": {
+      "en": "I miss my mother terribly.",
+      "ja": "遠い国で暮らしています",
+      "ms": "Saya rindu sangat kepada ibu."
+     },
+     "wrong": [
+      [
+       "{会|あ}いたい",
+       "strong"
+      ],
+      [
+       "{会|あ}いたく",
+       "strong"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "この {歌|うた}‿を {聞|き}く‿と、",
+      "{泣|な}かずに‿は",
+      " いられない。"
+     ],
+     "meaning": {
+      "en": "I can't hear this song without crying.",
+      "ja": "思い出の歌です",
+      "ms": "Saya tidak dapat menahan tangis mendengar lagu ini."
+     },
+     "wrong": [
+      [
+       "{泣|な}く‿には",
+       "must"
+      ],
+      [
+       "{泣|な}いて‿には",
+       "must"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{子|こ}ども‿の こと‿が ",
+      "{心配|しんぱい}‿で",
+      " なりません。"
+     ],
+     "meaning": {
+      "en": "I'm worried sick about my child.",
+      "ja": "まだ帰ってきません",
+      "ms": "Saya risau sangat tentang anak saya."
+     },
+     "wrong": [
+      [
+       "{心配|しんぱい}‿に",
+       "strong"
+      ],
+      [
+       "{心配|しんぱい}‿だ",
+       "strong"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{困|こま}って いる {人|ひと}‿を ",
+      "{助|たす}けずに‿は",
+      " いられない。"
+     ],
+     "meaning": {
+      "en": "She can't help helping people in trouble.",
+      "ja": "優しい人の話です",
+      "ms": "Dia tidak dapat menahan diri daripada membantu orang susah."
+     },
+     "wrong": [
+      [
+       "{助|たす}ける‿には",
+       "must"
+      ],
+      [
+       "{助|たす}けて‿には",
+       "must"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{負|ま}けて、",
+      "{悔|くや}しくて",
+      " ならない。"
+     ],
+     "meaning": {
+      "en": "We lost, and I can't get over it.",
+      "ja": "試合の後です",
+      "ms": "Kami kalah, dan saya terkilan sangat."
+     },
+     "wrong": [
+      [
+       "{悔|くや}しい",
+       "strong"
+      ],
+      [
+       "{悔|くや}しく",
+       "strong"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{心配|しんぱい}‿で、{電話|でんわ}",
+      "せずに‿は",
+      " いられなかった。"
+     ],
+     "meaning": {
+      "en": "I was so worried I had to phone.",
+      "ja": "夜の十二時でした",
+      "ms": "Saya risau sangat hingga terpaksa menelefon."
+     },
+     "wrong": [
+      [
+       "しない‿に",
+       "must"
+      ],
+      [
+       "する‿には",
+       "must"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿は {来|こ}ない ような {気|き}が ",
+      "して",
+      " ならない。"
+     ],
+     "meaning": {
+      "en": "I can't help feeling that he won't come.",
+      "ja": "約束の時間を過ぎました",
+      "ms": "Saya asyik berasa dia tidak akan datang."
+     },
+     "wrong": [
+      [
+       "する",
+       "strong"
+      ],
+      [
+       "した",
+       "strong"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "いい {匂|にお}い‿に、{店|みせ}‿に ",
+      "{入|はい}らずに‿は",
+      " いられませんでした。"
+     ],
+     "meaning": {
+      "en": "With that smell I just had to go in.",
+      "ja": "パン屋の前です",
+      "ms": "Dengan bau itu, saya terpaksa masuk ke kedai."
+     },
+     "wrong": [
+      [
+       "{入|はい}る‿には",
+       "must"
+      ],
+      [
+       "{入|はい}って‿には",
+       "must"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{昔|むかし}‿が ",
+      "{懐|なつ}かしくて",
+      " なりません。"
+     ],
+     "meaning": {
+      "en": "I long for the old days.",
+      "ja": "古い写真を見ています",
+      "ms": "Saya rindu sangat zaman dahulu."
+     },
+     "wrong": [
+      [
+       "{懐|なつ}かしい",
+       "strong"
+      ],
+      [
+       "{懐|なつ}かしく",
+       "strong"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{本当|ほんとう}‿の こと‿を ",
+      "{言|い}わずに‿は",
+      " いられなかった。"
+     ],
+     "meaning": {
+      "en": "I couldn't help telling the truth.",
+      "ja": "黙っているのが苦しかったです",
+      "ms": "Saya tidak dapat menahan diri daripada berkata benar."
+     },
+     "wrong": [
+      [
+       "{言|い}う‿には",
+       "must"
+      ],
+      [
+       "{言|い}って‿には",
+       "must"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "text": "うれしさの あまり、{泣|な}くやら {笑|わら}うやら。",
+   "about": {
+    "en": "Too much of it, no way, what with",
+    "ja": "「あまり」「ものですか」「やら〜やら」",
+    "ms": "Kerana terlalu, mana mungkin, macam-macam"
+   },
+   "round": [
+    "gap",
+    "build",
+    "fix",
+    "gap",
+    "fix"
+   ],
+   "pattern": "うれしい → うれしさの あまり ・ {行|い}く → {行|い}く ものですか ・ {泣|な}く, {笑|わら}う → {泣|な}くやら {笑|わら}うやら",
+   "example": 0,
+   "notes": [
+    {
+     "en": "What follows あまり is something you didn't mean to happen.",
+     "ja": "「あまり」の後ろは、そのつもりではなかったことです。",
+     "ms": "Selepas あまり ialah sesuatu yang tidak disengajakan."
+    },
+    {
+     "en": "ものですか falls at the end; もんか is rough and between friends.",
+     "ja": "「ものですか」は、終わりを下げて言います。「もんか」は友だちに使います。",
+     "ms": "ものですか menurun di hujung; もんか kasar, untuk kawan."
+    }
+   ],
+   "decoys": [
+    "に",
+    "より"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{緊張|きんちょう}‿の ",
+      "あまり",
+      "、{声|こえ}‿が {出|で}なかった。"
+     ],
+     "meaning": {
+      "en": "I was so nervous that no voice came out.",
+      "ja": "舞台に立ちました",
+      "ms": "Kerana terlalu gementar, suara saya tidak keluar."
+     },
+     "wrong": [
+      [
+       "{次第|しだい}で",
+       "too"
+      ],
+      [
+       "ついでに",
+       "too"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "あんな {店|みせ}‿には、{二|に}{度|ど}‿と {行|い}く ",
+      "ものですか",
+      "。"
+     ],
+     "meaning": {
+      "en": "As if I'd ever go to such a shop again!",
+      "ja": "とても失礼な店でした",
+      "ms": "Jangan harap saya ke kedai itu lagi!"
+     },
+     "wrong": [
+      [
+       "ところ‿ですか",
+       "never"
+      ],
+      [
+       "ことです‿か",
+       "never"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "うれしい‿",
+      "やら",
+      " {恥|は}ずかしい‿やらで、{顔|かお}‿が {赤|あか}い。"
+     ],
+     "meaning": {
+      "en": "Glad and embarrassed at once, I've gone red.",
+      "ja": "みんなの前でほめられました",
+      "ms": "Gembira dan malu, muka saya merah."
+     },
+     "wrong": [
+      [
+       "だけに",
+       "both"
+      ],
+      [
+       "かのように",
+       "both"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "うれしさ‿の ",
+      "あまり",
+      "、{思|おも}わず {叫|さけ}んだ。"
+     ],
+     "meaning": {
+      "en": "In my joy I shouted before I knew it.",
+      "ja": "合格しました",
+      "ms": "Kerana terlalu gembira, saya menjerit."
+     },
+     "wrong": [
+      [
+       "{次第|しだい}で",
+       "too"
+      ],
+      [
+       "ついでに",
+       "too"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "こんな こと‿で {負|ま}ける ",
+      "ものか",
+      "。"
+     ],
+     "meaning": {
+      "en": "I won't be beaten by this!",
+      "ja": "自分を励まします",
+      "ms": "Aku takkan kalah kerana ini!"
+     },
+     "wrong": [
+      [
+       "ところ‿か",
+       "never"
+      ],
+      [
+       "こと‿か",
+       "never"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{仕事|しごと}‿やら {引|ひ}っ{越|こ}し‿",
+      "やら",
+      "で、{忙|いそが}しい‿です。"
+     ],
+     "meaning": {
+      "en": "What with work and moving house, I'm busy.",
+      "ja": "今月の話です",
+      "ms": "Dengan kerja dan urusan pindah, saya sibuk."
+     },
+     "wrong": [
+      [
+       "だけに",
+       "both"
+      ],
+      [
+       "かのように",
+       "both"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{急|いそ}ぐ ",
+      "あまり",
+      "、{財布|さいふ}‿を {忘|わす}れた。"
+     ],
+     "meaning": {
+      "en": "In my hurry I forgot my wallet.",
+      "ja": "駅で気がつきました",
+      "ms": "Kerana terlalu tergesa-gesa, saya tertinggal dompet."
+     },
+     "wrong": [
+      [
+       "{次第|しだい}で",
+       "too"
+      ],
+      [
+       "ついでに",
+       "too"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{彼|かれ}‿が うそ‿を つく ",
+      "ものですか",
+      "。"
+     ],
+     "meaning": {
+      "en": "As if he would lie!",
+      "ja": "友だちを信じています",
+      "ms": "Mana mungkin dia berbohong!"
+     },
+     "wrong": [
+      [
+       "ところ‿ですか",
+       "never"
+      ],
+      [
+       "ことです‿か",
+       "never"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{泣|な}く‿",
+      "やら",
+      " {笑|わら}う‿やら、にぎやか‿な {夜|よる}‿だった。"
+     ],
+     "meaning": {
+      "en": "Some cried, some laughed: it was a lively night.",
+      "ja": "卒業の会です",
+      "ms": "Ada yang menangis, ada yang ketawa: malam itu meriah."
+     },
+     "wrong": [
+      [
+       "だけに",
+       "both"
+      ],
+      [
+       "かのように",
+       "both"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{心配|しんぱい}‿の ",
+      "あまり",
+      "、{眠|ねむ}れませんでした。"
+     ],
+     "meaning": {
+      "en": "I was so worried I couldn't sleep.",
+      "ja": "母が病院にいます",
+      "ms": "Kerana terlalu risau, saya tidak dapat tidur."
+     },
+     "wrong": [
+      [
+       "{次第|しだい}で",
+       "too"
+      ],
+      [
+       "ついでに",
+       "too"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{一人|ひとり}で‿も、{寂|さび}しい ",
+      "ものですか",
+      "。"
+     ],
+     "meaning": {
+      "en": "Lonely on my own? Not at all!",
+      "ja": "元気な祖母のことばです",
+      "ms": "Sunyi seorang diri? Tidak sama sekali!"
+     },
+     "wrong": [
+      [
+       "ところ‿ですか",
+       "never"
+      ],
+      [
+       "ことです‿か",
+       "never"
+      ]
+     ]
+    },
+    {
+     "gap": [
+      "{机|つくえ}‿の {上|うえ}‿は、{本|ほん}‿",
+      "やら",
+      " {服|ふく}‿やらで いっぱい‿だ。"
+     ],
+     "meaning": {
+      "en": "The desk is full of books and clothes and what not.",
+      "ja": "弟の部屋です",
+      "ms": "Meja penuh dengan buku, baju dan macam-macam."
+     },
+     "wrong": [
+      [
+       "だけに",
+       "both"
+      ],
+      [
+       "かのように",
+       "both"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "text": "{気持|きも}ちの {言葉|ことば}",
+   "about": {
+    "en": "Words for feelings",
+    "ja": "気持ちのことば",
+    "ms": "Kata-kata perasaan"
+   },
+   "round": [
+    "gap",
+    "fix",
+    "gap",
+    "fix",
+    "gap"
+   ],
+   "pattern": "どきどき ・ わくわく ・ いらいら ・ がっかり ・ ほっと ・ うんざり ・ {悔|くや}しい ・ {気|き}まずい ・ {慰|なぐさ}めます",
+   "example": 0,
+   "notes": [
+    {
+     "en": "These sound words take します: どきどきします, ほっと しました.",
+     "ja": "「どきどき」「ほっと」などは「します」を付けます。",
+     "ms": "Perkataan bunyi ini mengambil します: どきどきします."
+    },
+    {
+     "en": "{悔|くや}しい is aimed at yourself or fate, {残念|ざんねん} is softer and can be for others too.",
+     "ja": "「悔しい」は自分のこと、「残念」はほかの人のことにも使います。",
+     "ms": "{悔|くや}しい untuk diri sendiri; {残念|ざんねん} lebih lembut dan boleh untuk orang lain."
+    }
+   ],
+   "decoys": [
+    "は",
+    "と"
+   ],
+   "items": [
+    {
+     "gap": [
+      "{明日|あした}‿は {旅行|りょこう}‿です。",
+      "わくわく",
+      "します。"
+     ],
+     "meaning": {
+      "en": "We leave on our trip tomorrow. I'm so excited.",
+      "ja": "楽しみで、眠れません",
+      "ms": "Esok kami melancong. Teruja sangat."
+     },
+     "wrong": [
+      [
+       "うんざり",
+       "word"
+      ],
+      [
+       "がっかり",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your bags are packed.",
+      "ja": "荷物の準備ができました。",
+      "ms": "Beg anda sudah siap."
+     }
+    },
+    {
+     "gap": [
+      "{財布|さいふ}‿が {見|み}つかって、",
+      "ほっと",
+      "しました。"
+     ],
+     "meaning": {
+      "en": "I was so relieved when my wallet turned up.",
+      "ja": "とても心配していました",
+      "ms": "Lega apabila dompet saya dijumpai."
+     },
+     "wrong": [
+      [
+       "いらいら",
+       "word"
+      ],
+      [
+       "うんざり",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Someone returns your lost wallet.",
+      "ja": "なくした財布が戻りました。",
+      "ms": "Dompet anda yang hilang dipulangkan."
+     }
+    },
+    {
+     "gap": [
+      "{1点|いってん}{差|さ}‿で {負|ま}けて、とても ",
+      "{悔|くや}しい‿",
+      "です。"
+     ],
+     "meaning": {
+      "en": "We lost by one point. It's so frustrating.",
+      "ja": "もう少しで勝てました",
+      "ms": "Kami kalah satu mata. Geram sangat."
+     },
+     "wrong": [
+      [
+       "{気楽|きらく}",
+       "word"
+      ],
+      [
+       "{爽|さわ}やか",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You lost by a single point.",
+      "ja": "一点だけの差で負けました。",
+      "ms": "Anda kalah dengan satu mata."
+     }
+    },
+    {
+     "gap": [
+      "けんか‿の {後|あと}で {会|あ}う‿のは、",
+      "{気|き}まずい‿",
+      "ね。"
+     ],
+     "meaning": {
+      "en": "It's awkward, meeting after a quarrel.",
+      "ja": "何を話せばいいかわかりません",
+      "ms": "Janggal rasanya berjumpa selepas bergaduh."
+     },
+     "wrong": [
+      [
+       "{大人|おとな}しい",
+       "word"
+      ],
+      [
+       "{愛|いと}しい",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You run into the friend you quarrelled with.",
+      "ja": "けんかした友だちに会いました。",
+      "ms": "Anda terserempak dengan kawan yang bergaduh dengan anda."
+     }
+    },
+    {
+     "gap": [
+      "{泣|な}いて いる {友|とも}だち‿を ",
+      "{慰|なぐさ}めました",
+      "。"
+     ],
+     "meaning": {
+      "en": "I comforted my friend, who was crying.",
+      "ja": "そばにいて、話を聞きました",
+      "ms": "Saya memujuk kawan saya yang menangis."
+     },
+     "wrong": [
+      [
+       "{裏切|うらぎ}りました",
+       "word"
+      ],
+      [
+       "{恨|うら}みました",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Your friend had bad news.",
+      "ja": "友だちに、悲しい知らせがありました。",
+      "ms": "Kawan anda menerima berita sedih."
+     }
+    },
+    {
+     "gap": [
+      "{電車|でんしゃ}‿が {来|こ}なくて、",
+      "いらいら",
+      "します。"
+     ],
+     "meaning": {
+      "en": "The train won't come, and it's getting on my nerves.",
+      "ja": "もう四十分待っています",
+      "ms": "Kereta api tak sampai-sampai, geram saya."
+     },
+     "wrong": [
+      [
+       "わくわく",
+       "word"
+      ],
+      [
+       "ほっと",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You're late and the train is delayed.",
+      "ja": "急いでいるのに、電車が遅れています。",
+      "ms": "Anda lewat dan kereta api tertangguh."
+     }
+    },
+    {
+     "gap": [
+      "その {映画|えいが}‿に、とても ",
+      "{感動|かんどう}",
+      "しました。"
+     ],
+     "meaning": {
+      "en": "That film moved me deeply.",
+      "ja": "涙が止まりませんでした",
+      "ms": "Filem itu sangat menyentuh hati saya."
+     },
+     "wrong": [
+      [
+       "{反省|はんせい}",
+       "word"
+      ],
+      [
+       "{自慢|じまん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Friends ask about the film.",
+      "ja": "映画がどうだったか聞かれました。",
+      "ms": "Kawan bertanya tentang filem itu."
+     }
+    },
+    {
+     "gap": [
+      "{悪|わる}い‿のは {私|わたし}‿です。",
+      "{反省|はんせい}",
+      "して います。"
+     ],
+     "meaning": {
+      "en": "It was my fault. I've thought hard about it.",
+      "ja": "自分の悪いところを考えました",
+      "ms": "Saya yang salah. Saya sudah bermuhasabah."
+     },
+     "wrong": [
+      [
+       "{自慢|じまん}",
+       "word"
+      ],
+      [
+       "{興奮|こうふん}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You go to say sorry.",
+      "ja": "友だちに謝りに行きます。",
+      "ms": "Anda pergi meminta maaf."
+     }
+    },
+    {
+     "gap": [
+      "{私|わたし}‿は いつでも、あなた‿の ",
+      "{味方|みかた}‿",
+      "ですよ。"
+     ],
+     "meaning": {
+      "en": "I'm always on your side.",
+      "ja": "いつも助けます",
+      "ms": "Saya sentiasa menyokong awak."
+     },
+     "wrong": [
+      [
+       "{敵|てき}",
+       "word"
+      ],
+      [
+       "{皮肉|ひにく}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A friend feels alone at work.",
+      "ja": "友だちが、会社で一人だと感じています。",
+      "ms": "Kawan berasa keseorangan di tempat kerja."
+     }
+    },
+    {
+     "gap": [
+      "この {店|みせ}‿は、",
+      "{雰囲気|ふんいき}‿",
+      "が いい‿ですね。"
+     ],
+     "meaning": {
+      "en": "This place has a nice atmosphere.",
+      "ja": "静かで、音楽もきれいです",
+      "ms": "Suasana kedai ini bagus."
+     },
+     "wrong": [
+      [
+       "{悪口|わるぐち}",
+       "word"
+      ],
+      [
+       "{本能|ほんのう}",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "You like the café.",
+      "ja": "喫茶店が気に入りました。",
+      "ms": "Anda suka kafe ini."
+     }
+    },
+    {
+     "gap": [
+      "{人|ひと}‿の ",
+      "{悪口|わるぐち}‿",
+      "は、{聞|き}きたく ありません。"
+     ],
+     "meaning": {
+      "en": "I don't want to hear people run others down.",
+      "ja": "相手のいないところで、悪く言います",
+      "ms": "Saya tidak mahu mendengar umpatan."
+     },
+     "wrong": [
+      [
+       "{笑顔|えがお}",
+       "word"
+      ],
+      [
+       "{願|ねが}い",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "Colleagues talk about someone who isn't there.",
+      "ja": "同僚が、いない人の話をしています。",
+      "ms": "Rakan sekerja bercakap tentang orang yang tiada."
+     }
+    },
+    {
+     "gap": [
+      "{大丈夫|だいじょうぶ}、",
+      "{焦|あせ}らないで",
+      "。{時間|じかん}‿は あります。"
+     ],
+     "meaning": {
+      "en": "It's all right, don't rush. There's time.",
+      "ja": "ゆっくりでいいです",
+      "ms": "Tak apa, jangan gopoh. Masih ada masa."
+     },
+     "wrong": [
+      [
+       "{笑|わら}わないで",
+       "word"
+      ],
+      [
+       "{望|のぞ}まないで",
+       "word"
+      ]
+     ],
+     "ctx": {
+      "en": "A child is hurrying and dropping things.",
+      "ja": "子どもが急いで、物を落としています。",
+      "ms": "Seorang budak gopoh dan menjatuhkan barang."
+     }
+    }
+   ]
+  }
+ ]
+}
