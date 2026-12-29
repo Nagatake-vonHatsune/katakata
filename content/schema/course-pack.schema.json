@@ -16,7 +16,7 @@
     "lang": { "enum": ["en", "ja"] },
     "kind": { "const": "kelas" },
     "id": { "type": "string", "pattern": "^c\\d{2}$" },
-    "chapter": { "type": "integer", "minimum": 1, "maximum": 36 },
+    "chapter": { "type": "integer", "minimum": 1, "maximum": 54 },
     "status": { "enum": ["live", "draft"] },
     "level_check": { "description": "Whether the levels were checked against the CEFR and the English Profile. Nothing on screen names a level until they are.", "enum": ["unverified_egp", "checked"] },
     "ja_review": { "$ref": "#/definitions/review" },

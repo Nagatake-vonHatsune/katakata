@@ -20,7 +20,7 @@ export function firstStepsUrl(chapter: number, c: Course = 'en'): string | null 
   const id = c === 'en' ? FIRST_STEPS[chapter] : c === 'ja' ? FIRST_STEPS_JA[chapter] : undefined;
   return id ? `${HANASHISHOU_URL}#/primer/${id}?target=${c}&from=katakata&back=${encodeURIComponent(`#/${c}/sedia/${chapter}`)}` : null;
 }
-/** The Hanashishou scene on the same subject for chapters 10 to 18 of the English and Japanese courses (elementary) and the chapters from 19 on of the English one (listed ahead of the chapters themselves): each has replies at its easiest level
+/** The Hanashishou scene on the same subject for chapters 10 to 18 of the English and Japanese courses (elementary) and the chapters from 19 on (English to 36, Japanese to 54; listed ahead of the chapters themselves): each has replies at its easiest level
  *  (band 1), which these chapters prepare for. tests/unit/course.test.ts checks them against content/concepts/hanashishou-index.json. */
 export const SCENES: Record<number, string> = {
   10: 'home-condo/new_neighbour',
@@ -50,6 +50,24 @@ export const SCENES: Record<number, string> = {
   34: 'home-condo/blocked_car',
   35: 'social/trio_road_trip',
   36: 'office/town_hall',
+  37: 'social/hotpot_market',
+  38: 'social/rooftop_fireworks',
+  39: 'office/new_joiner',
+  40: 'office/feedback_junior',
+  41: 'social/client_dinner',
+  42: 'social/trio_surprise_party',
+  43: 'social/mamak_lepak',
+  44: 'social/group_project',
+  45: 'daily-life/price_haggle',
+  46: 'daily-life/return_item',
+  47: 'social/trio_movie_night',
+  48: 'social/concert_encore',
+  49: 'health/physio_session',
+  50: 'daily-life/grab_pickup',
+  51: 'daily-life/food_allergy',
+  52: 'office/handover_notes',
+  53: 'health/blood_test',
+  54: 'social/chair_speech',
 };
 /** The link to it, with the way back to the chapter, or null. */
 export function sceneUrl(chapter: number, c: Course = 'en'): string | null {

@@ -2,7 +2,7 @@
   "lang": "ja",
   "status": "draft",
   "reader": "ja",
-  "note": "The Japanese course's chapter rules (content/ja), drafted 23 Dec 2026 under Sam's «Proceed to address the gaps» and listed for him to change. tools/course-check.mjs applies them to every Japanese string of a chapter; tools/ja-reader.mjs reads the phrases. A rule change needs Sam's approval and a fixture in ja-fixtures.json; never edit a rule to make content pass. Chapters 10 to 18 (24 Dec 2026, Sam: «Ok so the items 1-6 you are working on them right»): `verb_forms` opens the plain and joining forms of a verb one chapter at a time; a draft too, for Sam to change. On 24 Dec 2026, for the date and how-often words Sam said yes to that day: the counters 回 (chapter 8) and 日 (chapter 9, the day of the month, every reading listed).",
+  "note": "The Japanese course's chapter rules (content/ja), drafted 23 Dec 2026 under Sam's «Proceed to address the gaps» and listed for him to change. tools/course-check.mjs applies them to every Japanese string of a chapter; tools/ja-reader.mjs reads the phrases. A rule change needs Sam's approval and a fixture in ja-fixtures.json; never edit a rule to make content pass. Chapters 10 to 18 (24 Dec 2026, Sam: «Ok so the items 1-6 you are working on them right»): `verb_forms` opens the plain and joining forms of a verb one chapter at a time; a draft too, for Sam to change. On 24 Dec 2026, for the date and how-often words Sam said yes to that day: the counters 回 (chapter 8) and 日 (chapter 9, the day of the month, every reading listed). Chapters 19 to 54 (29 Dec 2026, Sam: «yes both too», after his «you may now resume everything full speed»): more `verb_forms`, `endings` and counters, each open from the chapter that teaches it and none before chapter 19; a draft too, for Sam to change. Nothing written for chapters 1 to 18 changed.",
   "standard": "Everyday polite Japanese (です, ます). Every kanji with its reading: {漢字|かんじ}. A space between phrases.",
   "names": [
     "{田中|たなか}",
@@ -233,10 +233,72 @@
         "いい"
       ],
       "what": "if"
+    },
+    {
+      "pos": [
+        "verb"
+      ],
+      "off": "ます",
+      "add": [
+        "たく",
+        "たければ",
+        "たかったら"
+      ],
+      "from": 19,
+      "what": "want to, bent on"
+    },
+    {
+      "pos": [
+        "i-adjective"
+      ],
+      "off": "い",
+      "add": [
+        "さ",
+        "かったり",
+        "すぎなければ"
+      ],
+      "from": 19,
+      "not": [
+        "いい"
+      ],
+      "what": "高さ: how high; 〜かったり"
+    },
+    {
+      "pos": [
+        "na-adjective"
+      ],
+      "off": "",
+      "add": [
+        "さ"
+      ],
+      "from": 19,
+      "what": "便利さ: how handy"
+    },
+    {
+      "pos": [
+        "i-adjective"
+      ],
+      "off": "い",
+      "add": [
+        "げ"
+      ],
+      "from": 42,
+      "not": [
+        "いい"
+      ],
+      "what": "悲しげ: with a sad look"
     }
   ],
   "suru": [
-    "ごちそうします"
+    "ごちそうします",
+    "{愛|あい}します",
+    "{訳|やく}します",
+    "{達|たっ}します",
+    "{察|さっ}します",
+    "{課|か}します",
+    "{面|めん}します",
+    "{託|たく}します",
+    "{全|まっと}うします"
   ],
   "ichidan": [
     "{起|お}きます",
@@ -254,7 +316,35 @@
     "{信|しん}じます",
     "{感|かん}じます",
     "{過|す}ぎます",
-    "{閉|と}じます"
+    "{閉|と}じます",
+    "{延|の}びます",
+    "{伸|の}びます",
+    "{生|い}きます",
+    "{煮|に}ます",
+    "{診|み}ます",
+    "{老|お}います",
+    "{滅|ほろ}びます",
+    "{飽|あ}きます",
+    "{崩|くず}れ{落|お}ちます",
+    "{言|い}い{過|す}ぎます",
+    "{試|こころ}みます",
+    "{生|い}き{延|の}びます",
+    "{観|み}ます",
+    "{力尽|ちからつ}きます",
+    "{燃|も}え{尽|つ}きます",
+    "{省|かえり}みます",
+    "{顧|かえり}みます",
+    "{強|し}います",
+    "{夢見|ゆめみ}ます",
+    "{禁|きん}じます",
+    "{生|しょう}じます",
+    "{応|おう}じます",
+    "{論|ろん}じます",
+    "{存|ぞん}じます",
+    "{通|つう}じます",
+    "{重|おも}んじます",
+    "{投|とう}じます",
+    "{演|えん}じます"
   ],
   "verb_forms": [
     {
@@ -336,6 +426,71 @@
       "form": "ba",
       "from": 18,
       "what": "〜ば"
+    },
+    {
+      "form": "noun",
+      "from": 19,
+      "what": "準備: the noun of a します verb"
+    },
+    {
+      "form": "easy",
+      "from": 19,
+      "what": "〜やすい, 〜にくい"
+    },
+    {
+      "form": "further",
+      "from": 19,
+      "what": "the passive and the can form bend on"
+    },
+    {
+      "form": "zu",
+      "from": 20,
+      "what": "〜ずに, 〜なく"
+    },
+    {
+      "form": "causative",
+      "from": 21,
+      "what": "〜せます"
+    },
+    {
+      "form": "made",
+      "from": 25,
+      "what": "〜せられます, 〜されます: made to"
+    },
+    {
+      "form": "command",
+      "from": 25,
+      "what": "〜ろ, 〜なさい"
+    },
+    {
+      "form": "tagaru",
+      "from": 25,
+      "what": "〜たがります"
+    },
+    {
+      "form": "casual",
+      "from": 25,
+      "what": "〜てる, 〜ちゃう, 〜とく, 〜なきゃ (in speech)"
+    },
+    {
+      "form": "prohibit",
+      "from": 26,
+      "what": "〜な: do not"
+    },
+    {
+      "form": "join",
+      "from": 29,
+      "what": "〜し、 〜り、 in writing"
+    },
+    {
+      "form": "zaru",
+      "from": 38,
+      "what": "〜ざるを得ません"
+    },
+    {
+      "form": "formal",
+      "from": 41,
+      "what": "〜まして"
     }
   ],
   "irregular": [
@@ -401,6 +556,16 @@
       "forms": {
         "いい": [
           "よければ"
+        ]
+      }
+    },
+    {
+      "from": 19,
+      "what": "いい, how good",
+      "forms": {
+        "いい": [
+          "よさ",
+          "よかったり"
         ]
       }
     }
@@ -597,6 +762,334 @@
       "from": 13,
       "kana": "ど",
       "odd": {}
+    },
+    "か所": {
+      "from": 19,
+      "kana": "かしょ",
+      "odd": {
+        "1": "いっかしょ",
+        "6": "ろっかしょ",
+        "8": "はっかしょ",
+        "10": "じゅっかしょ"
+      }
+    },
+    "畳": {
+      "from": 19,
+      "kana": "じょう",
+      "odd": {
+        "4": "よじょう",
+        "7": "しちじょう",
+        "9": "くじょう"
+      }
+    },
+    "パーセント": {
+      "from": 20,
+      "kana": "パーセント",
+      "odd": {
+        "1": "いちパーセント"
+      }
+    },
+    "割": {
+      "from": 20,
+      "kana": "わり",
+      "odd": {
+        "4": "よんわり",
+        "9": "きゅうわり"
+      }
+    },
+    "倍": {
+      "from": 20,
+      "kana": "ばい",
+      "odd": {}
+    },
+    "名": {
+      "from": 21,
+      "kana": "めい",
+      "odd": {}
+    },
+    "件": {
+      "from": 21,
+      "kana": "けん",
+      "odd": {
+        "1": "いっけん",
+        "6": "ろっけん",
+        "8": "はっけん",
+        "10": "じゅっけん"
+      }
+    },
+    "通": {
+      "from": 21,
+      "kana": "つう",
+      "odd": {
+        "1": "いっつう",
+        "8": "はっつう",
+        "10": "じゅっつう"
+      }
+    },
+    "部": {
+      "from": 21,
+      "kana": "ぶ",
+      "odd": {}
+    },
+    "キロ": {
+      "from": 22,
+      "kana": "キロ",
+      "odd": {
+        "1": "いちキロ",
+        "6": "ろっキロ",
+        "8": "はちキロ",
+        "10": "じゅっキロ"
+      }
+    },
+    "錠": {
+      "from": 22,
+      "kana": "じょう",
+      "odd": {}
+    },
+    "泊": {
+      "from": 23,
+      "kana": "はく",
+      "odd": {
+        "1": "いっぱく",
+        "3": "さんぱく",
+        "4": "よんはく",
+        "6": "ろっぱく",
+        "8": "はっぱく",
+        "10": "じゅっぱく"
+      }
+    },
+    "便": {
+      "from": 23,
+      "kana": "びん",
+      "odd": {}
+    },
+    "番": {
+      "from": 23,
+      "kana": "ばん",
+      "odd": {}
+    },
+    "号": {
+      "from": 23,
+      "kana": "ごう",
+      "odd": {}
+    },
+    "点": {
+      "from": 26,
+      "kana": "てん",
+      "odd": {
+        "1": "いってん",
+        "8": "はってん",
+        "10": "じゅってん"
+      }
+    },
+    "位": {
+      "from": 26,
+      "kana": "い",
+      "odd": {
+        "4": "よんい"
+      }
+    },
+    "年生": {
+      "from": 26,
+      "kana": "ねんせい",
+      "odd": {
+        "4": "よねんせい"
+      }
+    },
+    "軒": {
+      "from": 28,
+      "kana": "けん",
+      "odd": {
+        "1": "いっけん",
+        "3": "さんげん",
+        "6": "ろっけん",
+        "8": "はっけん",
+        "10": "じゅっけん"
+      }
+    },
+    "匹": {
+      "from": 28,
+      "kana": "ひき",
+      "odd": {
+        "1": "いっぴき",
+        "3": "さんびき",
+        "6": "ろっぴき",
+        "8": "はっぴき",
+        "10": "じゅっぴき"
+      }
+    },
+    "羽": {
+      "from": 28,
+      "kana": "わ",
+      "odd": {}
+    },
+    "台": {
+      "from": 28,
+      "kana": "だい",
+      "odd": {}
+    },
+    "代": {
+      "from": 25,
+      "kana": "だい",
+      "odd": {}
+    },
+    "秒": {
+      "from": 27,
+      "kana": "びょう",
+      "odd": {}
+    },
+    "世紀": {
+      "from": 31,
+      "kana": "せいき",
+      "odd": {
+        "1": "いっせいき",
+        "8": "はっせいき",
+        "10": "じゅっせいき"
+      }
+    },
+    "世帯": {
+      "from": 31,
+      "kana": "せたい",
+      "odd": {
+        "1": "いちせたい",
+        "8": "はちせたい"
+      }
+    },
+    "トン": {
+      "from": 32,
+      "kana": "トン",
+      "odd": {
+        "1": "いっトン",
+        "8": "はっトン",
+        "10": "じゅっトン"
+      }
+    },
+    "種類": {
+      "from": 32,
+      "kana": "しゅるい",
+      "odd": {
+        "1": "いっしゅるい",
+        "8": "はっしゅるい",
+        "10": "じゅっしゅるい"
+      }
+    },
+    "条": {
+      "from": 34,
+      "kana": "じょう",
+      "odd": {}
+    },
+    "グラム": {
+      "from": 37,
+      "kana": "グラム",
+      "odd": {}
+    },
+    "人前": {
+      "from": 37,
+      "kana": "にんまえ",
+      "odd": {
+        "4": "よにんまえ"
+      }
+    },
+    "メートル": {
+      "from": 38,
+      "kana": "メートル",
+      "odd": {}
+    },
+    "センチ": {
+      "from": 38,
+      "kana": "センチ",
+      "odd": {
+        "1": "いっセンチ",
+        "8": "はっセンチ",
+        "10": "じゅっセンチ"
+      }
+    },
+    "ミリ": {
+      "from": 38,
+      "kana": "ミリ",
+      "odd": {}
+    },
+    "冊": {
+      "from": 47,
+      "kana": "さつ",
+      "odd": {
+        "1": "いっさつ",
+        "8": "はっさつ",
+        "10": "じゅっさつ"
+      }
+    },
+    "章": {
+      "from": 47,
+      "kana": "しょう",
+      "odd": {
+        "1": "いっしょう",
+        "8": "はっしょう",
+        "10": "じゅっしょう"
+      }
+    },
+    "巻": {
+      "from": 47,
+      "kana": "かん",
+      "odd": {
+        "1": "いっかん",
+        "6": "ろっかん",
+        "8": "はっかん",
+        "10": "じゅっかん"
+      }
+    },
+    "対": {
+      "from": 49,
+      "kana": "たい",
+      "odd": {}
+    },
+    "頭": {
+      "from": 51,
+      "kana": "とう",
+      "odd": {
+        "1": "いっとう",
+        "8": "はっとう",
+        "10": "じゅっとう"
+      }
+    },
+    "億": {
+      "from": 45,
+      "kana": "おく",
+      "odd": {
+        "10": "じゅうおく"
+      }
+    },
+    "ドル": {
+      "from": 45,
+      "kana": "ドル",
+      "odd": {}
+    },
+    "社": {
+      "from": 45,
+      "kana": "しゃ",
+      "odd": {
+        "1": "いっしゃ",
+        "8": "はっしゃ",
+        "10": "じゅっしゃ"
+      }
+    },
+    "字": {
+      "from": 54,
+      "kana": "じ",
+      "odd": {
+        "4": "よじ"
+      }
+    },
+    "歩": {
+      "from": 49,
+      "kana": "ほ",
+      "odd": {
+        "1": "いっぽ",
+        "3": "さんぽ",
+        "4": "よんほ",
+        "6": "ろっぽ",
+        "8": "はっぽ",
+        "10": "じゅっぽ"
+      }
     }
   },
   "structures": [
