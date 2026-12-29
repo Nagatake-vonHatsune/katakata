@@ -1,0 +1,319 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 27,
+  "title": {
+    "text": "Is your account safe? Five questions",
+    "meaning": {
+      "ja": "あなたのアカウントは安全ですか。5つの質問",
+      "ms": "Adakah akaun anda selamat? Lima soalan"
+    }
+  },
+  "setting": {
+    "en": "From the help page of a phone company.",
+    "ja": "携帯電話会社のヘルプページからです。",
+    "ms": "Daripada halaman bantuan sebuah syarikat telefon."
+  },
+  "patterns": [
+    "en-c27-f01",
+    "en-c27-f02",
+    "en-c27-f03",
+    "en-c27-f04",
+    "en-c27-f05"
+  ],
+  "pools": {
+    "many": [
+      {
+        "text": "20",
+        "meaning": {
+          "ja": "20",
+          "ms": "20"
+        }
+      },
+      {
+        "text": "40",
+        "meaning": {
+          "ja": "40",
+          "ms": "40"
+        }
+      },
+      {
+        "text": "60",
+        "meaning": {
+          "ja": "60",
+          "ms": "60"
+        }
+      }
+    ],
+    "bad": [
+      {
+        "text": "your birthday",
+        "meaning": {
+          "ja": "誕生日",
+          "ms": "tarikh lahir anda"
+        }
+      },
+      {
+        "text": "your pet's name",
+        "meaning": {
+          "ja": "ペットの名前",
+          "ms": "nama haiwan peliharaan anda"
+        }
+      },
+      {
+        "text": "your own name",
+        "meaning": {
+          "ja": "自分の名前",
+          "ms": "nama anda sendiri"
+        }
+      }
+    ],
+    "week": [
+      {
+        "text": "Sunday",
+        "meaning": {
+          "ja": "日曜日",
+          "ms": "Ahad"
+        }
+      },
+      {
+        "text": "Monday",
+        "meaning": {
+          "ja": "月曜日",
+          "ms": "Isnin"
+        }
+      },
+      {
+        "text": "Friday",
+        "meaning": {
+          "ja": "金曜日",
+          "ms": "Jumaat"
+        }
+      }
+    ],
+    "place": [
+      {
+        "text": "a train",
+        "meaning": {
+          "ja": "電車",
+          "ms": "tren"
+        }
+      },
+      {
+        "text": "an airport",
+        "meaning": {
+          "ja": "空港",
+          "ms": "lapangan terbang"
+        }
+      },
+      {
+        "text": "a hotel",
+        "meaning": {
+          "ja": "ホテル",
+          "ms": "hotel"
+        }
+      }
+    ],
+    "min": [
+      {
+        "text": "ten",
+        "meaning": {
+          "ja": "10分",
+          "ms": "sepuluh"
+        }
+      },
+      {
+        "text": "fifteen",
+        "meaning": {
+          "ja": "15分",
+          "ms": "lima belas"
+        }
+      },
+      {
+        "text": "thirty",
+        "meaning": {
+          "ja": "30分",
+          "ms": "tiga puluh"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Every day, more than {many} of our customers find out that their account has been hacked. Most of them say the same thing: “I didn't know what to do.” Answer these five questions before it happens to you.",
+      "meaning": {
+        "ja": "毎日{many}人以上のお客様が、アカウントの乗っ取りに気づいています。ほとんどの方が「どうすればいいか分からなかった」とおっしゃいます。自分の身に起こる前に、この5つの質問に答えてください。",
+        "ms": "Setiap hari, lebih {many} orang pelanggan kami mendapati akaun mereka telah digodam. Kebanyakannya berkata, “Saya tidak tahu apa yang patut dibuat.” Jawab lima soalan ini sebelum ia berlaku kepada anda."
+      }
+    },
+    {
+      "text": "One: Is your password too simple? People using passwords such as 1234 or {bad} are the easiest to hack. Two: Do you use the same password for every website? If one is stolen, all your doors are open. Write them down on paper if you must, but don't put the paper on your monitor.",
+      "meaning": {
+        "ja": "1：パスワードが簡単すぎませんか。1234や{bad}のようなパスワードを使っている人が、一番乗っ取られやすいのです。2：どのサイトでも同じものを使っていませんか。一つ盗まれれば、全部の扉が開いてしまいます。紙に書いてもかまいませんが、モニターに貼らないでください。",
+        "ms": "Satu: Adakah kata laluan anda terlalu mudah? Orang yang menggunakan kata laluan seperti 1234 atau {bad} paling mudah digodam. Dua: Adakah anda menggunakan kata laluan yang sama di semua laman web? Kalau satu dicuri, semua pintu anda terbuka. Tulis di atas kertas kalau perlu, tetapi jangan letak kertas itu pada monitor."
+      }
+    },
+    {
+      "text": "Three: Do you know how to back up your photos? A backup can be made automatically every {week}, while you are sleeping. Four: Do you connect to public networks? When using the internet in {place}, don't log in to your bank. You never know who is sitting next to you, or what is on their screen.",
+      "meaning": {
+        "ja": "3：写真のバックアップの取り方を知っていますか。毎週{week}、寝ている間に自動で取ることもできます。4：公共のネットワークに接続していませんか。{place}でネットを使う時は、銀行にログインしないでください。隣にだれが座り、画面に何が映っているか分かりません。",
+        "ms": "Tiga: Tahukah anda cara membuat salinan sandaran gambar? Ia boleh dibuat secara automatik setiap {week} semasa anda tidur. Empat: Adakah anda menyambung ke rangkaian awam? Semasa menggunakan internet di {place}, jangan log masuk ke bank anda. Anda tidak tahu siapa yang duduk di sebelah anda, atau apa yang ada pada skrinnya."
+      }
+    },
+    {
+      "text": "Five: Is your software outdated? While it is being updated, you can't use your device for about {min} minutes. That is a good time to have a cup of tea.",
+      "meaning": {
+        "ja": "5：ソフトが古くなっていませんか。更新中の{min}分ほどは、端末が使えません。お茶を一杯飲むのにちょうどいい時間です。",
+        "ms": "Lima: Adakah perisian anda sudah lama? Semasa ia dikemas kini, anda tidak dapat menggunakan peranti selama kira-kira {min} minit. Itu masa yang baik untuk minum secawan teh."
+      }
+    },
+    {
+      "text": "Finally, remember that we will never ask for your password via email or phone. If anyone does, press the red button and block the number.",
+      "meaning": {
+        "ja": "最後に、当社がメールや電話でパスワードを伺うことは決してありません。聞かれたら、赤いボタンを押して、その番号をブロックしてください。",
+        "ms": "Akhir sekali, ingat bahawa kami tidak akan meminta kata laluan anda melalui e-mel atau telefon. Kalau ada yang meminta, tekan butang merah dan sekat nombor itu."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "many",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many customers have this problem every day?",
+          "ja": "毎日何人以上のお客様にこの問題が起きますか。",
+          "ms": "Berapa ramai pelanggan menghadapi masalah ini setiap hari?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "bad",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Apart from 1234, what is a bad password?",
+          "ja": "1234のほかに、どんなパスワードがよくないですか。",
+          "ms": "Selain 1234, apakah kata laluan yang tidak baik?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "week",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When can the backup be made?",
+          "ja": "バックアップはいつ取れますか。",
+          "ms": "Bilakah salinan sandaran boleh dibuat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "place",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where shouldn't you log in to your bank?",
+          "ja": "どこで銀行にログインしてはいけませんか。",
+          "ms": "Di manakah anda tidak patut log masuk ke bank?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "min",
+      "q": {
+        "text": "An update takes about {min} minutes.",
+        "meaning": {
+          "en": "You can't use the device for about {min} minutes.",
+          "ja": "更新には約{min}分かかります。",
+          "ms": "Kemas kini mengambil masa kira-kira {min} minit."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Somebody phones and asks for your password. What should you do?",
+          "ja": "電話でパスワードを聞かれたら、どうするべきですか。",
+          "ms": "Seseorang menelefon dan meminta kata laluan anda. Apakah yang patut dibuat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Block the number.",
+          "meaning": {
+            "en": "The company never asks for it.",
+            "ja": "番号をブロックする。",
+            "ms": "Sekat nombor itu."
+          }
+        },
+        {
+          "text": "Send it via email.",
+          "meaning": {
+            "en": "Never send it.",
+            "ja": "メールで送る。",
+            "ms": "Hantar melalui e-mel."
+          }
+        },
+        {
+          "text": "Change your phone.",
+          "meaning": {
+            "en": "The page doesn't say so.",
+            "ja": "携帯を替える。",
+            "ms": "Tukar telefon."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is it bad to use one password everywhere?",
+          "ja": "どこでも同じパスワードを使うのは、なぜよくないですか。",
+          "ms": "Mengapakah tidak baik menggunakan satu kata laluan di semua tempat?"
+        }
+      },
+      "options": [
+        {
+          "text": "It is hard to remember.",
+          "meaning": {
+            "en": "It is easy, and that is the problem.",
+            "ja": "覚えにくいから。",
+            "ms": "Susah diingat."
+          }
+        },
+        {
+          "text": "It makes your phone slow.",
+          "meaning": {
+            "en": "The page doesn't say so.",
+            "ja": "携帯が遅くなるから。",
+            "ms": "Telefon menjadi perlahan."
+          }
+        },
+        {
+          "text": "One thief can open everything.",
+          "meaning": {
+            "en": "“All your doors are open.”",
+            "ja": "一人の泥棒が全部開けられるから。",
+            "ms": "Seorang pencuri boleh membuka semuanya."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

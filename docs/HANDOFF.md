@@ -415,6 +415,12 @@ Sam, 29 Dec 2026: «you may now resume everything full speed with my authorisati
   despite (23); I wish, -ing as the subject, worth and no point, would rather, whatever (24). Malay: agar, rupa-rupanya, melebihi (20); menyuruh / meminta, selain, dengan
   cara, ketika, selewat-lewatnya (21); jangan sampai, ke-…-an that happens to you, seolah-olah, sekurang-kurangnya (22); bahawa and sama ada, ter- for bad luck, belum
   sempat, andainya (23); walau apa pun, baik … mahupun, berbanding, kalaulah (24). `en.json` has no gate for the new English grammar; Japanese and Malay are drafts.
+- **Chapters 25 to 28** (`c25` to `c28`): 25 family and relationships, 26 school and ambitions, 27 phones and the internet, 28 neighbours. New English grammar: used to and would,
+  who / which with commas, each other, as if (25); be allowed to and be made to, in order to, What I like is …, far / slightly / twice as, manage to (26); is being done and
+  has been done, how to / what to / whether to, people using …, while / before + -ing, as well as, stop … from (27); told not to, suggest and recommend, question tags,
+  put up with and keep an eye on (28). Malay: saling, seakan-akan, mirip, meN- -i for feelings (25); bukannya … tetapi, tidak … melainkan, demi, ialah and adalah (26);
+  telah di-, digunakan untuk, membolehkan, kononnya, two-word verbs (27); diminta, hendaklah, beramai-ramai, sesama (28).
+- **One sheet row, two meanings:** an English row's meaning may hold two parts with «; » between them, and a card may show the one part that its chapter uses («look up», «cover»).
 - **An older sheet row without an affix tag or root** gets both when a chapter takes the word (`ms_batch.py`): the checks need them.
 
 ## Updates: never half there (24 Dec 2026, a pull request)

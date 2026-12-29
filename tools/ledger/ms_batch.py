@@ -57,7 +57,8 @@ def plan(a):
             continue
         lid = f'L-{l:04d}'
         l += 1
-        same = [x[0] for x in ledger.values() if x[1].strip().lower() == c['term'].lower() and x[15] != 'Retired']
+        # A title with a capital is another word («Datuk» the title, «datuk» a grandfather).
+        same = [x[0] for x in ledger.values() if x[1].strip().lower() == c['term'].lower() and x[15] != 'Retired' and not (x[4] == 'title' and x[1].strip() != c['term'])]
         assert not same, f'{c["term"]} already has {same}'
         out['Ledger'].append([lid, c['term'], c['gloss_en'], c['gloss_ja'], c['pos'], c['affix_tag'], info.get('root', ''), 'Not yet checked', '', c['id'], f'Ch{a.chapter}', '', '', '',
                               f'Kata-Kata chapter {a.chapter} (Stage 3)', 'Draft', 'KD4 check', asked(a.chapter)[1], a.date, WHO])
