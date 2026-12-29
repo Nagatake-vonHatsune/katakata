@@ -92,7 +92,8 @@ describe('bacaan build', () => {
           if (q.kind === 'truefalse') return expect([0, 1]).toContain(q.answer);
           expect(q.answer).toBeGreaterThanOrEqual(0);
           expect(new Set(q.options.map((o) => o.ms)).size, `c${p.chapter}`).toBe(q.options.length);
-          if (q.kind === 'pick') expect(text, `c${p.chapter}`).toContain(q.options[q.answer].ms);
+          // The text gives a value a capital where it opens a sentence.
+          if (q.kind === 'pick') expect(text.toLowerCase(), `c${p.chapter}`).toContain(q.options[q.answer].ms.toLowerCase());
         });
       }
   });

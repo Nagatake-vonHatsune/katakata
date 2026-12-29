@@ -1,0 +1,2353 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c23",
+  "chapter": 23,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "By the time we got to the gate",
+    "ja": "搭乗口に着いた時には",
+    "ms": "Apabila kami sampai di pintu"
+  },
+  "can": {
+    "en": "Tell the story of a trip that went wrong, report what people said, and make a claim.",
+    "ja": "うまくいかなかった旅の話をし、人の言ったことを伝え、補償を請求することができます。",
+    "ms": "Menceritakan perjalanan yang bermasalah, menyampaikan kata-kata orang, dan membuat tuntutan."
+  },
+  "cards": [
+    {
+      "id": "en-c23-001",
+      "text": "passenger",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person in a plane, a bus or a taxi. Not the driver.",
+        "ja": "乗客",
+        "ms": "penumpang"
+      },
+      "near": [
+        "crew"
+      ]
+    },
+    {
+      "id": "en-c23-002",
+      "text": "crew",
+      "pos": "noun",
+      "meaning": {
+        "en": "The team working on a show, ship or plane.",
+        "ja": "スタッフ、クルー。",
+        "ms": "anak kapal"
+      },
+      "near": [
+        "passenger"
+      ]
+    },
+    {
+      "id": "en-c23-003",
+      "text": "airline",
+      "pos": "noun",
+      "meaning": {
+        "en": "A company with planes.",
+        "ja": "航空会社",
+        "ms": "syarikat penerbangan"
+      }
+    },
+    {
+      "id": "en-c23-004",
+      "text": "departure",
+      "pos": "noun",
+      "meaning": {
+        "en": "The time a bus, train or plane leaves.",
+        "ja": "出発（便）。",
+        "ms": "pelepasan"
+      },
+      "near": [
+        "arrival",
+        "landing"
+      ]
+    },
+    {
+      "id": "en-c23-005",
+      "text": "arrival",
+      "pos": "noun",
+      "meaning": {
+        "en": "When a plane or a train comes in.",
+        "ja": "到着",
+        "ms": "ketibaan"
+      },
+      "near": [
+        "departure",
+        "landing"
+      ]
+    },
+    {
+      "id": "en-c23-006",
+      "text": "boarding pass",
+      "pos": "noun",
+      "meaning": {
+        "en": "The paper with your seat number. You show it at the gate.",
+        "ja": "搭乗券",
+        "ms": "pas masuk"
+      }
+    },
+    {
+      "id": "en-c23-007",
+      "text": "gate",
+      "pos": "noun",
+      "meaning": {
+        "en": "The door at the airport for your flight.",
+        "ja": "搭乗口・門",
+        "ms": "pintu, pagar"
+      }
+    },
+    {
+      "id": "en-c23-008",
+      "text": "luggage",
+      "pos": "noun",
+      "meaning": {
+        "en": "All the bags for your trip.",
+        "ja": "荷物",
+        "ms": "bagasi"
+      },
+      "note": {
+        "en": "No “a” and no -s: “a lot of luggage”, “one piece of luggage”.",
+        "ja": "数えられません：a lot of luggage、one piece of luggage と言います。",
+        "ms": "Tidak boleh dibilang: “a lot of luggage”."
+      },
+      "near": [
+        "suitcase"
+      ]
+    },
+    {
+      "id": "en-c23-009",
+      "text": "suitcase",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big bag for clothes, often with wheels.",
+        "ja": "スーツケース",
+        "ms": "beg pakaian"
+      },
+      "near": [
+        "luggage"
+      ]
+    },
+    {
+      "id": "en-c23-010",
+      "text": "destination",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place where you are going.",
+        "ja": "目的地",
+        "ms": "destinasi"
+      },
+      "near": [
+        "journey",
+        "route",
+        "tour"
+      ]
+    },
+    {
+      "id": "en-c23-011",
+      "text": "journey",
+      "pos": "noun",
+      "meaning": {
+        "en": "Going from one place to another.",
+        "ja": "旅・道のり",
+        "ms": "perjalanan"
+      },
+      "near": [
+        "route",
+        "tour",
+        "destination"
+      ]
+    },
+    {
+      "id": "en-c23-012",
+      "text": "route",
+      "pos": "noun",
+      "meaning": {
+        "en": "The way from one place to another.",
+        "ja": "経路・ルート",
+        "ms": "laluan"
+      },
+      "near": [
+        "journey",
+        "tour",
+        "destination"
+      ]
+    },
+    {
+      "id": "en-c23-013",
+      "text": "customs",
+      "pos": "noun",
+      "meaning": {
+        "en": "At the airport, they may open your bags here.",
+        "ja": "税関",
+        "ms": "kastam"
+      },
+      "near": [
+        "immigration",
+        "border"
+      ]
+    },
+    {
+      "id": "en-c23-014",
+      "text": "immigration",
+      "pos": "noun",
+      "meaning": {
+        "en": "At the airport, they look at your passport here.",
+        "ja": "入国審査",
+        "ms": "imigresen"
+      },
+      "near": [
+        "customs",
+        "border"
+      ]
+    },
+    {
+      "id": "en-c23-015",
+      "text": "passport",
+      "pos": "noun",
+      "meaning": {
+        "en": "An official document that shows who you are when you travel.",
+        "ja": "パスポート",
+        "ms": "pasport"
+      }
+    },
+    {
+      "id": "en-c23-016",
+      "text": "border",
+      "pos": "noun",
+      "meaning": {
+        "en": "The line between two countries.",
+        "ja": "国境",
+        "ms": "sempadan"
+      },
+      "near": [
+        "customs",
+        "immigration",
+        "coast",
+        "harbour"
+      ]
+    },
+    {
+      "id": "en-c23-017",
+      "text": "boat",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small ship.",
+        "ja": "ボート・小船",
+        "ms": "bot, perahu"
+      },
+      "near": [
+        "ferry"
+      ]
+    },
+    {
+      "id": "en-c23-018",
+      "text": "transit",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you change planes on the way.",
+        "ja": "乗り継ぎ",
+        "ms": "transit"
+      }
+    },
+    {
+      "id": "en-c23-019",
+      "text": "aisle",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place in the middle of a plane where you walk.",
+        "ja": "通路",
+        "ms": "lorong (kapal terbang)"
+      },
+      "note": {
+        "en": "The s is silent: ‹ail›.",
+        "ja": "s は読みません：‹アイル›。",
+        "ms": "Huruf s senyap: ‹ail›."
+      }
+    },
+    {
+      "id": "en-c23-020",
+      "text": "landing",
+      "pos": "noun",
+      "meaning": {
+        "en": "When a plane comes down to the ground.",
+        "ja": "着陸",
+        "ms": "pendaratan"
+      },
+      "near": [
+        "departure",
+        "arrival"
+      ]
+    },
+    {
+      "id": "en-c23-021",
+      "text": "compensation",
+      "pos": "noun",
+      "meaning": {
+        "en": "Money that a company gives you because of its mistake.",
+        "ja": "補償（金）",
+        "ms": "pampasan"
+      },
+      "near": [
+        "claim"
+      ]
+    },
+    {
+      "id": "en-c23-022",
+      "text": "claim",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you ask a company for money that it should pay you. Also a verb.",
+        "ja": "請求・申請",
+        "ms": "tuntutan"
+      },
+      "forms": [
+        "claims",
+        "claimed",
+        "claiming"
+      ],
+      "near": [
+        "compensation"
+      ]
+    },
+    {
+      "id": "en-c23-023",
+      "text": "hostel",
+      "pos": "noun",
+      "meaning": {
+        "en": "A cheap place to sleep, with many beds in one room.",
+        "ja": "ホステル",
+        "ms": "asrama, hostel"
+      },
+      "near": [
+        "accommodation",
+        "reception"
+      ]
+    },
+    {
+      "id": "en-c23-024",
+      "text": "accommodation",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place to stay, such as a hotel.",
+        "ja": "宿泊施設",
+        "ms": "penginapan"
+      },
+      "near": [
+        "hostel",
+        "reception"
+      ]
+    },
+    {
+      "id": "en-c23-025",
+      "text": "reception",
+      "pos": "noun",
+      "meaning": {
+        "en": "The desk near the door of a hotel or an office.",
+        "ja": "受付・フロント",
+        "ms": "kaunter penyambut tetamu"
+      },
+      "near": [
+        "hostel",
+        "accommodation"
+      ]
+    },
+    {
+      "id": "en-c23-026",
+      "text": "guide",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who shows you around. Also a book.",
+        "ja": "ガイド",
+        "ms": "pemandu (pelancong)"
+      }
+    },
+    {
+      "id": "en-c23-027",
+      "text": "tour",
+      "pos": "noun",
+      "meaning": {
+        "en": "A trip to see many places, with a plan.",
+        "ja": "ツアー・見学",
+        "ms": "lawatan"
+      },
+      "near": [
+        "journey",
+        "route",
+        "destination"
+      ]
+    },
+    {
+      "id": "en-c23-028",
+      "text": "sight",
+      "pos": "noun",
+      "meaning": {
+        "en": "A famous place that visitors want to see.",
+        "ja": "名所",
+        "ms": "tempat menarik"
+      }
+    },
+    {
+      "id": "en-c23-029",
+      "text": "souvenir",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thing that you buy to remember a trip.",
+        "ja": "お土産・記念品",
+        "ms": "cenderamata"
+      }
+    },
+    {
+      "id": "en-c23-030",
+      "text": "statue",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person or an animal made of stone.",
+        "ja": "像",
+        "ms": "patung"
+      }
+    },
+    {
+      "id": "en-c23-031",
+      "text": "museum",
+      "pos": "noun",
+      "meaning": {
+        "en": "A place where you look at old or beautiful things.",
+        "ja": "博物館",
+        "ms": "muzium"
+      }
+    },
+    {
+      "id": "en-c23-032",
+      "text": "temple",
+      "pos": "noun",
+      "meaning": {
+        "en": "People go there to pray. There are many in Kyoto.",
+        "ja": "寺・寺院",
+        "ms": "kuil, tokong"
+      }
+    },
+    {
+      "id": "en-c23-033",
+      "text": "scenery",
+      "pos": "noun",
+      "meaning": {
+        "en": "The mountains, trees and sea around you.",
+        "ja": "景色",
+        "ms": "pemandangan"
+      }
+    },
+    {
+      "id": "en-c23-034",
+      "text": "coast",
+      "pos": "noun",
+      "meaning": {
+        "en": "The land next to the sea.",
+        "ja": "海岸",
+        "ms": "pantai, pesisir"
+      },
+      "near": [
+        "harbour",
+        "border"
+      ]
+    },
+    {
+      "id": "en-c23-035",
+      "text": "harbour",
+      "pos": "noun",
+      "meaning": {
+        "en": "A safe place for ships.",
+        "ja": "港",
+        "ms": "pelabuhan"
+      },
+      "near": [
+        "coast",
+        "border"
+      ]
+    },
+    {
+      "id": "en-c23-036",
+      "text": "ferry",
+      "pos": "noun",
+      "meaning": {
+        "en": "A ship that takes people and cars over the water.",
+        "ja": "フェリー",
+        "ms": "feri"
+      },
+      "near": [
+        "boat"
+      ]
+    },
+    {
+      "id": "en-c23-037",
+      "text": "wave",
+      "pos": "noun",
+      "meaning": {
+        "en": "To move your hand to say hello or to get attention.",
+        "ja": "手を振る",
+        "ms": "ombak; melambai"
+      },
+      "forms": [
+        "waves",
+        "waved",
+        "waving"
+      ]
+    },
+    {
+      "id": "en-c23-038",
+      "text": "sand",
+      "pos": "noun",
+      "meaning": {
+        "en": "There is a lot of it on a beach.",
+        "ja": "砂",
+        "ms": "pasir"
+      }
+    },
+    {
+      "id": "en-c23-039",
+      "text": "desert",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very dry place with almost no plants.",
+        "ja": "砂漠",
+        "ms": "gurun"
+      },
+      "near": [
+        "forest"
+      ]
+    },
+    {
+      "id": "en-c23-040",
+      "text": "forest",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big place with many trees.",
+        "ja": "森",
+        "ms": "hutan"
+      },
+      "near": [
+        "desert"
+      ]
+    },
+    {
+      "id": "en-c23-041",
+      "text": "snow",
+      "pos": "noun",
+      "meaning": {
+        "en": "It's white and cold, and it falls from the sky in Hokkaido.",
+        "ja": "雪",
+        "ms": "salji"
+      }
+    },
+    {
+      "id": "en-c23-042",
+      "text": "waterfall",
+      "pos": "noun",
+      "meaning": {
+        "en": "A river that falls down from a high place.",
+        "ja": "滝",
+        "ms": "air terjun"
+      },
+      "near": [
+        "hill",
+        "lake"
+      ]
+    },
+    {
+      "id": "en-c23-043",
+      "text": "hill",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small mountain.",
+        "ja": "丘",
+        "ms": "bukit"
+      },
+      "near": [
+        "lake",
+        "waterfall"
+      ]
+    },
+    {
+      "id": "en-c23-044",
+      "text": "lake",
+      "pos": "noun",
+      "meaning": {
+        "en": "Water with land all around it.",
+        "ja": "湖",
+        "ms": "tasik"
+      },
+      "near": [
+        "hill",
+        "waterfall"
+      ]
+    },
+    {
+      "id": "en-c23-045",
+      "text": "path",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small way for walking.",
+        "ja": "小道",
+        "ms": "lorong kecil"
+      }
+    },
+    {
+      "id": "en-c23-046",
+      "text": "sky",
+      "pos": "noun",
+      "meaning": {
+        "en": "You see it when you look up outside.",
+        "ja": "空",
+        "ms": "langit"
+      }
+    },
+    {
+      "id": "en-c23-047",
+      "text": "star",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small light in the sky at night. Also a famous person.",
+        "ja": "星；スター",
+        "ms": "bintang"
+      }
+    },
+    {
+      "id": "en-c23-048",
+      "text": "adventure",
+      "pos": "noun",
+      "meaning": {
+        "en": "A trip where exciting things happen.",
+        "ja": "冒険",
+        "ms": "pengembaraan"
+      }
+    },
+    {
+      "id": "en-c23-049",
+      "text": "currency",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money of a country.",
+        "ja": "通貨",
+        "ms": "mata wang"
+      },
+      "near": [
+        "fare"
+      ]
+    },
+    {
+      "id": "en-c23-050",
+      "text": "jet lag",
+      "pos": "noun",
+      "meaning": {
+        "en": "You are tired because the time is different here.",
+        "ja": "時差ぼけ",
+        "ms": "letih akibat beza waktu"
+      }
+    },
+    {
+      "id": "en-c23-051",
+      "text": "thief",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who steals.",
+        "ja": "泥棒",
+        "ms": "pencuri"
+      },
+      "near": [
+        "witness",
+        "rob"
+      ]
+    },
+    {
+      "id": "en-c23-052",
+      "text": "hadn't",
+      "pos": "verb",
+      "meaning": {
+        "en": "had not: the short form.",
+        "ja": "had not の短縮形",
+        "ms": "had not (bentuk pendek)"
+      }
+    },
+    {
+      "id": "en-c23-053",
+      "text": "witness",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who saw what happened.",
+        "ja": "目撃者",
+        "ms": "saksi"
+      },
+      "near": [
+        "thief"
+      ]
+    },
+    {
+      "id": "en-c23-054",
+      "text": "vehicle",
+      "pos": "noun",
+      "meaning": {
+        "en": "A car, a bus, a van and so on.",
+        "ja": "車両・乗り物",
+        "ms": "kenderaan"
+      },
+      "near": [
+        "coach"
+      ]
+    },
+    {
+      "id": "en-c23-055",
+      "text": "tyre",
+      "pos": "noun",
+      "meaning": {
+        "en": "A car has four, and they are black.",
+        "ja": "タイヤ",
+        "ms": "tayar"
+      }
+    },
+    {
+      "id": "en-c23-056",
+      "text": "engine",
+      "pos": "noun",
+      "meaning": {
+        "en": "The part of a car or plane that makes it go.",
+        "ja": "エンジン",
+        "ms": "enjin"
+      },
+      "near": [
+        "fuel",
+        "petrol"
+      ]
+    },
+    {
+      "id": "en-c23-057",
+      "text": "fuel",
+      "pos": "noun",
+      "meaning": {
+        "en": "What a car or a plane needs so that it can go, such as petrol.",
+        "ja": "燃料",
+        "ms": "bahan api"
+      },
+      "near": [
+        "petrol",
+        "engine"
+      ]
+    },
+    {
+      "id": "en-c23-058",
+      "text": "petrol",
+      "pos": "noun",
+      "meaning": {
+        "en": "You put it in your car.",
+        "ja": "ガソリン",
+        "ms": "petrol"
+      },
+      "near": [
+        "fuel",
+        "engine"
+      ]
+    },
+    {
+      "id": "en-c23-059",
+      "text": "breakdown",
+      "pos": "noun",
+      "meaning": {
+        "en": "When a car stops because something is broken.",
+        "ja": "故障",
+        "ms": "kerosakan (kereta)"
+      },
+      "near": [
+        "break down"
+      ]
+    },
+    {
+      "id": "en-c23-060",
+      "text": "coach",
+      "pos": "noun",
+      "meaning": {
+        "en": "A comfortable bus for long trips.",
+        "ja": "長距離バス・観光バス",
+        "ms": "bas persiaran"
+      },
+      "near": [
+        "vehicle"
+      ]
+    },
+    {
+      "id": "en-c23-061",
+      "text": "platform",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wait here for your train.",
+        "ja": "（駅の）ホーム",
+        "ms": "platform"
+      }
+    },
+    {
+      "id": "en-c23-062",
+      "text": "timetable",
+      "pos": "noun",
+      "meaning": {
+        "en": "The list of times for buses and trains.",
+        "ja": "時刻表",
+        "ms": "jadual waktu"
+      }
+    },
+    {
+      "id": "en-c23-063",
+      "text": "fare",
+      "pos": "noun",
+      "meaning": {
+        "en": "The money for a bus, a train or a taxi.",
+        "ja": "運賃",
+        "ms": "tambang"
+      },
+      "near": [
+        "currency"
+      ]
+    },
+    {
+      "id": "en-c23-064",
+      "text": "speed",
+      "pos": "noun",
+      "meaning": {
+        "en": "How fast something goes.",
+        "ja": "速さ・速度",
+        "ms": "kelajuan"
+      }
+    },
+    {
+      "id": "en-c23-065",
+      "text": "front",
+      "pos": "noun",
+      "meaning": {
+        "en": "The side that you see first.",
+        "ja": "前・正面",
+        "ms": "hadapan"
+      }
+    },
+    {
+      "id": "en-c23-066",
+      "text": "middle",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place that is as far from one side as from the other.",
+        "ja": "真ん中",
+        "ms": "tengah"
+      }
+    },
+    {
+      "id": "en-c23-067",
+      "text": "north",
+      "pos": "noun",
+      "meaning": {
+        "en": "Up on a map. Hat Yai is in this direction from Penang.",
+        "ja": "北",
+        "ms": "utara"
+      },
+      "near": [
+        "south",
+        "east",
+        "west"
+      ]
+    },
+    {
+      "id": "en-c23-068",
+      "text": "south",
+      "pos": "noun",
+      "meaning": {
+        "en": "Down on a map. Johor is there.",
+        "ja": "南",
+        "ms": "selatan"
+      },
+      "near": [
+        "north",
+        "east",
+        "west"
+      ]
+    },
+    {
+      "id": "en-c23-069",
+      "text": "east",
+      "pos": "noun",
+      "meaning": {
+        "en": "The sun comes up there.",
+        "ja": "東",
+        "ms": "timur"
+      },
+      "near": [
+        "north",
+        "south",
+        "west"
+      ]
+    },
+    {
+      "id": "en-c23-070",
+      "text": "west",
+      "pos": "noun",
+      "meaning": {
+        "en": "The sun goes down there.",
+        "ja": "西",
+        "ms": "barat"
+      },
+      "near": [
+        "north",
+        "south",
+        "east"
+      ]
+    },
+    {
+      "id": "en-c23-071",
+      "text": "board",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get on a plane or a ship.",
+        "ja": "搭乗する",
+        "ms": "menaiki (kapal terbang)"
+      }
+    },
+    {
+      "id": "en-c23-072",
+      "text": "land",
+      "pos": "verb",
+      "meaning": {
+        "en": "(Of an idea or joke) to be understood and have an effect.",
+        "ja": "（考えなどが）伝わる、響く。",
+        "ms": "mendarat; tanah"
+      },
+      "forms": [
+        "lands",
+        "landed"
+      ]
+    },
+    {
+      "id": "en-c23-073",
+      "text": "take off",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave the ground, like a plane. Also: to remove your shoes.",
+        "ja": "離陸する；脱ぐ",
+        "ms": "berlepas; menanggalkan"
+      },
+      "forms": [
+        "takes off",
+        "taking off",
+        "took off",
+        "taken off"
+      ],
+      "near": [
+        "depart",
+        "set off"
+      ]
+    },
+    {
+      "id": "en-c23-074",
+      "text": "depart",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave. You see it on signs at the airport.",
+        "ja": "出発する",
+        "ms": "berlepas, bertolak"
+      },
+      "near": [
+        "set off",
+        "take off"
+      ]
+    },
+    {
+      "id": "en-c23-075",
+      "text": "check in",
+      "pos": "verb",
+      "meaning": {
+        "en": "To show your ticket or your name when you arrive.",
+        "ja": "チェックインする",
+        "ms": "mendaftar masuk"
+      },
+      "forms": [
+        "checks in",
+        "checking in",
+        "checked in"
+      ],
+      "near": [
+        "check out"
+      ]
+    },
+    {
+      "id": "en-c23-076",
+      "text": "check out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave a hotel and pay.",
+        "ja": "チェックアウトする",
+        "ms": "mendaftar keluar"
+      },
+      "forms": [
+        "checks out",
+        "checking out",
+        "checked out"
+      ],
+      "near": [
+        "check in"
+      ]
+    },
+    {
+      "id": "en-c23-077",
+      "text": "break down",
+      "pos": "verb",
+      "meaning": {
+        "en": "To show the parts of a total (also: to stop working).",
+        "ja": "（金額などの）内訳を示す；故障する。",
+        "ms": "rosak (kereta)"
+      },
+      "forms": [
+        "breaks down",
+        "breaking down",
+        "broke down",
+        "broken down"
+      ],
+      "near": [
+        "breakdown"
+      ]
+    },
+    {
+      "id": "en-c23-078",
+      "text": "set off",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make fireworks or an alarm go off.",
+        "ja": "（花火などに）火をつける、作動させる。",
+        "ms": "bertolak"
+      },
+      "forms": [
+        "sets off",
+        "setting off"
+      ],
+      "near": [
+        "depart",
+        "take off"
+      ]
+    },
+    {
+      "id": "en-c23-079",
+      "text": "turn back",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go home before you arrive.",
+        "ja": "引き返す",
+        "ms": "berpatah balik"
+      },
+      "forms": [
+        "turns back",
+        "turning back",
+        "turned back"
+      ]
+    },
+    {
+      "id": "en-c23-080",
+      "text": "reserve",
+      "pos": "verb",
+      "meaning": {
+        "en": "To ask them to keep a seat or a room for you.",
+        "ja": "予約する",
+        "ms": "menempah"
+      },
+      "forms": [
+        "reserves",
+        "reserved",
+        "reserving"
+      ]
+    },
+    {
+      "id": "en-c23-081",
+      "text": "declare",
+      "pos": "verb",
+      "meaning": {
+        "en": "To tell customs what you are bringing in.",
+        "ja": "申告する",
+        "ms": "mengisytiharkan"
+      },
+      "forms": [
+        "declares",
+        "declared",
+        "declaring"
+      ]
+    },
+    {
+      "id": "en-c23-082",
+      "text": "explore",
+      "pos": "verb",
+      "meaning": {
+        "en": "To walk around a new place and find things.",
+        "ja": "探検する・見て回る",
+        "ms": "menjelajah"
+      }
+    },
+    {
+      "id": "en-c23-083",
+      "text": "insect",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very small animal with six legs.",
+        "ja": "虫・昆虫",
+        "ms": "serangga"
+      }
+    },
+    {
+      "id": "en-c23-084",
+      "text": "approach",
+      "pos": "verb",
+      "meaning": {
+        "en": "To come near.",
+        "ja": "近づく",
+        "ms": "menghampiri"
+      },
+      "near": [
+        "reach",
+        "head for"
+      ]
+    },
+    {
+      "id": "en-c23-085",
+      "text": "reach",
+      "pos": "verb",
+      "meaning": {
+        "en": "To arrive at a place, or to touch it with your hand.",
+        "ja": "着く・届く",
+        "ms": "sampai, mencapai"
+      },
+      "near": [
+        "approach",
+        "head for"
+      ]
+    },
+    {
+      "id": "en-c23-086",
+      "text": "head for",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go in the direction of a place.",
+        "ja": "〜に向かう",
+        "ms": "menuju ke"
+      },
+      "forms": [
+        "heads for",
+        "heading for",
+        "headed for"
+      ],
+      "near": [
+        "reach",
+        "approach"
+      ]
+    },
+    {
+      "id": "en-c23-087",
+      "text": "float",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stay on top of the water.",
+        "ja": "浮く",
+        "ms": "terapung"
+      }
+    },
+    {
+      "id": "en-c23-088",
+      "text": "rescue",
+      "pos": "verb",
+      "meaning": {
+        "en": "To save someone from danger. Also a noun.",
+        "ja": "救助する",
+        "ms": "menyelamatkan"
+      },
+      "forms": [
+        "rescues",
+        "rescued",
+        "rescuing"
+      ]
+    },
+    {
+      "id": "en-c23-089",
+      "text": "rob",
+      "pos": "verb",
+      "meaning": {
+        "en": "To steal from a person or a bank.",
+        "ja": "〜から奪う",
+        "ms": "merompak"
+      },
+      "forms": [
+        "robs",
+        "robbing",
+        "robbed"
+      ],
+      "near": [
+        "thief"
+      ]
+    },
+    {
+      "id": "en-c23-090",
+      "text": "disappear",
+      "pos": "verb",
+      "meaning": {
+        "en": "When you can't see it any more.",
+        "ja": "消える・いなくなる",
+        "ms": "hilang, lenyap"
+      }
+    },
+    {
+      "id": "en-c23-091",
+      "text": "assist",
+      "pos": "verb",
+      "meaning": {
+        "en": "To help. You hear it at counters.",
+        "ja": "手伝う・支援する",
+        "ms": "membantu"
+      },
+      "near": [
+        "inform",
+        "announce"
+      ]
+    },
+    {
+      "id": "en-c23-092",
+      "text": "inform",
+      "pos": "verb",
+      "meaning": {
+        "en": "To tell someone facts, often officially.",
+        "ja": "知らせる、連絡する（職場の言葉）",
+        "ms": "memaklumkan"
+      },
+      "near": [
+        "assist",
+        "announce"
+      ]
+    },
+    {
+      "id": "en-c23-093",
+      "text": "insist",
+      "pos": "verb",
+      "meaning": {
+        "en": "To say again and again that you want it or that it is true.",
+        "ja": "言い張る・強く求める",
+        "ms": "mendesak"
+      }
+    },
+    {
+      "id": "en-c23-094",
+      "text": "announce",
+      "pos": "verb",
+      "meaning": {
+        "en": "To tell everyone, often with a microphone.",
+        "ja": "発表する・放送する",
+        "ms": "mengumumkan"
+      },
+      "forms": [
+        "announces",
+        "announced",
+        "announcing"
+      ],
+      "near": [
+        "assist",
+        "inform"
+      ]
+    },
+    {
+      "id": "en-c23-095",
+      "text": "compensate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To pay for a mistake or a loss.",
+        "ja": "補償する",
+        "ms": "membayar pampasan"
+      },
+      "forms": [
+        "compensates",
+        "compensated",
+        "compensating"
+      ]
+    },
+    {
+      "id": "en-c23-096",
+      "text": "missing",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It isn't there, and nobody knows where it is.",
+        "ja": "見つからない・行方不明の",
+        "ms": "hilang"
+      },
+      "near": [
+        "delayed",
+        "stranded"
+      ]
+    },
+    {
+      "id": "en-c23-097",
+      "text": "delayed",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Late: the flight is delayed.",
+        "ja": "遅れている",
+        "ms": "tertunda"
+      },
+      "near": [
+        "missing",
+        "stranded"
+      ]
+    },
+    {
+      "id": "en-c23-098",
+      "text": "direct",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Without a stop or a change.",
+        "ja": "直行の・直接の",
+        "ms": "terus"
+      }
+    },
+    {
+      "id": "en-c23-099",
+      "text": "local",
+      "pos": "adjective",
+      "meaning": {
+        "en": "From this place.",
+        "ja": "地元の",
+        "ms": "tempatan"
+      },
+      "near": [
+        "foreign"
+      ]
+    },
+    {
+      "id": "en-c23-100",
+      "text": "foreign",
+      "pos": "adjective",
+      "meaning": {
+        "en": "From another country.",
+        "ja": "外国の",
+        "ms": "asing"
+      },
+      "near": [
+        "local"
+      ]
+    },
+    {
+      "id": "en-c23-101",
+      "text": "ancient",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very old.",
+        "ja": "古代の・大昔の",
+        "ms": "kuno"
+      }
+    },
+    {
+      "id": "en-c23-102",
+      "text": "stunning",
+      "pos": "adjective",
+      "meaning": {
+        "en": "So beautiful that you can't speak.",
+        "ja": "息をのむほど美しい",
+        "ms": "menakjubkan, sangat cantik"
+      },
+      "near": [
+        "amazing",
+        "wonderful"
+      ]
+    },
+    {
+      "id": "en-c23-103",
+      "text": "homesick",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Sad because you are far from home.",
+        "ja": "ホームシックの",
+        "ms": "rindu rumah"
+      }
+    },
+    {
+      "id": "en-c23-104",
+      "text": "valuable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Worth a lot of money.",
+        "ja": "高価な・貴重な",
+        "ms": "berharga"
+      }
+    },
+    {
+      "id": "en-c23-105",
+      "text": "valid",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can still use it: a valid ticket.",
+        "ja": "有効な",
+        "ms": "sah"
+      }
+    },
+    {
+      "id": "en-c23-106",
+      "text": "helpful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Useful; making something easier.",
+        "ja": "役に立つ、助かる。",
+        "ms": "suka membantu, berguna"
+      }
+    },
+    {
+      "id": "en-c23-107",
+      "text": "rude",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not polite.",
+        "ja": "失礼な",
+        "ms": "biadab"
+      }
+    },
+    {
+      "id": "en-c23-108",
+      "text": "impatient",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not able to wait calmly.",
+        "ja": "せっかちな・いらいらした",
+        "ms": "tidak sabar"
+      },
+      "near": [
+        "upset"
+      ]
+    },
+    {
+      "id": "en-c23-109",
+      "text": "calm",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Quiet, not angry or worried.",
+        "ja": "落ち着いた・穏やかな",
+        "ms": "tenang"
+      }
+    },
+    {
+      "id": "en-c23-110",
+      "text": "stranded",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can't leave a place, because there is no way out.",
+        "ja": "足止めされた",
+        "ms": "terkandas"
+      },
+      "near": [
+        "missing",
+        "delayed"
+      ]
+    },
+    {
+      "id": "en-c23-111",
+      "text": "upset",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Sad or angry about something.",
+        "ja": "動揺した・腹を立てた",
+        "ms": "sedih, marah"
+      },
+      "near": [
+        "impatient"
+      ]
+    },
+    {
+      "id": "en-c23-112",
+      "text": "unexpected",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Nobody thought that it would happen.",
+        "ja": "思いがけない",
+        "ms": "tidak dijangka"
+      }
+    },
+    {
+      "id": "en-c23-113",
+      "text": "along",
+      "pos": "preposition",
+      "meaning": {
+        "en": "From one end of it towards the other: along the coast.",
+        "ja": "〜に沿って",
+        "ms": "di sepanjang"
+      }
+    },
+    {
+      "id": "en-c23-114",
+      "text": "wonderful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very good.",
+        "ja": "すばらしい",
+        "ms": "sangat bagus, indah"
+      },
+      "near": [
+        "stunning",
+        "amazing"
+      ]
+    },
+    {
+      "id": "en-c23-115",
+      "text": "amazing",
+      "pos": "adjective",
+      "meaning": {
+        "en": "So good that it surprises you.",
+        "ja": "驚くほどすごい",
+        "ms": "menakjubkan"
+      },
+      "near": [
+        "stunning",
+        "wonderful"
+      ]
+    },
+    {
+      "id": "en-c23-116",
+      "text": "scared",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Afraid.",
+        "ja": "怖がって",
+        "ms": "takut"
+      }
+    },
+    {
+      "id": "en-c23-117",
+      "text": "overnight",
+      "pos": "adverb",
+      "meaning": {
+        "en": "For the night, or during it.",
+        "ja": "一晩・夜通し",
+        "ms": "semalaman"
+      }
+    },
+    {
+      "id": "en-c23-118",
+      "text": "on board",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In a plane, on a ship.",
+        "ja": "（飛行機・船に）乗って",
+        "ms": "di dalam (pesawat, kapal)"
+      }
+    },
+    {
+      "id": "en-c23-119",
+      "text": "apparently",
+      "pos": "adverb",
+      "meaning": {
+        "en": "People say so, but I'm not sure.",
+        "ja": "どうやら〜らしい",
+        "ms": "nampaknya, khabarnya"
+      }
+    },
+    {
+      "id": "en-c23-120",
+      "text": "meanwhile",
+      "pos": "adverb",
+      "meaning": {
+        "en": "At the same time, in another place.",
+        "ja": "その間に・一方",
+        "ms": "sementara itu"
+      }
+    },
+    {
+      "id": "en-c23-121",
+      "text": "somewhere",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In a place, but I don't know which.",
+        "ja": "どこかに",
+        "ms": "di suatu tempat"
+      },
+      "near": [
+        "everywhere"
+      ]
+    },
+    {
+      "id": "en-c23-122",
+      "text": "everywhere",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In all places.",
+        "ja": "至る所に・どこでも",
+        "ms": "di mana-mana"
+      },
+      "near": [
+        "somewhere"
+      ]
+    },
+    {
+      "id": "en-c23-123",
+      "text": "despite",
+      "pos": "preposition",
+      "meaning": {
+        "en": "It was a problem, but that didn't stop us.",
+        "ja": "〜にもかかわらず",
+        "ms": "walaupun"
+      },
+      "near": [
+        "in spite of"
+      ]
+    },
+    {
+      "id": "en-c23-124",
+      "text": "in spite of",
+      "pos": "phrase",
+      "meaning": {
+        "en": "The same as despite, in three words.",
+        "ja": "〜にもかかわらず",
+        "ms": "walaupun"
+      },
+      "near": [
+        "despite"
+      ]
+    },
+    {
+      "id": "en-c23-125",
+      "text": "by the time",
+      "pos": "phrase",
+      "meaning": {
+        "en": "When it happened, the other thing was over.",
+        "ja": "〜する時までには",
+        "ms": "apabila (sudah)"
+      }
+    },
+    {
+      "id": "en-c23-126",
+      "text": "in the end",
+      "pos": "phrase",
+      "meaning": {
+        "en": "After all those problems.",
+        "ja": "結局・最後には",
+        "ms": "akhirnya"
+      }
+    },
+    {
+      "id": "en-c23-127",
+      "text": "on the way",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Between here and there.",
+        "ja": "途中で",
+        "ms": "dalam perjalanan"
+      }
+    },
+    {
+      "id": "en-c23-128",
+      "text": "whether",
+      "pos": "conjunction",
+      "meaning": {
+        "en": "If … or not: they asked whether it was mine.",
+        "ja": "〜かどうか",
+        "ms": "sama ada"
+      }
+    },
+    {
+      "id": "en-c23-129",
+      "text": "against",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Touching it from the side. Also: not for it.",
+        "ja": "〜に寄りかかって；〜に反対して",
+        "ms": "bersandar pada; menentang"
+      }
+    },
+    {
+      "id": "en-c23-130",
+      "text": "towards",
+      "pos": "preposition",
+      "meaning": {
+        "en": "In the direction of.",
+        "ja": "〜の方へ",
+        "ms": "ke arah"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c23-f01",
+      "pattern": "By the time ___, ___ had ___.",
+      "sentences": [
+        {
+          "text": "By the time we got to the gate, the plane had left.",
+          "meaning": {
+            "en": "You ran through the airport for nothing.",
+            "ja": "搭乗口に着いた時には、飛行機はもう出ていました。",
+            "ms": "Apabila kami sampai di pintu, kapal terbang sudah berlepas."
+          }
+        },
+        {
+          "text": "When I opened my suitcase, someone had taken my camera.",
+          "meaning": {
+            "en": "You are in your hotel room, and you are very upset.",
+            "ja": "スーツケースを開けたら、だれかにカメラを取られていました。",
+            "ms": "Apabila saya membuka beg, seseorang sudah mengambil kamera saya."
+          }
+        },
+        {
+          "text": "We had never seen such a beautiful lake before.",
+          "meaning": {
+            "en": "You stood at the top of the hill and said nothing.",
+            "ja": "あんなに美しい湖は、それまで見たことがありませんでした。",
+            "ms": "Kami belum pernah melihat tasik secantik itu."
+          }
+        },
+        {
+          "text": "She was tired because she hadn't slept on board.",
+          "meaning": {
+            "en": "The flight took fourteen hours, and there was a baby behind her.",
+            "ja": "機内で眠れなかったので、彼女は疲れていました。",
+            "ms": "Dia letih kerana tidak tidur di dalam pesawat."
+          }
+        },
+        {
+          "text": "Had they checked in before you arrived?",
+          "meaning": {
+            "en": "You looked for your friends at reception.",
+            "ja": "あなたが着く前に、彼らはチェックインしていましたか。",
+            "ms": "Adakah mereka sudah mendaftar masuk sebelum awak sampai?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c23-f02",
+      "pattern": "___ said (that) ___. / ___ told me (that) ___.",
+      "sentences": [
+        {
+          "text": "They told us that the flight had been cancelled.",
+          "meaning": {
+            "en": "There was a storm over Tokyo.",
+            "ja": "便は欠航になったと言われました。",
+            "ms": "Mereka memberitahu kami bahawa penerbangan itu dibatalkan."
+          }
+        },
+        {
+          "text": "The driver said he would be there in ten minutes.",
+          "meaning": {
+            "en": "You are waiting outside with four bags.",
+            "ja": "運転手は10分で着くと言いました。",
+            "ms": "Pemandu itu berkata dia akan sampai dalam sepuluh minit."
+          }
+        },
+        {
+          "text": "Hiro told me he was homesick.",
+          "meaning": {
+            "en": "He has been abroad for a month.",
+            "ja": "ヒロさんはホームシックだと私に言いました。",
+            "ms": "Hiro memberitahu saya bahawa dia rindu rumah."
+          }
+        },
+        {
+          "text": "The guide said that we couldn't swim there.",
+          "meaning": {
+            "en": "The waves were very high that day.",
+            "ja": "ガイドは、そこで泳いではいけないと言いました。",
+            "ms": "Pemandu pelancong berkata kami tidak boleh berenang di situ."
+          }
+        },
+        {
+          "text": "You said you had packed the passports!",
+          "meaning": {
+            "en": "You are at the counter, and the bag is empty.",
+            "ja": "パスポートは入れたって言ったじゃない！",
+            "ms": "Awak kata awak sudah masukkan pasport!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c23-f03",
+      "pattern": "___ asked (me) if / whether / where ___.",
+      "sentences": [
+        {
+          "text": "She asked me if I had anything to declare.",
+          "meaning": {
+            "en": "You were at customs with three suitcases.",
+            "ja": "何か申告する物があるかと聞かれました。",
+            "ms": "Dia bertanya sama ada saya ada apa-apa untuk diisytiharkan."
+          }
+        },
+        {
+          "text": "They asked where we were staying.",
+          "meaning": {
+            "en": "You were at immigration in Osaka.",
+            "ja": "どこに泊まるのかと聞かれました。",
+            "ms": "Mereka bertanya di mana kami menginap."
+          }
+        },
+        {
+          "text": "I asked the crew whether we would land on time.",
+          "meaning": {
+            "en": "You had a meeting that afternoon.",
+            "ja": "時間どおりに着陸するかどうか、乗務員に聞きました。",
+            "ms": "Saya bertanya kepada anak kapal sama ada kami akan mendarat tepat pada masanya."
+          }
+        },
+        {
+          "text": "Nobody could tell us why the train had stopped.",
+          "meaning": {
+            "en": "You sat in the dark for an hour.",
+            "ja": "なぜ電車が止まったのか、だれも教えてくれませんでした。",
+            "ms": "Tiada sesiapa dapat memberitahu kami mengapa kereta api itu berhenti."
+          }
+        },
+        {
+          "text": "Could you tell me where the lost luggage counter is?",
+          "meaning": {
+            "en": "You waited for your suitcase, but it didn't come.",
+            "ja": "遺失物のカウンターはどこか教えていただけますか。",
+            "ms": "Boleh beritahu saya di mana kaunter bagasi hilang?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c23-f04",
+      "pattern": "If ___ had ___, ___ would have ___.",
+      "sentences": [
+        {
+          "text": "If we had left earlier, we would have caught the ferry.",
+          "meaning": {
+            "en": "The next one is tomorrow morning.",
+            "ja": "もっと早く出ていれば、フェリーに間に合ったのに。",
+            "ms": "Kalau kami bertolak lebih awal, tentu kami sempat naik feri itu."
+          }
+        },
+        {
+          "text": "I would have called you if I hadn't lost my phone.",
+          "meaning": {
+            "en": "Your mother waited all evening.",
+            "ja": "携帯をなくしていなければ、電話したのですが。",
+            "ms": "Saya tentu telefon ibu kalau telefon saya tidak hilang."
+          }
+        },
+        {
+          "text": "If you had told me, I would have met you at the airport.",
+          "meaning": {
+            "en": "Your friend took an expensive taxi.",
+            "ja": "言ってくれれば、空港まで迎えに行ったのに。",
+            "ms": "Kalau awak beritahu saya, tentu saya jemput awak di lapangan terbang."
+          }
+        },
+        {
+          "text": "We wouldn't have found the temple without a guide.",
+          "meaning": {
+            "en": "It was in the middle of a forest.",
+            "ja": "ガイドがいなければ、その寺は見つからなかったでしょう。",
+            "ms": "Tanpa pemandu, tentu kami tidak jumpa kuil itu."
+          }
+        },
+        {
+          "text": "What would you have done if the thief had come back?",
+          "meaning": {
+            "en": "Your friend tells you about a scary night in a hostel.",
+            "ja": "泥棒が戻って来たら、どうするつもりだったんですか。",
+            "ms": "Apa yang awak akan buat kalau pencuri itu datang semula?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c23-f05",
+      "pattern": "despite / in spite of ___ / although ___",
+      "sentences": [
+        {
+          "text": "Despite the delay, everyone stayed calm.",
+          "meaning": {
+            "en": "The crew gave out water and told stories.",
+            "ja": "遅れたにもかかわらず、みんな落ち着いていました。",
+            "ms": "Walaupun tertunda, semua orang tetap tenang."
+          }
+        },
+        {
+          "text": "We had a wonderful time in spite of the rain.",
+          "meaning": {
+            "en": "It rained for five days out of seven.",
+            "ja": "雨だったにもかかわらず、素晴らしい時間を過ごしました。",
+            "ms": "Kami tetap seronok walaupun hujan."
+          }
+        },
+        {
+          "text": "Despite having a valid ticket, he couldn't board.",
+          "meaning": {
+            "en": "His passport had finished the week before.",
+            "ja": "有効な航空券があったのに、彼は搭乗できませんでした。",
+            "ms": "Walaupun mempunyai tiket yang sah, dia tidak dapat naik."
+          }
+        },
+        {
+          "text": "Although the hostel was cheap, it was very clean.",
+          "meaning": {
+            "en": "You pay thirty ringgit and look around, surprised.",
+            "ja": "そのホステルは安いのに、とても清潔でした。",
+            "ms": "Walaupun murah, hostel itu sangat bersih."
+          }
+        },
+        {
+          "text": "In spite of what people say, the desert is cold at night.",
+          "meaning": {
+            "en": "You didn't bring a jacket, because they said it was hot.",
+            "ja": "みんなはああ言いますが、砂漠の夜は寒いです。",
+            "ms": "Walau apa pun kata orang, gurun itu sejuk pada waktu malam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c23-f06",
+      "pattern": "___ offered to / refused to / insisted on ___",
+      "sentences": [
+        {
+          "text": "The airline offered to pay for our accommodation.",
+          "meaning": {
+            "en": "There was no flight until the next day.",
+            "ja": "航空会社が宿泊費を出すと言ってくれました。",
+            "ms": "Syarikat penerbangan menawarkan untuk membayar penginapan kami."
+          }
+        },
+        {
+          "text": "They refused to compensate us.",
+          "meaning": {
+            "en": "You sent four letters, and the answer was always no.",
+            "ja": "補償を拒否されました。",
+            "ms": "Mereka enggan membayar pampasan."
+          }
+        },
+        {
+          "text": "He insisted on seeing the manager.",
+          "meaning": {
+            "en": "The person at reception could not help him.",
+            "ja": "彼はマネージャーに会わせろと言い張りました。",
+            "ms": "Dia berkeras mahu berjumpa pengurus."
+          }
+        },
+        {
+          "text": "A local family offered to drive us to the border.",
+          "meaning": {
+            "en": "Your coach had a breakdown in a small village.",
+            "ja": "地元の家族が、国境まで車で送ると言ってくれました。",
+            "ms": "Sebuah keluarga tempatan menawarkan untuk menghantar kami ke sempadan."
+          }
+        },
+        {
+          "text": "She promised to inform us before noon.",
+          "meaning": {
+            "en": "You are at the counter for missing luggage.",
+            "ja": "彼女は正午までに知らせると約束しました。",
+            "ms": "Dia berjanji akan memaklumkan kepada kami sebelum tengah hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c23-f07",
+      "pattern": "in the end / on the way / meanwhile / apparently",
+      "sentences": [
+        {
+          "text": "In the end, we slept on the floor of the airport.",
+          "meaning": {
+            "en": "All the hotels were full.",
+            "ja": "結局、空港の床で寝ました。",
+            "ms": "Akhirnya, kami tidur di atas lantai lapangan terbang."
+          }
+        },
+        {
+          "text": "Our car broke down on the way to Ipoh.",
+          "meaning": {
+            "en": "There was a strange noise, and then smoke.",
+            "ja": "イポーへ行く途中で車が故障しました。",
+            "ms": "Kereta kami rosak dalam perjalanan ke Ipoh."
+          }
+        },
+        {
+          "text": "Apparently, the crew were stranded too.",
+          "meaning": {
+            "en": "You heard it from another passenger.",
+            "ja": "どうやら乗務員も足止めされていたようです。",
+            "ms": "Nampaknya, anak kapal pun terkandas."
+          }
+        },
+        {
+          "text": "Meanwhile, my suitcase was on the way to Tokyo.",
+          "meaning": {
+            "en": "You were waiting for it in Penang.",
+            "ja": "その間に、私のスーツケースは東京に向かっていました。",
+            "ms": "Sementara itu, beg saya dalam perjalanan ke Tokyo."
+          }
+        },
+        {
+          "text": "We set off very early and headed for the north coast.",
+          "meaning": {
+            "en": "You wanted to arrive before the shops opened.",
+            "ja": "とても早く出発し、北の海岸へ向かいました。",
+            "ms": "Kami bertolak awal pagi dan menuju ke pantai utara."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the lost luggage counter",
+      "ja": "遺失物カウンターで",
+      "ms": "Di kaunter bagasi hilang"
+    },
+    "lines": [
+      {
+        "id": "en-c23-s01",
+        "speaker": "Clerk",
+        "text": "Good evening. How can I assist you?",
+        "meaning": {
+          "ja": "こんばんは。どうされましたか。",
+          "ms": "Selamat petang. Boleh saya bantu?"
+        }
+      },
+      {
+        "id": "en-c23-s02",
+        "speaker": "Emi",
+        "text": "My suitcase is missing. By the time I got here, everyone else had left with their bags.",
+        "meaning": {
+          "ja": "スーツケースが見つからないんです。ここに着いた時には、ほかの人はもう荷物を持って出ていました。",
+          "ms": "Beg pakaian saya hilang. Apabila saya sampai di sini, orang lain sudah pergi dengan beg mereka."
+        },
+        "wrong": [
+          {
+            "text": "My suitcase is missing. By the time I got here, everyone else has left with their bags.",
+            "why": {
+              "en": "Two things in the past. The first one takes “had left”.",
+              "ja": "過去の二つの出来事で、先のことは had left です。",
+              "ms": "Dua perkara lampau. Yang dahulu: “had left”."
+            }
+          },
+          {
+            "text": "My suitcase is missing. Until I got here, everyone else had left with their bags.",
+            "why": {
+              "en": "Until = it went on up to then. Here: “By the time”.",
+              "ja": "until は「〜までずっと」。ここは By the time です。",
+              "ms": "Until = berterusan hingga. Di sini: “By the time”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c23-s03",
+        "speaker": "Clerk",
+        "text": "I'm sorry to hear that. Which flight were you on?",
+        "meaning": {
+          "ja": "それは大変でしたね。どちらの便でしたか。",
+          "ms": "Maaf mendengarnya. Penerbangan yang mana?"
+        },
+        "wrong": [
+          {
+            "text": "I'm sorry to hear that. Which flight did you on?",
+            "why": {
+              "en": "“To be on” a flight: “were you on”.",
+              "ja": "be on a flight なので were you on です。",
+              "ms": "“Be on” a flight: “were you on”."
+            }
+          },
+          {
+            "text": "I'm sorry to hear that. Which destination were you on?",
+            "why": {
+              "en": "You are on a flight, not on a destination.",
+              "ja": "乗るのは便で、目的地ではありません。",
+              "ms": "Kita berada dalam penerbangan, bukan destinasi."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c23-s04",
+        "speaker": "Emi",
+        "text": "The one from Osaka, with a transit in Tokyo. It was delayed for three hours.",
+        "meaning": {
+          "ja": "大阪発、東京乗り継ぎの便です。3時間遅れました。",
+          "ms": "Yang dari Osaka, transit di Tokyo. Tertunda tiga jam."
+        },
+        "wrong": [
+          {
+            "text": "The one from Osaka, with a transit in Tokyo. It delayed for three hours.",
+            "why": {
+              "en": "The flight was delayed (by something).",
+              "ja": "便は「遅らされた」ので was delayed です。",
+              "ms": "Penerbangan itu “was delayed” (ditunda)."
+            }
+          },
+          {
+            "text": "The one from Osaka, with a transit in Tokyo. It was delayed during three hours.",
+            "why": {
+              "en": "For + how long.",
+              "ja": "長さには for を使います。",
+              "ms": "For + tempoh."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c23-s05",
+        "speaker": "Clerk",
+        "text": "I see. Apparently, some luggage was left in Tokyo. Did they tell you anything?",
+        "meaning": {
+          "ja": "なるほど。どうやら、東京に残された荷物があるようです。何か聞きましたか。",
+          "ms": "Begitu. Nampaknya ada bagasi yang tertinggal di Tokyo. Ada mereka beritahu apa-apa?"
+        },
+        "wrong": [
+          {
+            "text": "I see. Apparently, some luggage was left in Tokyo. Did they say you anything?",
+            "why": {
+              "en": "Tell a person; say something.",
+              "ja": "人には tell です。",
+              "ms": "Tell + orang; say + sesuatu."
+            }
+          },
+          {
+            "text": "I see. Apparently, some luggages were left in Tokyo. Did they tell you anything?",
+            "why": {
+              "en": "Luggage has no -s.",
+              "ja": "luggage に -s は付きません。",
+              "ms": "Luggage tanpa -s."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c23-s06",
+        "speaker": "Emi",
+        "text": "I asked the crew if there was a problem, and they said that everything was on board.",
+        "meaning": {
+          "ja": "乗務員に問題があるか聞いたら、全部積んであると言われました。",
+          "ms": "Saya bertanya kepada anak kapal sama ada ada masalah, dan mereka kata semuanya sudah dimuatkan."
+        },
+        "wrong": [
+          {
+            "text": "I asked the crew was there a problem, and they said that everything was on board.",
+            "why": {
+              "en": "Asked if there was: put “if”, and there comes before was.",
+              "ja": "if を入れ、there was の順にします。",
+              "ms": "Asked if there was: letak “if” dan susunan biasa."
+            }
+          },
+          {
+            "text": "I asked the crew if there was a problem, and they told that everything was on board.",
+            "why": {
+              "en": "They said that … / They told me that …",
+              "ja": "said that か told me that です。",
+              "ms": "Said that … atau told me that …"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c23-s07",
+        "speaker": "Clerk",
+        "text": "I do apologise. Your bag should arrive overnight. We can deliver it to your hotel.",
+        "meaning": {
+          "ja": "大変申し訳ございません。お荷物は今夜のうちに届くはずです。ホテルまでお届けします。",
+          "ms": "Saya minta maaf. Beg puan sepatutnya sampai malam ini. Kami boleh menghantarnya ke hotel."
+        },
+        "wrong": [
+          {
+            "text": "I do apologise. Your bag should arrive overnight. We can deliver you to your hotel.",
+            "why": {
+              "en": "They deliver the bag, not the passenger!",
+              "ja": "届けるのは荷物で、お客様ではありません！",
+              "ms": "Yang dihantar beg, bukan penumpang!"
+            }
+          },
+          {
+            "text": "I do apologise. Your bag should have arrived overnight. We can deliver it to your hotel.",
+            "why": {
+              "en": "“Should have arrived” is about the past. The bag comes tonight.",
+              "ja": "should have arrived は過去の話です。荷物はこれから届きます。",
+              "ms": "“Should have arrived” tentang masa lalu. Beg itu sampai malam ini."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c23-s08",
+        "speaker": "Emi",
+        "text": "If I had known, I would have put my medicine in my hand luggage!",
+        "meaning": {
+          "ja": "知っていたら、薬は手荷物に入れたのに！",
+          "ms": "Kalau saya tahu, tentu saya simpan ubat dalam beg tangan!"
+        },
+        "wrong": [
+          {
+            "text": "If I had known, I would put my medicine in my hand luggage!",
+            "why": {
+              "en": "The flight is over: “would have put”.",
+              "ja": "もう過ぎたことなので would have put です。",
+              "ms": "Sudah berlalu: “would have put”."
+            }
+          },
+          {
+            "text": "If I have known, I would have put my medicine in my hand luggage!",
+            "why": {
+              "en": "If + had known.",
+              "ja": "If の後は had known です。",
+              "ms": "If + had known."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c23-s09",
+        "speaker": "Clerk",
+        "text": "You can claim compensation for the things you need tonight. Please keep all the receipts.",
+        "meaning": {
+          "ja": "今夜必要な物の費用は請求できます。領収書はすべてお取りおきください。",
+          "ms": "Puan boleh menuntut pampasan untuk barang keperluan malam ini. Sila simpan semua resit."
+        },
+        "wrong": [
+          {
+            "text": "You can claim accommodation for the things you need tonight. Please keep all the receipts.",
+            "why": {
+              "en": "Accommodation is a place to stay.",
+              "ja": "accommodation は「宿泊施設」です。",
+              "ms": "Accommodation = tempat menginap."
+            }
+          },
+          {
+            "text": "You can claim compensation for the things you need tonight. Please keep all the refunds.",
+            "why": {
+              "en": "A refund is money that you get back. Here: receipts.",
+              "ja": "refund は「返金」。ここは receipts です。",
+              "ms": "Refund = wang dikembalikan. Di sini: receipts."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c23-001",
+      "en-c23-002",
+      "en-c23-003",
+      "en-c23-004",
+      "en-c23-005",
+      "en-c23-006",
+      "en-c23-007",
+      "en-c23-008",
+      "en-c23-009",
+      "en-c23-010",
+      "en-c23-011",
+      "en-c23-012",
+      "en-c23-013",
+      "en-c23-014",
+      "en-c23-015",
+      "en-c23-016",
+      "en-c23-017",
+      "en-c23-020",
+      "en-c23-021",
+      "en-c23-022",
+      "en-c23-024",
+      "en-c23-025",
+      "en-c23-026",
+      "en-c23-027",
+      "en-c23-029",
+      "en-c23-031",
+      "en-c23-032",
+      "en-c23-033",
+      "en-c23-034",
+      "en-c23-036",
+      "en-c23-037",
+      "en-c23-038",
+      "en-c23-040",
+      "en-c23-041",
+      "en-c23-042",
+      "en-c23-043",
+      "en-c23-044",
+      "en-c23-045",
+      "en-c23-046",
+      "en-c23-047",
+      "en-c23-048",
+      "en-c23-050",
+      "en-c23-051",
+      "en-c23-052",
+      "en-c23-054",
+      "en-c23-055",
+      "en-c23-056",
+      "en-c23-057",
+      "en-c23-058",
+      "en-c23-061",
+      "en-c23-062",
+      "en-c23-063",
+      "en-c23-064",
+      "en-c23-065",
+      "en-c23-066",
+      "en-c23-067",
+      "en-c23-068",
+      "en-c23-069",
+      "en-c23-070",
+      "en-c23-071",
+      "en-c23-072",
+      "en-c23-073",
+      "en-c23-074",
+      "en-c23-075",
+      "en-c23-076",
+      "en-c23-077",
+      "en-c23-078",
+      "en-c23-080",
+      "en-c23-082",
+      "en-c23-083",
+      "en-c23-084",
+      "en-c23-085",
+      "en-c23-086",
+      "en-c23-087",
+      "en-c23-088",
+      "en-c23-090",
+      "en-c23-092",
+      "en-c23-093",
+      "en-c23-094",
+      "en-c23-096",
+      "en-c23-097",
+      "en-c23-098",
+      "en-c23-099",
+      "en-c23-100",
+      "en-c23-101",
+      "en-c23-103",
+      "en-c23-104",
+      "en-c23-105",
+      "en-c23-106",
+      "en-c23-107",
+      "en-c23-108",
+      "en-c23-109",
+      "en-c23-110",
+      "en-c23-111",
+      "en-c23-112",
+      "en-c23-113",
+      "en-c23-114",
+      "en-c23-115",
+      "en-c23-116",
+      "en-c23-117",
+      "en-c23-118",
+      "en-c23-119",
+      "en-c23-120",
+      "en-c23-121",
+      "en-c23-122",
+      "en-c23-123",
+      "en-c23-124",
+      "en-c23-125",
+      "en-c23-126",
+      "en-c23-127",
+      "en-c23-128",
+      "en-c23-129",
+      "en-c23-130"
+    ],
+    "patterns": [
+      "en-c23-f01",
+      "en-c23-f02",
+      "en-c23-f03",
+      "en-c23-f04",
+      "en-c23-f05"
+    ]
+  }
+}

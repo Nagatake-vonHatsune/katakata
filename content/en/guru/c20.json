@@ -1,0 +1,357 @@
+{
+ "schema": "katakata.guru-course/1",
+ "lang": "en",
+ "id": "g20",
+ "chapter": 20,
+ "status": "live",
+ "ja_review": "pending",
+ "ms_review": "pending",
+ "aims": [
+  {
+   "en": "I can call a company, explain what is wrong with a bill, and ask what to do.",
+   "ja": "会社に電話して、請求書のどこがおかしいか説明し、どうすればいいか聞ける。",
+   "ms": "Saya boleh menelefon syarikat, menerangkan apa yang salah pada bil, dan bertanya apa yang perlu dibuat."
+  },
+  {
+   "en": "I can say what needs doing at home.",
+   "ja": "家で必要な作業を言える。",
+   "ms": "Saya boleh menyebut kerja yang perlu dibuat di rumah."
+  },
+  {
+   "en": "I can give advice on saving energy and money, with figures.",
+   "ja": "数字を使って、節約の助言ができる。",
+   "ms": "Saya boleh memberi nasihat berjimat tenaga dan wang, dengan angka."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "a",
+   "title": "It needs cleaning.",
+   "patterns": [
+    "f01"
+   ],
+   "qa": [
+    {
+     "a": "What's wrong with this room?",
+     "b": "The fan needs cleaning, and the bulb needs changing."
+    },
+    {
+     "a": "Does your car need washing?",
+     "b": "Yes, it hasn't been washed for a month."
+    },
+    {
+     "a": "What needs to be done before the party?",
+     "b": "The floor needs to be swept."
+    }
+   ],
+   "note": {
+    "en": "Ask who can do the job. A person: «I need to wash the car». A thing: «The car needs washing». Japanese hides the difference, because 洗う必要がある fits both.",
+    "ja": "「だれができるか」を聞きましょう。人：「I need to wash the car」。物：「The car needs washing」。「洗う必要がある」は両方に使えるので、差が見えません。",
+    "ms": "Tanya siapa yang boleh membuatnya. Orang: «I need to wash the car». Benda: «The car needs washing». Bahasa Melayu: perlu membasuh, perlu dibasuh."
+   },
+   "watch": {
+    "en": "‹The car needs to wash›: the car would need a very long arm!",
+    "ja": "‹The car needs to wash›。車には長い腕が必要になります！",
+    "ms": "‹The car needs to wash›: kereta itu perlu tangan yang panjang!"
+   },
+   "drill": "a"
+  },
+  {
+   "id": "b",
+   "title": "must be paid, has been charged",
+   "patterns": [
+    "f02"
+   ],
+   "qa": [
+    {
+     "a": "When must this bill be paid?",
+     "b": "It must be paid by Friday, 30 June."
+    },
+    {
+     "a": "Has the meter been read?",
+     "b": "No, it hasn't been read since May."
+    },
+    {
+     "a": "Can this be repaired?",
+     "b": "No, it has to be replaced."
+    }
+   ],
+   "note": {
+    "en": "Learners met «is made» in chapter 12. Now the front part changes and the end stays: «can be made», «must be made», «has been made». Let them build one row with ten verbs from the bill.",
+    "ja": "「is made」は12課で学びました。前の部分だけが変わり、後ろは同じです：「can be made」「must be made」「has been made」。請求書の動詞10個で一列ずつ作らせましょう。",
+    "ms": "Pelajar sudah kenal «is made» dalam bab 12. Bahagian depan berubah, hujungnya kekal: «can be made», «must be made», «has been made». Bina satu baris dengan sepuluh kata kerja daripada bil."
+   },
+   "watch": {
+    "en": "‹I have charged twice› when the company did it.",
+    "ja": "会社がしたことなのに‹I have charged twice›と言うこと。",
+    "ms": "‹I have charged twice›, padahal syarikat yang mengenakan caj."
+   },
+   "drill": "b"
+  },
+  {
+   "id": "c",
+   "title": "so … that, such a … that",
+   "patterns": [
+    "f03"
+   ],
+   "qa": [
+    {
+     "a": "How was the branch?",
+     "b": "It was so crowded that I left."
+    },
+    {
+     "a": "Did you sleep well?",
+     "b": "No, it was such a hot night that I couldn't sleep."
+    },
+    {
+     "a": "Is it hard to use?",
+     "b": "It's so simple that my grandmother uses it."
+    }
+   ],
+   "note": {
+    "en": "A quick test: cover the end of the sentence. Is there a thing? «such a high bill». Only a describing word? «so high». No “a” with many: «such high bills».",
+    "ja": "すぐ分かる方法：後ろに名詞があれば「such a high bill」、形容詞だけなら「so high」。複数なら a は要りません：「such high bills」。",
+    "ms": "Ujian cepat: ada kata nama? «such a high bill». Hanya kata sifat? «so high». Tiada “a” untuk jamak: «such high bills»."
+   },
+   "watch": {
+    "en": "‹so high bill that› and ‹such high that›.",
+    "ja": "‹so high bill that›と‹such high that›。",
+    "ms": "‹so high bill that› dan ‹such high that›."
+   },
+   "drill": "c"
+  },
+  {
+   "id": "d",
+   "title": "The more …, the more …",
+   "patterns": [
+    "f04"
+   ],
+   "qa": [
+    {
+     "a": "Should I call today?",
+     "b": "Yes, the sooner, the better."
+    },
+    {
+     "a": "Why is your bill so high?",
+     "b": "The older the aircon, the more it uses."
+    },
+    {
+     "a": "Do you like living here?",
+     "b": "Yes. The longer I stay, the more I like it."
+    }
+   ],
+   "note": {
+    "en": "Build it from two short sentences: «You wait. The penalty is big.» Then put the changing words in front: «The longer you wait, the bigger the penalty is». The verb is can go at the end or disappear.",
+    "ja": "短い文二つから作りましょう：「You wait. The penalty is big.」変わる言葉を前に出します：「The longer you wait, the bigger the penalty is」。最後の is は省けます。",
+    "ms": "Bina daripada dua ayat pendek: «You wait. The penalty is big.» Kemudian letakkan kata yang berubah di depan: «The longer you wait, the bigger the penalty is»."
+   },
+   "watch": {
+    "en": "‹More you use, more you pay› without the.",
+    "ja": "the のない‹More you use, more you pay›。",
+    "ms": "‹More you use, more you pay› tanpa the."
+   },
+   "drill": "d"
+  },
+  {
+   "id": "e",
+   "title": "plenty of, hardly any, too much, too many",
+   "patterns": [
+    "f05",
+    "f06"
+   ],
+   "qa": [
+    {
+     "a": "Is there any milk?",
+     "b": "There's hardly any. I'll buy some."
+    },
+    {
+     "a": "Why don't you save?",
+     "b": "I have too many bills!"
+    },
+    {
+     "a": "How much do you use?",
+     "b": "About eight units per day on average."
+    }
+   ],
+   "note": {
+    "en": "Draw a line from nothing to too much and put the words on it: «hardly any», «enough», «plenty of», «too much». Then ask about things in their own bags and fridges.",
+    "ja": "「何もない」から「多すぎる」まで線を引き、言葉を並べましょう：「hardly any」「enough」「plenty of」「too much」。自分のかばんや冷蔵庫について話させます。",
+    "ms": "Lukis garis dari tiada hingga terlalu banyak dan susun kata: «hardly any», «enough», «plenty of», «too much». Kemudian tanya tentang beg dan peti sejuk mereka."
+   },
+   "watch": {
+    "en": "‹I don't have hardly any money› (two nots).",
+    "ja": "‹I don't have hardly any money›（否定が二重）。",
+    "ms": "‹I don't have hardly any money› (dua kali “tidak”)."
+   },
+   "drill": "e"
+  },
+  {
+   "id": "f",
+   "title": "It seems that …",
+   "patterns": [
+    "f07"
+   ],
+   "qa": [
+    {
+     "a": "Is the system faulty?",
+     "b": "It seems so. I'll look into it."
+    },
+    {
+     "a": "Why is the figure so high?",
+     "b": "There appears to be a mistake."
+    },
+    {
+     "a": "Do they owe us money?",
+     "b": "It seems that they paid twice."
+    }
+   ],
+   "note": {
+    "en": "Staff use «it seems» and «there appears to be» because they are not sure yet, and because it is softer than «You are wrong». Practise the same news both ways.",
+    "ja": "まだ確かでない時や、「You are wrong」より柔らかく言いたい時に「it seems」「there appears to be」を使います。同じ内容を二通りで練習しましょう。",
+    "ms": "Kakitangan guna «it seems» dan «there appears to be» kerana belum pasti, dan kerana lebih lembut daripada «You are wrong». Latih berita yang sama dengan dua cara."
+   },
+   "watch": {
+    "en": "‹It is seem that›.",
+    "ja": "‹It is seem that›と言うこと。",
+    "ms": "‹It is seem that›."
+   }
+  }
+ ],
+ "sounds": [
+  {
+   "focus": "been",
+   "lines": [
+    "It has been paid.",
+    "We've been charged twice."
+   ],
+   "note": {
+    "en": "Been is weak and short: ‹bin›. The strong beat falls on the last verb: ‹PAID›, ‹CHARGED›.",
+    "ja": "been は弱く‹ビン›。強いのは最後の動詞です：‹PAID›、‹CHARGED›。",
+    "ms": "Been lemah: ‹bin›. Tekanan pada kata kerja terakhir: ‹PAID›, ‹CHARGED›."
+   }
+  },
+  {
+   "focus": "the more, the more",
+   "lines": [
+    "The more you use,",
+    "the more you pay."
+   ],
+   "note": {
+    "en": "Two halves, one tune: go up on the first half, come down on the second.",
+    "ja": "前半で上がり、後半で下がる、一つのメロディーです。",
+    "ms": "Dua bahagian, satu lagu: naik pada bahagian pertama, turun pada yang kedua."
+   }
+  }
+ ],
+ "conversation": {
+  "setting": {
+   "en": "On the phone. Kenji's water bill is too high.",
+   "ja": "電話で。ケンジさんの水道料金が高すぎます。",
+   "ms": "Melalui telefon. Bil air Kenji terlalu tinggi."
+  },
+  "lines": [
+   {
+    "who": "Kenji",
+    "text": "Hello, I'm calling about my water bill. It's [[twice]] as high as last month."
+   },
+   {
+    "who": "Aini",
+    "text": "I'm sorry to hear that. Could you give me your [[account]] number?"
+   },
+   {
+    "who": "Kenji",
+    "text": "It's 8802. We are only two people, and we use [[hardly]] any water."
+   },
+   {
+    "who": "Aini",
+    "text": "It [[seems]] that there is a leak. Has the pipe [[been]] checked?"
+   },
+   {
+    "who": "Kenji",
+    "text": "No. Do you think that it [[needs]] checking?"
+   },
+   {
+    "who": "Aini",
+    "text": "Yes, and the [[sooner]], the better. The meter is still running now."
+   },
+   {
+    "who": "Kenji",
+    "text": "Oh no! I'll call a technician at once."
+   }
+  ],
+  "change": {
+   "en": "Change it: the meter was read wrong, and the company says sorry.",
+   "ja": "条件を変える：メーターの読み間違いで、会社が謝る。",
+   "ms": "Ubah: meter tersalah baca, dan syarikat meminta maaf."
+  }
+ },
+ "roleplay": {
+  "a": {
+   "en": "You are a customer. Your bill is three times as high as usual, and you were on holiday. Explain, ask what needs to be done, and don't pay yet.",
+   "ja": "あなたは客。請求額がいつもの3倍だが、旅行中だった。説明し、どうすればいいか聞く。まだ払わない。",
+   "ms": "Anda pelanggan. Bil anda tiga kali ganda, sedangkan anda bercuti. Terangkan, tanya apa yang perlu dibuat, dan jangan bayar lagi."
+  },
+  "b": {
+   "en": "You work for the company. Ask for the account number and for facts. The figure was estimated. Offer to look into it, and be polite.",
+   "ja": "あなたは会社の人。番号と事実を聞く。数字は推定だった。調べることを申し出て、丁寧に話す。",
+   "ms": "Anda bekerja di syarikat itu. Tanya nombor akaun dan fakta. Angka itu hanya anggaran. Tawarkan untuk menyiasat, dengan sopan."
+  },
+  "after": {
+   "en": "Tell the class: what was wrong, and what will be done?",
+   "ja": "クラスに話す：何がおかしかったか、これから何がされるか。",
+   "ms": "Beritahu kelas: apa yang salah, dan apa yang akan dibuat?"
+  }
+ },
+ "writing": {
+  "task": {
+   "en": "Write to your provider about a strange bill: say how it is different, give two facts about your home, and ask what will be done (six sentences).",
+   "ja": "電力会社におかしい請求書のことを書く。どう違うか、家の事実を二つ、どう対応するかの質問（6文）。",
+   "ms": "Tulis kepada pembekal tentang bil yang pelik: apa bezanya, dua fakta tentang rumah anda, dan tanya apa yang akan dibuat (enam ayat)."
+  },
+  "model": "Hello, I have just received my bill for May, and it is twice as high as usual. We are a household of two, and we were away for ten days, so we used hardly any electricity. It seems that the meter was not read, because the bill says “estimated”. I am sending you a photo of the meter. Could this be looked into, please? I will pay as soon as the mistake has been fixed. Yours, Hiro"
+ },
+ "culture": {
+  "en": "Electricity in Malaysia is charged by the unit, and the price per unit rises when you use more, so a big bill grows very quickly. Many people pay with an app or at a petrol station. If the paper says ‹estimated›, nobody read the meter that month; take a photo and ask.",
+  "ja": "マレーシアの電気料金はユニット単位で、使う量が多いほど単価も上がるので、請求額は急に大きくなります。アプリやガソリンスタンドで払う人も多いです。‹estimated›とあれば、その月は検針されていません。写真を撮って問い合わせましょう。",
+  "ms": "Elektrik di Malaysia dikira mengikut unit, dan harga seunit naik apabila penggunaan bertambah, jadi bil boleh melonjak dengan cepat. Ramai orang membayar melalui aplikasi atau di stesen minyak. Kalau tertulis ‹estimated›, meter tidak dibaca bulan itu; ambil gambar dan tanya."
+ },
+ "test": [
+  {
+   "prompt": "The aircon needs ___.",
+   "answer": "cleaning",
+   "cue": {
+    "en": "the word: clean",
+    "ja": "使う語：clean",
+    "ms": "perkataan: clean"
+   }
+  },
+  {
+   "prompt": "This bill must ___ paid by Friday.",
+   "answer": "be"
+  },
+  {
+   "prompt": "We have ___ charged twice.",
+   "answer": "been"
+  },
+  {
+   "prompt": "The bill was ___ high that I called at once.",
+   "answer": "so"
+  },
+  {
+   "prompt": "It was ___ a hot night that nobody slept.",
+   "answer": "such"
+  },
+  {
+   "prompt": "The more you use, ___ more you pay.",
+   "answer": "the"
+  },
+  {
+   "prompt": "There's ___ any milk. I'll buy some.",
+   "answer": "hardly"
+  },
+  {
+   "prompt": "This bill is ___ as high as usual: 300, not 150.",
+   "answer": "twice"
+  }
+ ]
+}

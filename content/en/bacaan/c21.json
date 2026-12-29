@@ -1,0 +1,340 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 21,
+  "title": {
+    "text": "What we decided at the project meeting",
+    "meaning": {
+      "ja": "プロジェクト会議の記録",
+      "ms": "Minit mesyuarat projek"
+    }
+  },
+  "setting": {
+    "en": "Farah writes down what the team decided and sends it to everyone.",
+    "ja": "ファラさんが決まったことをまとめ、全員に送りました。",
+    "ms": "Farah mencatat keputusan pasukan dan menghantarnya kepada semua."
+  },
+  "patterns": [
+    "en-c21-f01",
+    "en-c21-f02",
+    "en-c21-f03",
+    "en-c21-f04",
+    "en-c21-f06"
+  ],
+  "pools": {
+    "event": [
+      {
+        "text": "the training conference",
+        "meaning": {
+          "ja": "研修大会",
+          "ms": "persidangan latihan"
+        }
+      },
+      {
+        "text": "the opening of the new branch",
+        "meaning": {
+          "ja": "新支店の開店",
+          "ms": "pembukaan cawangan baharu"
+        }
+      },
+      {
+        "text": "the company party",
+        "meaning": {
+          "ja": "会社のパーティー",
+          "ms": "jamuan syarikat"
+        }
+      }
+    ],
+    "day": [
+      {
+        "text": "12 March",
+        "meaning": {
+          "ja": "3月12日",
+          "ms": "12 Mac"
+        }
+      },
+      {
+        "text": "20 March",
+        "meaning": {
+          "ja": "3月20日",
+          "ms": "20 Mac"
+        }
+      },
+      {
+        "text": "28 March",
+        "meaning": {
+          "ja": "3月28日",
+          "ms": "28 Mac"
+        }
+      }
+    ],
+    "half": [
+      {
+        "text": "the chairs",
+        "meaning": {
+          "ja": "椅子",
+          "ms": "kerusi"
+        }
+      },
+      {
+        "text": "the uniforms",
+        "meaning": {
+          "ja": "制服",
+          "ms": "pakaian seragam"
+        }
+      },
+      {
+        "text": "the bags",
+        "meaning": {
+          "ja": "バッグ",
+          "ms": "beg"
+        }
+      }
+    ],
+    "boss": [
+      {
+        "text": "Ms Devi",
+        "meaning": {
+          "ja": "デヴィさん",
+          "ms": "Cik Devi"
+        }
+      },
+      {
+        "text": "Mr Tan",
+        "meaning": {
+          "ja": "タンさん",
+          "ms": "Encik Tan"
+        }
+      },
+      {
+        "text": "Ms Aini",
+        "meaning": {
+          "ja": "アイニさん",
+          "ms": "Cik Aini"
+        }
+      }
+    ],
+    "room": [
+      {
+        "text": "the hall downstairs",
+        "meaning": {
+          "ja": "1階のホール",
+          "ms": "dewan di bawah"
+        }
+      },
+      {
+        "text": "the hotel opposite",
+        "meaning": {
+          "ja": "向かいのホテル",
+          "ms": "hotel di seberang"
+        }
+      },
+      {
+        "text": "the big meeting room",
+        "meaning": {
+          "ja": "大会議室",
+          "ms": "bilik mesyuarat besar"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Present: Kumar, who is the leader, Emi, Hiro, Farah and two trainees. The topic was {event} on {day}.",
+      "meaning": {
+        "ja": "出席者：リーダーのクマールさん、エミさん、ヒロさん、ファラさん、研修生2名。議題は{day}の{event}です。",
+        "ms": "Hadir: Kumar (ketua), Emi, Hiro, Farah dan dua orang pelatih. Topiknya ialah {event} pada {day}."
+      }
+    },
+    {
+      "text": "Progress. Emi will have completed the slides by Thursday. She will present them at our next meeting, and everyone is expected to give feedback within two days.",
+      "meaning": {
+        "ja": "進み具合。エミさんは木曜日までにスライドを仕上げます。次の会議で発表し、全員が2日以内に意見を出すことになっています。",
+        "ms": "Kemajuan. Emi akan menyiapkan slaid menjelang hari Khamis. Dia akan membentangkannya dalam mesyuarat akan datang, dan semua orang perlu memberi maklum balas dalam masa dua hari."
+      }
+    },
+    {
+      "text": "Delay. Only half of {half} have arrived, due to a problem at the supplier's factory. Emi has asked them to send the rest before the end of the month.",
+      "meaning": {
+        "ja": "遅れ。仕入れ先の工場の問題で、{half}は半分しか届いていません。エミさんは残りを月末までに送るよう頼みました。",
+        "ms": "Kelewatan. Hanya separuh daripada {half} telah tiba, disebabkan oleh masalah di kilang pembekal. Emi telah meminta mereka menghantar bakinya sebelum akhir bulan."
+      }
+    },
+    {
+      "text": "If they can't promise a date, Kumar will get another company to do it. It will cost more, so he needs approval from {boss}.",
+      "meaning": {
+        "ja": "日にちを約束できない場合、クマールさんは別の会社に頼みます。費用が増えるので、{boss}の承認が必要です。",
+        "ms": "Kalau mereka tidak dapat menjanjikan tarikh, Kumar akan meminta syarikat lain membuatnya. Kosnya lebih tinggi, jadi dia perlukan kelulusan {boss}."
+      }
+    },
+    {
+      "text": "Place. Hiro is in charge of {room}. This time tomorrow, he will be checking the lights, the screen and the aircon in person.",
+      "meaning": {
+        "ja": "会場。{room}の担当はヒロさんです。明日の今ごろは、照明・スクリーン・エアコンを直接確認しています。",
+        "ms": "Tempat. Hiro bertanggungjawab atas {room}. Masa ini esok, dia sedang memeriksa lampu, skrin dan penyaman udara sendiri."
+      }
+    },
+    {
+      "text": "Trainees. Kumar doesn't want them to work alone on the day. Each trainee will follow a senior member throughout the event and help with small tasks.",
+      "meaning": {
+        "ja": "研修生。当日、一人では働かせないようにします。研修生は行事の間ずっと先輩に付いて、小さな仕事を手伝います。",
+        "ms": "Pelatih. Kumar tidak mahu mereka bekerja bersendirian pada hari itu. Setiap pelatih akan mengikut ahli kanan sepanjang acara dan membantu tugas kecil."
+      }
+    },
+    {
+      "text": "Overtime. Nobody will be made to stay late. People who want to help on Saturday should tell Farah, and they will be paid.",
+      "meaning": {
+        "ja": "残業。遅くまで残ることを強制はしません。土曜日に手伝いたい人はファラまで。手当が出ます。",
+        "ms": "Kerja lebih masa. Tiada sesiapa akan dipaksa tinggal lewat. Sesiapa yang mahu membantu pada hari Sabtu, beritahu Farah, dan mereka akan dibayar."
+      }
+    },
+    {
+      "text": "The future. We are three days behind schedule, but it isn't impossible to catch up. We will meet every Monday at nine. Please be punctual!",
+      "meaning": {
+        "ja": "今後。予定より3日遅れていますが、取り戻せないことはありません。毎週月曜9時に集まります。時間厳守でお願いします！",
+        "ms": "Langkah seterusnya. Kita lewat tiga hari daripada jadual, tetapi masih boleh mengejarnya. Kita akan bermesyuarat setiap Isnin pukul sembilan. Sila tepati masa!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "event",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the team preparing?",
+          "ja": "チームは何の準備をしていますか。",
+          "ms": "Apakah yang sedang disediakan oleh pasukan itu?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "half",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What hasn't arrived completely?",
+          "ja": "まだ全部届いていないのは何ですか。",
+          "ms": "Apakah yang belum tiba sepenuhnya?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "boss",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who has to approve the extra cost?",
+          "ja": "追加の費用を承認するのはだれですか。",
+          "ms": "Siapakah yang perlu meluluskan kos tambahan?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "room",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will Hiro be checking tomorrow?",
+          "ja": "ヒロさんは明日どこを確認しますか。",
+          "ms": "Apakah yang akan diperiksa oleh Hiro esok?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "day",
+      "q": {
+        "text": "The event is on {day}.",
+        "meaning": {
+          "en": "It is on {day}, and they are still preparing.",
+          "ja": "行事は{day}です。",
+          "ms": "Acara itu pada {day}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 0,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will the trainees do on the day?",
+          "ja": "当日、研修生は何をしますか。",
+          "ms": "Apakah yang akan dibuat oleh pelatih pada hari itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "They will help senior members.",
+          "meaning": {
+            "en": "They won't be alone.",
+            "ja": "先輩を手伝う。",
+            "ms": "Mereka akan membantu ahli kanan."
+          }
+        },
+        {
+          "text": "They will present the slides.",
+          "meaning": {
+            "en": "Emi will do that.",
+            "ja": "スライドを発表する。",
+            "ms": "Mereka akan membentangkan slaid."
+          }
+        },
+        {
+          "text": "They will stay at the office.",
+          "meaning": {
+            "en": "Nobody says so.",
+            "ja": "会社に残る。",
+            "ms": "Mereka akan tinggal di pejabat."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will happen on Saturday?",
+          "ja": "土曜日はどうなりますか。",
+          "ms": "Apakah yang akan berlaku pada hari Sabtu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Everyone has to work.",
+          "meaning": {
+            "en": "Nobody is made to do it.",
+            "ja": "全員働かなければならない。",
+            "ms": "Semua orang mesti bekerja."
+          }
+        },
+        {
+          "text": "The office is closed.",
+          "meaning": {
+            "en": "Some people will help.",
+            "ja": "会社は休み。",
+            "ms": "Pejabat ditutup."
+          }
+        },
+        {
+          "text": "People can help if they want, for money.",
+          "meaning": {
+            "en": "They will be paid.",
+            "ja": "希望者が有給で手伝う。",
+            "ms": "Sesiapa yang mahu boleh membantu dan dibayar."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

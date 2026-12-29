@@ -72,11 +72,11 @@ describe('compounds against the ledger', () => {
       }
       expect(x.set === 'rapat').toBe(!!x.joined);
     });
-  it('the new rows are placed in Lanjutan · Kata majmuk, with no chapter', () => {
+  it('the new rows are placed in Lanjutan · Kata majmuk, with no chapter up to 18 (a later chapter may teach one)', () => {
     for (const x of MAJMUK) {
       const r = byId.get(x.id)!;
       if (r.Origin !== 'Kata-Kata Lanjutan kata majmuk trainer') continue;
-      expect(r['Kata-Kata place'], x.id).toBe(`Lanjutan · Kata majmuk (${SET_MS[x.set]})`);
+      expect(r['Kata-Kata place'].replace(/^Ch(19|[2-3]\d); /, ''), x.id).toBe(`Lanjutan · Kata majmuk (${SET_MS[x.set]})`);
       expect(r['Action (open)'], x.id).toBe('KD4 check');
     }
     expect(MAJMUK.filter((x) => byId.get(x.id)!.Origin === 'Kata-Kata Lanjutan kata majmuk trainer').length).toBe(34);

@@ -1,0 +1,333 @@
+{
+  "schema": "katakata.bacaan/2",
+  "lang": "en",
+  "chapter": 24,
+  "title": {
+    "text": "Five signs of a scam",
+    "meaning": {
+      "ja": "詐欺の五つのサイン",
+      "ms": "Lima tanda penipuan"
+    }
+  },
+  "setting": {
+    "en": "A leaflet from a bank for its customers.",
+    "ja": "銀行がお客様に配ったちらしです。",
+    "ms": "Risalah daripada bank untuk pelanggannya."
+  },
+  "patterns": [
+    "en-c24-f02",
+    "en-c24-f03",
+    "en-c24-f04",
+    "en-c24-f05",
+    "en-c24-f07"
+  ],
+  "pools": {
+    "bank": [
+      {
+        "text": "KL Trust Bank",
+        "meaning": {
+          "ja": "KLトラスト銀行",
+          "ms": "KL Trust Bank"
+        }
+      },
+      {
+        "text": "Penang People's Bank",
+        "meaning": {
+          "ja": "ペナン市民銀行",
+          "ms": "Penang People's Bank"
+        }
+      },
+      {
+        "text": "Johor First Bank",
+        "meaning": {
+          "ja": "ジョホール第一銀行",
+          "ms": "Johor First Bank"
+        }
+      }
+    ],
+    "num": [
+      {
+        "text": "more than two thousand",
+        "meaning": {
+          "ja": "2,000人以上",
+          "ms": "lebih dua ribu"
+        }
+      },
+      {
+        "text": "almost five thousand",
+        "meaning": {
+          "ja": "5,000人近く",
+          "ms": "hampir lima ribu"
+        }
+      },
+      {
+        "text": "about ten thousand",
+        "meaning": {
+          "ja": "約1万人",
+          "ms": "kira-kira sepuluh ribu"
+        }
+      }
+    ],
+    "who": [
+      {
+        "text": "someone from the police",
+        "meaning": {
+          "ja": "警察の人",
+          "ms": "pegawai polis"
+        }
+      },
+      {
+        "text": "someone from the tax office",
+        "meaning": {
+          "ja": "税務署の人",
+          "ms": "pegawai cukai"
+        }
+      },
+      {
+        "text": "someone from the post office",
+        "meaning": {
+          "ja": "郵便局の人",
+          "ms": "pekerja pejabat pos"
+        }
+      }
+    ],
+    "prize": [
+      {
+        "text": "a car",
+        "meaning": {
+          "ja": "車",
+          "ms": "kereta"
+        }
+      },
+      {
+        "text": "a gold watch",
+        "meaning": {
+          "ja": "金の時計",
+          "ms": "jam tangan emas"
+        }
+      },
+      {
+        "text": "a holiday in Japan",
+        "meaning": {
+          "ja": "日本旅行",
+          "ms": "percutian ke Jepun"
+        }
+      }
+    ],
+    "hour": [
+      {
+        "text": "24 hours",
+        "meaning": {
+          "ja": "24時間",
+          "ms": "24 jam"
+        }
+      },
+      {
+        "text": "twelve hours",
+        "meaning": {
+          "ja": "12時間",
+          "ms": "12 jam"
+        }
+      },
+      {
+        "text": "one hour",
+        "meaning": {
+          "ja": "1時間",
+          "ms": "satu jam"
+        }
+      }
+    ]
+  },
+  "lines": [
+    {
+      "text": "Last year, {num} of our customers were the victims of a scam. They weren't foolish. The tricks are very good, and they work on doctors, teachers and even bank managers.",
+      "meaning": {
+        "ja": "昨年、{num}のお客様が詐欺の被害に遭いました。愚かだったからではありません。手口は巧妙で、医師も教師も、銀行の支店長さえもだまされます。",
+        "ms": "Tahun lepas, {num} pelanggan kami menjadi mangsa penipuan. Mereka bukan bodoh. Helahnya licik, dan doktor, guru, malah pengurus bank pun tertipu."
+      }
+    },
+    {
+      "text": "One. A stranger pretends to be {who}. He knows your name, and he sounds serious. Whatever he says, put the phone down and call the office yourself.",
+      "meaning": {
+        "ja": "1．知らない人が{who}のふりをします。あなたの名前を知っていて、真剣な口調です。何を言われても電話を切り、自分でその役所に電話しましょう。",
+        "ms": "Satu. Orang yang tidak dikenali berpura-pura menjadi {who}. Dia tahu nama anda dan suaranya serius. Apa pun katanya, letak telefon dan hubungi sendiri pejabat itu."
+      }
+    },
+    {
+      "text": "Two. Your number was chosen in a lottery, though you never bought a ticket. To get {prize}, you only have to pay a small fee first. In the end, you get nothing.",
+      "meaning": {
+        "ja": "2．宝くじを買ってもいないのに、当たったと言われます。{prize}を受け取るには、先に少額の手数料を払うだけ、と。結局、何ももらえません。",
+        "ms": "Dua. Nombor anda dipilih dalam loteri, walaupun anda tidak pernah membeli tiket. Untuk mendapat {prize}, anda hanya perlu membayar yuran kecil dahulu. Akhirnya, anda tidak mendapat apa-apa."
+      }
+    },
+    {
+      "text": "Three. An investment promises to double your money in a month. No honest business can do that. High profit always comes with high risk.",
+      "meaning": {
+        "ja": "3．1か月でお金が2倍になるという投資話。正直な会社にそんなことはできません。高い利益には必ず高い危険が伴います。",
+        "ms": "Tiga. Pelaburan yang berjanji menggandakan wang anda dalam sebulan. Tiada perniagaan jujur yang boleh berbuat begitu. Untung tinggi, risiko tinggi."
+      }
+    },
+    {
+      "text": "Four. You must answer within {hour}, or your account will be closed. They want you to be scared rather than careful. A real bank gives you time.",
+      "meaning": {
+        "ja": "4．{hour}以内に返事をしないと口座が閉鎖されると言われます。冷静さを失わせるのが狙いです。本物の銀行は時間をくれます。",
+        "ms": "Empat. Anda mesti menjawab dalam masa {hour}, atau akaun anda akan ditutup. Mereka mahu anda takut, bukan berhati-hati. Bank yang sebenar memberi anda masa."
+      }
+    },
+    {
+      "text": "Five. They ask for your password or a number from a message on your phone. Nobody at {bank} will ever ask for these. Whoever asks for them is a thief.",
+      "meaning": {
+        "ja": "5．パスワードや、携帯に届いた番号を聞かれます。{bank}の行員がそれを聞くことは決してありません。聞いてくるのは泥棒です。",
+        "ms": "Lima. Mereka meminta kata laluan atau kod dari telefon anda. Tiada sesiapa di {bank} akan memintanya. Sesiapa pun yang meminta ialah pencuri."
+      }
+    },
+    {
+      "text": "If you suspect a scam, there's no point in feeling bad. Call us at once. The faster you call, the more we can save.",
+      "meaning": {
+        "ja": "詐欺かもしれないと思ったら、落ち込んでいても仕方がありません。すぐにお電話ください。早いほど、多くを取り戻せます。",
+        "ms": "Kalau anda mengesyaki penipuan, tiada gunanya berasa malu. Hubungi kami segera. Lebih cepat anda menelefon, lebih banyak yang dapat kami selamatkan."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "kind": "pick",
+      "slot": "bank",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which bank made this leaflet?",
+          "ja": "このちらしを作ったのはどの銀行ですか。",
+          "ms": "Bank manakah yang membuat risalah ini?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "who",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who does the stranger pretend to be?",
+          "ja": "知らない人は、だれのふりをしますか。",
+          "ms": "Orang itu berpura-pura menjadi siapa?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "prize",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do they say that you will get?",
+          "ja": "何がもらえると言われますか。",
+          "ms": "Apakah yang mereka kata anda akan dapat?"
+        }
+      }
+    },
+    {
+      "kind": "pick",
+      "slot": "num",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many customers were victims last year?",
+          "ja": "昨年、被害に遭ったお客様は何人ですか。",
+          "ms": "Berapa ramai pelanggan yang menjadi mangsa tahun lepas?"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "slot": "hour",
+      "q": {
+        "text": "They say that you must answer within {hour}.",
+        "meaning": {
+          "en": "They say {hour}, to make you scared.",
+          "ja": "{hour}以内に返事をするように言われます。",
+          "ms": "Mereka berkata anda mesti menjawab dalam masa {hour}."
+        }
+      }
+    },
+    {
+      "kind": "choice",
+      "answer": 1,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should you do if someone asks for your password?",
+          "ja": "パスワードを聞かれたら、どうするべきですか。",
+          "ms": "Apakah yang patut dibuat kalau orang meminta kata laluan?"
+        }
+      },
+      "options": [
+        {
+          "text": "Give it to the bank only.",
+          "meaning": {
+            "en": "The bank will never ask.",
+            "ja": "銀行にだけ教える。",
+            "ms": "Beri kepada bank sahaja."
+          }
+        },
+        {
+          "text": "Never give it to anyone.",
+          "meaning": {
+            "en": "Whoever asks is a thief.",
+            "ja": "だれにも教えない。",
+            "ms": "Jangan beri kepada sesiapa."
+          }
+        },
+        {
+          "text": "Change it annually.",
+          "meaning": {
+            "en": "Nobody says so.",
+            "ja": "毎年変える。",
+            "ms": "Tukar setiap tahun."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "answer": 2,
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the bank say about the victims?",
+          "ja": "銀行は被害者について何と言っていますか。",
+          "ms": "Apakah kata bank tentang mangsa?"
+        }
+      },
+      "options": [
+        {
+          "text": "They were greedy.",
+          "meaning": {
+            "en": "Nobody says so.",
+            "ja": "欲張りだった。",
+            "ms": "Mereka tamak."
+          }
+        },
+        {
+          "text": "They were old.",
+          "meaning": {
+            "en": "Nobody says so.",
+            "ja": "お年寄りだった。",
+            "ms": "Mereka tua."
+          }
+        },
+        {
+          "text": "They weren't foolish.",
+          "meaning": {
+            "en": "The tricks are clever.",
+            "ja": "愚かではなかった。",
+            "ms": "Mereka bukan bodoh."
+          }
+        }
+      ]
+    }
+  ],
+  "ask": 5,
+  "ja_review": "pending",
+  "ms_review": "pending"
+}

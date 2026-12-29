@@ -147,13 +147,13 @@ describe('word lists', () => {
 
   it('words left out really are later or missing in the ledger (the report lists them)', () => {
     expect(forms('kereta').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([7]);
-    for (const w of ['suhu', 'darjah', 'bintang', 'perbandingan']) expect(forms(w), w).toEqual([]);
-    // berbanding: L-2138 since 22 Dec 2026 (Hanashishou Level Check word, Sam: «develop everything»), not placed in Kata-Kata.
-    expect(forms('berbanding').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([null]);
+    for (const w of ['suhu', 'darjah', 'bintang', 'perbandingan']) expect(forms(w).every((r) => placedChapter(r['Kata-Kata place'])! > 18), w).toBe(true);
+    // berbanding: L-2138 since 22 Dec 2026 (Hanashishou Level Check word, Sam: «develop everything»); chapter 24 teaches it.
+    expect(forms('berbanding').map((r) => placedChapter(r['Kata-Kata place']))).toEqual([24]);
     expect(forms('kedua-dua').every((r) => isExtensionPlace(r['Kata-Kata place']))).toBe(true);
     expect(forms('tertinggi').every((r) => isExtensionPlace(r['Kata-Kata place']))).toBe(true);
-    // beg, cuaca, gula: Dunia scene words, not Kelas rows (the drill keeps to Kelas chapter rows).
-    for (const w of ['beg', 'cuaca', 'gula']) expect(forms(w).every((r) => /^Dunia/.test(r['Kata-Kata place'])), w).toBe(true);
+    // beg, cuaca, gula: Dunia scene words, not Kelas rows up to chapter 18 (the drill keeps to Kelas chapter rows; chapter 22 teaches gula).
+    for (const w of ['beg', 'cuaca', 'gula']) expect(forms(w).every((r) => /^(Ch(19|[23]\d); )?Dunia/.test(r['Kata-Kata place'])), w).toBe(true);
   });
 
   it('each part drills the Guru point and frames it names, and they exist in chapter 6', () => {

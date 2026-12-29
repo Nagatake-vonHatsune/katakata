@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""The shared word sheet rows of a Malay chapter from Stage 3 on (Sam, 24 Dec 2026: «Ok go ahead» to a trial chapter 19 and its words).
+"""The shared word sheet rows of a Malay chapter from Stage 3 on (Sam, 24 Dec 2026: «Ok go ahead» to a trial chapter 19 and its words;
+29 Dec 2026: «you may now resume everything full speed with my authorisation», chapters 20 to 36).
 
   python3 -I tools/ledger/ms_batch.py plan 19 --l 2464 --s 3277 --r 4976 --date 2026-12-24 --en en-plan.json --out plan.json
       One Ledger row per card of content/ms/kelas/cNN.json, a Links row per meaning and a Senses row for each meaning the sheet does not
       have. The meanings are in content/source/ms/cNN-senses.json: «S-1862», «new:gloss/ja/class», or «en:agent» (the meaning of the English
       card «agent» of the same chapter, so both words share it; «en12:…» is a card of chapter 12). --l, --s and --r are the first free
       numbers of the live tabs after the English plan of the same chapter (--en). A word that already has a row keeps it, meanings and
-      all, and only gains its card ID and its place («Ch19; Jambatan · …»).
+      all, and only gains its card ID and its place («Ch19; Jambatan · …»), and its affix tag and root where the row has none.
   python3 -I tools/ledger/ms_batch.py apply plan.json
       Adds the planned rows to the snapshots in content/ledger/.
 """
@@ -16,6 +17,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 FILES = {'Ledger': 'malay-ledger.csv', 'Senses': 'senses.csv', 'Links': 'links.csv'}
 WHO = 'Claude (Sam asked)'
+
+
+def asked(chapter):
+    if chapter == 19:
+        return '24 Dec', 'Sam 24 Dec: «Ok go ahead» (trial chapter 19, Malay and English).'
+    return '29 Dec', 'Sam 29 Dec: «you may now resume everything full speed with my authorisation» (chapters 20 to 36).'
 
 
 def read_csv(name):
@@ -46,14 +53,14 @@ def plan(a):
             old = ledger[info['row']]
             assert old[1] == c['term'] and [old[2], old[3]] == [c['gloss_en'], c['gloss_ja']], (info['row'], c['term'])
             place = f'{old[10]}; Ch{a.chapter}' if re.match(r'Ch\d', old[10]) else '; '.join(x for x in [f'Ch{a.chapter}', old[10]] if x)
-            out['LedgerCells'].append({'id': old[0], 'cards': ', '.join(x for x in [old[9], c['id']] if x), 'place': place, 'date': a.date, 'who': WHO})
+            out['LedgerCells'].append({'id': old[0], 'cards': ', '.join(x for x in [old[9], c['id']] if x), 'place': place, 'tag': old[5] or c['affix_tag'], 'root': old[6] or info.get('root', ''), 'date': a.date, 'who': WHO})
             continue
         lid = f'L-{l:04d}'
         l += 1
         same = [x[0] for x in ledger.values() if x[1].strip().lower() == c['term'].lower() and x[15] != 'Retired']
         assert not same, f'{c["term"]} already has {same}'
         out['Ledger'].append([lid, c['term'], c['gloss_en'], c['gloss_ja'], c['pos'], c['affix_tag'], info.get('root', ''), 'Not yet checked', '', c['id'], f'Ch{a.chapter}', '', '', '',
-                              f'Kata-Kata chapter {a.chapter} (Stage 3)', 'Draft', 'KD4 check', 'Sam 24 Dec: «Ok go ahead» (trial chapter 19, Malay and English).', a.date, WHO])
+                              f'Kata-Kata chapter {a.chapter} (Stage 3)', 'Draft', 'KD4 check', asked(a.chapter)[1], a.date, WHO])
         for x in re.split(r',(?=en\d*:|S-|new:)', info['sense']):
             m = re.match(r'en(\d*):(.+)', x)
             if m:
@@ -62,7 +69,7 @@ def plan(a):
                 sid = f'S-{s:04d}'
                 s += 1
                 en, ja, cls = x[4:].split('/')
-                out['Senses'].append([sid, en, ja, cls, '', '', '', 'pending', 'Draft', '', f'From {lid} (Sam asked 24 Dec, Kata-Kata chapter {a.chapter})', '', a.date, WHO])
+                out['Senses'].append([sid, en, ja, cls, '', '', '', 'pending', 'Draft', '', f'From {lid} (Sam asked {asked(a.chapter)[0]}, Kata-Kata chapter {a.chapter})', '', a.date, WHO])
             else:
                 sid = x
                 assert senses[sid][8] in ('Draft', 'Reviewed'), sid
@@ -84,6 +91,7 @@ def apply(a):
             for c in p['LedgerCells']:
                 r = rows[c['id']]
                 r[9], r[10], r[18], r[19] = c['cards'], c['place'], c['date'], c['who']
+                r[5], r[6] = c.get('tag', r[5]), c.get('root', r[6])
         out = io.StringIO(newline='')
         csv.writer(out, lineterminator='\r\n').writerows([head, *(rows[k] for k in sorted(rows))])
         (ROOT / 'content' / 'ledger' / name).write_bytes(out.getvalue().encode('utf-8'))

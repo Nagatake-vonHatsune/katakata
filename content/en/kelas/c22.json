@@ -1,0 +1,2368 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c22",
+  "chapter": 22,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "You should have come earlier",
+    "ja": "もっと早く来るべきでした",
+    "ms": "Patut datang lebih awal"
+  },
+  "can": {
+    "en": "Talk about your health and habits, understand advice from a doctor, and say what you should have done.",
+    "ja": "健康や習慣について話し、医者の助言を理解し、「〜するべきだった」と言うことができます。",
+    "ms": "Bercakap tentang kesihatan dan tabiat, memahami nasihat doktor, dan menyebut apa yang sepatutnya dibuat."
+  },
+  "cards": [
+    {
+      "id": "en-c22-001",
+      "text": "diet",
+      "pos": "noun",
+      "meaning": {
+        "en": "The food that a person usually eats.",
+        "ja": "食生活・食事",
+        "ms": "pemakanan, diet"
+      },
+      "near": [
+        "lifestyle",
+        "routine"
+      ]
+    },
+    {
+      "id": "en-c22-002",
+      "text": "lifestyle",
+      "pos": "noun",
+      "meaning": {
+        "en": "The way that you live every day.",
+        "ja": "生活習慣・ライフスタイル",
+        "ms": "gaya hidup"
+      },
+      "near": [
+        "routine",
+        "diet"
+      ]
+    },
+    {
+      "id": "en-c22-003",
+      "text": "routine",
+      "pos": "noun",
+      "meaning": {
+        "en": "The things that you do in the same way every day.",
+        "ja": "日課・決まった手順",
+        "ms": "rutin"
+      },
+      "near": [
+        "lifestyle",
+        "diet"
+      ]
+    },
+    {
+      "id": "en-c22-004",
+      "text": "weight",
+      "pos": "noun",
+      "meaning": {
+        "en": "How heavy someone or something is.",
+        "ja": "体重・重さ",
+        "ms": "berat (badan)"
+      },
+      "near": [
+        "weigh"
+      ]
+    },
+    {
+      "id": "en-c22-005",
+      "text": "weigh",
+      "pos": "verb",
+      "meaning": {
+        "en": "To find out how heavy it is.",
+        "ja": "重さを量る・〜の重さがある",
+        "ms": "menimbang"
+      },
+      "near": [
+        "weight"
+      ]
+    },
+    {
+      "id": "en-c22-006",
+      "text": "body",
+      "pos": "noun",
+      "meaning": {
+        "en": "All of you, from head to foot.",
+        "ja": "体",
+        "ms": "badan"
+      },
+      "near": [
+        "skin"
+      ]
+    },
+    {
+      "id": "en-c22-007",
+      "text": "muscle",
+      "pos": "noun",
+      "meaning": {
+        "en": "It gets strong when you exercise.",
+        "ja": "筋肉",
+        "ms": "otot"
+      },
+      "note": {
+        "en": "The c is silent: ‹mussel›.",
+        "ja": "c は読みません：‹マッスル›。",
+        "ms": "Huruf c senyap: ‹mussel›."
+      },
+      "near": [
+        "bone"
+      ]
+    },
+    {
+      "id": "en-c22-008",
+      "text": "bone",
+      "pos": "noun",
+      "meaning": {
+        "en": "The hard part inside your body.",
+        "ja": "骨",
+        "ms": "tulang"
+      },
+      "near": [
+        "muscle"
+      ]
+    },
+    {
+      "id": "en-c22-009",
+      "text": "skin",
+      "pos": "noun",
+      "meaning": {
+        "en": "The outside of your body.",
+        "ja": "皮膚・肌",
+        "ms": "kulit"
+      },
+      "near": [
+        "body"
+      ]
+    },
+    {
+      "id": "en-c22-010",
+      "text": "heart",
+      "pos": "noun",
+      "meaning": {
+        "en": "It moves the blood around your body.",
+        "ja": "心臓・心",
+        "ms": "jantung, hati"
+      },
+      "near": [
+        "brain",
+        "lung"
+      ]
+    },
+    {
+      "id": "en-c22-011",
+      "text": "brain",
+      "pos": "noun",
+      "meaning": {
+        "en": "The part in your head that thinks.",
+        "ja": "脳",
+        "ms": "otak"
+      },
+      "near": [
+        "heart",
+        "lung"
+      ]
+    },
+    {
+      "id": "en-c22-012",
+      "text": "lung",
+      "pos": "noun",
+      "meaning": {
+        "en": "You have two, for the air that you take in.",
+        "ja": "肺",
+        "ms": "paru-paru"
+      },
+      "near": [
+        "heart",
+        "brain"
+      ]
+    },
+    {
+      "id": "en-c22-013",
+      "text": "breath",
+      "pos": "noun",
+      "meaning": {
+        "en": "The air that goes in and out of your mouth.",
+        "ja": "息",
+        "ms": "nafas"
+      },
+      "note": {
+        "en": "The noun is ‹breth›; the verb breathe is ‹breeth›, long.",
+        "ja": "名詞は短く‹ブレス›、動詞 breathe は長く‹ブリーズ›。",
+        "ms": "Kata nama ‹breth›; kata kerja breathe ‹bridh›, panjang."
+      },
+      "near": [
+        "air"
+      ]
+    },
+    {
+      "id": "en-c22-014",
+      "text": "breathe",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take air in and let it out.",
+        "ja": "呼吸する",
+        "ms": "bernafas"
+      }
+    },
+    {
+      "id": "en-c22-015",
+      "text": "sweat",
+      "pos": "noun",
+      "meaning": {
+        "en": "The water on your skin when you are hot. Also a verb.",
+        "ja": "汗（をかく）",
+        "ms": "peluh"
+      },
+      "forms": [
+        "sweats",
+        "sweating"
+      ]
+    },
+    {
+      "id": "en-c22-016",
+      "text": "face",
+      "pos": "noun",
+      "meaning": {
+        "en": "The front of your head.",
+        "ja": "顔",
+        "ms": "muka"
+      },
+      "near": [
+        "mouth",
+        "nose"
+      ]
+    },
+    {
+      "id": "en-c22-017",
+      "text": "nose",
+      "pos": "noun",
+      "meaning": {
+        "en": "The part of your face that smells things.",
+        "ja": "鼻",
+        "ms": "hidung"
+      },
+      "near": [
+        "mouth",
+        "face"
+      ]
+    },
+    {
+      "id": "en-c22-018",
+      "text": "mouth",
+      "pos": "noun",
+      "meaning": {
+        "en": "You eat and speak with it.",
+        "ja": "口",
+        "ms": "mulut"
+      },
+      "near": [
+        "nose",
+        "face"
+      ]
+    },
+    {
+      "id": "en-c22-019",
+      "text": "fly",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go through the air.",
+        "ja": "飛ぶ・飛行機で行く",
+        "ms": "terbang"
+      },
+      "forms": [
+        "flies",
+        "flew",
+        "flown",
+        "flying"
+      ]
+    },
+    {
+      "id": "en-c22-020",
+      "text": "salt",
+      "pos": "noun",
+      "meaning": {
+        "en": "It is white, and it makes food taste stronger.",
+        "ja": "塩",
+        "ms": "garam"
+      }
+    },
+    {
+      "id": "en-c22-021",
+      "text": "neck",
+      "pos": "noun",
+      "meaning": {
+        "en": "The part between your head and your shoulders.",
+        "ja": "首",
+        "ms": "leher"
+      },
+      "near": [
+        "throat",
+        "shoulder",
+        "chest"
+      ]
+    },
+    {
+      "id": "en-c22-022",
+      "text": "throat",
+      "pos": "noun",
+      "meaning": {
+        "en": "The way from your mouth down to your stomach.",
+        "ja": "のど",
+        "ms": "tekak"
+      },
+      "near": [
+        "neck",
+        "shoulder",
+        "chest"
+      ]
+    },
+    {
+      "id": "en-c22-023",
+      "text": "shoulder",
+      "pos": "noun",
+      "meaning": {
+        "en": "The part where your arm begins.",
+        "ja": "肩",
+        "ms": "bahu"
+      },
+      "near": [
+        "neck",
+        "throat",
+        "chest"
+      ]
+    },
+    {
+      "id": "en-c22-024",
+      "text": "chest",
+      "pos": "noun",
+      "meaning": {
+        "en": "The front of your body, over your heart.",
+        "ja": "胸",
+        "ms": "dada"
+      },
+      "near": [
+        "neck",
+        "throat",
+        "shoulder"
+      ]
+    },
+    {
+      "id": "en-c22-025",
+      "text": "elbow",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place in the middle where your arm bends.",
+        "ja": "ひじ",
+        "ms": "siku"
+      },
+      "near": [
+        "wrist",
+        "ankle"
+      ]
+    },
+    {
+      "id": "en-c22-026",
+      "text": "wrist",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place between your hand and your arm. You wear a watch there.",
+        "ja": "手首",
+        "ms": "pergelangan tangan"
+      },
+      "near": [
+        "elbow",
+        "ankle"
+      ]
+    },
+    {
+      "id": "en-c22-027",
+      "text": "ankle",
+      "pos": "noun",
+      "meaning": {
+        "en": "The place between your foot and your leg.",
+        "ja": "足首",
+        "ms": "buku lali"
+      },
+      "near": [
+        "elbow",
+        "wrist"
+      ]
+    },
+    {
+      "id": "en-c22-028",
+      "text": "posture",
+      "pos": "noun",
+      "meaning": {
+        "en": "The way that you sit or stand.",
+        "ja": "姿勢",
+        "ms": "postur"
+      }
+    },
+    {
+      "id": "en-c22-029",
+      "text": "blood pressure",
+      "pos": "noun",
+      "meaning": {
+        "en": "The doctor checks it with a band around your arm.",
+        "ja": "血圧",
+        "ms": "tekanan darah"
+      }
+    },
+    {
+      "id": "en-c22-030",
+      "text": "vitamin",
+      "pos": "noun",
+      "meaning": {
+        "en": "Fruit and vegetables have a lot of these.",
+        "ja": "ビタミン",
+        "ms": "vitamin"
+      },
+      "near": [
+        "protein",
+        "fat"
+      ]
+    },
+    {
+      "id": "en-c22-031",
+      "text": "protein",
+      "pos": "noun",
+      "meaning": {
+        "en": "Fish, eggs and beans give you this for your muscles.",
+        "ja": "たんぱく質",
+        "ms": "protein"
+      },
+      "near": [
+        "vitamin",
+        "fat"
+      ]
+    },
+    {
+      "id": "en-c22-032",
+      "text": "fat",
+      "pos": "noun",
+      "meaning": {
+        "en": "The oily part of food or of the body.",
+        "ja": "脂肪",
+        "ms": "lemak"
+      },
+      "near": [
+        "vitamin",
+        "protein"
+      ]
+    },
+    {
+      "id": "en-c22-033",
+      "text": "ingredient",
+      "pos": "noun",
+      "meaning": {
+        "en": "One of the things that you cook a dish with.",
+        "ja": "材料",
+        "ms": "bahan"
+      }
+    },
+    {
+      "id": "en-c22-034",
+      "text": "portion",
+      "pos": "noun",
+      "meaning": {
+        "en": "The food for one person.",
+        "ja": "一人前・分量",
+        "ms": "hidangan (seorang)"
+      }
+    },
+    {
+      "id": "en-c22-035",
+      "text": "disease",
+      "pos": "noun",
+      "meaning": {
+        "en": "A serious health problem that has a name.",
+        "ja": "病気・疾患",
+        "ms": "penyakit"
+      },
+      "near": [
+        "illness",
+        "symptom"
+      ]
+    },
+    {
+      "id": "en-c22-036",
+      "text": "illness",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you are sick.",
+        "ja": "病気",
+        "ms": "sakit, penyakit"
+      },
+      "near": [
+        "disease",
+        "symptom"
+      ]
+    },
+    {
+      "id": "en-c22-037",
+      "text": "symptom",
+      "pos": "noun",
+      "meaning": {
+        "en": "A sign of illness, like a fever or a cough.",
+        "ja": "症状",
+        "ms": "gejala"
+      },
+      "near": [
+        "disease",
+        "illness"
+      ]
+    },
+    {
+      "id": "en-c22-038",
+      "text": "infection",
+      "pos": "noun",
+      "meaning": {
+        "en": "An illness caused by bacteria or a virus getting into the body.",
+        "ja": "感染、炎症",
+        "ms": "jangkitan"
+      },
+      "near": [
+        "virus"
+      ]
+    },
+    {
+      "id": "en-c22-039",
+      "text": "virus",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very small thing that gives you the flu.",
+        "ja": "ウイルス",
+        "ms": "virus"
+      },
+      "near": [
+        "infection"
+      ]
+    },
+    {
+      "id": "en-c22-040",
+      "text": "allergy",
+      "pos": "noun",
+      "meaning": {
+        "en": "A bad reaction of your body to something, like a medicine or a food.",
+        "ja": "アレルギー",
+        "ms": "alahan"
+      }
+    },
+    {
+      "id": "en-c22-041",
+      "text": "treatment",
+      "pos": "noun",
+      "meaning": {
+        "en": "What the doctor does to make you better.",
+        "ja": "治療",
+        "ms": "rawatan"
+      },
+      "near": [
+        "therapy",
+        "operation"
+      ]
+    },
+    {
+      "id": "en-c22-042",
+      "text": "therapy",
+      "pos": "noun",
+      "meaning": {
+        "en": "Help over a long time, often with exercise or by talking.",
+        "ja": "療法・セラピー",
+        "ms": "terapi"
+      },
+      "near": [
+        "treatment",
+        "operation"
+      ]
+    },
+    {
+      "id": "en-c22-043",
+      "text": "operation",
+      "pos": "noun",
+      "meaning": {
+        "en": "When a doctor opens your body to repair something.",
+        "ja": "手術",
+        "ms": "pembedahan"
+      },
+      "near": [
+        "treatment",
+        "therapy"
+      ]
+    },
+    {
+      "id": "en-c22-044",
+      "text": "surgeon",
+      "pos": "noun",
+      "meaning": {
+        "en": "A doctor who does operations.",
+        "ja": "外科医",
+        "ms": "pakar bedah"
+      }
+    },
+    {
+      "id": "en-c22-045",
+      "text": "patient",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who sees a doctor. Also: able to wait calmly.",
+        "ja": "患者；我慢強い",
+        "ms": "pesakit; sabar"
+      }
+    },
+    {
+      "id": "en-c22-046",
+      "text": "ward",
+      "pos": "noun",
+      "meaning": {
+        "en": "A hospital room with many beds.",
+        "ja": "病棟",
+        "ms": "wad"
+      }
+    },
+    {
+      "id": "en-c22-047",
+      "text": "prescription",
+      "pos": "noun",
+      "meaning": {
+        "en": "The paper from the doctor for your medicine.",
+        "ja": "処方箋",
+        "ms": "preskripsi"
+      },
+      "near": [
+        "dose",
+        "injection"
+      ]
+    },
+    {
+      "id": "en-c22-048",
+      "text": "dose",
+      "pos": "noun",
+      "meaning": {
+        "en": "How much medicine you take at one time.",
+        "ja": "（薬の）一回分の量",
+        "ms": "dos"
+      },
+      "near": [
+        "prescription",
+        "injection"
+      ]
+    },
+    {
+      "id": "en-c22-049",
+      "text": "side effect",
+      "pos": "noun",
+      "meaning": {
+        "en": "A bad thing that a medicine does, besides the good one.",
+        "ja": "副作用",
+        "ms": "kesan sampingan"
+      },
+      "forms": [
+        "side effects"
+      ]
+    },
+    {
+      "id": "en-c22-050",
+      "text": "bandage",
+      "pos": "noun",
+      "meaning": {
+        "en": "You put it around a cut or a sore leg.",
+        "ja": "包帯",
+        "ms": "pembalut"
+      }
+    },
+    {
+      "id": "en-c22-051",
+      "text": "injection",
+      "pos": "noun",
+      "meaning": {
+        "en": "Medicine that goes in through a needle.",
+        "ja": "注射",
+        "ms": "suntikan"
+      },
+      "near": [
+        "prescription",
+        "dose"
+      ]
+    },
+    {
+      "id": "en-c22-052",
+      "text": "check-up",
+      "pos": "noun",
+      "meaning": {
+        "en": "A general examination by a doctor or dentist to see if you are healthy.",
+        "ja": "検診、検査",
+        "ms": "pemeriksaan"
+      },
+      "forms": [
+        "check-ups"
+      ],
+      "near": [
+        "recovery"
+      ]
+    },
+    {
+      "id": "en-c22-053",
+      "text": "recovery",
+      "pos": "noun",
+      "meaning": {
+        "en": "Getting better after an illness.",
+        "ja": "回復",
+        "ms": "pemulihan"
+      },
+      "near": [
+        "check-up"
+      ]
+    },
+    {
+      "id": "en-c22-054",
+      "text": "stress",
+      "pos": "noun",
+      "meaning": {
+        "en": "The feeling when you have too much to do.",
+        "ja": "ストレス",
+        "ms": "tekanan, stres"
+      },
+      "near": [
+        "anxiety",
+        "mood"
+      ]
+    },
+    {
+      "id": "en-c22-055",
+      "text": "anxiety",
+      "pos": "noun",
+      "meaning": {
+        "en": "A strong worry that doesn't go away.",
+        "ja": "不安",
+        "ms": "keresahan"
+      },
+      "near": [
+        "stress",
+        "mood"
+      ]
+    },
+    {
+      "id": "en-c22-056",
+      "text": "mood",
+      "pos": "noun",
+      "meaning": {
+        "en": "How you feel at the moment.",
+        "ja": "気分・機嫌",
+        "ms": "perasaan, mood"
+      },
+      "near": [
+        "stress",
+        "anxiety"
+      ]
+    },
+    {
+      "id": "en-c22-057",
+      "text": "memory",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you can remember.",
+        "ja": "記憶（力）・思い出",
+        "ms": "ingatan"
+      }
+    },
+    {
+      "id": "en-c22-058",
+      "text": "nap",
+      "pos": "noun",
+      "meaning": {
+        "en": "A short sleep in the day.",
+        "ja": "昼寝",
+        "ms": "tidur sekejap"
+      }
+    },
+    {
+      "id": "en-c22-059",
+      "text": "addiction",
+      "pos": "noun",
+      "meaning": {
+        "en": "When you can't stop a bad habit.",
+        "ja": "依存（症）・中毒",
+        "ms": "ketagihan"
+      }
+    },
+    {
+      "id": "en-c22-060",
+      "text": "cigarette",
+      "pos": "noun",
+      "meaning": {
+        "en": "People smoke it.",
+        "ja": "（紙巻き）たばこ",
+        "ms": "rokok"
+      }
+    },
+    {
+      "id": "en-c22-061",
+      "text": "alcohol",
+      "pos": "noun",
+      "meaning": {
+        "en": "Beer and wine have this in them.",
+        "ja": "アルコール・お酒",
+        "ms": "alkohol"
+      }
+    },
+    {
+      "id": "en-c22-062",
+      "text": "risk",
+      "pos": "noun",
+      "meaning": {
+        "en": "The chance that something bad will happen.",
+        "ja": "危険（性）・リスク",
+        "ms": "risiko"
+      },
+      "near": [
+        "safety"
+      ]
+    },
+    {
+      "id": "en-c22-063",
+      "text": "benefit",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something good that you get from it.",
+        "ja": "利点・恩恵",
+        "ms": "manfaat"
+      },
+      "near": [
+        "effective"
+      ]
+    },
+    {
+      "id": "en-c22-064",
+      "text": "step",
+      "pos": "noun",
+      "meaning": {
+        "en": "One move of your foot. Also one part of a plan.",
+        "ja": "一歩・段階",
+        "ms": "langkah"
+      }
+    },
+    {
+      "id": "en-c22-065",
+      "text": "air",
+      "pos": "noun",
+      "meaning": {
+        "en": "You can't see it, but you need it to live.",
+        "ja": "空気",
+        "ms": "udara"
+      },
+      "near": [
+        "breath"
+      ]
+    },
+    {
+      "id": "en-c22-066",
+      "text": "movement",
+      "pos": "noun",
+      "meaning": {
+        "en": "When your body moves.",
+        "ja": "動き",
+        "ms": "pergerakan"
+      }
+    },
+    {
+      "id": "en-c22-067",
+      "text": "safety",
+      "pos": "noun",
+      "meaning": {
+        "en": "When there's no danger.",
+        "ja": "安全",
+        "ms": "keselamatan"
+      },
+      "near": [
+        "risk"
+      ]
+    },
+    {
+      "id": "en-c22-068",
+      "text": "sun",
+      "pos": "noun",
+      "meaning": {
+        "en": "It gives us light and heat in the day.",
+        "ja": "太陽・日差し",
+        "ms": "matahari"
+      }
+    },
+    {
+      "id": "en-c22-069",
+      "text": "animal",
+      "pos": "noun",
+      "meaning": {
+        "en": "A cat, a bird or a fish, for example.",
+        "ja": "動物",
+        "ms": "haiwan"
+      }
+    },
+    {
+      "id": "en-c22-070",
+      "text": "avoid",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stay away from something, or not do it.",
+        "ja": "避ける、控える",
+        "ms": "mengelakkan"
+      },
+      "note": {
+        "en": "avoid + -ing: “avoid eating late”.",
+        "ja": "後ろの動詞は -ing の形です：avoid eating late。",
+        "ms": "avoid + -ing: “avoid eating late”."
+      }
+    },
+    {
+      "id": "en-c22-071",
+      "text": "prevent",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop something before it happens.",
+        "ja": "防ぐ・予防する",
+        "ms": "mencegah"
+      }
+    },
+    {
+      "id": "en-c22-072",
+      "text": "quit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop doing something for always.",
+        "ja": "やめる",
+        "ms": "berhenti"
+      },
+      "forms": [
+        "quits",
+        "quitting"
+      ],
+      "near": [
+        "give up",
+        "cut out"
+      ]
+    },
+    {
+      "id": "en-c22-073",
+      "text": "give up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop a habit. Also: to stop trying.",
+        "ja": "やめる；あきらめる",
+        "ms": "berhenti; mengalah"
+      },
+      "forms": [
+        "gives up",
+        "giving up",
+        "gave up",
+        "given up"
+      ],
+      "near": [
+        "quit",
+        "cut out"
+      ]
+    },
+    {
+      "id": "en-c22-074",
+      "text": "cut out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop eating or drinking something.",
+        "ja": "（食べ物などを）やめる・断つ",
+        "ms": "tidak lagi makan"
+      },
+      "forms": [
+        "cuts out",
+        "cutting out"
+      ],
+      "near": [
+        "quit",
+        "give up"
+      ]
+    },
+    {
+      "id": "en-c22-075",
+      "text": "take up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To start a new hobby or sport.",
+        "ja": "（趣味などを）始める",
+        "ms": "memulakan (hobi)"
+      },
+      "forms": [
+        "takes up",
+        "taking up",
+        "took up",
+        "taken up"
+      ]
+    },
+    {
+      "id": "en-c22-076",
+      "text": "keep fit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To exercise so that you stay healthy.",
+        "ja": "健康を保つ・体を鍛える",
+        "ms": "menjaga kecergasan"
+      },
+      "forms": [
+        "keeps fit",
+        "keeping fit",
+        "kept fit"
+      ]
+    },
+    {
+      "id": "en-c22-077",
+      "text": "gain",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get more of something: gain weight.",
+        "ja": "増える・得る",
+        "ms": "bertambah, mendapat"
+      }
+    },
+    {
+      "id": "en-c22-078",
+      "text": "stretch",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make your arms and legs long, before sport.",
+        "ja": "（体を）伸ばす・ストレッチする",
+        "ms": "meregangkan badan"
+      }
+    },
+    {
+      "id": "en-c22-079",
+      "text": "swallow",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make food or drink go down your throat.",
+        "ja": "飲み込む",
+        "ms": "menelan"
+      }
+    },
+    {
+      "id": "en-c22-080",
+      "text": "bleed",
+      "pos": "verb",
+      "meaning": {
+        "en": "When blood comes out.",
+        "ja": "出血する",
+        "ms": "berdarah"
+      },
+      "forms": [
+        "bleeds",
+        "bleeding",
+        "bled"
+      ],
+      "near": [
+        "faint"
+      ]
+    },
+    {
+      "id": "en-c22-081",
+      "text": "faint",
+      "pos": "verb",
+      "meaning": {
+        "en": "To fall down, and for a short time you know nothing.",
+        "ja": "気を失う",
+        "ms": "pengsan"
+      },
+      "near": [
+        "bleed"
+      ]
+    },
+    {
+      "id": "en-c22-082",
+      "text": "shake",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move quickly from side to side.",
+        "ja": "震える・振る",
+        "ms": "menggeletar, menggoncang"
+      },
+      "forms": [
+        "shakes",
+        "shaking",
+        "shook",
+        "shaken"
+      ]
+    },
+    {
+      "id": "en-c22-083",
+      "text": "itch",
+      "pos": "verb",
+      "meaning": {
+        "en": "When your skin makes you want to touch it hard.",
+        "ja": "かゆい",
+        "ms": "gatal"
+      },
+      "near": [
+        "scratch"
+      ]
+    },
+    {
+      "id": "en-c22-084",
+      "text": "scratch",
+      "pos": "verb",
+      "meaning": {
+        "en": "To pull your nails over your skin.",
+        "ja": "かく・引っかく",
+        "ms": "menggaru"
+      },
+      "near": [
+        "itch"
+      ]
+    },
+    {
+      "id": "en-c22-085",
+      "text": "recover",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get well again.",
+        "ja": "回復する",
+        "ms": "pulih"
+      }
+    },
+    {
+      "id": "en-c22-086",
+      "text": "pain",
+      "pos": "noun",
+      "meaning": {
+        "en": "What you feel when something hurts.",
+        "ja": "痛み",
+        "ms": "kesakitan, sakit"
+      },
+      "near": [
+        "painful"
+      ]
+    },
+    {
+      "id": "en-c22-087",
+      "text": "suffer from",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have an illness or a pain.",
+        "ja": "（病気などに）苦しむ・患う",
+        "ms": "menghidapi"
+      },
+      "forms": [
+        "suffers from",
+        "suffering from",
+        "suffered from"
+      ]
+    },
+    {
+      "id": "en-c22-088",
+      "text": "prescribe",
+      "pos": "verb",
+      "meaning": {
+        "en": "When a doctor writes down a medicine for you.",
+        "ja": "（薬を）処方する",
+        "ms": "menetapkan (ubat)"
+      },
+      "near": [
+        "examine"
+      ]
+    },
+    {
+      "id": "en-c22-089",
+      "text": "examine",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look at someone or something very carefully.",
+        "ja": "診察する・調べる",
+        "ms": "memeriksa"
+      },
+      "near": [
+        "prescribe"
+      ]
+    },
+    {
+      "id": "en-c22-090",
+      "text": "affect",
+      "pos": "verb",
+      "meaning": {
+        "en": "To change something, often in a bad way.",
+        "ja": "影響する",
+        "ms": "menjejaskan"
+      },
+      "near": [
+        "cause",
+        "lead to"
+      ]
+    },
+    {
+      "id": "en-c22-091",
+      "text": "cause",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something happen. Also a noun.",
+        "ja": "引き起こす・原因",
+        "ms": "menyebabkan"
+      },
+      "near": [
+        "affect",
+        "lead to"
+      ]
+    },
+    {
+      "id": "en-c22-092",
+      "text": "lead to",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be the start of something that comes later.",
+        "ja": "〜につながる",
+        "ms": "membawa kepada"
+      },
+      "forms": [
+        "leads to",
+        "leading to",
+        "led to"
+      ],
+      "near": [
+        "affect",
+        "cause"
+      ]
+    },
+    {
+      "id": "en-c22-093",
+      "text": "get used to",
+      "pos": "verb",
+      "meaning": {
+        "en": "To find it normal after some time.",
+        "ja": "〜に慣れる",
+        "ms": "membiasakan diri"
+      },
+      "forms": [
+        "gets used to",
+        "getting used to",
+        "got used to"
+      ]
+    },
+    {
+      "id": "en-c22-094",
+      "text": "regret",
+      "pos": "verb",
+      "meaning": {
+        "en": "To be sorry about something that you did.",
+        "ja": "後悔する",
+        "ms": "menyesal"
+      },
+      "forms": [
+        "regrets",
+        "regretting",
+        "regretted"
+      ]
+    },
+    {
+      "id": "en-c22-095",
+      "text": "concentrate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To think about one thing only.",
+        "ja": "集中する",
+        "ms": "menumpukan perhatian"
+      }
+    },
+    {
+      "id": "en-c22-096",
+      "text": "sneeze",
+      "pos": "verb",
+      "meaning": {
+        "en": "What your nose does when you have a cold: ‹ah-choo!›",
+        "ja": "くしゃみをする",
+        "ms": "bersin"
+      }
+    },
+    {
+      "id": "en-c22-097",
+      "text": "stay up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go to bed late.",
+        "ja": "夜更かしする",
+        "ms": "berjaga"
+      },
+      "forms": [
+        "stays up",
+        "staying up",
+        "stayed up"
+      ]
+    },
+    {
+      "id": "en-c22-098",
+      "text": "skip",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave something out, for example breakfast.",
+        "ja": "抜かす・飛ばす",
+        "ms": "meninggalkan, melangkau"
+      },
+      "forms": [
+        "skips",
+        "skipping",
+        "skipped"
+      ]
+    },
+    {
+      "id": "en-c22-099",
+      "text": "fit",
+      "pos": "adjective",
+      "meaning": {
+        "en": "To be the right size for you.",
+        "ja": "（サイズが）合う。",
+        "ms": "cergas"
+      },
+      "forms": [
+        "fitter",
+        "fittest"
+      ],
+      "near": [
+        "in good shape"
+      ]
+    },
+    {
+      "id": "en-c22-100",
+      "text": "overweight",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Too heavy for your health.",
+        "ja": "太り過ぎの",
+        "ms": "berat berlebihan"
+      }
+    },
+    {
+      "id": "en-c22-101",
+      "text": "unhealthy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not good for you.",
+        "ja": "不健康な・体に悪い",
+        "ms": "tidak sihat"
+      }
+    },
+    {
+      "id": "en-c22-102",
+      "text": "pregnant",
+      "pos": "adjective",
+      "meaning": {
+        "en": "She will have a baby.",
+        "ja": "妊娠している",
+        "ms": "hamil"
+      }
+    },
+    {
+      "id": "en-c22-103",
+      "text": "exhausted",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very, very tired.",
+        "ja": "疲れ切った",
+        "ms": "sangat letih"
+      },
+      "near": [
+        "sleepy"
+      ]
+    },
+    {
+      "id": "en-c22-104",
+      "text": "dizzy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Everything goes round and round.",
+        "ja": "目まいがする",
+        "ms": "pening"
+      }
+    },
+    {
+      "id": "en-c22-105",
+      "text": "sleepy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You want to go to bed.",
+        "ja": "眠い",
+        "ms": "mengantuk"
+      },
+      "near": [
+        "exhausted"
+      ]
+    },
+    {
+      "id": "en-c22-106",
+      "text": "painful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It hurts.",
+        "ja": "痛い",
+        "ms": "menyakitkan"
+      },
+      "near": [
+        "pain"
+      ]
+    },
+    {
+      "id": "en-c22-107",
+      "text": "mild",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not strong or spicy.",
+        "ja": "（味が）マイルドな、辛くない。",
+        "ms": "ringan"
+      },
+      "near": [
+        "slightly"
+      ]
+    },
+    {
+      "id": "en-c22-108",
+      "text": "severe",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Very bad.",
+        "ja": "ひどい・深刻な",
+        "ms": "teruk"
+      },
+      "near": [
+        "badly"
+      ]
+    },
+    {
+      "id": "en-c22-109",
+      "text": "physical",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Of the body.",
+        "ja": "身体の",
+        "ms": "fizikal"
+      },
+      "near": [
+        "mental"
+      ]
+    },
+    {
+      "id": "en-c22-110",
+      "text": "mental",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Of the mind.",
+        "ja": "精神の・心の",
+        "ms": "mental"
+      },
+      "near": [
+        "physical"
+      ]
+    },
+    {
+      "id": "en-c22-111",
+      "text": "balanced",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With a little of everything, and not too much.",
+        "ja": "バランスの取れた",
+        "ms": "seimbang"
+      }
+    },
+    {
+      "id": "en-c22-112",
+      "text": "regular",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It happens at the same times.",
+        "ja": "規則正しい・定期的な",
+        "ms": "kerap, tetap"
+      },
+      "near": [
+        "daily",
+        "regularly"
+      ]
+    },
+    {
+      "id": "en-c22-113",
+      "text": "harmful",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It can hurt you.",
+        "ja": "有害な",
+        "ms": "berbahaya"
+      }
+    },
+    {
+      "id": "en-c22-114",
+      "text": "effective",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It works well.",
+        "ja": "効果的な",
+        "ms": "berkesan"
+      },
+      "near": [
+        "benefit"
+      ]
+    },
+    {
+      "id": "en-c22-115",
+      "text": "raw",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not cooked.",
+        "ja": "生の",
+        "ms": "mentah"
+      }
+    },
+    {
+      "id": "en-c22-116",
+      "text": "sensitive",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Easily hurt.",
+        "ja": "敏感な",
+        "ms": "sensitif"
+      }
+    },
+    {
+      "id": "en-c22-117",
+      "text": "regularly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Again and again, at the same times.",
+        "ja": "定期的に",
+        "ms": "secara tetap"
+      },
+      "near": [
+        "regular",
+        "daily"
+      ]
+    },
+    {
+      "id": "en-c22-118",
+      "text": "gradually",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Slowly, a little more each day.",
+        "ja": "徐々に",
+        "ms": "beransur-ansur"
+      }
+    },
+    {
+      "id": "en-c22-119",
+      "text": "daily",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Every day.",
+        "ja": "毎日",
+        "ms": "setiap hari"
+      },
+      "near": [
+        "regular",
+        "regularly"
+      ]
+    },
+    {
+      "id": "en-c22-120",
+      "text": "slightly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "A little.",
+        "ja": "わずかに",
+        "ms": "sedikit"
+      },
+      "near": [
+        "mild"
+      ]
+    },
+    {
+      "id": "en-c22-121",
+      "text": "badly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Not well.",
+        "ja": "ひどく・下手に",
+        "ms": "dengan teruk"
+      },
+      "near": [
+        "severe"
+      ]
+    },
+    {
+      "id": "en-c22-122",
+      "text": "deeply",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Far down inside: breathe deeply.",
+        "ja": "深く",
+        "ms": "dalam-dalam"
+      }
+    },
+    {
+      "id": "en-c22-123",
+      "text": "in good shape",
+      "pos": "phrase",
+      "meaning": {
+        "en": "Healthy and strong.",
+        "ja": "体調がいい",
+        "ms": "badan sihat dan cergas"
+      },
+      "near": [
+        "fit"
+      ]
+    },
+    {
+      "id": "en-c22-124",
+      "text": "out of breath",
+      "pos": "phrase",
+      "meaning": {
+        "en": "You ran, and now you can't speak well.",
+        "ja": "息切れして",
+        "ms": "tercungap-cungap"
+      }
+    },
+    {
+      "id": "en-c22-125",
+      "text": "supposed to",
+      "pos": "phrase",
+      "meaning": {
+        "en": "This is the rule or the plan: you're supposed to.",
+        "ja": "〜することになっている",
+        "ms": "sepatutnya"
+      },
+      "near": [
+        "had better"
+      ]
+    },
+    {
+      "id": "en-c22-126",
+      "text": "had better",
+      "pos": "phrase",
+      "meaning": {
+        "en": "It's a good idea, or something bad will happen.",
+        "ja": "〜したほうがいい",
+        "ms": "lebih baik, baik awak"
+      },
+      "near": [
+        "supposed to"
+      ]
+    },
+    {
+      "id": "en-c22-127",
+      "text": "under stress",
+      "pos": "phrase",
+      "meaning": {
+        "en": "With too much to do and to worry about.",
+        "ja": "ストレスを抱えて",
+        "ms": "dalam tekanan"
+      }
+    },
+    {
+      "id": "en-c22-128",
+      "text": "in the long run",
+      "pos": "phrase",
+      "meaning": {
+        "en": "After a long time, when you look back.",
+        "ja": "長い目で見れば",
+        "ms": "dalam jangka panjang"
+      }
+    },
+    {
+      "id": "en-c22-129",
+      "text": "earlier",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Before now, or before the usual time.",
+        "ja": "もっと早く・さっき",
+        "ms": "lebih awal, tadi"
+      }
+    },
+    {
+      "id": "en-c22-130",
+      "text": "least",
+      "pos": "adverb",
+      "meaning": {
+        "en": "Less than all the others: the least I can do. Also: at least.",
+        "ja": "最も少なく；少なくとも（at least）",
+        "ms": "paling kurang"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c22-f01",
+      "pattern": "stop / try / remember / forget + ___ing or to ___",
+      "sentences": [
+        {
+          "text": "He stopped smoking ten years ago.",
+          "meaning": {
+            "en": "There are no cigarettes in his house now.",
+            "ja": "彼は10年前にたばこをやめました。",
+            "ms": "Dia berhenti merokok sepuluh tahun lalu."
+          }
+        },
+        {
+          "text": "On the way home, she stopped to buy some vitamins.",
+          "meaning": {
+            "en": "She was driving, and then she saw a pharmacy.",
+            "ja": "帰る途中、彼女は立ち寄ってビタミン剤を買いました。",
+            "ms": "Dalam perjalanan pulang, dia singgah membeli vitamin."
+          }
+        },
+        {
+          "text": "Remember to take your medicine after dinner.",
+          "meaning": {
+            "en": "It's still lunch time.",
+            "ja": "夕食後に薬を飲むのを忘れないでください。",
+            "ms": "Ingat, makan ubat selepas makan malam."
+          }
+        },
+        {
+          "text": "I remember swallowing something hard.",
+          "meaning": {
+            "en": "The doctor asks what happened last night.",
+            "ja": "何か硬い物を飲み込んだのを覚えています。",
+            "ms": "Saya ingat tertelan sesuatu yang keras."
+          }
+        },
+        {
+          "text": "Try drinking warm water before bed.",
+          "meaning": {
+            "en": "Your friend can't sleep, and nothing has helped.",
+            "ja": "寝る前に白湯を飲んでみてください。",
+            "ms": "Cuba minum air suam sebelum tidur."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c22-f02",
+      "pattern": "You'd better ___. / You're supposed to ___.",
+      "sentences": [
+        {
+          "text": "You'd better see a doctor about that cough.",
+          "meaning": {
+            "en": "Your friend has been sick for three weeks.",
+            "ja": "その咳は医者に診てもらったほうがいいですよ。",
+            "ms": "Baik awak jumpa doktor tentang batuk itu."
+          }
+        },
+        {
+          "text": "We'd better not wait any longer.",
+          "meaning": {
+            "en": "His face is white, and he can't breathe well.",
+            "ja": "これ以上待たないほうがいいです。",
+            "ms": "Baik kita jangan tunggu lagi."
+          }
+        },
+        {
+          "text": "You're not supposed to eat before the operation.",
+          "meaning": {
+            "en": "A patient asks for a sandwich.",
+            "ja": "手術の前は食べてはいけないことになっています。",
+            "ms": "Awak tidak sepatutnya makan sebelum pembedahan."
+          }
+        },
+        {
+          "text": "What am I supposed to do with this bandage?",
+          "meaning": {
+            "en": "The nurse gave it to you and left the room.",
+            "ja": "この包帯はどうすればいいんですか。",
+            "ms": "Apa yang patut saya buat dengan pembalut ini?"
+          }
+        },
+        {
+          "text": "He was supposed to have a check-up last month.",
+          "meaning": {
+            "en": "He was too busy, and he didn't go.",
+            "ja": "彼は先月、健康診断を受けるはずでした。",
+            "ms": "Dia sepatutnya membuat pemeriksaan bulan lepas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c22-f03",
+      "pattern": "You should have ___. / You shouldn't have ___.",
+      "sentences": [
+        {
+          "text": "You should have come earlier.",
+          "meaning": {
+            "en": "The doctor looks at your swollen ankle.",
+            "ja": "もっと早く来るべきでしたね。",
+            "ms": "Awak patut datang lebih awal."
+          }
+        },
+        {
+          "text": "I shouldn't have stayed up so late.",
+          "meaning": {
+            "en": "It's nine in the morning, and you are at your desk with your eyes closed.",
+            "ja": "あんなに夜更かしするんじゃなかった。",
+            "ms": "Saya tidak patut berjaga selewat itu."
+          }
+        },
+        {
+          "text": "We should have asked about the side effects.",
+          "meaning": {
+            "en": "She took the new medicine, and now she feels dizzy.",
+            "ja": "副作用について聞くべきでした。",
+            "ms": "Kami patut bertanya tentang kesan sampingannya."
+          }
+        },
+        {
+          "text": "She shouldn't have carried that box alone.",
+          "meaning": {
+            "en": "Now her back hurts badly.",
+            "ja": "彼女はあの箱を一人で運ぶべきではありませんでした。",
+            "ms": "Dia tidak patut mengangkat kotak itu sendirian."
+          }
+        },
+        {
+          "text": "Should I have called you?",
+          "meaning": {
+            "en": "Your sister hears the news a day late.",
+            "ja": "電話したほうがよかったですか。",
+            "ms": "Patutkah saya menelefon awak?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c22-f04",
+      "pattern": "be used to / get used to ___ing",
+      "sentences": [
+        {
+          "text": "I'm used to getting up at five.",
+          "meaning": {
+            "en": "Your friend can't believe how early you start.",
+            "ja": "5時に起きるのには慣れています。",
+            "ms": "Saya sudah biasa bangun pukul lima."
+          }
+        },
+        {
+          "text": "You'll get used to the food soon.",
+          "meaning": {
+            "en": "A new student from Osaka finds everything too spicy.",
+            "ja": "食べ物にはすぐ慣れますよ。",
+            "ms": "Awak akan biasa dengan makanannya nanti."
+          }
+        },
+        {
+          "text": "He isn't used to working at night.",
+          "meaning": {
+            "en": "It is his first week on the new shift.",
+            "ja": "彼は夜働くことに慣れていません。",
+            "ms": "Dia tidak biasa bekerja pada waktu malam."
+          }
+        },
+        {
+          "text": "It took me a month to get used to wearing glasses.",
+          "meaning": {
+            "en": "At first you were dizzy all day.",
+            "ja": "眼鏡に慣れるのに1か月かかりました。",
+            "ms": "Saya mengambil masa sebulan untuk membiasakan diri memakai cermin mata."
+          }
+        },
+        {
+          "text": "I used to smoke, but now I'm used to living without it.",
+          "meaning": {
+            "en": "A friend offers you a cigarette.",
+            "ja": "昔は吸っていましたが、今は吸わない生活に慣れました。",
+            "ms": "Dulu saya merokok, tetapi sekarang saya sudah biasa tanpanya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c22-f05",
+      "pattern": "It's ___ (for ___) to ___. / It's important that ___.",
+      "sentences": [
+        {
+          "text": "It's hard to concentrate when you're hungry.",
+          "meaning": {
+            "en": "You skipped breakfast, and the meeting is long.",
+            "ja": "おなかがすいていると、集中するのが難しいです。",
+            "ms": "Susah hendak menumpukan perhatian apabila lapar."
+          }
+        },
+        {
+          "text": "It's dangerous for him to drive after taking this medicine.",
+          "meaning": {
+            "en": "The side effects are on the box: you may feel sleepy.",
+            "ja": "この薬を飲んだ後に彼が運転するのは危険です。",
+            "ms": "Bahaya kalau dia memandu selepas makan ubat ini."
+          }
+        },
+        {
+          "text": "It's important that you finish all the medicine.",
+          "meaning": {
+            "en": "The patient feels better after only two days.",
+            "ja": "薬を全部飲み切ることが大切です。",
+            "ms": "Penting untuk awak habiskan semua ubat itu."
+          }
+        },
+        {
+          "text": "It's never too late to take up a sport.",
+          "meaning": {
+            "en": "Your father is sixty, and he wants to learn badminton.",
+            "ja": "スポーツを始めるのに遅すぎることはありません。",
+            "ms": "Tidak ada istilah terlambat untuk memulakan sukan."
+          }
+        },
+        {
+          "text": "Is it normal to feel exhausted all the time?",
+          "meaning": {
+            "en": "You ask your doctor at a check-up.",
+            "ja": "いつも疲れ切っているのは普通ですか。",
+            "ms": "Normalkah berasa letih sepanjang masa?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c22-f06",
+      "pattern": "avoid / give up / keep / regret + ___ing",
+      "sentences": [
+        {
+          "text": "Avoid eating raw fish while you're pregnant.",
+          "meaning": {
+            "en": "A nurse gives advice to a young woman.",
+            "ja": "妊娠中は生の魚を避けてください。",
+            "ms": "Elakkan makan ikan mentah semasa hamil."
+          }
+        },
+        {
+          "text": "My mother gave up eating sugar.",
+          "meaning": {
+            "en": "There is no cake at her birthday party this year.",
+            "ja": "母は砂糖を食べるのをやめました。",
+            "ms": "Ibu saya sudah berhenti makan gula."
+          }
+        },
+        {
+          "text": "I keep sneezing, and I don't know why.",
+          "meaning": {
+            "en": "There is a cat behind the chair.",
+            "ja": "くしゃみが止まらず、理由が分かりません。",
+            "ms": "Saya asyik bersin, dan saya tidak tahu sebabnya."
+          }
+        },
+        {
+          "text": "He regrets not listening to his doctor.",
+          "meaning": {
+            "en": "He is in a hospital bed now.",
+            "ja": "彼は医者の言うことを聞かなかったのを後悔しています。",
+            "ms": "Dia menyesal kerana tidak mendengar nasihat doktor."
+          }
+        },
+        {
+          "text": "Do you mind opening the window? I need some air.",
+          "meaning": {
+            "en": "The room is full, and you feel faint.",
+            "ja": "窓を開けてもらえますか。空気が欲しいんです。",
+            "ms": "Boleh tolong buka tingkap? Saya perlukan udara."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c22-f07",
+      "pattern": "___ leads to ___. / ___ is caused by ___. / suffer from ___",
+      "sentences": [
+        {
+          "text": "Too much stress can lead to serious illness.",
+          "meaning": {
+            "en": "The doctor tells a manager to take a holiday.",
+            "ja": "ストレスが多すぎると、重い病気につながることがあります。",
+            "ms": "Terlalu banyak tekanan boleh membawa kepada penyakit serius."
+          }
+        },
+        {
+          "text": "His headaches are caused by bad posture.",
+          "meaning": {
+            "en": "He sits in front of a screen for ten hours a day.",
+            "ja": "彼の頭痛は、悪い姿勢が原因です。",
+            "ms": "Sakit kepalanya disebabkan oleh postur yang tidak baik."
+          }
+        },
+        {
+          "text": "She suffers from an allergy to eggs.",
+          "meaning": {
+            "en": "She always reads the ingredients first.",
+            "ja": "彼女は卵アレルギーです。",
+            "ms": "Dia mempunyai alahan kepada telur."
+          }
+        },
+        {
+          "text": "Not getting enough sleep affects your mood and your memory.",
+          "meaning": {
+            "en": "You are angry with everyone, and you forgot your keys.",
+            "ja": "睡眠不足は気分や記憶力に影響します。",
+            "ms": "Kurang tidur menjejaskan perasaan dan ingatan."
+          }
+        },
+        {
+          "text": "What caused the infection?",
+          "meaning": {
+            "en": "The cut on his hand is red and hot.",
+            "ja": "感染の原因は何でしたか。",
+            "ms": "Apakah yang menyebabkan jangkitan itu?"
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "At the clinic",
+      "ja": "クリニックで",
+      "ms": "Di klinik"
+    },
+    "lines": [
+      {
+        "id": "en-c22-s01",
+        "speaker": "Doctor",
+        "text": "Good morning, Kenji. What seems to be the problem?",
+        "meaning": {
+          "ja": "おはようございます、ケンジさん。どうされましたか。",
+          "ms": "Selamat pagi, Kenji. Apa masalahnya?"
+        }
+      },
+      {
+        "id": "en-c22-s02",
+        "speaker": "Kato",
+        "text": "I feel exhausted all the time. I keep getting headaches, and it's hard to concentrate.",
+        "meaning": {
+          "ja": "いつも疲れ切っているんです。頭痛が続いて、集中するのも難しいです。",
+          "ms": "Saya rasa letih sepanjang masa. Kepala saya asyik sakit, dan susah hendak menumpukan perhatian."
+        },
+        "wrong": [
+          {
+            "text": "I feel exhausted all the time. I keep to get headaches, and it's hard to concentrate.",
+            "why": {
+              "en": "Keep + -ing: “I keep getting”.",
+              "ja": "keep の後は -ing です。",
+              "ms": "Keep + -ing: “I keep getting”."
+            }
+          },
+          {
+            "text": "I feel exhausted all the time. I keep getting headaches, and it's hard concentrate.",
+            "why": {
+              "en": "It's hard to do something: don't forget “to”.",
+              "ja": "It's hard to + 動詞です。",
+              "ms": "It's hard to + kata kerja."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c22-s03",
+        "speaker": "Doctor",
+        "text": "How long have you been like this?",
+        "meaning": {
+          "ja": "いつからこのような状態ですか。",
+          "ms": "Sudah berapa lama awak begini?"
+        },
+        "wrong": [
+          {
+            "text": "How long are you like this?",
+            "why": {
+              "en": "From the past until now: “have you been”.",
+              "ja": "過去から今までなので have you been です。",
+              "ms": "Dari dulu hingga sekarang: “have you been”."
+            }
+          },
+          {
+            "text": "How long did you like this?",
+            "why": {
+              "en": "“Like this” = in this way. You need “have you been”.",
+              "ja": "like this は「このような」。have you been が必要です。",
+              "ms": "“Like this” = begini. Perlu “have you been”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c22-s04",
+        "speaker": "Kato",
+        "text": "About three months. I've been working until midnight, and I often skip meals.",
+        "meaning": {
+          "ja": "3か月ほどです。夜中まで働いていて、よく食事を抜きます。",
+          "ms": "Kira-kira tiga bulan. Saya bekerja hingga tengah malam, dan selalu tidak makan."
+        },
+        "wrong": [
+          {
+            "text": "About three months. I've been working until midnight, and I often skip to eat meals.",
+            "why": {
+              "en": "Skip meals: no verb after it.",
+              "ja": "skip meals です。後に動詞は要りません。",
+              "ms": "Skip meals: tanpa kata kerja lain."
+            }
+          },
+          {
+            "text": "About three months. I've been working until midnight, and I often skip meal.",
+            "why": {
+              "en": "Meals, more than one.",
+              "ja": "meals と複数形にします。",
+              "ms": "Meals, lebih daripada satu."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c22-s05",
+        "speaker": "Doctor",
+        "text": "Three months! You should have come earlier. Let me check your blood pressure.",
+        "meaning": {
+          "ja": "3か月ですか！もっと早く来るべきでしたね。血圧を測りましょう。",
+          "ms": "Tiga bulan! Awak patut datang lebih awal. Biar saya periksa tekanan darah."
+        },
+        "wrong": [
+          {
+            "text": "Three months! You should come earlier. Let me check your blood pressure.",
+            "why": {
+              "en": "It's about the past, so “should have come”.",
+              "ja": "過去のことなので should have come です。",
+              "ms": "Tentang masa lalu, jadi “should have come”."
+            }
+          },
+          {
+            "text": "Three months! You should have came earlier. Let me check your blood pressure.",
+            "why": {
+              "en": "Should have + the “done” form: “come”.",
+              "ja": "should have の後は過去分詞の come です。",
+              "ms": "Should have + bentuk ketiga: “come”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c22-s06",
+        "speaker": "Kato",
+        "text": "Is it bad? I'm supposed to fly to Osaka on Friday.",
+        "meaning": {
+          "ja": "悪いですか。金曜日に大阪へ飛ぶことになっているんですが。",
+          "ms": "Teruk? Saya sepatutnya terbang ke Osaka pada hari Jumaat."
+        },
+        "wrong": [
+          {
+            "text": "Is it bad? I'm supposed fly to Osaka on Friday.",
+            "why": {
+              "en": "Supposed to.",
+              "ja": "supposed to です。to を忘れずに。",
+              "ms": "Supposed to."
+            }
+          },
+          {
+            "text": "Is it bad? I'd better to fly to Osaka on Friday.",
+            "why": {
+              "en": "Had better has no “to”. And here it is a plan, not advice.",
+              "ja": "had better に to は付きません。ここは予定です。",
+              "ms": "Had better tanpa “to”. Di sini ia rancangan, bukan nasihat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c22-s07",
+        "speaker": "Doctor",
+        "text": "It's slightly high. You'd better rest for a few days, and you must stop drinking so much coffee.",
+        "meaning": {
+          "ja": "少し高いですね。数日休んだほうがいいです。それから、コーヒーの飲み過ぎもやめてください。",
+          "ms": "Agak tinggi. Baik awak berehat beberapa hari, dan berhenti minum terlalu banyak kopi."
+        },
+        "wrong": [
+          {
+            "text": "It's slightly high. You'd better to rest for a few days, and you must stop drinking so much coffee.",
+            "why": {
+              "en": "You'd better rest: no “to”.",
+              "ja": "You'd better の後に to は付きません。",
+              "ms": "You'd better rest, tanpa “to”."
+            }
+          },
+          {
+            "text": "It's slightly high. You'd better rest for a few days, and you must stop to drink so much coffee.",
+            "why": {
+              "en": "Stop drinking = don't do it any more. “Stop to drink” = stop in order to drink.",
+              "ja": "stop drinking は「飲むのをやめる」、stop to drink は「飲むために止まる」です。",
+              "ms": "Stop drinking = jangan minum lagi. “Stop to drink” = berhenti untuk minum."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c22-s08",
+        "speaker": "Kato",
+        "text": "No coffee? I'm not used to working without it!",
+        "meaning": {
+          "ja": "コーヒーなしですか。コーヒーなしで働くのには慣れていません！",
+          "ms": "Tanpa kopi? Saya tidak biasa bekerja tanpanya!"
+        },
+        "wrong": [
+          {
+            "text": "No coffee? I'm not used to work without it!",
+            "why": {
+              "en": "Be used to + -ing.",
+              "ja": "be used to の後は -ing です。",
+              "ms": "Be used to + -ing."
+            }
+          },
+          {
+            "text": "No coffee? I didn't use to working without it!",
+            "why": {
+              "en": "That is about the past. Here: I'm (not) used to.",
+              "ja": "それは過去の話です。ここは I'm not used to です。",
+              "ms": "Itu tentang masa lalu. Di sini: I'm not used to."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c22-s09",
+        "speaker": "Doctor",
+        "text": "You'll get used to it. In the long run, regular sleep is far more effective.",
+        "meaning": {
+          "ja": "そのうち慣れますよ。長い目で見れば、規則正しい睡眠のほうがずっと効果的です。",
+          "ms": "Nanti awak biasa. Dalam jangka panjang, tidur yang teratur jauh lebih berkesan."
+        },
+        "wrong": [
+          {
+            "text": "You'll used to it. In the long run, regular sleep is far more effective.",
+            "why": {
+              "en": "After will: “get used to”.",
+              "ja": "will の後は get used to です。",
+              "ms": "Selepas will: “get used to”."
+            }
+          },
+          {
+            "text": "You'll get used to it. In the long run, regular sleep is far more harmful.",
+            "why": {
+              "en": "Sleep is good for you, so “effective”.",
+              "ja": "睡眠は体にいいので effective です。",
+              "ms": "Tidur itu baik, jadi “effective”."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c22-001",
+      "en-c22-002",
+      "en-c22-003",
+      "en-c22-004",
+      "en-c22-005",
+      "en-c22-006",
+      "en-c22-007",
+      "en-c22-008",
+      "en-c22-009",
+      "en-c22-010",
+      "en-c22-011",
+      "en-c22-013",
+      "en-c22-014",
+      "en-c22-016",
+      "en-c22-017",
+      "en-c22-018",
+      "en-c22-019",
+      "en-c22-020",
+      "en-c22-021",
+      "en-c22-022",
+      "en-c22-023",
+      "en-c22-024",
+      "en-c22-029",
+      "en-c22-032",
+      "en-c22-033",
+      "en-c22-035",
+      "en-c22-036",
+      "en-c22-037",
+      "en-c22-039",
+      "en-c22-040",
+      "en-c22-041",
+      "en-c22-043",
+      "en-c22-045",
+      "en-c22-047",
+      "en-c22-049",
+      "en-c22-052",
+      "en-c22-053",
+      "en-c22-054",
+      "en-c22-056",
+      "en-c22-057",
+      "en-c22-058",
+      "en-c22-060",
+      "en-c22-061",
+      "en-c22-062",
+      "en-c22-063",
+      "en-c22-064",
+      "en-c22-065",
+      "en-c22-066",
+      "en-c22-067",
+      "en-c22-068",
+      "en-c22-069",
+      "en-c22-070",
+      "en-c22-071",
+      "en-c22-072",
+      "en-c22-073",
+      "en-c22-074",
+      "en-c22-075",
+      "en-c22-076",
+      "en-c22-077",
+      "en-c22-078",
+      "en-c22-079",
+      "en-c22-082",
+      "en-c22-085",
+      "en-c22-086",
+      "en-c22-087",
+      "en-c22-089",
+      "en-c22-090",
+      "en-c22-091",
+      "en-c22-092",
+      "en-c22-093",
+      "en-c22-094",
+      "en-c22-095",
+      "en-c22-096",
+      "en-c22-097",
+      "en-c22-098",
+      "en-c22-099",
+      "en-c22-101",
+      "en-c22-102",
+      "en-c22-103",
+      "en-c22-104",
+      "en-c22-105",
+      "en-c22-106",
+      "en-c22-108",
+      "en-c22-109",
+      "en-c22-110",
+      "en-c22-111",
+      "en-c22-112",
+      "en-c22-113",
+      "en-c22-114",
+      "en-c22-116",
+      "en-c22-117",
+      "en-c22-118",
+      "en-c22-119",
+      "en-c22-120",
+      "en-c22-121",
+      "en-c22-122",
+      "en-c22-123",
+      "en-c22-125",
+      "en-c22-126",
+      "en-c22-127",
+      "en-c22-128",
+      "en-c22-129",
+      "en-c22-130"
+    ],
+    "patterns": [
+      "en-c22-f01",
+      "en-c22-f02",
+      "en-c22-f03",
+      "en-c22-f04",
+      "en-c22-f05"
+    ]
+  }
+}

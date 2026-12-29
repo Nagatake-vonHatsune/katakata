@@ -407,6 +407,15 @@ Sam, 29 Dec 2026: «you may now resume everything full speed with my authorisati
 - **The di- form and the bare form of a taught meN- verb** need no row of their own from chapter 19 on (`object_voice` in `content/rules/stage-rules.json`; Sam, 29 Dec 2026:
   «Yes, accept them»): with «menyelesaikan» placed, «diselesaikan» and «yang kami selesaikan» pass. Chapters 1 to 18 are as strict as before. The bare form comes from the
   verb row's own root, so a new meN- row needs its Root (KD4) cell.
+  A two-word verb changes in its first word: «mengitar semula» gives «dikitar semula» (its row: POS verb, tag chunk, root kitar). For chapters 20 to 36 Claude keeps the rule file in
+  step without asking (Sam, 29 Dec 2026: «Yes, keep it in step»): a fixture's example word that a new chapter teaches is swapped, with a Journal row each; anything else is Sam's.
+- **Chapters 20 to 24** (`c20` to `c24`): 20 bills and spending at home, 21 a project at work, 22 a healthy lifestyle, 23 trouble on a trip, 24 money and choices.
+  New English grammar: needs doing and passives with modals, so / such … that, the more … the more (20); will be doing, will have done, make / let / get, ask someone to,
+  by / without / instead of + -ing (21); stop doing or to do, had better, supposed to, should have done, be used to (22); had done, reported speech and questions, if … had,
+  despite (23); I wish, -ing as the subject, worth and no point, would rather, whatever (24). Malay: agar, rupa-rupanya, melebihi (20); menyuruh / meminta, selain, dengan
+  cara, ketika, selewat-lewatnya (21); jangan sampai, ke-…-an that happens to you, seolah-olah, sekurang-kurangnya (22); bahawa and sama ada, ter- for bad luck, belum
+  sempat, andainya (23); walau apa pun, baik … mahupun, berbanding, kalaulah (24). `en.json` has no gate for the new English grammar; Japanese and Malay are drafts.
+- **An older sheet row without an affix tag or root** gets both when a chapter takes the word (`ms_batch.py`): the checks need them.
 
 ## Updates: never half there (24 Dec 2026, a pull request)
 
