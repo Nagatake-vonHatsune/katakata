@@ -9,7 +9,7 @@ import { drillPacks } from '../core/latihan';
 import { dueConcepts, inCourse, missedItems, recordAnswer } from '../core/review';
 import { srsKey } from '../core/content';
 import { Rating, review } from '../core/srs';
-import { update } from '../core/state';
+import { saveNow, update } from '../core/state';
 import { button, h, mount } from '../core/ui';
 import { buildUjian, byConcept, courseSources, ujianScore, ujianSources, UJIAN_SIZE_LIST, UJIAN_SIZES, type UjianLevels, type UjianQuestion, type UjianSize } from '../core/ujian';
 import { drillLevel2 as bandingL2 } from './banding';
@@ -202,6 +202,7 @@ function results(root: HTMLElement, go: (r: string) => void, run: TestRun, answe
   const label = run.label ?? conceptLabel;
   const score = ujianScore(qs, answers);
   const verdict = run.finished?.(score, qs.length) ?? null;
+  void saveNow();
   const rows = byConcept(qs, answers);
   const misses = qs.map((q, k) => ({ q, a: answers[k] })).filter((x) => x.a !== x.q.answer);
   const lang = getLang();
