@@ -294,7 +294,7 @@ describe('moved cards (Jambatan → ⚡)', () => {
         continue;
       }
       expect(content.cards.get(to)?.scene, to).toBe(`stretch-${to.slice(3, 6)}`);
-      expect(ledger, to).toMatch(new RegExp(`,${to},Ch${Number(to.slice(4, 6))} \\(extension\\),`));
+      expect(ledger, to).toMatch(new RegExp(`,(?:${to},Ch${Number(to.slice(4, 6))} \\(extension\\)|"${to}, ms-c\\d+-\\d+",Ch${Number(to.slice(4, 6))} \\(extension\\); Ch\\d+),`));
     }
     expect(content.cards.get(MOVED_CARDS['ms-j-social-22'])!.term).toBe('beri');
   });
@@ -713,8 +713,8 @@ describe("Build B3 (Sam's answers of 17 Nov 2026)", () => {
     expect(bisnes.scene).toMatch(/^dunia-jambatan-/);
     expect(bisnes.note).toMatch(/standard: perniagaan/);
     expect(ledger).toMatch(/^L-\d{4},bisnes,.*,Jambatan · Daily life,.*,Sam approved 17 Nov,/m);
-    // no word appears twice among live rows
-    const live = ledger.split('\n').slice(1).filter((l) => l && !/,Retired,/.test(l)).map((l) => l.split(',')[1].toLowerCase());
+    // no word appears twice among live rows; the title «Datuk» (L-2242) and «datuk», grandfather (L-2862, chapter 25), are two words, told apart by the capital
+    const live = ledger.split('\n').slice(1).filter((l) => l && !/,Retired,/.test(l)).map((l) => l.split(',')[1]).map((w) => (w === 'Datuk' ? w : w.toLowerCase()));
     const dup = live.filter((w, k) => live.indexOf(w) !== k && !w.startsWith('"'));
     expect(dup).toEqual([]);
   });

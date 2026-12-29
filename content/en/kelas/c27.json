@@ -1,0 +1,2425 @@
+{
+  "schema": "katakata.pack/2",
+  "lang": "en",
+  "kind": "kelas",
+  "id": "c27",
+  "chapter": 27,
+  "status": "live",
+  "level_check": "unverified_egp",
+  "ja_review": "pending",
+  "ms_review": "pending",
+  "title": {
+    "text": "My account has been hacked",
+    "ja": "アカウントが乗っ取られました",
+    "ms": "Akaun saya telah digodam"
+  },
+  "can": {
+    "en": "Talk about phones, accounts and apps, explain a technical problem, and say how to stay safe online.",
+    "ja": "携帯・アカウント・アプリについて話し、技術的な問題を説明し、ネットの安全を語れます。",
+    "ms": "Bercakap tentang telefon, akaun dan aplikasi, menerangkan masalah teknikal, dan menyebut cara kekal selamat dalam talian."
+  },
+  "cards": [
+    {
+      "id": "en-c27-001",
+      "text": "device",
+      "pos": "noun",
+      "meaning": {
+        "en": "A phone, a tablet or another small machine.",
+        "ja": "端末・機器",
+        "ms": "peranti"
+      },
+      "near": [
+        "smartphone"
+      ]
+    },
+    {
+      "id": "en-c27-002",
+      "text": "smartphone",
+      "pos": "noun",
+      "meaning": {
+        "en": "A phone that is also a small computer.",
+        "ja": "スマートフォン",
+        "ms": "telefon pintar"
+      },
+      "near": [
+        "device"
+      ]
+    },
+    {
+      "id": "en-c27-003",
+      "text": "technology",
+      "pos": "noun",
+      "meaning": {
+        "en": "New machines, and the ideas behind them.",
+        "ja": "技術・テクノロジー",
+        "ms": "teknologi"
+      }
+    },
+    {
+      "id": "en-c27-004",
+      "text": "software",
+      "pos": "noun",
+      "meaning": {
+        "en": "The programs in a computer.",
+        "ja": "ソフトウェア",
+        "ms": "perisian"
+      },
+      "near": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "en-c27-005",
+      "text": "hardware",
+      "pos": "noun",
+      "meaning": {
+        "en": "The parts of a computer that you can touch.",
+        "ja": "ハードウェア・機器",
+        "ms": "perkakasan"
+      },
+      "near": [
+        "software"
+      ]
+    },
+    {
+      "id": "en-c27-006",
+      "text": "app",
+      "pos": "noun",
+      "meaning": {
+        "en": "A program on your phone. The long word is application.",
+        "ja": "アプリ",
+        "ms": "aplikasi"
+      },
+      "near": [
+        "application"
+      ]
+    },
+    {
+      "id": "en-c27-007",
+      "text": "application",
+      "pos": "noun",
+      "meaning": {
+        "en": "A program. Also: the form when you apply for a job.",
+        "ja": "アプリケーション；申し込み",
+        "ms": "aplikasi; permohonan"
+      },
+      "near": [
+        "app"
+      ]
+    },
+    {
+      "id": "en-c27-008",
+      "text": "feature",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thing that a machine or an app can do.",
+        "ja": "機能・特徴",
+        "ms": "ciri"
+      },
+      "near": [
+        "function",
+        "setting"
+      ]
+    },
+    {
+      "id": "en-c27-009",
+      "text": "setting",
+      "pos": "noun",
+      "meaning": {
+        "en": "You change these to make a phone work the way you like.",
+        "ja": "設定",
+        "ms": "tetapan"
+      },
+      "forms": [
+        "settings"
+      ],
+      "near": [
+        "feature",
+        "function"
+      ]
+    },
+    {
+      "id": "en-c27-010",
+      "text": "function",
+      "pos": "noun",
+      "meaning": {
+        "en": "What it is for. Also a verb: to work.",
+        "ja": "機能・働き",
+        "ms": "fungsi"
+      },
+      "near": [
+        "feature",
+        "setting"
+      ]
+    },
+    {
+      "id": "en-c27-011",
+      "text": "upgrade",
+      "pos": "noun",
+      "meaning": {
+        "en": "A newer and better version. Also a verb.",
+        "ja": "アップグレード・機種変更",
+        "ms": "naik taraf"
+      }
+    },
+    {
+      "id": "en-c27-012",
+      "text": "download",
+      "pos": "verb",
+      "meaning": {
+        "en": "To bring a file from the internet to your device. Also a noun.",
+        "ja": "ダウンロードする",
+        "ms": "memuat turun"
+      },
+      "forms": [
+        "downloads",
+        "downloaded",
+        "downloading"
+      ],
+      "near": [
+        "upload"
+      ]
+    },
+    {
+      "id": "en-c27-013",
+      "text": "upload",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put a file from your device on the internet.",
+        "ja": "アップロードする",
+        "ms": "memuat naik"
+      },
+      "forms": [
+        "uploads",
+        "uploaded",
+        "uploading"
+      ],
+      "near": [
+        "download"
+      ]
+    },
+    {
+      "id": "en-c27-014",
+      "text": "attachment",
+      "pos": "noun",
+      "meaning": {
+        "en": "A file that comes with an email.",
+        "ja": "添付ファイル",
+        "ms": "lampiran"
+      }
+    },
+    {
+      "id": "en-c27-015",
+      "text": "link",
+      "pos": "noun",
+      "meaning": {
+        "en": "Words that take you to another page.",
+        "ja": "リンク",
+        "ms": "pautan"
+      }
+    },
+    {
+      "id": "en-c27-016",
+      "text": "website",
+      "pos": "noun",
+      "meaning": {
+        "en": "A group of pages on the internet.",
+        "ja": "ウェブサイト",
+        "ms": "laman web"
+      },
+      "near": [
+        "browser"
+      ]
+    },
+    {
+      "id": "en-c27-017",
+      "text": "browser",
+      "pos": "noun",
+      "meaning": {
+        "en": "The program that shows you websites.",
+        "ja": "ブラウザ",
+        "ms": "pelayar web"
+      },
+      "near": [
+        "website"
+      ]
+    },
+    {
+      "id": "en-c27-018",
+      "text": "profile",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your page, with your name and photo.",
+        "ja": "プロフィール",
+        "ms": "profil"
+      }
+    },
+    {
+      "id": "en-c27-019",
+      "text": "notification",
+      "pos": "noun",
+      "meaning": {
+        "en": "A message on your phone telling you something happened.",
+        "ja": "通知。",
+        "ms": "pemberitahuan"
+      }
+    },
+    {
+      "id": "en-c27-020",
+      "text": "hacker",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who gets into computers without being allowed.",
+        "ja": "ハッカー",
+        "ms": "penggodam"
+      }
+    },
+    {
+      "id": "en-c27-021",
+      "text": "hack",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get into a computer or an account without being allowed.",
+        "ja": "不正に侵入する・乗っ取る",
+        "ms": "menggodam"
+      },
+      "forms": [
+        "hacks",
+        "hacked",
+        "hacking"
+      ]
+    },
+    {
+      "id": "en-c27-022",
+      "text": "code",
+      "pos": "noun",
+      "meaning": {
+        "en": "Secret numbers or letters. Also: what programmers write.",
+        "ja": "コード・暗証番号",
+        "ms": "kod"
+      }
+    },
+    {
+      "id": "en-c27-023",
+      "text": "data",
+      "pos": "noun",
+      "meaning": {
+        "en": "Facts and numbers, often in a computer.",
+        "ja": "データ",
+        "ms": "data"
+      }
+    },
+    {
+      "id": "en-c27-024",
+      "text": "backup",
+      "pos": "noun",
+      "meaning": {
+        "en": "A second copy, in case you lose the first.",
+        "ja": "バックアップ",
+        "ms": "salinan sandaran"
+      },
+      "near": [
+        "storage"
+      ]
+    },
+    {
+      "id": "en-c27-025",
+      "text": "storage",
+      "pos": "noun",
+      "meaning": {
+        "en": "The room on a device for photos and files.",
+        "ja": "保存容量・収納",
+        "ms": "storan"
+      },
+      "near": [
+        "backup"
+      ]
+    },
+    {
+      "id": "en-c27-026",
+      "text": "network",
+      "pos": "noun",
+      "meaning": {
+        "en": "Many devices or people that are connected.",
+        "ja": "ネットワーク・通信網",
+        "ms": "rangkaian"
+      },
+      "near": [
+        "signal"
+      ]
+    },
+    {
+      "id": "en-c27-027",
+      "text": "signal",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your phone needs it to make a call.",
+        "ja": "電波・信号",
+        "ms": "isyarat"
+      },
+      "near": [
+        "network"
+      ]
+    },
+    {
+      "id": "en-c27-028",
+      "text": "router",
+      "pos": "noun",
+      "meaning": {
+        "en": "The box that gives your home its internet and Wi-Fi.",
+        "ja": "ルーター。",
+        "ms": "penghala"
+      }
+    },
+    {
+      "id": "en-c27-029",
+      "text": "cable",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thick wire for power or data.",
+        "ja": "ケーブル",
+        "ms": "kabel"
+      }
+    },
+    {
+      "id": "en-c27-030",
+      "text": "keyboard",
+      "pos": "noun",
+      "meaning": {
+        "en": "You type on it.",
+        "ja": "キーボード",
+        "ms": "papan kekunci"
+      },
+      "near": [
+        "mouse",
+        "monitor"
+      ]
+    },
+    {
+      "id": "en-c27-031",
+      "text": "mouse",
+      "pos": "noun",
+      "meaning": {
+        "en": "You move it with your hand to work a computer. Also a small animal.",
+        "ja": "マウス；ねずみ",
+        "ms": "tetikus; tikus"
+      },
+      "near": [
+        "keyboard",
+        "monitor"
+      ]
+    },
+    {
+      "id": "en-c27-032",
+      "text": "monitor",
+      "pos": "noun",
+      "meaning": {
+        "en": "A big screen for a computer.",
+        "ja": "モニター",
+        "ms": "monitor"
+      },
+      "near": [
+        "keyboard",
+        "mouse"
+      ]
+    },
+    {
+      "id": "en-c27-033",
+      "text": "speaker",
+      "pos": "noun",
+      "meaning": {
+        "en": "The music comes out of it. Also a person who gives a talk.",
+        "ja": "スピーカー；話し手",
+        "ms": "pembesar suara; penceramah"
+      },
+      "near": [
+        "headphones",
+        "microphone"
+      ]
+    },
+    {
+      "id": "en-c27-034",
+      "text": "headphones",
+      "pos": "noun",
+      "meaning": {
+        "en": "You wear them on your ears to listen.",
+        "ja": "ヘッドホン",
+        "ms": "headphone"
+      },
+      "near": [
+        "speaker",
+        "microphone"
+      ]
+    },
+    {
+      "id": "en-c27-035",
+      "text": "microphone",
+      "pos": "noun",
+      "meaning": {
+        "en": "You speak into it.",
+        "ja": "マイク",
+        "ms": "mikrofon"
+      },
+      "near": [
+        "speaker",
+        "headphones"
+      ]
+    },
+    {
+      "id": "en-c27-036",
+      "text": "button",
+      "pos": "noun",
+      "meaning": {
+        "en": "You press it. There are some on your shirt, too.",
+        "ja": "ボタン",
+        "ms": "butang"
+      }
+    },
+    {
+      "id": "en-c27-037",
+      "text": "icon",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small picture on the screen: tap it to open the app.",
+        "ja": "アイコン",
+        "ms": "ikon"
+      }
+    },
+    {
+      "id": "en-c27-038",
+      "text": "folder",
+      "pos": "noun",
+      "meaning": {
+        "en": "You keep files together in it.",
+        "ja": "フォルダー",
+        "ms": "folder"
+      }
+    },
+    {
+      "id": "en-c27-039",
+      "text": "spam",
+      "pos": "noun",
+      "meaning": {
+        "en": "Emails that you never asked for.",
+        "ja": "迷惑メール",
+        "ms": "spam"
+      }
+    },
+    {
+      "id": "en-c27-040",
+      "text": "screen time",
+      "pos": "noun",
+      "meaning": {
+        "en": "How long you look at a screen every day.",
+        "ja": "画面を見る時間",
+        "ms": "masa skrin"
+      }
+    },
+    {
+      "id": "en-c27-041",
+      "text": "video call",
+      "pos": "noun",
+      "meaning": {
+        "en": "A call where you can see each other.",
+        "ja": "ビデオ通話",
+        "ms": "panggilan video"
+      }
+    },
+    {
+      "id": "en-c27-042",
+      "text": "video",
+      "pos": "noun",
+      "meaning": {
+        "en": "A short film, often on a phone.",
+        "ja": "動画",
+        "ms": "video"
+      }
+    },
+    {
+      "id": "en-c27-043",
+      "text": "social media",
+      "pos": "noun",
+      "meaning": {
+        "en": "Apps where people share photos and talk.",
+        "ja": "SNS・ソーシャルメディア",
+        "ms": "media sosial"
+      }
+    },
+    {
+      "id": "en-c27-044",
+      "text": "post",
+      "pos": "noun",
+      "meaning": {
+        "en": "Something that you put on social media. Also a verb.",
+        "ja": "投稿（する）",
+        "ms": "siaran, hantaran"
+      },
+      "forms": [
+        "posts",
+        "posted",
+        "posting"
+      ],
+      "near": [
+        "comment"
+      ]
+    },
+    {
+      "id": "en-c27-045",
+      "text": "comment",
+      "pos": "noun",
+      "meaning": {
+        "en": "What people write under a post.",
+        "ja": "コメント",
+        "ms": "komen"
+      },
+      "forms": [
+        "comments"
+      ],
+      "near": [
+        "post"
+      ]
+    },
+    {
+      "id": "en-c27-046",
+      "text": "follower",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who chooses to see your posts.",
+        "ja": "フォロワー",
+        "ms": "pengikut"
+      }
+    },
+    {
+      "id": "en-c27-047",
+      "text": "content",
+      "pos": "noun",
+      "meaning": {
+        "en": "The things that are inside: the videos, the text.",
+        "ja": "中身・コンテンツ",
+        "ms": "kandungan"
+      }
+    },
+    {
+      "id": "en-c27-048",
+      "text": "stream",
+      "pos": "verb",
+      "meaning": {
+        "en": "To watch or listen without downloading it.",
+        "ja": "配信で見る・配信する",
+        "ms": "menstrim"
+      },
+      "forms": [
+        "streams",
+        "streamed",
+        "streaming"
+      ]
+    },
+    {
+      "id": "en-c27-049",
+      "text": "robot",
+      "pos": "noun",
+      "meaning": {
+        "en": "A machine that can move and do jobs.",
+        "ja": "ロボット",
+        "ms": "robot"
+      }
+    },
+    {
+      "id": "en-c27-050",
+      "text": "drone",
+      "pos": "noun",
+      "meaning": {
+        "en": "A small flying machine with a camera.",
+        "ja": "ドローン",
+        "ms": "dron"
+      }
+    },
+    {
+      "id": "en-c27-051",
+      "text": "sensor",
+      "pos": "noun",
+      "meaning": {
+        "en": "It feels heat, light or movement.",
+        "ja": "センサー",
+        "ms": "penderia"
+      }
+    },
+    {
+      "id": "en-c27-052",
+      "text": "invention",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thing that nobody made before.",
+        "ja": "発明（品）",
+        "ms": "ciptaan"
+      },
+      "near": [
+        "innovation"
+      ]
+    },
+    {
+      "id": "en-c27-053",
+      "text": "inventor",
+      "pos": "noun",
+      "meaning": {
+        "en": "The person who made it first.",
+        "ja": "発明家",
+        "ms": "pereka cipta"
+      }
+    },
+    {
+      "id": "en-c27-054",
+      "text": "innovation",
+      "pos": "noun",
+      "meaning": {
+        "en": "A new and better way of doing something.",
+        "ja": "革新・新しい工夫",
+        "ms": "inovasi"
+      },
+      "near": [
+        "invention"
+      ]
+    },
+    {
+      "id": "en-c27-055",
+      "text": "user",
+      "pos": "noun",
+      "meaning": {
+        "en": "A person who uses a device or an app.",
+        "ja": "利用者・ユーザー",
+        "ms": "pengguna"
+      },
+      "near": [
+        "username"
+      ]
+    },
+    {
+      "id": "en-c27-056",
+      "text": "username",
+      "pos": "noun",
+      "meaning": {
+        "en": "Your name on a website.",
+        "ja": "ユーザー名",
+        "ms": "nama pengguna"
+      },
+      "near": [
+        "user"
+      ]
+    },
+    {
+      "id": "en-c27-057",
+      "text": "instruction",
+      "pos": "noun",
+      "meaning": {
+        "en": "Words that tell you what to do.",
+        "ja": "指示・説明",
+        "ms": "arahan"
+      },
+      "forms": [
+        "instructions"
+      ],
+      "near": [
+        "manual"
+      ]
+    },
+    {
+      "id": "en-c27-058",
+      "text": "manual",
+      "pos": "noun",
+      "meaning": {
+        "en": "The book that explains a machine.",
+        "ja": "取扱説明書",
+        "ms": "buku panduan"
+      },
+      "near": [
+        "instruction"
+      ]
+    },
+    {
+      "id": "en-c27-059",
+      "text": "artificial intelligence",
+      "pos": "noun",
+      "meaning": {
+        "en": "Software that learns and answers a little like a person. Short: AI.",
+        "ja": "人工知能・AI",
+        "ms": "kecerdasan buatan"
+      }
+    },
+    {
+      "id": "en-c27-060",
+      "text": "QR code",
+      "pos": "noun",
+      "meaning": {
+        "en": "A square with black and white marks: scan it to pay or to open a page.",
+        "ja": "QRコード",
+        "ms": "kod QR"
+      }
+    },
+    {
+      "id": "en-c27-061",
+      "text": "electronics",
+      "pos": "noun",
+      "meaning": {
+        "en": "Phones, computers, televisions and so on.",
+        "ja": "電子機器・家電",
+        "ms": "barang elektronik"
+      }
+    },
+    {
+      "id": "en-c27-062",
+      "text": "space",
+      "pos": "noun",
+      "meaning": {
+        "en": "Room for more things. Also: where the stars are.",
+        "ja": "空き・スペース；宇宙",
+        "ms": "ruang; angkasa"
+      }
+    },
+    {
+      "id": "en-c27-063",
+      "text": "option",
+      "pos": "noun",
+      "meaning": {
+        "en": "A thing that you can choose.",
+        "ja": "選択肢・オプション",
+        "ms": "pilihan"
+      }
+    },
+    {
+      "id": "en-c27-064",
+      "text": "second",
+      "pos": "noun",
+      "meaning": {
+        "en": "A very short time: there are sixty in a minute.",
+        "ja": "秒",
+        "ms": "saat"
+      },
+      "forms": [
+        "seconds"
+      ]
+    },
+    {
+      "id": "en-c27-065",
+      "text": "filter",
+      "pos": "noun",
+      "meaning": {
+        "en": "It keeps some things out: spam, dirt, light. Also a verb.",
+        "ja": "フィルター",
+        "ms": "penapis"
+      }
+    },
+    {
+      "id": "en-c27-066",
+      "text": "screenshot",
+      "pos": "noun",
+      "meaning": {
+        "en": "A picture of what is on your screen.",
+        "ja": "スクリーンショット、画面の写真。",
+        "ms": "tangkapan skrin"
+      }
+    },
+    {
+      "id": "en-c27-067",
+      "text": "drawing",
+      "pos": "noun",
+      "meaning": {
+        "en": "A picture that you make with a pencil.",
+        "ja": "絵・図",
+        "ms": "lukisan"
+      }
+    },
+    {
+      "id": "en-c27-068",
+      "text": "log in",
+      "pos": "verb",
+      "meaning": {
+        "en": "To type your name and password, and go in.",
+        "ja": "ログインする",
+        "ms": "log masuk"
+      },
+      "forms": [
+        "logs in",
+        "logged in",
+        "logging in",
+        "log into"
+      ],
+      "near": [
+        "sign up"
+      ]
+    },
+    {
+      "id": "en-c27-069",
+      "text": "log out",
+      "pos": "verb",
+      "meaning": {
+        "en": "To leave your account.",
+        "ja": "ログアウトする",
+        "ms": "log keluar"
+      },
+      "forms": [
+        "logs out",
+        "logged out",
+        "logging out"
+      ]
+    },
+    {
+      "id": "en-c27-070",
+      "text": "sign up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a new account, or join a course.",
+        "ja": "登録する・申し込む",
+        "ms": "mendaftar"
+      },
+      "forms": [
+        "signs up",
+        "signed up",
+        "signing up"
+      ],
+      "near": [
+        "log in"
+      ]
+    },
+    {
+      "id": "en-c27-071",
+      "text": "click",
+      "pos": "verb",
+      "meaning": {
+        "en": "To press the button on a mouse.",
+        "ja": "クリックする",
+        "ms": "klik"
+      },
+      "forms": [
+        "clicks",
+        "clicked",
+        "clicking"
+      ],
+      "near": [
+        "press"
+      ]
+    },
+    {
+      "id": "en-c27-072",
+      "text": "scroll",
+      "pos": "verb",
+      "meaning": {
+        "en": "To move up or down a page on the screen.",
+        "ja": "スクロールする",
+        "ms": "menatal"
+      },
+      "forms": [
+        "scrolls",
+        "scrolled",
+        "scrolling"
+      ]
+    },
+    {
+      "id": "en-c27-073",
+      "text": "type",
+      "pos": "verb",
+      "meaning": {
+        "en": "To write with a keyboard.",
+        "ja": "（キーボードで）打つ・入力する",
+        "ms": "menaip"
+      },
+      "forms": [
+        "types",
+        "typed",
+        "typing"
+      ]
+    },
+    {
+      "id": "en-c27-074",
+      "text": "press",
+      "pos": "verb",
+      "meaning": {
+        "en": "To push it with your finger.",
+        "ja": "押す",
+        "ms": "menekan"
+      },
+      "forms": [
+        "presses",
+        "pressed",
+        "pressing"
+      ],
+      "near": [
+        "click"
+      ]
+    },
+    {
+      "id": "en-c27-075",
+      "text": "delete",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take a file or a word away for ever.",
+        "ja": "削除する",
+        "ms": "memadam"
+      },
+      "forms": [
+        "deletes",
+        "deleted",
+        "deleting"
+      ],
+      "near": [
+        "remove"
+      ]
+    },
+    {
+      "id": "en-c27-076",
+      "text": "restore",
+      "pos": "verb",
+      "meaning": {
+        "en": "To bring back what was lost.",
+        "ja": "復元する・元に戻す",
+        "ms": "memulihkan"
+      },
+      "forms": [
+        "restores",
+        "restored",
+        "restoring"
+      ],
+      "near": [
+        "reset",
+        "restart"
+      ]
+    },
+    {
+      "id": "en-c27-077",
+      "text": "back up",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a second copy of your files.",
+        "ja": "バックアップを取る",
+        "ms": "membuat salinan sandaran"
+      },
+      "forms": [
+        "backs up",
+        "backed up",
+        "backing up",
+        "back it up",
+        "back them up"
+      ]
+    },
+    {
+      "id": "en-c27-078",
+      "text": "search",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look for something. Also a noun.",
+        "ja": "検索する・捜す",
+        "ms": "mencari"
+      },
+      "forms": [
+        "searches",
+        "searched",
+        "searching"
+      ],
+      "near": [
+        "browse"
+      ]
+    },
+    {
+      "id": "en-c27-079",
+      "text": "browse",
+      "pos": "verb",
+      "meaning": {
+        "en": "To look at many pages or things, without a plan.",
+        "ja": "見て回る・閲覧する",
+        "ms": "melayari"
+      },
+      "forms": [
+        "browses",
+        "browsed",
+        "browsing"
+      ],
+      "near": [
+        "search"
+      ]
+    },
+    {
+      "id": "en-c27-080",
+      "text": "mute",
+      "pos": "verb",
+      "meaning": {
+        "en": "To turn the sound off.",
+        "ja": "音を消す・ミュートする",
+        "ms": "menyenyapkan"
+      },
+      "forms": [
+        "mutes",
+        "muted",
+        "muting"
+      ]
+    },
+    {
+      "id": "en-c27-081",
+      "text": "restart",
+      "pos": "verb",
+      "meaning": {
+        "en": "To turn it off and on again.",
+        "ja": "再起動する",
+        "ms": "memulakan semula"
+      },
+      "forms": [
+        "restarts",
+        "restarted",
+        "restarting"
+      ],
+      "near": [
+        "restore",
+        "reset"
+      ]
+    },
+    {
+      "id": "en-c27-082",
+      "text": "reset",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a new password, or start from zero.",
+        "ja": "リセットする・再設定する",
+        "ms": "menetapkan semula"
+      },
+      "forms": [
+        "resets",
+        "resetting"
+      ],
+      "near": [
+        "restore",
+        "restart"
+      ]
+    },
+    {
+      "id": "en-c27-083",
+      "text": "connect",
+      "pos": "verb",
+      "meaning": {
+        "en": "To join two things, or go online.",
+        "ja": "接続する・つなぐ",
+        "ms": "menyambungkan"
+      },
+      "forms": [
+        "connects",
+        "connected",
+        "connecting"
+      ]
+    },
+    {
+      "id": "en-c27-084",
+      "text": "disconnect",
+      "pos": "verb",
+      "meaning": {
+        "en": "To break the connection.",
+        "ja": "切断する",
+        "ms": "memutuskan sambungan"
+      },
+      "forms": [
+        "disconnects",
+        "disconnected",
+        "disconnecting"
+      ]
+    },
+    {
+      "id": "en-c27-085",
+      "text": "scan",
+      "pos": "verb",
+      "meaning": {
+        "en": "To read a code or a paper with a device.",
+        "ja": "スキャンする・読み取る",
+        "ms": "mengimbas"
+      },
+      "forms": [
+        "scans",
+        "scanned",
+        "scanning"
+      ]
+    },
+    {
+      "id": "en-c27-086",
+      "text": "record",
+      "pos": "verb",
+      "meaning": {
+        "en": "To keep sound or a video. Also: to write it down.",
+        "ja": "録音・録画する；記録する",
+        "ms": "merakam"
+      },
+      "forms": [
+        "records",
+        "recorded",
+        "recording"
+      ]
+    },
+    {
+      "id": "en-c27-087",
+      "text": "edit",
+      "pos": "verb",
+      "meaning": {
+        "en": "To change a text, a photo or a video to make it better.",
+        "ja": "編集する",
+        "ms": "menyunting"
+      },
+      "forms": [
+        "edits",
+        "edited",
+        "editing"
+      ]
+    },
+    {
+      "id": "en-c27-088",
+      "text": "block",
+      "pos": "verb",
+      "meaning": {
+        "en": "To stop somebody or something from coming in.",
+        "ja": "ブロックする・遮る",
+        "ms": "menyekat"
+      },
+      "forms": [
+        "blocks",
+        "blocked",
+        "blocking"
+      ]
+    },
+    {
+      "id": "en-c27-089",
+      "text": "operate",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a machine work.",
+        "ja": "操作する",
+        "ms": "mengendalikan"
+      },
+      "forms": [
+        "operates",
+        "operated",
+        "operating"
+      ]
+    },
+    {
+      "id": "en-c27-090",
+      "text": "develop",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something new, step by step. Also: to grow.",
+        "ja": "開発する；発達する",
+        "ms": "membangunkan"
+      },
+      "forms": [
+        "develops",
+        "developed",
+        "developing"
+      ],
+      "near": [
+        "design",
+        "invent",
+        "create"
+      ]
+    },
+    {
+      "id": "en-c27-091",
+      "text": "design",
+      "pos": "verb",
+      "meaning": {
+        "en": "To plan how a thing will look and work. Also a noun.",
+        "ja": "設計する・デザインする",
+        "ms": "mereka bentuk"
+      },
+      "forms": [
+        "designs",
+        "designed",
+        "designing"
+      ],
+      "near": [
+        "develop",
+        "invent",
+        "create"
+      ]
+    },
+    {
+      "id": "en-c27-092",
+      "text": "invent",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make a thing that nobody made before.",
+        "ja": "発明する",
+        "ms": "mencipta"
+      },
+      "forms": [
+        "invents",
+        "invented",
+        "inventing"
+      ],
+      "near": [
+        "develop",
+        "design",
+        "create"
+      ]
+    },
+    {
+      "id": "en-c27-093",
+      "text": "access",
+      "pos": "verb",
+      "meaning": {
+        "en": "To get into a file or an account. Also a noun.",
+        "ja": "アクセスする・利用する",
+        "ms": "mengakses"
+      },
+      "forms": [
+        "accesses",
+        "accessed",
+        "accessing"
+      ]
+    },
+    {
+      "id": "en-c27-094",
+      "text": "verify",
+      "pos": "verb",
+      "meaning": {
+        "en": "To check that it is really true, or really you.",
+        "ja": "確認する・認証する",
+        "ms": "mengesahkan"
+      },
+      "forms": [
+        "verifies",
+        "verified",
+        "verifying"
+      ]
+    },
+    {
+      "id": "en-c27-095",
+      "text": "enable",
+      "pos": "verb",
+      "meaning": {
+        "en": "To turn a function on. Also: to make it possible.",
+        "ja": "有効にする・可能にする",
+        "ms": "membolehkan"
+      },
+      "forms": [
+        "enables",
+        "enabled",
+        "enabling"
+      ]
+    },
+    {
+      "id": "en-c27-096",
+      "text": "create",
+      "pos": "verb",
+      "meaning": {
+        "en": "To make something new.",
+        "ja": "作る・作成する",
+        "ms": "mencipta, membuat"
+      },
+      "forms": [
+        "creates",
+        "created",
+        "creating"
+      ],
+      "near": [
+        "develop",
+        "design",
+        "invent"
+      ]
+    },
+    {
+      "id": "en-c27-097",
+      "text": "combine",
+      "pos": "verb",
+      "meaning": {
+        "en": "To put two or more things together.",
+        "ja": "組み合わせる。",
+        "ms": "menggabungkan"
+      },
+      "forms": [
+        "combines",
+        "combined",
+        "combining"
+      ]
+    },
+    {
+      "id": "en-c27-098",
+      "text": "contain",
+      "pos": "verb",
+      "meaning": {
+        "en": "To have it inside.",
+        "ja": "含む・入っている",
+        "ms": "mengandungi"
+      },
+      "forms": [
+        "contains",
+        "contained",
+        "containing"
+      ]
+    },
+    {
+      "id": "en-c27-099",
+      "text": "enter",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go in. Also: to type it in a box on the screen.",
+        "ja": "入る；入力する",
+        "ms": "masuk; memasukkan"
+      },
+      "forms": [
+        "enters",
+        "entered",
+        "entering"
+      ]
+    },
+    {
+      "id": "en-c27-100",
+      "text": "remove",
+      "pos": "verb",
+      "meaning": {
+        "en": "To take it away.",
+        "ja": "取り除く・外す",
+        "ms": "membuang, menanggalkan"
+      },
+      "forms": [
+        "removes",
+        "removed",
+        "removing"
+      ],
+      "near": [
+        "delete"
+      ]
+    },
+    {
+      "id": "en-c27-101",
+      "text": "continue",
+      "pos": "verb",
+      "meaning": {
+        "en": "To go on and not stop.",
+        "ja": "続ける・続く",
+        "ms": "meneruskan"
+      },
+      "forms": [
+        "continues",
+        "continued",
+        "continuing"
+      ]
+    },
+    {
+      "id": "en-c27-102",
+      "text": "digital",
+      "pos": "adjective",
+      "meaning": {
+        "en": "On a computer, not on paper.",
+        "ja": "デジタルの",
+        "ms": "digital"
+      }
+    },
+    {
+      "id": "en-c27-103",
+      "text": "wireless",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It works without cables.",
+        "ja": "無線の・ワイヤレスの",
+        "ms": "tanpa wayar"
+      },
+      "near": [
+        "portable",
+        "mobile"
+      ]
+    },
+    {
+      "id": "en-c27-104",
+      "text": "portable",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Small, so you can carry it.",
+        "ja": "持ち運びできる",
+        "ms": "mudah alih"
+      },
+      "near": [
+        "wireless",
+        "mobile"
+      ]
+    },
+    {
+      "id": "en-c27-105",
+      "text": "offline",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Not connected to the internet.",
+        "ja": "オフラインの",
+        "ms": "luar talian"
+      }
+    },
+    {
+      "id": "en-c27-106",
+      "text": "virtual",
+      "pos": "adjective",
+      "meaning": {
+        "en": "On the computer, not in the real world.",
+        "ja": "仮想の・バーチャルな",
+        "ms": "maya"
+      },
+      "near": [
+        "artificial"
+      ]
+    },
+    {
+      "id": "en-c27-107",
+      "text": "outdated",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Too old, so not useful now.",
+        "ja": "時代遅れの・古い",
+        "ms": "ketinggalan zaman"
+      }
+    },
+    {
+      "id": "en-c27-108",
+      "text": "secure",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Safe, so that nobody can get in.",
+        "ja": "安全な・しっかりした",
+        "ms": "selamat, terjamin"
+      },
+      "near": [
+        "private"
+      ]
+    },
+    {
+      "id": "en-c27-109",
+      "text": "private",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Only for you, or for a few people.",
+        "ja": "個人の・非公開の",
+        "ms": "peribadi"
+      },
+      "near": [
+        "public",
+        "secure"
+      ]
+    },
+    {
+      "id": "en-c27-110",
+      "text": "public",
+      "pos": "adjective",
+      "meaning": {
+        "en": "For everyone.",
+        "ja": "公共の・公開の",
+        "ms": "awam, umum"
+      },
+      "near": [
+        "private"
+      ]
+    },
+    {
+      "id": "en-c27-111",
+      "text": "anonymous",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Without a name.",
+        "ja": "匿名の",
+        "ms": "tanpa nama"
+      }
+    },
+    {
+      "id": "en-c27-112",
+      "text": "addictive",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It is very hard to stop.",
+        "ja": "やめられなくなる・中毒性のある",
+        "ms": "menagihkan"
+      }
+    },
+    {
+      "id": "en-c27-113",
+      "text": "smart",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Clever. A smart device can connect and decide.",
+        "ja": "賢い；スマート（機能の）",
+        "ms": "pintar"
+      },
+      "near": [
+        "handy"
+      ]
+    },
+    {
+      "id": "en-c27-114",
+      "text": "artificial",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Made by people, not real.",
+        "ja": "人工の",
+        "ms": "buatan"
+      },
+      "near": [
+        "virtual"
+      ]
+    },
+    {
+      "id": "en-c27-115",
+      "text": "technical",
+      "pos": "adjective",
+      "meaning": {
+        "en": "About machines and how they work.",
+        "ja": "技術的な・専門的な",
+        "ms": "teknikal"
+      }
+    },
+    {
+      "id": "en-c27-116",
+      "text": "complex",
+      "pos": "adjective",
+      "meaning": {
+        "en": "With many parts, so not easy to understand.",
+        "ja": "複雑な",
+        "ms": "rumit, kompleks"
+      }
+    },
+    {
+      "id": "en-c27-117",
+      "text": "handy",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Useful, and easy to use.",
+        "ja": "便利な・手軽な",
+        "ms": "berguna"
+      },
+      "near": [
+        "smart"
+      ]
+    },
+    {
+      "id": "en-c27-118",
+      "text": "mobile",
+      "pos": "adjective",
+      "meaning": {
+        "en": "You can use it when you move around. Also a noun: a phone.",
+        "ja": "携帯の・移動できる",
+        "ms": "mudah alih"
+      },
+      "near": [
+        "wireless",
+        "portable"
+      ]
+    },
+    {
+      "id": "en-c27-119",
+      "text": "multiple",
+      "pos": "adjective",
+      "meaning": {
+        "en": "More than one.",
+        "ja": "複数の",
+        "ms": "pelbagai"
+      }
+    },
+    {
+      "id": "en-c27-120",
+      "text": "wide",
+      "pos": "adjective",
+      "meaning": {
+        "en": "From one side to the other is far.",
+        "ja": "広い・幅のある",
+        "ms": "lebar"
+      }
+    },
+    {
+      "id": "en-c27-121",
+      "text": "quick",
+      "pos": "adjective",
+      "meaning": {
+        "en": "Fast, taking a short time.",
+        "ja": "素早い・短い",
+        "ms": "cepat"
+      },
+      "near": [
+        "instantly"
+      ]
+    },
+    {
+      "id": "en-c27-122",
+      "text": "useless",
+      "pos": "adjective",
+      "meaning": {
+        "en": "It doesn't help at all.",
+        "ja": "役に立たない",
+        "ms": "tidak berguna"
+      }
+    },
+    {
+      "id": "en-c27-123",
+      "text": "automatically",
+      "pos": "adverb",
+      "meaning": {
+        "en": "By itself. You don't have to do anything.",
+        "ja": "自動的に",
+        "ms": "secara automatik"
+      }
+    },
+    {
+      "id": "en-c27-124",
+      "text": "instantly",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In less than a second.",
+        "ja": "一瞬で・すぐに",
+        "ms": "serta-merta"
+      },
+      "near": [
+        "quick"
+      ]
+    },
+    {
+      "id": "en-c27-125",
+      "text": "securely",
+      "pos": "adverb",
+      "meaning": {
+        "en": "In a safe way.",
+        "ja": "安全に・しっかりと",
+        "ms": "dengan selamat"
+      }
+    },
+    {
+      "id": "en-c27-126",
+      "text": "via",
+      "pos": "preposition",
+      "meaning": {
+        "en": "Through: via email, via Singapore.",
+        "ja": "〜を通じて・〜経由で",
+        "ms": "melalui"
+      }
+    },
+    {
+      "id": "en-c27-127",
+      "text": "as well as",
+      "pos": "phrase",
+      "meaning": {
+        "en": "And also.",
+        "ja": "〜だけでなく・〜も",
+        "ms": "serta, dan juga"
+      },
+      "near": [
+        "such as"
+      ]
+    },
+    {
+      "id": "en-c27-128",
+      "text": "such as",
+      "pos": "phrase",
+      "meaning": {
+        "en": "For example.",
+        "ja": "〜などの・例えば",
+        "ms": "seperti"
+      },
+      "near": [
+        "as well as"
+      ]
+    },
+    {
+      "id": "en-c27-129",
+      "text": "so-called",
+      "pos": "adjective",
+      "meaning": {
+        "en": "People call it that, but maybe it isn't true.",
+        "ja": "いわゆる",
+        "ms": "kononnya"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "en-c27-f01",
+      "pattern": "___ is being ___. / ___ has been ___.",
+      "sentences": [
+        {
+          "text": "My account has been hacked.",
+          "meaning": {
+            "en": "Your friends are getting strange messages from you.",
+            "ja": "アカウントが乗っ取られました。",
+            "ms": "Akaun saya telah digodam."
+          }
+        },
+        {
+          "text": "The software is being updated. Please don't turn off your device.",
+          "meaning": {
+            "en": "A message on your phone at midnight.",
+            "ja": "ソフトウェアを更新中です。電源を切らないでください。",
+            "ms": "Perisian sedang dikemas kini. Jangan matikan peranti anda."
+          }
+        },
+        {
+          "text": "Your password has been changed.",
+          "meaning": {
+            "en": "You didn't do it. An email tells you at 3 a.m.",
+            "ja": "パスワードが変更されました。",
+            "ms": "Kata laluan anda telah ditukar."
+          }
+        },
+        {
+          "text": "My phone is being repaired, so please call my office.",
+          "meaning": {
+            "en": "Your cousin can't reach you.",
+            "ja": "携帯は修理中なので、会社に電話してください。",
+            "ms": "Telefon saya sedang dibaiki, jadi sila telefon pejabat saya."
+          }
+        },
+        {
+          "text": "Three hundred photos have been deleted by accident.",
+          "meaning": {
+            "en": "Your son played with your phone.",
+            "ja": "写真が300枚、うっかり削除されてしまいました。",
+            "ms": "Tiga ratus gambar terpadam secara tidak sengaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c27-f02",
+      "pattern": "I don't know how to ___ / what to ___ / whether to ___.",
+      "sentences": [
+        {
+          "text": "Could you show me how to restore my photos?",
+          "meaning": {
+            "en": "You sit at the counter of a phone shop.",
+            "ja": "写真を復元する方法を教えていただけますか。",
+            "ms": "Bolehkah tunjukkan cara memulihkan gambar saya?"
+          }
+        },
+        {
+          "text": "I didn't know what to click, so I clicked everything.",
+          "meaning": {
+            "en": "Your computer is now very slow.",
+            "ja": "何をクリックすればいいのか分からず、全部クリックしました。",
+            "ms": "Saya tidak tahu apa yang patut diklik, jadi saya klik semuanya."
+          }
+        },
+        {
+          "text": "I can't decide whether to repair it or buy a new one.",
+          "meaning": {
+            "en": "The screen is broken, and the phone is five years old.",
+            "ja": "修理するか、新しいのを買うか、決められません。",
+            "ms": "Saya tidak dapat memutuskan sama ada mahu membaikinya atau membeli yang baharu."
+          }
+        },
+        {
+          "text": "The manual doesn't say where to press.",
+          "meaning": {
+            "en": "There are nine buttons and one small drawing.",
+            "ja": "説明書には、どこを押せばいいか書いてありません。",
+            "ms": "Buku panduan itu tidak menyebut di mana perlu ditekan."
+          }
+        },
+        {
+          "text": "My son showed me how to make a video call.",
+          "meaning": {
+            "en": "Now you call him every evening.",
+            "ja": "息子がビデオ通話のしかたを教えてくれました。",
+            "ms": "Anak saya menunjukkan cara membuat panggilan video."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c27-f03",
+      "pattern": "people ___ing ___ / a ___ ___ed in ___",
+      "sentences": [
+        {
+          "text": "People using old software should update it today.",
+          "meaning": {
+            "en": "News about a new virus.",
+            "ja": "古いソフトを使っている人は、今日更新してください。",
+            "ms": "Orang yang menggunakan perisian lama patut mengemas kininya hari ini."
+          }
+        },
+        {
+          "text": "It's a robot designed for hospitals.",
+          "meaning": {
+            "en": "It carries medicine from floor to floor.",
+            "ja": "病院用に設計されたロボットです。",
+            "ms": "Ini robot yang direka untuk hospital."
+          }
+        },
+        {
+          "text": "The man standing by the router is our technician.",
+          "meaning": {
+            "en": "The internet stopped an hour ago.",
+            "ja": "ルーターのそばに立っている男性は、うちの技術者です。",
+            "ms": "Lelaki yang berdiri di sebelah penghala itu ialah juruteknik kami."
+          }
+        },
+        {
+          "text": "Photos posted online can stay there for ever.",
+          "meaning": {
+            "en": "You talk to your daughter about her party.",
+            "ja": "ネットに投稿された写真は、ずっと残ることがあります。",
+            "ms": "Gambar yang disiarkan dalam talian boleh kekal di situ selama-lamanya."
+          }
+        },
+        {
+          "text": "Emails containing strange links go straight to the spam folder.",
+          "meaning": {
+            "en": "Your email filter works well.",
+            "ja": "怪しいリンクを含むメールは、迷惑メールフォルダーに直行します。",
+            "ms": "E-mel yang mengandungi pautan pelik terus masuk ke folder spam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c27-f04",
+      "pattern": "While ___ing, ___. / Before ___ing, ___. / When ___ing, ___.",
+      "sentences": [
+        {
+          "text": "Before clicking a link, look at it carefully.",
+          "meaning": {
+            "en": "A poster in the office kitchen.",
+            "ja": "リンクをクリックする前に、よく見ましょう。",
+            "ms": "Sebelum mengklik pautan, lihat dengan teliti."
+          }
+        },
+        {
+          "text": "While scrolling through my phone, I missed my stop.",
+          "meaning": {
+            "en": "You are now two stations too far.",
+            "ja": "携帯をスクロールしていて、乗り過ごしました。",
+            "ms": "Semasa menatal telefon, saya terlepas stesen saya."
+          }
+        },
+        {
+          "text": "When creating a password, don't use your birthday.",
+          "meaning": {
+            "en": "You help your father with a new account.",
+            "ja": "パスワードを作る時は、誕生日を使わないでください。",
+            "ms": "Semasa membuat kata laluan, jangan guna tarikh lahir."
+          }
+        },
+        {
+          "text": "After restarting the computer, wait two minutes.",
+          "meaning": {
+            "en": "You read the instructions to your boss.",
+            "ja": "再起動した後、2分待ってください。",
+            "ms": "Selepas memulakan semula komputer, tunggu dua minit."
+          }
+        },
+        {
+          "text": "I always mute my microphone when eating.",
+          "meaning": {
+            "en": "Your team has a video call at lunch time.",
+            "ja": "食べる時は、いつもマイクを切っています。",
+            "ms": "Saya selalu menyenyapkan mikrofon semasa makan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c27-f05",
+      "pattern": "___ such as ___ / ___ as well as ___",
+      "sentences": [
+        {
+          "text": "Don't use simple passwords such as 1234.",
+          "meaning": {
+            "en": "You see it on a piece of paper on the monitor.",
+            "ja": "1234のような簡単なパスワードは使わないでください。",
+            "ms": "Jangan guna kata laluan yang mudah seperti 1234."
+          }
+        },
+        {
+          "text": "The app works on phones as well as computers.",
+          "meaning": {
+            "en": "A shop assistant answers your question.",
+            "ja": "このアプリは、パソコンだけでなく携帯でも使えます。",
+            "ms": "Aplikasi ini berfungsi pada telefon dan juga komputer."
+          }
+        },
+        {
+          "text": "Smart devices such as cameras can be hacked, too.",
+          "meaning": {
+            "en": "You talk about your new house.",
+            "ja": "カメラのようなスマート機器も、乗っ取られることがあります。",
+            "ms": "Peranti pintar seperti kamera juga boleh digodam."
+          }
+        },
+        {
+          "text": "He develops games as well as teaching at a college.",
+          "meaning": {
+            "en": "You introduce your busy cousin.",
+            "ja": "彼はカレッジで教えるだけでなく、ゲームも開発しています。",
+            "ms": "Dia membangunkan permainan serta mengajar di kolej."
+          }
+        },
+        {
+          "text": "I follow people such as cooks and dentists.",
+          "meaning": {
+            "en": "Your friend asks why you like social media.",
+            "ja": "料理人や歯医者のような人をフォローしています。",
+            "ms": "Saya mengikuti orang seperti tukang masak dan doktor gigi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c27-f06",
+      "pattern": "Have you tried ___ing ___? / ___ it off and on again.",
+      "sentences": [
+        {
+          "text": "Have you tried turning it off and on again?",
+          "meaning": {
+            "en": "The first question that every technician asks.",
+            "ja": "電源を入れ直してみましたか。",
+            "ms": "Sudah cuba tutup dan buka semula?"
+          }
+        },
+        {
+          "text": "Have you tried pressing the button for ten seconds?",
+          "meaning": {
+            "en": "The screen is black.",
+            "ja": "ボタンを10秒押し続けてみましたか。",
+            "ms": "Sudah cuba tekan butang itu selama sepuluh saat?"
+          }
+        },
+        {
+          "text": "I've tried restarting it three times.",
+          "meaning": {
+            "en": "You sound a little tired.",
+            "ja": "3回再起動してみました。",
+            "ms": "Saya sudah cuba memulakan semula tiga kali."
+          }
+        },
+        {
+          "text": "Try using another cable.",
+          "meaning": {
+            "en": "The battery stays at two per cent.",
+            "ja": "別のケーブルを使ってみてください。",
+            "ms": "Cuba guna kabel lain."
+          }
+        },
+        {
+          "text": "Unplug the router, wait a minute, and plug it in again.",
+          "meaning": {
+            "en": "There is no signal in the whole house.",
+            "ja": "ルーターのプラグを抜いて、1分待って、また差し込んでください。",
+            "ms": "Cabut plag penghala, tunggu seminit, dan pasang semula."
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-c27-f07",
+      "pattern": "___ stops / prevents ___ from ___ing.",
+      "sentences": [
+        {
+          "text": "A code stops other people from logging in.",
+          "meaning": {
+            "en": "They know your password, but they don't have your phone.",
+            "ja": "コードがあれば、他人はログインできません。",
+            "ms": "Kod menghalang orang lain daripada log masuk."
+          }
+        },
+        {
+          "text": "This setting prevents apps from using your camera.",
+          "meaning": {
+            "en": "You find it under “Privacy”.",
+            "ja": "この設定で、アプリがカメラを使うのを防げます。",
+            "ms": "Tetapan ini menghalang aplikasi daripada menggunakan kamera anda."
+          }
+        },
+        {
+          "text": "Nothing stops my son from playing after dinner.",
+          "meaning": {
+            "en": "You have hidden the cable, too.",
+            "ja": "夕食の後に息子がゲームをするのは、何をしても止められません。",
+            "ms": "Tiada apa yang dapat menghalang anak saya daripada bermain selepas makan malam."
+          }
+        },
+        {
+          "text": "The filter stops spam from reaching you.",
+          "meaning": {
+            "en": "It catches fifty emails a day.",
+            "ja": "このフィルターが迷惑メールを止めてくれます。",
+            "ms": "Penapis itu menghalang spam daripada sampai kepada anda."
+          }
+        },
+        {
+          "text": "A bad signal prevented us from finishing the call.",
+          "meaning": {
+            "en": "You were in a car in the hills.",
+            "ja": "電波が悪くて、最後まで話せませんでした。",
+            "ms": "Isyarat yang lemah menghalang kami daripada menamatkan panggilan."
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Someone else is me",
+      "ja": "だれかが私になりすましている",
+      "ms": "Ada orang menyamar sebagai saya"
+    },
+    "lines": [
+      {
+        "id": "en-c27-s01",
+        "speaker": "Emi",
+        "text": "Hafiz, you know about computers. I think my account has been hacked.",
+        "meaning": {
+          "ja": "ハフィズ、パソコンに詳しいよね。アカウントが乗っ取られたみたいなの。",
+          "ms": "Hafiz, awak tahu tentang komputer. Saya rasa akaun saya telah digodam."
+        }
+      },
+      {
+        "id": "en-c27-s02",
+        "speaker": "Hafiz",
+        "text": "Oh no. What makes you think so?",
+        "meaning": {
+          "ja": "それは大変。どうしてそう思うの？",
+          "ms": "Alamak. Kenapa awak fikir begitu?"
+        },
+        "wrong": [
+          {
+            "text": "Oh no. What makes you to think so?",
+            "why": {
+              "en": "Make someone + verb, no to.",
+              "ja": "make + 人 + 動詞の原形です。",
+              "ms": "Make + orang + kata kerja, tanpa to."
+            }
+          },
+          {
+            "text": "Oh no. What does make you think so?",
+            "why": {
+              "en": "When what is the doer: “What makes …?”",
+              "ja": "what が主語なので What makes …? です。",
+              "ms": "What ialah pelaku: “What makes …?”"
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c27-s03",
+        "speaker": "Emi",
+        "text": "My friends are getting messages asking for money. And my password has been changed!",
+        "meaning": {
+          "ja": "友達に、お金を頼むメッセージが届いてるの。それに、パスワードも変えられてる！",
+          "ms": "Kawan-kawan saya menerima mesej yang meminta wang. Kata laluan saya pun telah ditukar!"
+        },
+        "wrong": [
+          {
+            "text": "My friends are getting messages ask for money. And my password has been changed!",
+            "why": {
+              "en": "Messages that ask = messages asking.",
+              "ja": "messages that ask ＝ messages asking です。",
+              "ms": "Messages that ask = messages asking."
+            }
+          },
+          {
+            "text": "My friends are getting messages asking for money. And my password has changed by someone!",
+            "why": {
+              "en": "Someone did it: “has been changed”.",
+              "ja": "だれかが変えたので has been changed です。",
+              "ms": "Orang lain yang menukarnya: “has been changed”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c27-s04",
+        "speaker": "Hafiz",
+        "text": "Did you click on a link recently, or open an attachment?",
+        "meaning": {
+          "ja": "最近リンクをクリックしたり、添付ファイルを開いたりした？",
+          "ms": "Awak ada klik pautan atau buka lampiran baru-baru ini?"
+        },
+        "wrong": [
+          {
+            "text": "Did you click on a link recently, or opened an attachment?",
+            "why": {
+              "en": "After did: click … or open.",
+              "ja": "did の後はどちらも原形：click … or open。",
+              "ms": "Selepas did: click … or open."
+            }
+          },
+          {
+            "text": "Did you click in a link recently, or open an attachment?",
+            "why": {
+              "en": "Click on a link, or just click a link.",
+              "ja": "click on a link か click a link です。",
+              "ms": "Click on a link, atau click a link."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c27-s05",
+        "speaker": "Emi",
+        "text": "Well, I got an email saying that I had won a phone. I wasn't sure whether to open it …",
+        "meaning": {
+          "ja": "ええと、携帯が当たったってメールが来て。開いていいのか迷ったんだけど……",
+          "ms": "Hmm, saya dapat e-mel mengatakan saya menang telefon. Saya tidak pasti sama ada mahu membukanya …"
+        },
+        "wrong": [
+          {
+            "text": "Well, I got an email said that I had won a phone. I wasn't sure whether to open it …",
+            "why": {
+              "en": "An email that said = an email saying.",
+              "ja": "an email that said か an email saying です。",
+              "ms": "An email that said = an email saying."
+            }
+          },
+          {
+            "text": "Well, I got an email saying that I had won a phone. I wasn't sure whether open it …",
+            "why": {
+              "en": "Whether to + verb.",
+              "ja": "whether to + 動詞です。",
+              "ms": "Whether to + kata kerja."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c27-s06",
+        "speaker": "Hafiz",
+        "text": "But you did. OK, let me show you how to get it back. Try this link: “Forgot password”.",
+        "meaning": {
+          "ja": "でも開いたんだね。じゃあ、取り戻し方を教えるよ。この「パスワードを忘れた方」のリンクを試して。",
+          "ms": "Tetapi awak buka juga. Baik, saya tunjukkan cara mendapatkannya semula. Cuba pautan ini: “Forgot password”."
+        },
+        "wrong": [
+          {
+            "text": "But you did. OK, let me show you how get it back. Try this link: “Forgot password”.",
+            "why": {
+              "en": "How to + verb.",
+              "ja": "how to + 動詞です。",
+              "ms": "How to + kata kerja."
+            }
+          },
+          {
+            "text": "But you did. OK, let me to show you how to get it back. Try this link: “Forgot password”.",
+            "why": {
+              "en": "Let me + verb, no to.",
+              "ja": "let me + 動詞の原形です。",
+              "ms": "Let me + kata kerja, tanpa to."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c27-s07",
+        "speaker": "Emi",
+        "text": "A code is being sent to my phone. Got it! I'm in!",
+        "meaning": {
+          "ja": "携帯にコードが送られてくるところ。来た！入れた！",
+          "ms": "Kod sedang dihantar ke telefon saya. Dapat! Sudah masuk!"
+        },
+        "wrong": [
+          {
+            "text": "A code is sending to my phone. Got it! I'm in!",
+            "why": {
+              "en": "The code doesn't send anything: “is being sent”.",
+              "ja": "コードは「送られる」ので is being sent です。",
+              "ms": "Kod itu dihantar: “is being sent”."
+            }
+          },
+          {
+            "text": "A code is been sent to my phone. Got it! I'm in!",
+            "why": {
+              "en": "Now: “is being sent”. Finished: “has been sent”.",
+              "ja": "今なら is being sent、完了なら has been sent です。",
+              "ms": "Sekarang: “is being sent”. Selesai: “has been sent”."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c27-s08",
+        "speaker": "Hafiz",
+        "text": "Well done. Now create a new password. Don't use anything simple, such as your birthday.",
+        "meaning": {
+          "ja": "やったね。次は新しいパスワードを作って。誕生日みたいな簡単なものはだめだよ。",
+          "ms": "Bagus. Sekarang buat kata laluan baharu. Jangan guna yang mudah seperti tarikh lahir."
+        },
+        "wrong": [
+          {
+            "text": "Well done. Now create a new password. Don't use anything simple, so as your birthday.",
+            "why": {
+              "en": "Such as = for example.",
+              "ja": "「例えば」は such as です。",
+              "ms": "Such as = contohnya."
+            }
+          },
+          {
+            "text": "Well done. Now create a new password. Don't use nothing simple, such as your birthday.",
+            "why": {
+              "en": "Don't … anything, or use nothing.",
+              "ja": "don't の後は anything です。",
+              "ms": "Don't … anything."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c27-s09",
+        "speaker": "Emi",
+        "text": "How did you know? OK … “Your password has been updated”. Hafiz, you're brilliant!",
+        "meaning": {
+          "ja": "なんで分かったの？よし……「パスワードが更新されました」。ハフィズ、すごい！",
+          "ms": "Macam mana awak tahu? Baik … “Kata laluan anda telah dikemas kini”. Hafiz, awak memang hebat!"
+        },
+        "wrong": [
+          {
+            "text": "How did you knew? OK … “Your password has been updated”. Hafiz, you're brilliant!",
+            "why": {
+              "en": "After did: know.",
+              "ja": "did の後は原形の know です。",
+              "ms": "Selepas did: know."
+            }
+          },
+          {
+            "text": "How did you know? OK … “Your password has been update”. Hafiz, you're brilliant!",
+            "why": {
+              "en": "Has been + updated.",
+              "ja": "has been + updated です。",
+              "ms": "Has been + updated."
+            }
+          }
+        ]
+      },
+      {
+        "id": "en-c27-s10",
+        "speaker": "Hafiz",
+        "text": "One more thing. Before using it again, tell your friends not to send any money.",
+        "meaning": {
+          "ja": "もう一つ。また使う前に、友達にお金を送らないように伝えて。",
+          "ms": "Satu lagi. Sebelum menggunakannya semula, beritahu kawan-kawan awak supaya jangan menghantar wang."
+        },
+        "wrong": [
+          {
+            "text": "One more thing. Before use it again, tell your friends not to send any money.",
+            "why": {
+              "en": "Before + -ing.",
+              "ja": "before の後は -ing です。",
+              "ms": "Before + -ing."
+            }
+          },
+          {
+            "text": "One more thing. Before using it again, tell your friends don't send any money.",
+            "why": {
+              "en": "Tell someone not to + verb.",
+              "ja": "tell + 人 + not to + 動詞です。",
+              "ms": "Tell + orang + not to + kata kerja."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prep": {
+    "cards": [
+      "en-c27-001",
+      "en-c27-002",
+      "en-c27-003",
+      "en-c27-004",
+      "en-c27-006",
+      "en-c27-007",
+      "en-c27-008",
+      "en-c27-009",
+      "en-c27-010",
+      "en-c27-011",
+      "en-c27-012",
+      "en-c27-013",
+      "en-c27-014",
+      "en-c27-015",
+      "en-c27-016",
+      "en-c27-018",
+      "en-c27-019",
+      "en-c27-020",
+      "en-c27-021",
+      "en-c27-022",
+      "en-c27-023",
+      "en-c27-024",
+      "en-c27-025",
+      "en-c27-026",
+      "en-c27-027",
+      "en-c27-029",
+      "en-c27-030",
+      "en-c27-031",
+      "en-c27-033",
+      "en-c27-034",
+      "en-c27-036",
+      "en-c27-037",
+      "en-c27-038",
+      "en-c27-039",
+      "en-c27-040",
+      "en-c27-041",
+      "en-c27-042",
+      "en-c27-043",
+      "en-c27-044",
+      "en-c27-045",
+      "en-c27-046",
+      "en-c27-047",
+      "en-c27-049",
+      "en-c27-051",
+      "en-c27-052",
+      "en-c27-055",
+      "en-c27-057",
+      "en-c27-058",
+      "en-c27-059",
+      "en-c27-060",
+      "en-c27-062",
+      "en-c27-063",
+      "en-c27-064",
+      "en-c27-066",
+      "en-c27-067",
+      "en-c27-068",
+      "en-c27-069",
+      "en-c27-070",
+      "en-c27-071",
+      "en-c27-072",
+      "en-c27-073",
+      "en-c27-074",
+      "en-c27-075",
+      "en-c27-076",
+      "en-c27-077",
+      "en-c27-078",
+      "en-c27-080",
+      "en-c27-081",
+      "en-c27-082",
+      "en-c27-083",
+      "en-c27-085",
+      "en-c27-086",
+      "en-c27-087",
+      "en-c27-088",
+      "en-c27-090",
+      "en-c27-091",
+      "en-c27-092",
+      "en-c27-093",
+      "en-c27-096",
+      "en-c27-098",
+      "en-c27-099",
+      "en-c27-100",
+      "en-c27-101",
+      "en-c27-102",
+      "en-c27-103",
+      "en-c27-105",
+      "en-c27-107",
+      "en-c27-108",
+      "en-c27-109",
+      "en-c27-110",
+      "en-c27-112",
+      "en-c27-113",
+      "en-c27-115",
+      "en-c27-116",
+      "en-c27-118",
+      "en-c27-120",
+      "en-c27-121",
+      "en-c27-122",
+      "en-c27-123",
+      "en-c27-124",
+      "en-c27-126",
+      "en-c27-127",
+      "en-c27-128"
+    ],
+    "patterns": [
+      "en-c27-f01",
+      "en-c27-f02",
+      "en-c27-f03",
+      "en-c27-f04",
+      "en-c27-f05"
+    ]
+  }
+}
