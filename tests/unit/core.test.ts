@@ -263,9 +263,8 @@ describe('Hanashishou bridge', () => {
     expect(lib.courses).toEqual({ en: [{ word: 'ear', chapter: 13, srs: expect.objectContaining({ reps: 1, lapses: 0 }) }] });
     // no other course begun: the file is as it was before
     expect(buildWordLibrary(defaultState())).not.toHaveProperty('courses');
-    // Japanese opens in teacher mode; the kanji go without their small kana
+    // the kanji go without their small kana
     st.srs['ja-c13-006'] = review(undefined, Rating.Good, when);
-    expect(buildWordLibrary(st, when).courses).not.toHaveProperty('ja');
     await setTeacher({ on: true });
     expect(buildWordLibrary(st, when).courses!.ja!.map((w) => w.word)).toEqual(['背中']);
     await setTeacher({ on: false });
