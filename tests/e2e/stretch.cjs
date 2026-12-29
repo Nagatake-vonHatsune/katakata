@@ -23,7 +23,9 @@ const pack = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'ms'
 const kelas = Object.fromEntries(Array.from({ length: 18 }, (_, i) => i + 1).map((n) => [n, pack(`kelas/c${String(n).padStart(2, '0')}.json`)]));
 const stretch = fs.readdirSync(path.join(ROOT, 'content', 'ms', 'stretch')).filter((f) => /^x\d\d\.json$/.test(f)).sort().map((f) => pack(`stretch/${f}`));
 const x04 = pack('stretch/x04.json');
-const allFrames = stretch.flatMap((x) => x.frames);
+// Each pattern with every sentence it can ask (its own and those of content/susun/stretch.json).
+const more = JSON.parse(fs.readFileSync(path.join(__dirname, '../../content/susun/stretch.json'), 'utf8')).frames;
+const allFrames = stretch.flatMap((x) => x.frames.flatMap((f) => [f, ...(more[f.id] ?? []).map((v) => ({ ...f, example: v.ms }))]));
 const allCards = new Map();
 for (const dir of ['kelas', 'dunia', 'jambatan', 'stretch'])
   for (const f of fs.readdirSync(path.join(ROOT, 'content', 'ms', dir), { recursive: true }).filter((f) => f.endsWith('.json')))
