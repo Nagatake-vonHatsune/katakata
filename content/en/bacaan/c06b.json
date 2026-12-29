@@ -325,6 +325,123 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Put them from cheap to expensive.",
+          "ja": "安い順はどれですか。",
+          "ms": "Yang murah dulu, kemudian yang mahal."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Bus, then train",
+            "ja": "バス、電車",
+            "ms": "Bas, kemudian kereta api"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Train, then bus",
+            "ja": "電車、バス",
+            "ms": "Kereta api, kemudian bas"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "They cost the same",
+            "ja": "同じ値段",
+            "ms": "Harganya sama"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is a car a bad idea?",
+          "ja": "車がよくないのはいつですか。",
+          "ms": "Bila kereta tidak sesuai?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "When many people go home",
+            "ja": "多くの人が家に帰る日",
+            "ms": "Apabila ramai orang balik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "When it is early",
+            "ja": "朝早いとき",
+            "ms": "Apabila masih awal"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "When the bus is cheap",
+            "ja": "バスが安いとき",
+            "ms": "Apabila bas murah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Much more expensive” is …",
+          "ja": "\"much more expensive\" の意味は?",
+          "ms": "\"Much more expensive\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "a big difference in price",
+            "ja": "値段が大きくちがう",
+            "ms": "harganya jauh berbeza"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the same price",
+            "ja": "同じ値段",
+            "ms": "harganya sama"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "a little cheaper",
+            "ja": "少し安い",
+            "ms": "murah sedikit"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

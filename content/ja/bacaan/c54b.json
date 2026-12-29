@@ -375,6 +375,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Text 1: you are a student from outside the city. Can you go?",
+          "ja": "文章1:市の外に住む学生です。参加できますか。",
+          "ms": "Teks 1: anda pelajar dari luar bandar. Bolehkah anda pergi?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "You can apply, but may not be chosen.",
+            "ja": "申し込めるが、選ばれないかもしれない",
+            "ms": "Boleh mohon, tetapi mungkin tidak dipilih."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "You can't apply.",
+            "ja": "申し込めない",
+            "ms": "Tidak boleh memohon."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, for certain, if you pay.",
+            "ja": "参加費を払えば、必ず参加できる",
+            "ms": "Pasti boleh, jika membayar."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Text 2: what is the weak point in the friend's view?",
+          "ja": "文章2:友人の考え方の弱い点は何ですか。",
+          "ms": "Teks 2: apa kelemahan pandangan kawan itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{一|ひと}つ‿の {道|みち}し‿か {知|し}らない こと‿に なる。",
+          "meaning": {
+            "en": "You end up knowing only one way.",
+            "ms": "Anda hanya tahu satu jalan."
+          }
+        },
+        {
+          "text": "{電話|でんわ}‿が {高|たか}すぎる。",
+          "meaning": {
+            "en": "The phone is too expensive.",
+            "ms": "Telefon itu terlalu mahal."
+          }
+        },
+        {
+          "text": "{地図|ちず}‿が {古|ふる}い。",
+          "meaning": {
+            "en": "The map is old.",
+            "ms": "Peta itu lama."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Texts 2 and 3: what idea do they share?",
+          "ja": "文章2と文章3に共通する考えは何ですか。",
+          "ms": "Teks 2 dan 3: apa idea yang sama?"
+        }
+      },
+      "options": [
+        {
+          "text": "{時間|じかん}‿を かけて {学|まな}ぶ {価値|かち}",
+          "meaning": {
+            "en": "The value of taking time to learn",
+            "ms": "Nilai mengambil masa untuk belajar"
+          }
+        },
+        {
+          "text": "{機械|きかい}‿を {使|つか}わない {生活|せいかつ}",
+          "meaning": {
+            "en": "A life with no machines",
+            "ms": "Hidup tanpa mesin"
+          }
+        },
+        {
+          "text": "{安|やす}い {旅行|りょこう}‿の {方法|ほうほう}",
+          "meaning": {
+            "en": "How to travel cheaply",
+            "ms": "Cara melancong dengan murah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

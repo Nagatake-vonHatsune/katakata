@@ -317,6 +317,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is good and bad about the bus?",
+          "ja": "佐藤さんが言うバスのいい点と悪い点は?",
+          "ms": "Apa kebaikan dan keburukan bas?"
+        }
+      },
+      "options": [
+        {
+          "text": "{安|やす}い‿ですが、{遅|おそ}い‿です。",
+          "meaning": {
+            "en": "It's cheap but slow.",
+            "ms": "Murah tetapi lambat."
+          }
+        },
+        {
+          "text": "{速|はや}い‿ですが、{高|たか}い‿です。",
+          "meaning": {
+            "en": "It's fast but expensive.",
+            "ms": "Laju tetapi mahal."
+          }
+        },
+        {
+          "text": "{安|やす}い‿ですから、{速|はや}い‿です。",
+          "meaning": {
+            "en": "It's cheap, so it's fast.",
+            "ms": "Murah, jadi laju."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When is Aina going to Osaka?",
+          "ja": "アイナさんはいつ大阪へ行きますか。",
+          "ms": "Bila Aina pergi ke Osaka?"
+        }
+      },
+      "options": [
+        {
+          "text": "{来週|らいしゅう}‿です。",
+          "meaning": {
+            "en": "Next week.",
+            "ms": "Minggu depan."
+          }
+        },
+        {
+          "text": "{明日|あした}‿です。",
+          "meaning": {
+            "en": "Tomorrow.",
+            "ms": "Esok."
+          }
+        },
+        {
+          "text": "{今日|きょう}‿です。",
+          "meaning": {
+            "en": "Today.",
+            "ms": "Hari ini."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many people answer Aina?",
+          "ja": "何人がアイナさんに答えましたか。",
+          "ms": "Berapa orang menjawab Aina?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Two",
+            "ja": "二人",
+            "ms": "Dua orang."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Three",
+            "ja": "三人",
+            "ms": "Tiga orang."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "One",
+            "ja": "一人",
+            "ms": "Seorang."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -233,6 +233,87 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Your teenager lies about a test. By rule four, what do you do?",
+        "ja": "子どもがテストのことでうそをつきました。四番のルールではどうしますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Wait, then talk about the lie",
+          "ja": "待ってから、うそについて話す"
+        },
+        {
+          "ms": "",
+          "en": "Shout at once, at the child",
+          "ja": "すぐに子どもをどなる"
+        },
+        {
+          "ms": "",
+          "en": "Read the child's messages",
+          "ja": "子どものメッセージを読む"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "Apakah yang tidak patut dibuat oleh ibu bapa?",
+        "en": "What should parents not do?",
+        "ja": "親がしないほうがいいことは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "Membaca mesej anak",
+          "en": "Read their child's messages",
+          "ja": "子どものメッセージを読む"
+        },
+        {
+          "ms": "Memuji anak",
+          "en": "Praise their child",
+          "ja": "子どもをほめる"
+        },
+        {
+          "ms": "Membuat peraturan",
+          "en": "Make rules",
+          "ja": "ルールを作る"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "ms": "",
+        "en": "Why does the writer ask parents to remember their own childhood?",
+        "ja": "なぜ親に自分の子どものころを思い出すように言うのですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "They had secrets too",
+          "ja": "親にも秘密があったから"
+        },
+        {
+          "ms": "",
+          "en": "They had no phones",
+          "ja": "電話がなかったから"
+        },
+        {
+          "ms": "",
+          "en": "They were better children",
+          "ja": "もっといい子だったから"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

@@ -311,6 +311,118 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Sato-san do in the morning, in order?",
+          "ja": "朝の順番はどれですか。",
+          "ms": "Apa yang Sato-san buat pada waktu pagi, mengikut urutan?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Gets up, walks, goes to work",
+            "ja": "起きる、散歩する、会社へ行く",
+            "ms": "Bangun, berjalan-jalan, pergi kerja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Walks, gets up, goes to work",
+            "ja": "散歩する、起きる、会社へ行く",
+            "ms": "Berjalan-jalan, bangun, pergi kerja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Gets up, goes to work, walks",
+            "ja": "起きる、会社へ行く、散歩する",
+            "ms": "Bangun, pergi kerja, berjalan-jalan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is this written for?",
+          "ja": "これを読むのはだれですか。",
+          "ms": "Teks ini ditulis untuk siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{近所|きんじょ}‿の {人|ひと}‿です。",
+          "meaning": {
+            "en": "The neighbours.",
+            "ms": "Jiran-jiran."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The company's customers.",
+            "ja": "会社のお客さん",
+            "ms": "Pelanggan syarikat."
+          }
+        },
+        {
+          "text": "{外国|がいこく}‿の {学生|がくせい}‿です。",
+          "meaning": {
+            "en": "Students abroad.",
+            "ms": "Pelajar di luar negara."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Has Sato-san climbed Mount Fuji only once?",
+          "ja": "佐藤さんが富士山に登ったのは一度だけですか。",
+          "ms": "Adakah Sato-san mendaki Gunung Fuji sekali sahaja?"
+        }
+      },
+      "options": [
+        {
+          "text": "いいえ、{一度|いちど}‿だけじゃありません。",
+          "meaning": {
+            "en": "No, not only once.",
+            "ms": "Tidak, bukan sekali sahaja."
+          }
+        },
+        {
+          "text": "はい、{一度|いちど}‿だけです。",
+          "meaning": {
+            "en": "Yes, only once.",
+            "ms": "Ya, sekali sahaja."
+          }
+        },
+        {
+          "text": "いいえ、{一度|いちど}も ありません。",
+          "meaning": {
+            "en": "No, never.",
+            "ms": "Tidak pernah."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

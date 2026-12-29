@@ -386,6 +386,120 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which order is right?",
+          "ja": "正しい順番はどれですか。",
+          "ms": "Urutan mana yang betul?"
+        }
+      },
+      "options": [
+        {
+          "text": "{揺|ゆ}れ、{高台|たかだい}、{寺|てら}‿の {庭|にわ}、{避難所|ひなんじょ}",
+          "meaning": {
+            "en": "Shaking, high ground, temple garden, shelter",
+            "ms": "Gegaran, tanah tinggi, halaman kuil, pusat pemindahan"
+          }
+        },
+        {
+          "text": "{高台|たかだい}、{揺|ゆ}れ、{避難所|ひなんじょ}、{寺|てら}‿の {庭|にわ}",
+          "meaning": {
+            "en": "High ground, shaking, shelter, temple garden",
+            "ms": "Tanah tinggi, gegaran, pusat pemindahan, halaman kuil"
+          }
+        },
+        {
+          "text": "{寺|てら}‿の {庭|にわ}、{避難所|ひなんじょ}、{揺|ゆ}れ、{高台|たかだい}",
+          "meaning": {
+            "en": "Temple garden, shelter, shaking, high ground",
+            "ms": "Halaman kuil, pusat pemindahan, gegaran, tanah tinggi"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“小さい 明かりが、今度は 私の 手に ある” means that the writer …",
+          "ja": "「小さい明かりが、今度は私の手にある」の意味は?",
+          "ms": "\"小さい 明かりが、今度は 私の 手に ある\" bermaksud penulis ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "will now help and tell others",
+            "ja": "次は自分が人を助け、伝える番だ",
+            "ms": "kini akan membantu dan bercerita"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "has bought a torch",
+            "ja": "懐中電灯を買った",
+            "ms": "sudah membeli lampu suluh"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "still can't go home",
+            "ja": "まだ町に帰れない",
+            "ms": "belum boleh pulang"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“逃げざるを 得なかった” means they …",
+          "ja": "「逃げざるを得なかった」の意味は?",
+          "ms": "\"逃げざるを 得なかった\" bermaksud mereka ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "had no choice but to run",
+            "ja": "逃げるしかなかった",
+            "ms": "terpaksa lari"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "couldn't run",
+            "ja": "逃げられなかった",
+            "ms": "tidak dapat lari"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "ran for fun",
+            "ja": "逃げたくて逃げた",
+            "ms": "lari kerana suka"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

@@ -311,6 +311,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happened last?",
+          "ja": "最後に何がありましたか。",
+          "ms": "Apa yang berlaku akhir sekali?"
+        }
+      },
+      "options": [
+        {
+          "text": "{落|お}とした {物|もの}‿を もらいました。",
+          "meaning": {
+            "en": "The lost thing came back.",
+            "ms": "Barang yang hilang dikembalikan."
+          }
+        },
+        {
+          "text": "{足|あし}‿を {踏|ふ}まれました。",
+          "meaning": {
+            "en": "Someone stepped on the writer's foot.",
+            "ms": "Kakinya dipijak."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿に {間|ま}に{合|あ}いませんでした。",
+          "meaning": {
+            "en": "The writer missed the train.",
+            "ms": "Penulis terlepas kereta api."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Was the thing really stolen?",
+          "ja": "本当は盗まれたのですか。",
+          "ms": "Adakah barang itu benar-benar dicuri?"
+        }
+      },
+      "options": [
+        {
+          "text": "いいえ、{落|お}としました。",
+          "meaning": {
+            "en": "No, it was dropped.",
+            "ms": "Tidak, ia terjatuh."
+          }
+        },
+        {
+          "text": "はい、{盗|ぬす}まれました。",
+          "meaning": {
+            "en": "Yes, it was stolen.",
+            "ms": "Ya, ia dicuri."
+          }
+        },
+        {
+          "text": "いいえ、うち‿に ありました。",
+          "meaning": {
+            "en": "No, it was at home.",
+            "ms": "Tidak, ia ada di rumah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer most want to remember?",
+          "ja": "この日記でいちばん伝えたいことは?",
+          "ms": "Apa yang penulis paling mahu ingat?"
+        }
+      },
+      "options": [
+        {
+          "text": "{親切|しんせつ}‿な {人|ひと}‿が いました。",
+          "meaning": {
+            "en": "Someone was kind.",
+            "ms": "Ada orang yang baik hati."
+          }
+        },
+        {
+          "text": "{電車|でんしゃ}‿は {便利|べんり}‿です。",
+          "meaning": {
+            "en": "Trains are convenient.",
+            "ms": "Kereta api memang mudah."
+          }
+        },
+        {
+          "text": "{朝|あさ}‿は {寒|さむ}い‿です。",
+          "meaning": {
+            "en": "Mornings are cold.",
+            "ms": "Waktu pagi sejuk."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

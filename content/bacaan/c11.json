@@ -239,6 +239,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "Apa yang Aini buat selepas menulis?",
+        "en": "What does Aini do after writing?",
+        "ja": "アイニさんは書いた後、何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Dia menyemak tulisannya",
+          "en": "She checks what she wrote",
+          "ja": "書いた物を確認する"
+        },
+        {
+          "ms": "Dia membeli fail baharu",
+          "en": "She buys a new file",
+          "ja": "新しいファイルを買う"
+        },
+        {
+          "ms": "Dia balik ke rumah",
+          "en": "She goes home",
+          "ja": "家に帰る"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "Mesyuarat itu bila?",
+        "en": "When is the meeting?",
+        "ja": "会議はいつですか。"
+      },
+      "options": [
+        {
+          "ms": "Esok",
+          "en": "Tomorrow",
+          "ja": "明日"
+        },
+        {
+          "ms": "Pagi tadi",
+          "en": "This morning",
+          "ja": "今朝"
+        },
+        {
+          "ms": "Hujung minggu ini",
+          "en": "This weekend",
+          "ja": "今週末"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What is the manager doing in this conversation?",
+        "ja": "この会話で上司は何をしていますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Checking on the work and asking for one more step",
+          "ja": "仕事の様子を聞いて、次のことをたのむ"
+        },
+        {
+          "ms": "",
+          "en": "Inviting Aini to a trip",
+          "ja": "アイニさんを旅行に誘う"
+        },
+        {
+          "ms": "",
+          "en": "Saying Aini did a bad job",
+          "ja": "アイニさんをしかる"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

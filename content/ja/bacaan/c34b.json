@@ -381,6 +381,118 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the tone of this letter?",
+          "ja": "この手紙はどんな調子ですか。",
+          "ms": "Bagaimana nada surat ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{静|しず}か‿に、はっきり {求|もと}めて いる。",
+          "meaning": {
+            "en": "Calm, but clear about what it wants",
+            "ms": "Tenang tetapi tegas"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Joking and having fun",
+            "ja": "冗談を言って楽しんでいる",
+            "ms": "Bergurau dan berseronok"
+          }
+        },
+        {
+          "text": "もう {諦|あきら}めて いる。",
+          "meaning": {
+            "en": "It has given up.",
+            "ms": "Sudah berputus asa."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“一度や 二度では ありませんでした” tells us that it happened …",
+          "ja": "ラジさんが「一度や二度ではありませんでした」と書いたのはなぜ?",
+          "ms": "\"一度や 二度では ありませんでした\" memberitahu kita bahawa ia berlaku ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "many times",
+            "ja": "何回もあった",
+            "ms": "banyak kali"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "only once",
+            "ja": "一回だけあった",
+            "ms": "sekali sahaja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "never",
+            "ja": "一度もなかった",
+            "ms": "tidak pernah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is the letter not only about Raj?",
+          "ja": "自分のためだけではないと言えるのはなぜですか。",
+          "ms": "Kenapa surat ini bukan untuk Raj sahaja?"
+        }
+      },
+      "options": [
+        {
+          "text": "{後|あと}‿の {社員|しゃいん}‿も {困|こま}らない ように したい‿から",
+          "meaning": {
+            "en": "He wants to help later staff too.",
+            "ms": "Dia mahu membantu pekerja baharu juga."
+          }
+        },
+        {
+          "text": "{課長|かちょう}‿を {助|たす}けたい‿から",
+          "meaning": {
+            "en": "He wants to help the section head.",
+            "ms": "Dia mahu membantu ketua seksyen."
+          }
+        },
+        {
+          "text": "{弁護士|べんごし}‿に なりたい‿から",
+          "meaning": {
+            "en": "He wants to be a lawyer.",
+            "ms": "Dia mahu menjadi peguam."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

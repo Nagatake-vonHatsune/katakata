@@ -318,6 +318,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the little cousin understand?",
+          "ja": "小さいいとこは何をわかっていましたか。",
+          "ms": "Apa yang difahami oleh sepupu kecil itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "The dish was about love",
+            "ja": "料理は愛情だということ",
+            "ms": "Masakan itu tentang kasih sayang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The dish was too salty",
+            "ja": "料理がしょっぱいこと",
+            "ms": "Masakan itu terlalu masin"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The secret of the dish",
+            "ja": "料理の秘密",
+            "ms": "Rahsia masakan itu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Eat first.” What did the grandmother really want?",
+          "ja": "\"Eat first.\" おばあさんは本当は何がしたかったのですか。",
+          "ms": "\"Eat first.\" Apa yang nenek sebenarnya mahu?"
+        }
+      },
+      "options": [
+        {
+          "text": "The truth, without a fight",
+          "meaning": {
+            "ja": "けんかせずに本当のことを聞く",
+            "ms": "Kebenaran, tanpa bergaduh"
+          }
+        },
+        {
+          "text": "A clean kitchen",
+          "meaning": {
+            "ja": "きれいな台所",
+            "ms": "Dapur yang bersih"
+          }
+        },
+        {
+          "text": "More time to cook",
+          "meaning": {
+            "ja": "料理の時間",
+            "ms": "Lebih masa untuk memasak"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“She would look at us …” “Would” here means that she …",
+          "ja": "\"She would look at us …\" の would の意味は?",
+          "ms": "\"She would look at us …\" «Would» di sini bermaksud dia ..."
+        }
+      },
+      "options": [
+        {
+          "text": "did it many times",
+          "meaning": {
+            "ja": "何度もそうした",
+            "ms": "selalu berbuat begitu"
+          }
+        },
+        {
+          "text": "wanted to do it",
+          "meaning": {
+            "ja": "そうしたかった",
+            "ms": "mahu berbuat begitu"
+          }
+        },
+        {
+          "text": "will do it soon",
+          "meaning": {
+            "ja": "もうすぐそうする",
+            "ms": "akan berbuat begitu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

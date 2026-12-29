@@ -370,6 +370,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When should you leave in heavy rain?",
+          "ja": "大雨のときは、いつ避難しますか。",
+          "ms": "Bila perlu berpindah semasa hujan lebat?"
+        }
+      },
+      "options": [
+        {
+          "text": "{暗|くら}く なる {前|まえ}‿に",
+          "meaning": {
+            "en": "Before it gets dark",
+            "ms": "Sebelum gelap"
+          }
+        },
+        {
+          "text": "{川|かわ}‿が あふれた {後|あと}で",
+          "meaning": {
+            "en": "After the river floods",
+            "ms": "Selepas sungai melimpah"
+          }
+        },
+        {
+          "text": "{次|つぎ}‿の {日|ひ}‿の {朝|あさ}‿に",
+          "meaning": {
+            "en": "The next morning",
+            "ms": "Pagi esoknya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why walk and not drive?",
+          "ja": "車で避難しないほうがいいのはなぜですか。",
+          "ms": "Kenapa berjalan kaki dan bukan memandu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{道|みち}‿が {混|こ}む‿から",
+          "meaning": {
+            "en": "The roads get jammed.",
+            "ms": "Jalan akan sesak."
+          }
+        },
+        {
+          "text": "{車|くるま}‿が {高|たか}い‿から",
+          "meaning": {
+            "en": "Cars are expensive.",
+            "ms": "Kereta mahal."
+          }
+        },
+        {
+          "text": "ガソリン‿が {臭|くさ}い‿から",
+          "meaning": {
+            "en": "Petrol smells.",
+            "ms": "Petrol berbau."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which is NOT something to do beforehand?",
+          "ja": "いつもしておく準備ではないものは?",
+          "ms": "Yang mana bukan persediaan awal?"
+        }
+      },
+      "options": [
+        {
+          "text": "{火|ひ}‿を {消|け}し‿に {走|はし}る こと",
+          "meaning": {
+            "en": "Running to put out a flame",
+            "ms": "Berlari memadamkan api"
+          }
+        },
+        {
+          "text": "{水|みず}‿を {備蓄|びちく}する こと",
+          "meaning": {
+            "en": "Storing water",
+            "ms": "Menyimpan air"
+          }
+        },
+        {
+          "text": "{家具|かぐ}‿を {固定|こてい}する こと",
+          "meaning": {
+            "en": "Fixing the furniture",
+            "ms": "Memasang kukuh perabot"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

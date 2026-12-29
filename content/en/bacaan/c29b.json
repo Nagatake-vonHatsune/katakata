@@ -351,6 +351,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the newspaper do first?",
+          "ja": "新聞は最初に何をしましたか。",
+          "ms": "Apa yang akhbar itu buat dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "It sent someone to look.",
+          "meaning": {
+            "ja": "人を見に行かせた",
+            "ms": "Ia menghantar orang untuk melihat."
+          }
+        },
+        {
+          "text": "It searched for the photo.",
+          "meaning": {
+            "ja": "写真をさがした",
+            "ms": "Ia mencari gambar itu."
+          }
+        },
+        {
+          "text": "It called the hospital.",
+          "meaning": {
+            "ja": "病院に電話した",
+            "ms": "Ia menelefon hospital."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the lesson of this column?",
+          "ja": "このコラムの教えは何ですか。",
+          "ms": "Apa pengajaran ruangan ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "Check before you share.",
+          "meaning": {
+            "ja": "シェアする前に確かめよう",
+            "ms": "Semak sebelum berkongsi."
+          }
+        },
+        {
+          "text": "Never use that bridge.",
+          "meaning": {
+            "ja": "あの橋は使わないこと",
+            "ms": "Jangan guna jambatan itu."
+          }
+        },
+        {
+          "text": "Don't talk to your aunt.",
+          "meaning": {
+            "ja": "おばさんと話さないこと",
+            "ms": "Jangan bercakap dengan mak cik."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“She denied inventing the story” means that she said …",
+          "ja": "\"She denied inventing the story\" の意味は?",
+          "ms": "\"She denied inventing the story\" bermaksud dia berkata ..."
+        }
+      },
+      "options": [
+        {
+          "text": "“I didn't make it up.”",
+          "meaning": {
+            "ja": "私が作った話ではありません",
+            "ms": "Bukan saya yang mereka cerita itu."
+          }
+        },
+        {
+          "text": "“I'm sorry that I made it up.”",
+          "meaning": {
+            "ja": "作り話をしてごめんなさい",
+            "ms": "Maaf, saya mereka cerita itu."
+          }
+        },
+        {
+          "text": "“I'll make up another one.”",
+          "meaning": {
+            "ja": "また作ります",
+            "ms": "Saya akan mereka cerita lain."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

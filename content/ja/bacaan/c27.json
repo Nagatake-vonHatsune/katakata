@@ -307,6 +307,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is this page about?",
+          "ja": "このページのテーマは何ですか。",
+          "ms": "Halaman ini tentang apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{自分|じぶん}‿の {情報|じょうほう}‿を {守|まも}る こと",
+          "meaning": {
+            "en": "Protecting your information",
+            "ms": "Melindungi maklumat anda"
+          }
+        },
+        {
+          "text": "{新|あたら}しい スマホ‿を {売|う}る こと",
+          "meaning": {
+            "en": "Selling a new phone",
+            "ms": "Menjual telefon baharu"
+          }
+        },
+        {
+          "text": "{友|とも}だち‿を {探|さが}す こと",
+          "meaning": {
+            "en": "Finding friends",
+            "ms": "Mencari kawan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“電話番号さえ 登録して あれば” means …",
+          "ja": "「電話番号さえ登録してあれば」の意味は?",
+          "ms": "\"電話番号さえ 登録して あれば\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "the phone number is all you need",
+            "ja": "電話番号があれば十分",
+            "ms": "nombor telefon sahaja sudah cukup"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the phone number isn't enough",
+            "ja": "電話番号だけでは足りない",
+            "ms": "nombor telefon tidak cukup"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "you don't need a phone number",
+            "ja": "電話番号はいらない",
+            "ms": "nombor telefon tidak perlu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Someone knows your password but can't get in. Why?",
+          "ja": "だれかがパスワードを知りました。それでも入れないのはなぜですか。",
+          "ms": "Seseorang tahu kata laluan anda tetapi tidak dapat masuk. Kenapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "スマホ‿に {番号|ばんごう}‿が {届|とど}く‿からです。",
+          "meaning": {
+            "en": "A number comes to your phone.",
+            "ms": "Satu nombor dihantar ke telefon anda."
+          }
+        },
+        {
+          "text": "パスワード‿が {長|なが}い‿からです。",
+          "meaning": {
+            "en": "The password is long.",
+            "ms": "Kata laluan itu panjang."
+          }
+        },
+        {
+          "text": "{無料|むりょう}だから‿です。",
+          "meaning": {
+            "en": "The service is free.",
+            "ms": "Perkhidmatan itu percuma."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

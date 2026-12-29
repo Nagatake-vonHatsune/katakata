@@ -301,6 +301,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How did Aina change at school?",
+          "ja": "アイナさんはどう変わりましたか。",
+          "ms": "Bagaimana Aina berubah di sekolah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{理科|りか}‿が {苦手|にがて}‿だったが、{好|す}き‿に なった。",
+          "meaning": {
+            "en": "Weak at science, then fond of it",
+            "ms": "Dulu lemah sains, kemudian suka"
+          }
+        },
+        {
+          "text": "{理科|りか}‿が {好|す}き‿だったが、{嫌|きら}い‿に なった。",
+          "meaning": {
+            "en": "Fond of science, then tired of it",
+            "ms": "Dulu suka sains, kemudian benci"
+          }
+        },
+        {
+          "text": "ずっと {理科|りか}‿が {一番|いちばん} {得意|とくい}‿だった。",
+          "meaning": {
+            "en": "Always best at science",
+            "ms": "Sentiasa paling pandai sains"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Aina think a teacher should do?",
+          "ja": "アイナさんの考える、教師の大切な仕事は?",
+          "ms": "Pada pendapat Aina, apa tugas penting guru?"
+        }
+      },
+      "options": [
+        {
+          "text": "「どうして」を {増|ふ}やす こと",
+          "meaning": {
+            "en": "Make children ask “why” more",
+            "ms": "Menambah soalan \"kenapa\""
+          }
+        },
+        {
+          "text": "{答|こた}え‿を {早|はや}く {教|おし}える こと",
+          "meaning": {
+            "en": "Give the answers quickly",
+            "ms": "Memberi jawapan dengan cepat"
+          }
+        },
+        {
+          "text": "{成績|せいせき}‿を つける こと",
+          "meaning": {
+            "en": "Give marks",
+            "ms": "Memberi markah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“始まった とたん” means …",
+          "ja": "「始まったとたん」の意味は?",
+          "ms": "\"始まった とたん\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "the moment it began",
+            "ja": "始まって、すぐに",
+            "ms": "sebaik sahaja ia bermula"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "before it began",
+            "ja": "始まる前に",
+            "ms": "sebelum ia bermula"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "after it ended",
+            "ja": "終わってから",
+            "ms": "selepas ia tamat"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

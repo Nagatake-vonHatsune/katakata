@@ -250,6 +250,87 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "Apakah yang tidak termasuk dalam sewa?",
+        "en": "What is not included in the rent?",
+        "ja": "家賃に入っていないものは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "Bil air",
+          "en": "The water bill",
+          "ja": "水道代"
+        },
+        {
+          "ms": "Internet",
+          "en": "Internet",
+          "ja": "インターネット"
+        },
+        {
+          "ms": "Perabot",
+          "en": "The furniture",
+          "ja": "家具"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Who would this house suit best?",
+        "ja": "この家はどんな人にいちばん合いますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "A family with a cat",
+          "ja": "猫がいる家族"
+        },
+        {
+          "ms": "",
+          "en": "Someone with a lot of furniture",
+          "ja": "家具がたくさんある人"
+        },
+        {
+          "ms": "",
+          "en": "Someone who wants to buy a house",
+          "ja": "家を買いたい人"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "ms": "",
+        "en": "«Sewanya»: the rent of what?",
+        "ja": "「Sewanya」の -nya は何の家賃ですか。"
+      },
+      "options": [
+        {
+          "ms": "Rumah itu",
+          "en": "The house",
+          "ja": "その家"
+        },
+        {
+          "ms": "Balkoni itu",
+          "en": "The balcony",
+          "ja": "そのバルコニー"
+        },
+        {
+          "ms": "Kereta itu",
+          "en": "The car",
+          "ja": "その車"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

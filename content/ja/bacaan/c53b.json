@@ -375,6 +375,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“A machine or nothing.” What is life like on the island?",
+          "ja": "「機械か何もないか」とは、どんな状況ですか。",
+          "ms": "\"Mesin atau tiada apa-apa.\" Bagaimana hidup di pulau itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{近|ちか}く‿に {医師|いし}‿が いない。",
+          "meaning": {
+            "en": "There is no doctor nearby.",
+            "ms": "Tiada doktor berdekatan."
+          }
+        },
+        {
+          "text": "{機械|きかい}‿が {多|おお}すぎる。",
+          "meaning": {
+            "en": "There are too many machines.",
+            "ms": "Terlalu banyak mesin."
+          }
+        },
+        {
+          "text": "{病気|びょうき}‿の {人|ひと}‿が いない。",
+          "meaning": {
+            "en": "Nobody is ill.",
+            "ms": "Tiada orang sakit."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What order does the second writer ask for?",
+          "ja": "二人目の手紙が求める順番はどれですか。",
+          "ms": "Apa urutan yang diminta oleh penulis kedua?"
+        }
+      },
+      "options": [
+        {
+          "text": "{仕組|しく}み‿を {作|つく}って‿から、{使|つか}う。",
+          "meaning": {
+            "en": "Protection first, then use",
+            "ms": "Perlindungan dulu, kemudian guna"
+          }
+        },
+        {
+          "text": "{使|つか}って‿から、{仕組|しく}み‿を {作|つく}る。",
+          "meaning": {
+            "en": "Use first, then protection",
+            "ms": "Guna dulu, kemudian perlindungan"
+          }
+        },
+        {
+          "text": "{使|つか}わないで、{忘|わす}れる。",
+          "meaning": {
+            "en": "Don't use it, and forget it",
+            "ms": "Jangan guna, dan lupakan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“住所や 電話番号ならまだしも” suggests that the illness getting out is …",
+          "ja": "「電話番号ならまだしも」の気持ちは?",
+          "ms": "\"住所や 電話番号ならまだしも\" menunjukkan bahawa kebocoran maklumat penyakit ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "much worse",
+            "ja": "もっとひどい",
+            "ms": "jauh lebih teruk"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "about the same",
+            "ja": "同じくらいだ",
+            "ms": "lebih kurang sama"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "not so bad",
+            "ja": "そんなに悪くない",
+            "ms": "tidak begitu buruk"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

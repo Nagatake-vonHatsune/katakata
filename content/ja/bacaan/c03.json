@@ -333,6 +333,121 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Farah ask for last?",
+          "ja": "ファラさんは最後に何をたのみましたか。",
+          "ms": "Apa yang Farah minta akhir sekali?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "A drink",
+            "ja": "飲み物",
+            "ms": "Minuman"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Tickets",
+            "ja": "切符",
+            "ms": "Tiket"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A book",
+            "ja": "本",
+            "ms": "Buku"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the assistant ask about age?",
+          "ja": "店の人が年を聞いたのはなぜですか。",
+          "ms": "Kenapa pekerja itu bertanya umur?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Children pay a different price",
+            "ja": "子どもは値段がちがうから",
+            "ms": "Harga kanak-kanak berbeza"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "It is a birthday",
+            "ja": "誕生日だから",
+            "ms": "Hari ini hari jadi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "It is a place for adults",
+            "ja": "大人の店だから",
+            "ms": "Tempat itu untuk orang dewasa"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does Farah pay?",
+          "ja": "どうやって払いますか。",
+          "ms": "Bagaimana Farah membayar?"
+        }
+      },
+      "options": [
+        {
+          "text": "カード‿です。",
+          "meaning": {
+            "en": "By card.",
+            "ms": "Dengan kad."
+          }
+        },
+        {
+          "text": "{現金|げんきん}‿です。",
+          "meaning": {
+            "en": "In cash.",
+            "ms": "Dengan wang tunai."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "By phone",
+            "ja": "電話で払う",
+            "ms": "Dengan telefon"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

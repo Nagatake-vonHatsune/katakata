@@ -257,6 +257,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "How does the guard check it is the right bag?",
+        "ja": "警備員はどうやって正しいかばんか確かめますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "He asks what it looks like",
+          "ja": "どんなかばんか聞く"
+        },
+        {
+          "ms": "",
+          "en": "He opens it and looks inside",
+          "ja": "開けて中を見る"
+        },
+        {
+          "ms": "",
+          "en": "He asks for a phone number",
+          "ja": "電話番号を聞く"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "ms": "Ada berapa beg di situ?",
+        "en": "How many bags are there?",
+        "ja": "そこにかばんはいくつありますか。"
+      },
+      "options": [
+        {
+          "ms": "Dua",
+          "en": "Two",
+          "ja": "二つ"
+        },
+        {
+          "ms": "Satu",
+          "en": "One",
+          "ja": "一つ"
+        },
+        {
+          "ms": "Tiga",
+          "en": "Three",
+          "ja": "三つ"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "ms": "",
+        "en": "«Yang besar atau yang kecil?» «Yang» stands for ...",
+        "ja": "「Yang besar atau yang kecil?」の yang は何を指しますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "the bag",
+          "ja": "かばん"
+        },
+        {
+          "ms": "",
+          "en": "the guard",
+          "ja": "警備員"
+        },
+        {
+          "ms": "",
+          "en": "the lobby",
+          "ja": "ロビー"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

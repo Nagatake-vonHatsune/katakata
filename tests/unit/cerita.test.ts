@@ -7,7 +7,7 @@ import { seeded } from '../../src/core/bacaan';
 import { mergeStates } from '../../src/core/savefile';
 import { contentFor } from '../../src/core/content';
 import { COURSES } from '../../src/core/course';
-import { nextStory, recordStory, shownText, STORIES, storiesFor, storyFor, storyKey, storyOfChapter, storyQuestions, storyRecord, storyWords } from '../../src/core/cerita';
+import { againQuestions, nextStory, recordStory, shownText, STORIES, storiesFor, storyFor, storyKey, storyOfChapter, storyQuestions, storyRecord, storyWords } from '../../src/core/cerita';
 import { defaultState, migrate } from '../../src/core/state';
 import type { AppState } from '../../src/core/types';
 import { setTeacher } from '../../src/core/teacher';
@@ -115,5 +115,33 @@ describe('cerita record', () => {
   it('keeps the courses apart', () => {
     expect(storyKey({ ...s, lang: 'en' })).toBe('en:c02');
     expect(storyKey(s)).toBe('c02');
+  });
+});
+
+describe('a story read again', () => {
+  it('asks two more questions about its own lines, each with one right answer', () => {
+    let who = 0;
+    for (const s of STORIES) {
+      const lines = s.parts.flatMap((p) => p.lines);
+      for (let seed = 1; seed <= 12; seed++) {
+        const qs = againQuestions(s, seeded(seed));
+        expect(qs.some((q) => q.lead === 'cerita.what_next'), id(s)).toBe(true);
+        for (const q of qs) {
+          expect(q.options.length, `${id(s)} ${q.lead}`).toBe(3);
+          expect(new Set(q.options.map((o) => o.ms)).size, `${id(s)} ${q.lead}`).toBe(3);
+          const at = lines.findIndex((l) => l.text === q.q.ms);
+          expect(lines.filter((l) => l.text === q.q.ms).length, `${id(s)}: ${q.q.ms}`).toBe(1);
+          const right = q.lead === 'cerita.who_says' ? lines[at].who : lines[at + 1].text;
+          expect(q.options[q.answer].ms, `${id(s)}: ${q.q.ms}`).toBe(right);
+          if (q.lead === 'cerita.who_says') who++;
+        }
+      }
+    }
+    expect(who / 12).toBeGreaterThan(80);
+  });
+
+  it('picks another line another time', () => {
+    const s = STORIES.find((x) => x.lang === 'en' && x.id === 'c30')!;
+    expect(new Set(Array.from({ length: 12 }, (_, i) => againQuestions(s, seeded(i + 1)).map((q) => q.q.ms).join())).size).toBeGreaterThan(4);
   });
 });

@@ -312,6 +312,120 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which order is right?",
+          "ja": "正しい順番はどれですか。",
+          "ms": "Urutan mana yang betul?"
+        }
+      },
+      "options": [
+        {
+          "text": "{電車|でんしゃ}、{昼|ひる}ごはん、{写真|しゃしん}",
+          "meaning": {
+            "en": "Train, lunch, photos",
+            "ms": "Kereta api, makan tengah hari, gambar"
+          }
+        },
+        {
+          "text": "{写真|しゃしん}、{昼|ひる}ごはん、{電車|でんしゃ}",
+          "meaning": {
+            "en": "Photos, lunch, train",
+            "ms": "Gambar, makan tengah hari, kereta api"
+          }
+        },
+        {
+          "text": "{昼|ひる}ごはん、{電車|でんしゃ}、{写真|しゃしん}",
+          "meaning": {
+            "en": "Lunch, train, photos",
+            "ms": "Makan tengah hari, kereta api, gambar"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What went wrong that day?",
+          "ja": "この日、こまったことは何でしたか。",
+          "ms": "Apa masalah pada hari itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Tan left something on the train",
+            "ja": "電車に物をわすれた",
+            "ms": "Tan tertinggal barang dalam kereta api"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The weather was bad",
+            "ja": "天気が悪かった",
+            "ms": "Cuaca buruk"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "There was no train",
+            "ja": "電車がなかった",
+            "ms": "Tiada kereta api"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "In “疲れましたが、楽しかったです”, が means …",
+          "ja": "「疲れましたが、楽しかったです」の「が」は?",
+          "ms": "Dalam \"疲れましたが、楽しかったです\", が bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "but",
+            "ja": "でも",
+            "ms": "tetapi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "so",
+            "ja": "だから",
+            "ms": "jadi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "and",
+            "ja": "そして",
+            "ms": "dan"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

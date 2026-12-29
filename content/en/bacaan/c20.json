@@ -331,6 +331,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the letter for?",
+          "ja": "この手紙は何のためですか。",
+          "ms": "Surat ini untuk apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "To explain a new price",
+          "meaning": {
+            "ja": "新しい料金を説明するため",
+            "ms": "Untuk menerangkan harga baharu"
+          }
+        },
+        {
+          "text": "To sell aircons",
+          "meaning": {
+            "ja": "エアコンを売るため",
+            "ms": "Untuk menjual penghawa dingin"
+          }
+        },
+        {
+          "text": "To say sorry for a power cut",
+          "meaning": {
+            "ja": "停電を謝るため",
+            "ms": "Untuk minta maaf atas gangguan elektrik"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Your bill doubled but your habits are the same. What does the letter suggest you look at?",
+          "ja": "生活は同じなのに料金が倍になりました。手紙によると、何を見るべきですか。",
+          "ms": "Bil anda berganda tetapi tabiat sama. Apa yang patut disemak?"
+        }
+      },
+      "options": [
+        {
+          "text": "An old aircon",
+          "meaning": {
+            "ja": "古いエアコン",
+            "ms": "Penghawa dingin lama"
+          }
+        },
+        {
+          "text": "The new bulb",
+          "meaning": {
+            "ja": "新しい電球",
+            "ms": "Mentol baharu"
+          }
+        },
+        {
+          "text": "The front door",
+          "meaning": {
+            "ja": "玄関のドア",
+            "ms": "Pintu depan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "A bill that is “overdue” is …",
+          "ja": "\"overdue\" の請求書とは?",
+          "ms": "Bil yang \"overdue\" ialah bil yang ..."
+        }
+      },
+      "options": [
+        {
+          "text": "not paid in time",
+          "meaning": {
+            "ja": "期限までに払っていない",
+            "ms": "belum dibayar pada masanya"
+          }
+        },
+        {
+          "text": "paid too early",
+          "meaning": {
+            "ja": "早く払いすぎた",
+            "ms": "dibayar terlalu awal"
+          }
+        },
+        {
+          "text": "sent by mistake",
+          "meaning": {
+            "ja": "まちがって送られた",
+            "ms": "tersilap dihantar"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

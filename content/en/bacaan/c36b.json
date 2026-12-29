@@ -333,6 +333,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does he tell the story of the old man?",
+          "ja": "なぜおじいさんの話をしましたか。",
+          "ms": "Kenapa dia bercerita tentang lelaki tua itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "A small shop gives human contact.",
+          "meaning": {
+            "ja": "小さい店には人のふれあいがある",
+            "ms": "Kedai kecil memberi hubungan sesama manusia."
+          }
+        },
+        {
+          "text": "Old people should not drive.",
+          "meaning": {
+            "ja": "お年よりは運転しないほうがいい",
+            "ms": "Orang tua tidak patut memandu."
+          }
+        },
+        {
+          "text": "The internet is cheaper.",
+          "meaning": {
+            "ja": "インターネットのほうが安い",
+            "ms": "Internet lebih murah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "In his opinion, what should come first?",
+          "ja": "この人の意見では、何が先ですか。",
+          "ms": "Pada pendapatnya, apa yang patut dibuat dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Good buses",
+          "meaning": {
+            "ja": "よいバス",
+            "ms": "Bas yang baik"
+          }
+        },
+        {
+          "text": "Fewer cars",
+          "meaning": {
+            "ja": "車をへらすこと",
+            "ms": "Kurangkan kereta"
+          }
+        },
+        {
+          "text": "More visitors",
+          "meaning": {
+            "ja": "客をふやすこと",
+            "ms": "Lebih ramai pelawat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“It is one-sided” means that the editorial …",
+          "ja": "\"It is one-sided\" の意味は?",
+          "ms": "\"It is one-sided\" bermaksud rencana itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "forgets the other view",
+          "meaning": {
+            "ja": "反対の見方を忘れている",
+            "ms": "melupakan pandangan sebelah lagi"
+          }
+        },
+        {
+          "text": "is on one page",
+          "meaning": {
+            "ja": "一ページだけだ",
+            "ms": "hanya satu halaman"
+          }
+        },
+        {
+          "text": "is by only one person",
+          "meaning": {
+            "ja": "書いた人が一人だ",
+            "ms": "ditulis oleh seorang sahaja"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

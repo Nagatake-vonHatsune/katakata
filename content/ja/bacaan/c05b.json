@@ -312,6 +312,121 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who would like this place?",
+          "ja": "この店はどんな人に合いますか。",
+          "ms": "Siapa yang akan suka tempat ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Someone who wants a quiet meal",
+            "ja": "静かな所で食べたい人",
+            "ms": "Orang yang mahu makan di tempat sunyi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Someone who likes big places",
+            "ja": "大きい店が好きな人",
+            "ms": "Orang yang suka tempat besar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Someone who only wants soup",
+            "ja": "スープだけほしい人",
+            "ms": "Orang yang mahu sup sahaja"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer not really like?",
+          "ja": "書いた人があまり好きではないものは?",
+          "ms": "Apa yang penulis kurang suka?"
+        }
+      },
+      "options": [
+        {
+          "text": "スープ‿です。",
+          "meaning": {
+            "en": "The soup.",
+            "ms": "Sup itu."
+          }
+        },
+        {
+          "text": "{飲|の}み{物|もの}‿です。",
+          "meaning": {
+            "en": "The drink.",
+            "ms": "Minuman itu."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The restaurant",
+            "ja": "店",
+            "ms": "Restoran itu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "A shop “は 休みです” means …",
+          "ja": "「休みです」と店について言うときの意味は?",
+          "ms": "Kedai \"は 休みです\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "it is closed",
+            "ja": "しまっている",
+            "ms": "ia tutup"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "it is busy",
+            "ja": "いそがしい",
+            "ms": "ia sibuk"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "it is cheap",
+            "ja": "安い",
+            "ms": "ia murah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -471,6 +471,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens first as a lake cools?",
+          "ja": "湖が冷えるとき、まず何が起こりますか。",
+          "ms": "Apa yang berlaku dulu apabila tasik menyejuk?"
+        }
+      },
+      "options": [
+        {
+          "text": "{上|うえ}‿の {水|みず}‿が {冷|ひ}えて {沈|しず}む。",
+          "meaning": {
+            "en": "The top water cools and sinks.",
+            "ms": "Air di atas menyejuk dan tenggelam."
+          }
+        },
+        {
+          "text": "{底|そこ}‿の {水|みず}‿が {凍|こお}る。",
+          "meaning": {
+            "en": "The bottom freezes.",
+            "ms": "Air di dasar membeku."
+          }
+        },
+        {
+          "text": "{魚|さかな}‿が {氷|こおり}‿の {上|うえ}‿に {出|で}る。",
+          "meaning": {
+            "en": "The fish come up onto the ice.",
+            "ms": "Ikan naik ke atas ais."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You fill a bottle to the top and freeze it. What happens?",
+          "ja": "瓶に水をいっぱい入れて凍らせると、どうなりますか。",
+          "ms": "Anda mengisi botol penuh dan membekukannya. Apa jadi?"
+        }
+      },
+      "options": [
+        {
+          "text": "{瓶|びん}‿が {割|わ}れる。",
+          "meaning": {
+            "en": "The bottle breaks.",
+            "ms": "Botol itu pecah."
+          }
+        },
+        {
+          "text": "{水|みず}‿が {減|へ}る。",
+          "meaning": {
+            "en": "There is less water.",
+            "ms": "Air berkurang."
+          }
+        },
+        {
+          "text": "{何|なに}‿も {変|か}わらない。",
+          "meaning": {
+            "en": "Nothing changes.",
+            "ms": "Tiada apa-apa berubah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“地味な 実験に 過ぎない” means it is …",
+          "ja": "「実験に過ぎないが」の「〜に過ぎない」は?",
+          "ms": "\"地味な 実験に 過ぎない\" bermaksud ia ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "only a plain experiment",
+            "ja": "ただの〜だ",
+            "ms": "hanya eksperimen biasa"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "more than an experiment",
+            "ja": "〜より大切だ",
+            "ms": "lebih daripada eksperimen"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "not an experiment",
+            "ja": "〜ではない",
+            "ms": "bukan eksperimen"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

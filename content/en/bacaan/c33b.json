@@ -333,6 +333,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did someone write by hand under the third notice?",
+          "ja": "三つ目のお知らせの下に、なぜ手で書いた文がありますか。",
+          "ms": "Kenapa ada tulisan tangan di bawah notis ketiga?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "A driver said sorry, and it was accepted",
+            "ja": "運転手が謝り、許してもらったから",
+            "ms": "Seorang pemandu minta maaf dan dimaafkan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The office changed the rule",
+            "ja": "事務所が規則を変えたから",
+            "ms": "Pejabat menukar peraturan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Somebody lost a cake",
+            "ja": "だれかがケーキをなくしたから",
+            "ms": "Ada orang kehilangan kek"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is NOT allowed?",
+          "ja": "してはいけないことは何ですか。",
+          "ms": "Apa yang tidak dibenarkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "Leaving a car all night with no card",
+          "meaning": {
+            "ja": "カードなしで一晩車を止める",
+            "ms": "Meletak kereta semalaman tanpa kad"
+          }
+        },
+        {
+          "text": "Using the stairs",
+          "meaning": {
+            "ja": "階段を使う",
+            "ms": "Menggunakan tangga"
+          }
+        },
+        {
+          "text": "Collecting a card on a weekday",
+          "meaning": {
+            "ja": "平日にカードを受け取る",
+            "ms": "Mengambil kad pada hari bekerja"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Last month, an ambulance had to wait for a sofa.” What is the point?",
+          "ja": "\"an ambulance had to wait for a sofa\" と書いた理由は?",
+          "ms": "\"An ambulance had to wait for a sofa.\" Apa tujuannya?"
+        }
+      },
+      "options": [
+        {
+          "text": "Keep the front door free.",
+          "meaning": {
+            "ja": "正面の入り口をあけておくため",
+            "ms": "Kosongkan ruang depan pintu."
+          }
+        },
+        {
+          "text": "Buy a smaller sofa.",
+          "meaning": {
+            "ja": "小さいソファーを買わせるため",
+            "ms": "Beli sofa yang lebih kecil."
+          }
+        },
+        {
+          "text": "Call an ambulance early.",
+          "meaning": {
+            "ja": "早く救急車をよばせるため",
+            "ms": "Panggil ambulans awal."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

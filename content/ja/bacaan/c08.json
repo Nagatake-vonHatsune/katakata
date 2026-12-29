@@ -311,6 +311,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why do they make a cake?",
+          "ja": "どうしてケーキを作りますか。",
+          "ms": "Kenapa mereka membuat kek?"
+        }
+      },
+      "options": [
+        {
+          "text": "メイさん‿の {誕生日|たんじょうび}‿です。",
+          "meaning": {
+            "en": "It's Mei's birthday.",
+            "ms": "Hari jadi Mei."
+          }
+        },
+        {
+          "text": "メイさん‿は {忙|いそが}しい‿です。",
+          "meaning": {
+            "en": "Mei is busy.",
+            "ms": "Mei sibuk."
+          }
+        },
+        {
+          "text": "ケーキ‿は {安|やす}い‿です。",
+          "meaning": {
+            "en": "Cakes are cheap.",
+            "ms": "Kek itu murah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where do they buy the present?",
+          "ja": "プレゼントはどこで買いますか。",
+          "ms": "Di mana mereka membeli hadiah?"
+        }
+      },
+      "options": [
+        {
+          "text": "デパート‿です。",
+          "meaning": {
+            "en": "At the department store.",
+            "ms": "Di pusat beli-belah."
+          }
+        },
+        {
+          "text": "スーパー‿です。",
+          "meaning": {
+            "en": "At the supermarket.",
+            "ms": "Di pasar raya."
+          }
+        },
+        {
+          "text": "{学校|がっこう}‿です。",
+          "meaning": {
+            "en": "At school.",
+            "ms": "Di sekolah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How much milk do they need?",
+          "ja": "牛乳はいくついりますか。",
+          "ms": "Berapa banyak susu diperlukan?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "One bottle.",
+            "ja": "1本",
+            "ms": "Sebotol."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Ten bottles.",
+            "ja": "10本",
+            "ms": "Sepuluh botol."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "None",
+            "ja": "いらない",
+            "ms": "Tidak perlu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

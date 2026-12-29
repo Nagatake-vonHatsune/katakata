@@ -465,6 +465,118 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the football story show?",
+          "ja": "「前日の試合」の話は何を伝えていますか。",
+          "ms": "Apa yang ditunjukkan oleh cerita bola sepak itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{小|ちい}さい {準備|じゅんび}‿が {役|やく}に{立|た}つ。",
+          "meaning": {
+            "en": "Small preparation pays off.",
+            "ms": "Persediaan kecil berguna."
+          }
+        },
+        {
+          "text": "サッカー‿は {仕事|しごと}‿より {大切|たいせつ}‿だ。",
+          "meaning": {
+            "en": "Football matters more than work.",
+            "ms": "Bola sepak lebih penting daripada kerja."
+          }
+        },
+        {
+          "text": "{会議|かいぎ}‿は {短|みじか}い ほう‿が いい。",
+          "meaning": {
+            "en": "Meetings should be short.",
+            "ms": "Mesyuarat patut pendek."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do these notes tell a young interpreter?",
+          "ja": "この文章が若い人に伝えたいことは?",
+          "ms": "Apa pesan nota ini kepada penterjemah muda?"
+        }
+      },
+      "options": [
+        {
+          "text": "{言葉|ことば}‿だけで なく、{意味|いみ}‿を {伝|つた}える。",
+          "meaning": {
+            "en": "Carry the meaning, not only the words.",
+            "ms": "Sampaikan makna, bukan perkataan sahaja."
+          }
+        },
+        {
+          "text": "いつも {直訳|ちょくやく}する。",
+          "meaning": {
+            "en": "Always translate word for word.",
+            "ms": "Sentiasa terjemah kata demi kata."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Don't translate dialects.",
+            "ja": "方言は訳さない",
+            "ms": "Jangan terjemah dialek."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“準備しない ことには 何も 始まらない” means …",
+          "ja": "「準備しないことには何も始まらない」の意味は?",
+          "ms": "\"準備しない ことには 何も 始まらない\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "you have to prepare first",
+            "ja": "まず準備が必要だ",
+            "ms": "persediaan perlu dahulu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "you needn't prepare",
+            "ja": "準備はいらない",
+            "ms": "persediaan tidak perlu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the preparation is done",
+            "ja": "準備はもう終わった",
+            "ms": "persediaan sudah siap"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

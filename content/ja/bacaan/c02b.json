@@ -320,6 +320,118 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is Aina looking for?",
+          "ja": "アイナさんは何がほしいですか。",
+          "ms": "Apa yang Aina cari?"
+        }
+      },
+      "options": [
+        {
+          "text": "{友|とも}だち‿です。",
+          "meaning": {
+            "en": "Friends.",
+            "ms": "Kawan."
+          }
+        },
+        {
+          "text": "{仕事|しごと}‿です。",
+          "meaning": {
+            "en": "A job.",
+            "ms": "Kerja."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A home",
+            "ja": "うち",
+            "ms": "Rumah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You want to play badminton with Aina. What do you write to her?",
+          "ja": "アイナさんとバドミントンをしたいです。何と言いますか。",
+          "ms": "Anda mahu main badminton dengan Aina. Apa yang anda tulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "わたし‿も {好|す}き‿です。",
+          "meaning": {
+            "en": "I like it, too.",
+            "ms": "Saya pun suka."
+          }
+        },
+        {
+          "text": "わたし‿は {会社員|かいしゃいん}‿です。",
+          "meaning": {
+            "en": "I work in an office.",
+            "ms": "Saya pekerja pejabat."
+          }
+        },
+        {
+          "text": "おやすみなさい。",
+          "meaning": {
+            "en": "Good night.",
+            "ms": "Selamat malam."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the text NOT say about Aina?",
+          "ja": "アイナさんについて、書いていないことは何ですか。",
+          "ms": "Apa yang tidak dinyatakan tentang Aina?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Her age",
+            "ja": "年",
+            "ms": "Umurnya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Her job",
+            "ja": "仕事",
+            "ms": "Kerjanya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Her hobby",
+            "ja": "趣味",
+            "ms": "Hobinya"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

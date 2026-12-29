@@ -423,6 +423,118 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the article want readers to learn?",
+          "ja": "この記事が読者に教えたいことは何ですか。",
+          "ms": "Apa yang rencana ini mahu pembaca belajar?"
+        }
+      },
+      "options": [
+        {
+          "text": "{広告|こうこく}‿に すぐ {動|うご}かされない こと",
+          "meaning": {
+            "en": "Not to be moved at once by an advert",
+            "ms": "Jangan cepat terpengaruh oleh iklan"
+          }
+        },
+        {
+          "text": "いつも {安|やす}い {物|もの}‿を {買|か}う こと",
+          "meaning": {
+            "en": "Always to buy cheap things",
+            "ms": "Sentiasa membeli barang murah"
+          }
+        },
+        {
+          "text": "{店|みせ}‿の {音楽|おんがく}‿を {作|つく}る こと",
+          "meaning": {
+            "en": "How to make shop music",
+            "ms": "Cara membuat muzik kedai"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does “first 100 customers” work on people?",
+          "ja": "「先着100名様」はなぜ効きますか。",
+          "ms": "Kenapa \"100 pelanggan pertama\" berkesan?"
+        }
+      },
+      "options": [
+        {
+          "text": "すぐ なくなる‿と {思|おも}う‿から",
+          "meaning": {
+            "en": "They think it will soon be gone.",
+            "ms": "Mereka fikir ia akan cepat habis."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A hundred is a lot.",
+            "ja": "100人は多いから",
+            "ms": "Seratus itu ramai."
+          }
+        },
+        {
+          "text": "{店|みせ}‿が {広|ひろ}い‿から",
+          "meaning": {
+            "en": "The shop is big.",
+            "ms": "Kedainya besar."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“入口からして 静かである” means it is quiet …",
+          "ja": "「入口からして静かである」の意味は?",
+          "ms": "\"入口からして 静かである\" bermaksud ia sunyi ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "even from the entrance on",
+            "ja": "まず入口がそうで、中もそうだ",
+            "ms": "bermula dari pintu masuk lagi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "only at the entrance",
+            "ja": "入口だけが静かだ",
+            "ms": "di pintu masuk sahaja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "only outside",
+            "ja": "入口の外だけだ",
+            "ms": "di luar sahaja"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

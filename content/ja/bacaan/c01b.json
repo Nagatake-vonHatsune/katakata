@@ -311,6 +311,123 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is this message for?",
+          "ja": "この人はだれに書いていますか。",
+          "ms": "Mesej ini untuk siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Everyone in the class",
+            "ja": "クラスの人たち",
+            "ms": "Semua orang dalam kelas"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "One friend",
+            "ja": "一人の友だち",
+            "ms": "Seorang kawan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The writer's family",
+            "ja": "自分の家族",
+            "ms": "Keluarga penulis"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is “みなさん”?",
+          "ja": "「みなさん」はだれのことですか。",
+          "ms": "\"みなさん\" siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "All the readers",
+            "ja": "読んでいる全員",
+            "ms": "Semua pembaca"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Only the teacher",
+            "ja": "先生だけ",
+            "ms": "Cikgu sahaja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Only the helper",
+            "ja": "手伝ってくれた人だけ",
+            "ms": "Pembantu sahaja"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the teacher thank one person?",
+          "ja": "先生が一人にお礼を言ったのはなぜでしょうか。",
+          "ms": "Kenapa cikgu berterima kasih kepada seorang?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "That person helped today",
+            "ja": "今日助けてもらったから",
+            "ms": "Orang itu membantu hari ini"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "That person was away",
+            "ja": "その人が休んだから",
+            "ms": "Orang itu tidak hadir"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "That person is the teacher",
+            "ja": "その人が先生だから",
+            "ms": "Orang itu ialah cikgu"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

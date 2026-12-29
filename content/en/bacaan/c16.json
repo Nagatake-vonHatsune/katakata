@@ -335,6 +335,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happened right after the power cut?",
+          "ja": "停電のすぐあとに何がありましたか。",
+          "ms": "Apa yang berlaku selepas bekalan elektrik terputus?"
+        }
+      },
+      "options": [
+        {
+          "text": "Hafiz slipped.",
+          "meaning": {
+            "ja": "ハフィズさんがすべった",
+            "ms": "Hafiz tergelincir."
+          }
+        },
+        {
+          "text": "Hafiz ran for the train.",
+          "meaning": {
+            "ja": "電車に向かって走った",
+            "ms": "Hafiz berlari mengejar kereta api."
+          }
+        },
+        {
+          "text": "Someone ran after Hafiz.",
+          "meaning": {
+            "ja": "だれかが追いかけてきた",
+            "ms": "Ada orang mengejar Hafiz."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does he call the day lucky?",
+          "ja": "なぜ幸運な日だと言えますか。",
+          "ms": "Kenapa hari itu bertuah?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "A stranger was kind",
+            "ja": "知らない人が親切だったから",
+            "ms": "Orang yang tidak dikenali baik hati"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He found some money",
+            "ja": "お金を見つけたから",
+            "ms": "Dia terjumpa wang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He caught an early train",
+            "ja": "早い電車に乗れたから",
+            "ms": "Dia sempat naik kereta api awal"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“While I was running, I dropped it.” He dropped it …",
+          "ja": "\"While I was running, I dropped it.\" 落としたのは?",
+          "ms": "\"While I was running, I dropped it.\" Benda itu jatuh ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "in the middle of running",
+            "ja": "走っている間",
+            "ms": "semasa dia berlari"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "before he ran",
+            "ja": "走る前",
+            "ms": "sebelum dia berlari"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "after he stopped",
+            "ja": "止まったあと",
+            "ms": "selepas dia berhenti"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

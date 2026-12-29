@@ -365,6 +365,118 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer really want to see?",
+          "ja": "筆者が面接で本当に見たいものは何ですか。",
+          "ms": "Apa yang penulis benar-benar mahu lihat?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Who the person really is",
+            "ja": "その人らしさ",
+            "ms": "Diri sebenar orang itu"
+          }
+        },
+        {
+          "text": "{完璧|かんぺき}‿な {答|こた}え",
+          "meaning": {
+            "en": "Perfect answers",
+            "ms": "Jawapan sempurna"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {服|ふく}",
+          "meaning": {
+            "en": "New clothes",
+            "ms": "Baju baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is the nervous person still remembered?",
+          "ja": "緊張した人が覚えられているのはなぜですか。",
+          "ms": "Kenapa orang yang gementar itu masih diingati?"
+        }
+      },
+      "options": [
+        {
+          "text": "{失敗|しっぱい}‿の {後|あと}、{正直|しょうじき}‿に {話|はな}した‿から",
+          "meaning": {
+            "en": "They spoke honestly after a slip.",
+            "ms": "Dia bercakap jujur selepas tersilap."
+          }
+        },
+        {
+          "text": "{一度|いちど}も {話|はな}さなかった‿から",
+          "meaning": {
+            "en": "They never spoke.",
+            "ms": "Dia tidak bercakap langsung."
+          }
+        },
+        {
+          "text": "{答|こた}え‿が {全部|ぜんぶ} {正|ただ}しかった‿から",
+          "meaning": {
+            "en": "Every answer was right.",
+            "ms": "Semua jawapannya betul."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“緊張の あまり” means that the person was …",
+          "ja": "「緊張のあまり」の意味は?",
+          "ms": "\"緊張の あまり\" bermaksud orang itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "so nervous that it happened",
+            "ja": "緊張しすぎて",
+            "ms": "terlalu gementar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "not very nervous",
+            "ja": "あまり緊張しないで",
+            "ms": "tidak begitu gementar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "no longer nervous",
+            "ja": "緊張が終わって",
+            "ms": "tidak lagi gementar"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

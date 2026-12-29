@@ -334,6 +334,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Mei Ling do yesterday?",
+          "ja": "メイリンさんは昨日何をしましたか。",
+          "ms": "Apa yang Mei Ling buat semalam?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "She talked about a stall",
+            "ja": "屋台の話をした",
+            "ms": "Dia bercerita tentang sebuah gerai"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "She ate durian with Kenji",
+            "ja": "ケンジさんとドリアンを食べた",
+            "ms": "Dia makan durian dengan Kenji"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "She met her cousin",
+            "ja": "いとこに会った",
+            "ms": "Dia berjumpa sepupunya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will Kenji probably try on Friday?",
+          "ja": "ケンジさんは金曜日にたぶん何を食べてみますか。",
+          "ms": "Apa yang Kenji mungkin cuba pada hari Jumaat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Durian",
+          "meaning": {
+            "ja": "ドリアン",
+            "ms": "Durian"
+          }
+        },
+        {
+          "text": "Fish soup",
+          "meaning": {
+            "ja": "魚のスープ",
+            "ms": "Sup ikan"
+          }
+        },
+        {
+          "text": "Japanese food",
+          "meaning": {
+            "ja": "日本料理",
+            "ms": "Makanan Jepun"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“He's been to …” means that he …",
+          "ja": "\"He's been to …\" の意味は?",
+          "ms": "\"He's been to …\" bermaksud dia ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "went there and came back",
+            "ja": "行って帰ってきた",
+            "ms": "pernah pergi dan sudah balik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "is there now",
+            "ja": "今そこにいる",
+            "ms": "ada di sana sekarang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "was born there",
+            "ja": "そこで生まれた",
+            "ms": "lahir di sana"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

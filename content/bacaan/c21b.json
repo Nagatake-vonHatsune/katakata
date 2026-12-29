@@ -237,6 +237,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What does the writer do in this email?",
+        "ja": "書いた人はこのメールで何をしていますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Says sorry and offers something",
+          "ja": "謝って、あることを申し出ている"
+        },
+        {
+          "ms": "",
+          "en": "Asks for a higher price",
+          "ja": "値段を上げるようたのんでいる"
+        },
+        {
+          "ms": "",
+          "en": "Cancels the order",
+          "ja": "注文を取り消している"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "A colour on the list is wrong. What should Aini do?",
+        "ja": "リストの色がまちがっています。アイニさんはどうすればいいですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Tell the assistant before noon",
+          "ja": "昼までにアシスタントに知らせる"
+        },
+        {
+          "ms": "",
+          "en": "Wait for the driver to call",
+          "ja": "運転手の電話を待つ"
+        },
+        {
+          "ms": "",
+          "en": "Send everything back",
+          "ja": "全部を送り返す"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "",
+        "en": "«Kelewatan» comes from «lewat». It means ...",
+        "ja": "「kelewatan」は「lewat」からできた言葉です。意味は?"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "the fact of being late",
+          "ja": "おくれること"
+        },
+        {
+          "ms": "",
+          "en": "a late person",
+          "ja": "おくれる人"
+        },
+        {
+          "ms": "",
+          "en": "to make someone late",
+          "ja": "おくれさせる"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

@@ -403,6 +403,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the old baker talk about first?",
+          "ja": "パン屋のおじいさんは、まず何と言いましたか。",
+          "ms": "Apa yang pembuat roti tua itu sebut dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{子|こ}ども‿の ころ‿の {筆者|ひっしゃ}",
+          "meaning": {
+            "en": "The writer as a child",
+            "ms": "Penulis semasa kecil"
+          }
+        },
+        {
+          "text": "パン‿の {値段|ねだん}",
+          "meaning": {
+            "en": "The price of bread",
+            "ms": "Harga roti"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {道路|どうろ}",
+          "meaning": {
+            "en": "The new road",
+            "ms": "Jalan baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“道理で”: what does the writer now understand?",
+          "ja": "「道理で」のあと、筆者は何がわかりましたか。",
+          "ms": "\"道理で\": apa yang kini difahami oleh penulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "{懐|なつ}かしい {匂|にお}い‿の {理由|りゆう}",
+          "meaning": {
+            "en": "Why the smell felt familiar",
+            "ms": "Sebab bau itu terasa biasa"
+          }
+        },
+        {
+          "text": "{店|みせ}‿が {閉|し}まった {理由|りゆう}",
+          "meaning": {
+            "en": "Why the shops closed",
+            "ms": "Sebab kedai-kedai ditutup"
+          }
+        },
+        {
+          "text": "{母|はは}‿が {泣|な}いた {理由|りゆう}",
+          "meaning": {
+            "en": "Why the mother cried",
+            "ms": "Sebab ibunya menangis"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the promise at the end show?",
+          "ja": "筆者は最後に何を約束しましたか。それは何を表していますか。",
+          "ms": "Apa yang ditunjukkan oleh janji pada akhir cerita?"
+        }
+      },
+      "options": [
+        {
+          "text": "{町|まち}との つながり‿を {残|のこ}したい。",
+          "meaning": {
+            "en": "A wish to stay tied to the town",
+            "ms": "Keinginan untuk kekal terikat dengan pekan itu"
+          }
+        },
+        {
+          "text": "パン{屋|や}‿に なりたい。",
+          "meaning": {
+            "en": "A wish to become a baker",
+            "ms": "Keinginan menjadi pembuat roti"
+          }
+        },
+        {
+          "text": "もう {来|き}たくない。",
+          "meaning": {
+            "en": "A wish never to return",
+            "ms": "Keinginan untuk tidak kembali"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

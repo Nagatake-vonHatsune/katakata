@@ -332,6 +332,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“The former can be solved with money, the latter only with more staff.” “The latter” is …",
+          "ja": "\"the latter\" は何を指しますか。",
+          "ms": "\"The latter\" merujuk kepada ..."
+        }
+      },
+      "options": [
+        {
+          "text": "the closing time",
+          "meaning": {
+            "ja": "閉館時間",
+            "ms": "waktu tutup"
+          }
+        },
+        {
+          "text": "the hard chairs",
+          "meaning": {
+            "ja": "かたいいす",
+            "ms": "kerusi yang keras"
+          }
+        },
+        {
+          "text": "the clock",
+          "meaning": {
+            "ja": "時計",
+            "ms": "jam"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "More people come, but they borrow less. What does the report think?",
+          "ja": "人はふえたが、借りる本はへりました。報告書の考えは?",
+          "ms": "Lebih ramai datang tetapi kurang meminjam. Apa pendapat laporan itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "The library has a new use.",
+          "meaning": {
+            "ja": "図書館に新しい使い方ができた",
+            "ms": "Perpustakaan ada kegunaan baharu."
+          }
+        },
+        {
+          "text": "The books are too old.",
+          "meaning": {
+            "ja": "本が古すぎる",
+            "ms": "Buku terlalu lama."
+          }
+        },
+        {
+          "text": "The library should close.",
+          "meaning": {
+            "ja": "図書館をしめるべきだ",
+            "ms": "Perpustakaan patut ditutup."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What will they do differently next time?",
+          "ja": "次の年は何を変えたいですか。",
+          "ms": "Apa yang mahu diubah pada tahun depan?"
+        }
+      },
+      "options": [
+        {
+          "text": "Send questions to every home",
+          "meaning": {
+            "ja": "全部の家に質問を送る",
+            "ms": "Menghantar soalan ke setiap rumah"
+          }
+        },
+        {
+          "text": "Count visitors for one day",
+          "meaning": {
+            "ja": "一日だけ人数を数える",
+            "ms": "Mengira pelawat selama sehari"
+          }
+        },
+        {
+          "text": "Ask only the staff",
+          "meaning": {
+            "ja": "職員だけに聞く",
+            "ms": "Bertanya kepada kakitangan sahaja"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

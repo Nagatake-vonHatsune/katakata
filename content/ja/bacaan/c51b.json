@@ -382,6 +382,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does the company sound in this notice?",
+          "ja": "このお知らせの調子はどうですか。",
+          "ms": "Bagaimana nada syarikat dalam notis ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{自分|じぶん}‿の {間違|まちが}い‿を {認|みと}めて いる。",
+          "meaning": {
+            "en": "It admits its mistakes.",
+            "ms": "Ia mengakui kesilapannya."
+          }
+        },
+        {
+          "text": "{客|きゃく}‿が {悪|わる}い‿と {言|い}って いる。",
+          "meaning": {
+            "en": "It blames the customers.",
+            "ms": "Ia menyalahkan pelanggan."
+          }
+        },
+        {
+          "text": "{何|なに}‿も {説明|せつめい}して いない。",
+          "meaning": {
+            "en": "It explains nothing.",
+            "ms": "Ia tidak menerangkan apa-apa."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "There was a rule. So why did it go wrong?",
+          "ja": "二人で確認する規則なのに、なぜ問題が起きましたか。",
+          "ms": "Ada peraturan. Jadi kenapa berlaku masalah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{忙|いそが}しい {日|ひ}‿に {守|まも}られなかった‿から",
+          "meaning": {
+            "en": "It wasn't followed on busy days.",
+            "ms": "Ia tidak dipatuhi pada hari sibuk."
+          }
+        },
+        {
+          "text": "{規則|きそく}‿が {長|なが}すぎた‿から",
+          "meaning": {
+            "en": "It was too long.",
+            "ms": "Ia terlalu panjang."
+          }
+        },
+        {
+          "text": "{客|きゃく}‿が {知|し}らなかった‿から",
+          "meaning": {
+            "en": "Customers didn't know it.",
+            "ms": "Pelanggan tidak tahu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“安全なくしては 意味が ない” means that without safety …",
+          "ja": "「お客様の安全なくしては」の意味は?",
+          "ms": "\"安全なくしては 意味が ない\" bermaksud tanpa keselamatan ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "a product is worth nothing",
+            "ja": "商品に意味がない",
+            "ms": "sesuatu barang tiada makna"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "a product gets cheaper",
+            "ja": "商品が安くなる",
+            "ms": "barang menjadi murah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "a product sells well",
+            "ja": "商品がよく売れる",
+            "ms": "barang laku keras"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

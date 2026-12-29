@@ -308,6 +308,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happened after they reached the inn?",
+          "ja": "夕方、民宿に着いてから何がありましたか。",
+          "ms": "Apa yang berlaku selepas mereka tiba di rumah tumpangan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{物|もの}‿が ない こと‿に {気|き}がつきました。",
+          "meaning": {
+            "en": "Lee saw that a thing was missing.",
+            "ms": "Lee sedar barangnya hilang."
+          }
+        },
+        {
+          "text": "{船|ふね}‿に {乗|の}り{遅|おく}れました。",
+          "meaning": {
+            "en": "They missed the boat.",
+            "ms": "Mereka terlepas bot."
+          }
+        },
+        {
+          "text": "{魚|さかな}‿を {釣|つ}りました。",
+          "meaning": {
+            "en": "They caught fish.",
+            "ms": "Mereka menangkap ikan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is a hard trip Lee's best memory?",
+          "ja": "「大変な旅行でしたが、いちばんいい思い出です」なぜですか。",
+          "ms": "Kenapa perjalanan yang susah menjadi kenangan terbaik?"
+        }
+      },
+      "options": [
+        {
+          "text": "たくさん‿の {人|ひと}‿が {親切|しんせつ}‿でした。",
+          "meaning": {
+            "en": "Many people were kind.",
+            "ms": "Ramai orang baik hati."
+          }
+        },
+        {
+          "text": "{天気|てんき}‿が ずっと よかった‿です。",
+          "meaning": {
+            "en": "The weather was always good.",
+            "ms": "Cuaca sentiasa baik."
+          }
+        },
+        {
+          "text": "お{金|かね}‿が かかりませんでした。",
+          "meaning": {
+            "en": "It cost nothing.",
+            "ms": "Ia tidak memerlukan wang."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“もう少しで 乗り遅れる ところでした” In fact, they …",
+          "ja": "「乗り遅れるところでした」本当は?",
+          "ms": "\"もう少しで 乗り遅れる ところでした\" Sebenarnya mereka ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "were just in time",
+            "ja": "間に合った",
+            "ms": "sempat naik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "missed it",
+            "ja": "間に合わなかった",
+            "ms": "terlepas"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "didn't want to go",
+            "ja": "乗らなかった",
+            "ms": "tidak mahu naik"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

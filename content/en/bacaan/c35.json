@@ -332,6 +332,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Put the three lives of the house in order.",
+          "ja": "この家の三つの人生の順番は?",
+          "ms": "Susun tiga kehidupan rumah itu."
+        }
+      },
+      "options": [
+        {
+          "text": "A home, a hotel, a place for the town",
+          "meaning": {
+            "ja": "家、ホテル、町のための場所",
+            "ms": "Rumah, hotel, tempat untuk pekan"
+          }
+        },
+        {
+          "text": "A hotel, a home, a place for the town",
+          "meaning": {
+            "ja": "ホテル、家、町のための場所",
+            "ms": "Hotel, rumah, tempat untuk pekan"
+          }
+        },
+        {
+          "text": "A place for the town, a home, a hotel",
+          "meaning": {
+            "ja": "町のための場所、家、ホテル",
+            "ms": "Tempat untuk pekan, rumah, hotel"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is there a small stone at the gate?",
+          "ja": "門のそばの小さい石は何のためですか。",
+          "ms": "Untuk apa batu kecil di sebelah pintu pagar?"
+        }
+      },
+      "options": [
+        {
+          "text": "To remember the workers",
+          "meaning": {
+            "ja": "働いた人たちを忘れないため",
+            "ms": "Untuk mengingati para pekerja"
+          }
+        },
+        {
+          "text": "To show the price",
+          "meaning": {
+            "ja": "値段を示すため",
+            "ms": "Untuk menunjukkan harga"
+          }
+        },
+        {
+          "text": "To hide the treasure",
+          "meaning": {
+            "ja": "宝をかくすため",
+            "ms": "Untuk menyembunyikan harta"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“It wasn't until 2004 that the council decided …” The decision came …",
+          "ja": "\"It wasn't until 2004 that …\" 決めたのは?",
+          "ms": "\"It wasn't until 2004 that …\" Keputusan itu dibuat ..."
+        }
+      },
+      "options": [
+        {
+          "text": "in 2004, and not before",
+          "meaning": {
+            "ja": "2004年になってやっと",
+            "ms": "pada 2004, bukan sebelumnya"
+          }
+        },
+        {
+          "text": "long before 2004",
+          "meaning": {
+            "ja": "2004年よりずっと前",
+            "ms": "lama sebelum 2004"
+          }
+        },
+        {
+          "text": "after 2004",
+          "meaning": {
+            "ja": "2004年よりあと",
+            "ms": "selepas 2004"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

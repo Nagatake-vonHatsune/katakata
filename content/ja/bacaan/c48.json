@@ -423,6 +423,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How did the night of the power failure end?",
+          "ja": "照明が消えた夜、最後に何がありましたか。",
+          "ms": "Bagaimana malam lampu terpadam itu berakhir?"
+        }
+      },
+      "options": [
+        {
+          "text": "{長|なが}い {拍手|はくしゅ}‿が あった。",
+          "meaning": {
+            "en": "There was long applause.",
+            "ms": "Ada tepukan yang panjang."
+          }
+        },
+        {
+          "text": "{客|きゃく}‿が {帰|かえ}った。",
+          "meaning": {
+            "en": "The audience left early.",
+            "ms": "Penonton pulang awal."
+          }
+        },
+        {
+          "text": "{役者|やくしゃ}‿が けが‿を した。",
+          "meaning": {
+            "en": "An actor was hurt.",
+            "ms": "Seorang pelakon cedera."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why is it a failure if people wonder how the scene changed?",
+          "ja": "「どうやって変えたのか」と客に思われると失敗なのはなぜ?",
+          "ms": "Kenapa ia gagal jika penonton tertanya-tanya cara babak ditukar?"
+        }
+      },
+      "options": [
+        {
+          "text": "{話|はなし}‿から {気持|きも}ち‿が {離|はな}れる‿から",
+          "meaning": {
+            "en": "Their minds leave the story.",
+            "ms": "Fikiran mereka lari daripada cerita."
+          }
+        },
+        {
+          "text": "{道具|どうぐ}‿が {高|たか}い‿から",
+          "meaning": {
+            "en": "The props are expensive.",
+            "ms": "Alatannya mahal."
+          }
+        },
+        {
+          "text": "{役者|やくしゃ}‿が {怒|おこ}る‿から",
+          "meaning": {
+            "en": "The actors get angry.",
+            "ms": "Pelakon marah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“役者のみならず、客も” means …",
+          "ja": "「役者のみならず、客も」の意味は?",
+          "ms": "\"役者のみならず、客も\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "not only the actors but the audience too",
+            "ja": "役者だけでなく、客も",
+            "ms": "bukan pelakon sahaja, malah penonton juga"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "not the actors but the audience",
+            "ja": "役者ではなく、客が",
+            "ms": "bukan pelakon tetapi penonton"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "only the actors",
+            "ja": "役者だけが",
+            "ms": "pelakon sahaja"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

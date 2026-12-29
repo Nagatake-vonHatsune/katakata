@@ -366,6 +366,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What matters most to Farah?",
+          "ja": "ファラさんがいちばん大切だと言うことは何ですか。",
+          "ms": "Apa yang paling penting bagi Farah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{間違|まちが}い‿の {後|あと}‿の {対応|たいおう}",
+          "meaning": {
+            "en": "What you do after a mistake",
+            "ms": "Tindakan selepas kesilapan"
+          }
+        },
+        {
+          "text": "{間違|まちが}い‿を {絶対|ぜったい}に しない こと",
+          "meaning": {
+            "en": "Never making a mistake",
+            "ms": "Tidak pernah tersilap"
+          }
+        },
+        {
+          "text": "{手紙|てがみ}‿を {長|なが}く {書|か}く こと",
+          "meaning": {
+            "en": "Writing a long letter",
+            "ms": "Menulis surat panjang"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did Farah's company once lose a customer?",
+          "ja": "ファラさんの会社は昔、どうして顧客を失いましたか。",
+          "ms": "Kenapa syarikat Farah pernah kehilangan pelanggan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{先|さき}に {言|い}い{訳|わけ}‿を した‿から",
+          "meaning": {
+            "en": "It made excuses first.",
+            "ms": "Ia memberi alasan dahulu."
+          }
+        },
+        {
+          "text": "{商品|しょうひん}‿が {高|たか}かった‿から",
+          "meaning": {
+            "en": "The goods were expensive.",
+            "ms": "Barangnya mahal."
+          }
+        },
+        {
+          "text": "{電話|でんわ}‿が なかった‿から",
+          "meaning": {
+            "en": "It had no phone.",
+            "ms": "Tiada telefon."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“着払い”: who pays for the delivery?",
+          "ja": "「着払いで」送るとき、だれが払いますか。",
+          "ms": "\"着払い\": siapa yang membayar penghantaran?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "the one who receives it",
+            "ja": "受け取る人",
+            "ms": "penerima"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "the one who sends it",
+            "ja": "送る人",
+            "ms": "penghantar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "nobody",
+            "ja": "だれも払わない",
+            "ms": "tiada sesiapa"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

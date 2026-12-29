@@ -217,6 +217,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "Apa yang berlaku dulu?",
+        "en": "What happens first?",
+        "ja": "最初に起こったことは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "Hiro tertidur",
+          "en": "Hiro falls asleep",
+          "ja": "ヒロさんが寝てしまう"
+        },
+        {
+          "ms": "Kopi tertumpah",
+          "en": "The coffee spills",
+          "ja": "コーヒーがこぼれる"
+        },
+        {
+          "ms": "Hiro ke pejabat",
+          "en": "Hiro goes to the office",
+          "ja": "ヒロさんが会社へ行く"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "How does Rina feel about Hiro's morning?",
+        "ja": "リナさんはヒロさんの朝についてどう思っていますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "She is kind about it",
+          "ja": "やさしくはげましている"
+        },
+        {
+          "ms": "",
+          "en": "She is angry with him",
+          "ja": "おこっている"
+        },
+        {
+          "ms": "",
+          "en": "She thinks he is lying",
+          "ja": "うそだと思っている"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "",
+        "en": "«Tertidur», «tertumpah», «tertinggal»: what do they share?",
+        "ja": "「tertidur」「tertumpah」「tertinggal」に共通することは?"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Nobody meant to do it",
+          "ja": "わざとではない"
+        },
+        {
+          "ms": "",
+          "en": "It happens every day",
+          "ja": "毎日のことだ"
+        },
+        {
+          "ms": "",
+          "en": "It will happen tomorrow",
+          "ja": "明日のことだ"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

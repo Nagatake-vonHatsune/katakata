@@ -400,6 +400,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the old man see when he opened the door?",
+          "ja": "朝、おじいさんが最初に気づいたことは?",
+          "ms": "Apa yang orang tua itu nampak apabila membuka pintu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{雪|ゆき}‿の {上|うえ}‿の {足|あし}‿の {形|かたち}",
+          "meaning": {
+            "en": "Footprints in the snow",
+            "ms": "Kesan kaki di atas salji"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {笛|ふえ}",
+          "meaning": {
+            "en": "A new flute",
+            "ms": "Seruling baharu"
+          }
+        },
+        {
+          "text": "{村|むら}‿の {祭|まつ}り",
+          "meaning": {
+            "en": "The village festival",
+            "ms": "Perayaan kampung"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did the guest probably cry?",
+          "ja": "客が泣いたのはなぜでしょうか。",
+          "ms": "Kenapa tetamu itu mungkin menangis?"
+        }
+      },
+      "options": [
+        {
+          "text": "おじいさん‿の {気持|きも}ち‿が {伝|つた}わった‿から",
+          "meaning": {
+            "en": "The old man's feelings reached the guest.",
+            "ms": "Perasaan orang tua itu sampai kepadanya."
+          }
+        },
+        {
+          "text": "{食事|しょくじ}‿が {足|た}りなかった‿から",
+          "meaning": {
+            "en": "There wasn't enough food.",
+            "ms": "Makanan tidak cukup."
+          }
+        },
+        {
+          "text": "{道|みち}‿が わかった‿から",
+          "meaning": {
+            "en": "The guest had found the way.",
+            "ms": "Dia sudah tahu jalan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the tale value?",
+          "ja": "この話が大切にしていることは何ですか。",
+          "ms": "Apa yang dihargai oleh cerita ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{知|し}らない {人|ひと}‿にも {優|やさ}しく する こと",
+          "meaning": {
+            "en": "Being kind to a stranger",
+            "ms": "Berbuat baik kepada orang asing"
+          }
+        },
+        {
+          "text": "お{金|かね}‿を たくさん {集|あつ}める こと",
+          "meaning": {
+            "en": "Saving a lot of money",
+            "ms": "Mengumpul banyak wang"
+          }
+        },
+        {
+          "text": "{山|やま}‿に {近|ちか}づかない こと",
+          "meaning": {
+            "en": "Staying away from the mountain",
+            "ms": "Menjauhi gunung"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

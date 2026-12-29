@@ -8,7 +8,7 @@ import { getLang, t } from '../core/i18n';
 import { course, coursePrefix } from '../core/course';
 import { support } from '../core/content';
 import { squash } from '../core/ja';
-import { askCount, build, passageFor, seeded, type BPassage, type ShownLine, type ShownPassage } from '../core/bacaan';
+import { build, passageFor, seeded, visitQuestions, type BPassage, type ShownLine, type ShownPassage } from '../core/bacaan';
 import { freshPick } from '../core/fresh';
 import { speak, stopSpeech } from '../core/tts';
 import { classAnswer, classOn } from '../core/classlog';
@@ -42,7 +42,7 @@ interface View {
 
 const newSeed = (): number => Math.floor(Math.random() * 2 ** 31);
 /** The questions a new visit asks: a set from the passage's bank that leaves out the last visits' where it can, in a new order. */
-const newAsked = (p: BPassage, key: string): number[] => freshPick(key, p.questions.length, askCount(p));
+const newAsked = (p: BPassage, key: string): number[] => visitQuestions(p, (kind, n, count) => freshPick(kind === 'deep' ? `${key}:deep` : key, n, count));
 
 /** The meaning of a line in the interface language (Malay interface: the Malay itself, so no meaning row;
  *  an English passage has no English meaning, and a Malay one for the Malay interface). */
@@ -196,7 +196,7 @@ function label(l: ShownLine): HTMLElement {
 /** An answer to a question on a text, for the class record (it counts nowhere else). */
 function noteTextAnswer(q: ShownPassage['questions'][number], opts: ShownLine[], j: number): void {
   if (!classOn()) return;
-  classAnswer({ id: `text:${q.q.ms}`, ok: j === q.answer, text: q.q.ms, ...(q.q.en ? { meaning: { en: q.q.en, ...(q.q.ja ? { ja: q.q.ja } : {}) } } : {}), answer: opts[j].ms, right: opts[q.answer].ms });
+  classAnswer({ id: `text:${q.q.ms}`, ok: j === q.answer, text: q.lead ? `${t(q.lead)} ${q.q.ms}` : q.q.ms, ...(q.q.en ? { meaning: { en: q.q.en, ...(q.q.ja ? { ja: q.q.ja } : {}) } } : {}), answer: opts[j].ms, right: opts[q.answer].ms });
 }
 
 /** The questions under a text (Cerita uses them too). `onPick` runs after an answer, with the question's place in the list. */
@@ -216,7 +216,7 @@ export function questionsSection(shown: Pick<ShownPassage, 'questions'>, v: Pick
         return h(
           'li',
           { class: 'bacaan-q', 'data-kind': q.kind, 'data-answer': String(q.answer) },
-          h('p', null, q.kind === 'truefalse' ? h('span', { class: 'muted small' }, t('bacaan.tf_lead') + ' ') : null, label(q.q)),
+          h('p', null, q.kind === 'truefalse' ? h('span', { class: 'muted small' }, t('bacaan.tf_lead') + ' ') : q.lead ? h('span', { class: 'cerita-lead' }, t(q.lead) + ' ') : null, label(q.q)),
           h(
             'div',
             { class: 'row bacaan-options' },

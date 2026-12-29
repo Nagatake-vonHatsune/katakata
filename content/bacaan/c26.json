@@ -232,6 +232,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Who is this college for?",
+        "ja": "このカレッジはどんな人のためですか。"
+      },
+      "options": [
+        {
+          "ms": "Orang dewasa yang bekerja",
+          "en": "Adults who work",
+          "ja": "働いている大人"
+        },
+        {
+          "ms": "Murid sekolah rendah",
+          "en": "Primary school pupils",
+          "ja": "小学生"
+        },
+        {
+          "ms": "Guru yang bersara",
+          "en": "Retired teachers",
+          "ja": "退職した先生"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "Apakah yang perlu dibawa oleh pelajar sendiri?",
+        "en": "What must students bring themselves?",
+        "ja": "学生が自分で持ってくるものは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "Pensel",
+          "en": "A pencil",
+          "ja": "えんぴつ"
+        },
+        {
+          "ms": "Buku teks",
+          "en": "The textbook",
+          "ja": "教科書"
+        },
+        {
+          "ms": "Nota kelas",
+          "en": "The class notes",
+          "ja": "授業のノート"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "ms": "",
+        "en": "Why does the college keep classes small?",
+        "ja": "なぜクラスの人数を少なくしていますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "So that everyone can speak",
+          "ja": "みんなが話せるように"
+        },
+        {
+          "ms": "",
+          "en": "So that the fee can go up",
+          "ja": "授業料を上げられるように"
+        },
+        {
+          "ms": "",
+          "en": "Because the rooms are full of books",
+          "ja": "部屋が本でいっぱいだから"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

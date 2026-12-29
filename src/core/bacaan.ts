@@ -32,7 +32,13 @@ export interface BQuestion {
   slot?: string;
   options?: BText[];
   answer?: number;
+  /** A deeper question, and what it asks for; the older questions, which mostly ask for a detail, have none. */
+  skill?: ReadingSkill;
 }
+
+/** What a deeper question asks for: the main idea, which one is not so, a word in its place, who or what a word points to,
+ *  what comes first, what follows from the text, why something is so, or a detail the older questions leave out. */
+export type ReadingSkill = 'main' | 'not' | 'word' | 'refer' | 'order' | 'infer' | 'reason' | 'detail';
 
 export interface BPassage {
   chapter: number;
@@ -129,6 +135,8 @@ export interface ShownLine {
 
 export interface ShownQuestion {
   kind: BQuestion['kind'];
+  /** What is asked about `q`, when `q` is a line of the text and not a question of its own (a story read again; a key of i18n/). */
+  lead?: 'cerita.who_says' | 'cerita.what_next';
   /** The question or statement, filled. */
   q: ShownLine;
   /** The options (pick, choice) in the order shown; truefalse has none (true / false buttons). */
@@ -154,6 +162,20 @@ export const PICK_OPTIONS = 4;
 
 /** How many questions a visit asks. */
 export const askCount = (p: BPassage): number => Math.min(p.ask ?? p.questions.length, p.questions.length);
+
+/** How many deeper questions (`skill`) a visit asks, when the passage has that many. */
+export const DEEP_ASK = 2;
+
+/** The questions a new visit asks: `askCount` of them, DEEP_ASK of them deeper ones, each kind drawn by `pick` (the views pass
+ *  freshPick, which leaves out what the last visits asked), in a new order. */
+export function visitQuestions(p: BPassage, pick: (kind: 'deep' | 'plain', n: number, count: number) => number[], rng: Rng = Math.random): number[] {
+  const all = p.questions.map((_, i) => i);
+  const deep = all.filter((i) => p.questions[i].skill);
+  const plain = all.filter((i) => !p.questions[i].skill);
+  const nDeep = Math.min(DEEP_ASK, deep.length);
+  const nPlain = Math.min(askCount(p) - nDeep, plain.length);
+  return shuffled([...pick('plain', plain.length, nPlain).map((i) => plain[i]), ...pick('deep', deep.length, nDeep).map((i) => deep[i])], rng);
+}
 
 /** One visit's passage: the text and questions with every reference filled from a draw. `asked` names the questions to ask, in
  *  order (indexes into `questions`); without it, `askCount` of them are drawn in a random order. */
@@ -290,7 +312,7 @@ export interface CoursePassage {
   patterns: string[];
   pools: Record<string, CourseText[]>;
   lines: Array<CourseText & { who?: string }>;
-  questions: Array<{ kind: BQuestion['kind']; q: CourseText; slot?: string; options?: CourseText[]; answer?: number }>;
+  questions: Array<{ kind: BQuestion['kind']; q: CourseText; slot?: string; options?: CourseText[]; answer?: number; skill?: ReadingSkill }>;
   ask?: number;
   ja_review: 'pending' | 'done';
 }
@@ -307,7 +329,7 @@ export function readPassage(f: CoursePassage): BPassage {
     frames: f.patterns,
     pools: Object.fromEntries(Object.entries(f.pools).map(([k, v]) => [k, v.map((x) => one(x, true))])),
     lines: f.lines.map((l) => ({ ...one(l), ...(l.who ? { who: l.who } : {}) })),
-    questions: f.questions.map((q): BQuestion => ({ kind: q.kind, q: one(q.q), ...(q.slot ? { slot: q.slot } : {}), ...(q.options ? { options: q.options.map((o) => one(o)), answer: q.answer } : {}) })),
+    questions: f.questions.map((q): BQuestion => ({ kind: q.kind, q: one(q.q), ...(q.slot ? { slot: q.slot } : {}), ...(q.options ? { options: q.options.map((o) => one(o)), answer: q.answer } : {}), ...(q.skill ? { skill: q.skill } : {}) })),
     ...(f.ask ? { ask: f.ask } : {}),
     ja_review: f.ja_review,
   };

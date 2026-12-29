@@ -247,6 +247,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "What does Emi do last?",
+        "ja": "エミさんが最後にすることは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "She pays",
+          "ja": "お金を払う"
+        },
+        {
+          "ms": "",
+          "en": "She asks the price",
+          "ja": "値段を聞く"
+        },
+        {
+          "ms": "",
+          "en": "She asks for a discount",
+          "ja": "割引をたのむ"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Emi says «Mahal!». What does she want?",
+        "ja": "エミさんが「Mahal!」と言ったのは、どうしてほしいからですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "A lower price",
+          "ja": "値段を下げてほしい"
+        },
+        {
+          "ms": "",
+          "en": "More fruit",
+          "ja": "もっとたくさんほしい"
+        },
+        {
+          "ms": "",
+          "en": "A plastic bag",
+          "ja": "袋がほしい"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Is the woman selling or buying?",
+        "ja": "おばさんは売りますか、買いますか。"
+      },
+      "options": [
+        {
+          "ms": "Dia jual.",
+          "en": "She sells.",
+          "ja": "売ります。"
+        },
+        {
+          "ms": "Dia beli.",
+          "en": "She buys.",
+          "ja": "買います。"
+        },
+        {
+          "ms": "",
+          "en": "Neither",
+          "ja": "どちらでもない"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

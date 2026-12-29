@@ -318,6 +318,115 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why must nobody press the button?",
+          "ja": "どうしてボタンを押してはいけませんか。",
+          "ms": "Kenapa butang tidak boleh ditekan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{危|あぶ}ない‿からです。",
+          "meaning": {
+            "en": "Because it is dangerous.",
+            "ms": "Kerana bahaya."
+          }
+        },
+        {
+          "text": "{高|たか}い‿からです。",
+          "meaning": {
+            "en": "Because it is expensive.",
+            "ms": "Kerana mahal."
+          }
+        },
+        {
+          "text": "{新|あたら}しい‿からです。",
+          "meaning": {
+            "en": "Because it is new.",
+            "ms": "Kerana baharu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When in the day should rubbish go out?",
+          "ja": "ごみはいつ出しますか。",
+          "ms": "Bila sampah patut dikeluarkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{朝|あさ}‿です。",
+          "meaning": {
+            "en": "In the morning.",
+            "ms": "Pada waktu pagi."
+          }
+        },
+        {
+          "text": "{夜|よる}‿です。",
+          "meaning": {
+            "en": "At night.",
+            "ms": "Pada waktu malam."
+          }
+        },
+        {
+          "text": "{昼|ひる}‿です。",
+          "meaning": {
+            "en": "At noon.",
+            "ms": "Pada waktu tengah hari."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who wrote this notice?",
+          "ja": "これを書いたのはだれですか。",
+          "ms": "Siapa menulis notis ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{管理人|かんりにん}‿です。",
+          "meaning": {
+            "en": "The caretaker.",
+            "ms": "Penjaga bangunan."
+          }
+        },
+        {
+          "text": "{修理|しゅうり}‿の {人|ひと}‿です。",
+          "meaning": {
+            "en": "The repair person.",
+            "ms": "Orang yang membaiki."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A resident",
+            "ja": "住んでいる人",
+            "ms": "Seorang penghuni"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

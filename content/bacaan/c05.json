@@ -235,6 +235,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "Aini tidak minum apa?",
+        "en": "What does Aini NOT drink?",
+        "ja": "アイニさんが飲まないものは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "teh",
+          "en": "tea",
+          "ja": "お茶"
+        },
+        {
+          "ms": "air",
+          "en": "water",
+          "ja": "水"
+        },
+        {
+          "ms": "",
+          "en": "She drinks nothing",
+          "ja": "何も飲まない"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Why do both of them want a cold drink?",
+        "ja": "どうして二人とも冷たい飲み物がほしいのですか。"
+      },
+      "options": [
+        {
+          "ms": "Sebab hari ini panas",
+          "en": "Because it's hot today",
+          "ja": "今日は暑いから"
+        },
+        {
+          "ms": "Sebab mereka lapar",
+          "en": "Because they're hungry",
+          "ja": "おなかがすいているから"
+        },
+        {
+          "ms": "Sebab makanan itu murah",
+          "en": "Because the food is cheap",
+          "ja": "食べ物が安いから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "",
+        "en": "«Kurang manis» tells the stall to put in…",
+        "ja": "「Kurang manis」と言うと、店の人はどうしますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "less sugar",
+          "ja": "砂糖を少なめにする"
+        },
+        {
+          "ms": "",
+          "en": "more sugar",
+          "ja": "砂糖を多めにする"
+        },
+        {
+          "ms": "",
+          "en": "more ice",
+          "ja": "氷を多めにする"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

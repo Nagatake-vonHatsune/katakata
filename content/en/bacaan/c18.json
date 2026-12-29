@@ -323,6 +323,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“I used to live there” means the person …",
+          "ja": "\"I used to live there\" の意味は?",
+          "ms": "\"I used to live there\" bermaksud dia ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "lived there before, but not now",
+            "ja": "前は住んでいたが、今はちがう",
+            "ms": "pernah tinggal di situ, sekarang tidak"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "lives there now",
+            "ja": "今住んでいる",
+            "ms": "tinggal di situ sekarang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "wants to live there",
+            "ja": "住みたいと思っている",
+            "ms": "mahu tinggal di situ"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Was life in the first place busy or quiet?",
+          "ja": "最初の場所の生活はどうでしたか。",
+          "ms": "Bagaimana kehidupan di tempat asalnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "Quiet, with few people",
+          "meaning": {
+            "ja": "静かで、人が少なかった",
+            "ms": "Sunyi, tidak ramai orang"
+          }
+        },
+        {
+          "text": "Busy, with many shops",
+          "meaning": {
+            "ja": "にぎやかで、店が多かった",
+            "ms": "Sibuk, banyak kedai"
+          }
+        },
+        {
+          "text": "Dangerous at night",
+          "meaning": {
+            "ja": "夜は危なかった",
+            "ms": "Bahaya pada waktu malam"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does this person want to say to readers?",
+          "ja": "この人が読者に言いたいことは何ですか。",
+          "ms": "Apa mesej orang ini kepada pembaca?"
+        }
+      },
+      "options": [
+        {
+          "text": "It isn't too late to start.",
+          "meaning": {
+            "ja": "始めるのにおそすぎることはない",
+            "ms": "Belum terlambat untuk bermula."
+          }
+        },
+        {
+          "text": "Never leave your home town.",
+          "meaning": {
+            "ja": "ふるさとを出ないほうがいい",
+            "ms": "Jangan tinggalkan kampung."
+          }
+        },
+        {
+          "text": "The city is too noisy.",
+          "meaning": {
+            "ja": "都会はうるさすぎる",
+            "ms": "Bandar terlalu bising."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

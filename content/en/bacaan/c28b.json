@@ -351,6 +351,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the police report tell us?",
+          "ja": "警察の話から何がわかりますか。",
+          "ms": "Apa yang kita tahu daripada kata polis?"
+        }
+      },
+      "options": [
+        {
+          "text": "People outside keep a street safe.",
+          "meaning": {
+            "ja": "人がいる道は安全になる",
+            "ms": "Orang di luar menjadikan jalan selamat."
+          }
+        },
+        {
+          "text": "Burglars like gardens.",
+          "meaning": {
+            "ja": "どろぼうは庭が好きだ",
+            "ms": "Pencuri suka taman."
+          }
+        },
+        {
+          "text": "The police work in the garden.",
+          "meaning": {
+            "ja": "警察が庭で働いている",
+            "ms": "Polis bekerja di taman itu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Siti do before she bought a broom?",
+          "ja": "ほうきを買う前に、シティさんは何をしましたか。",
+          "ms": "Apa yang Siti buat sebelum membeli penyapu?"
+        }
+      },
+      "options": [
+        {
+          "text": "She filled in a form.",
+          "meaning": {
+            "ja": "用紙に記入した",
+            "ms": "Dia mengisi borang."
+          }
+        },
+        {
+          "text": "She invited the neighbours to tea.",
+          "meaning": {
+            "ja": "となりの人をお茶にさそった",
+            "ms": "Dia menjemput jiran minum teh."
+          }
+        },
+        {
+          "text": "She voted for a tree.",
+          "meaning": {
+            "ja": "木に投票した",
+            "ms": "Dia mengundi pokok."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What made the garden work?",
+          "ja": "庭がうまくいったのはなぜですか。",
+          "ms": "Apa yang menjayakan taman itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "One person started, and others joined",
+          "meaning": {
+            "ja": "一人が始めて、ほかの人が加わったから",
+            "ms": "Seorang bermula, yang lain menyertai"
+          }
+        },
+        {
+          "text": "The council paid for everything",
+          "meaning": {
+            "ja": "市が全部払ったから",
+            "ms": "Majlis membayar semuanya"
+          }
+        },
+        {
+          "text": "The mayor had the idea",
+          "meaning": {
+            "ja": "市長の考えだったから",
+            "ms": "Itu idea datuk bandar"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -595,6 +595,18 @@ Sam: «From the drills to have clearer notation that they are to pick», and «a
 
 - **Spaced review (22 Dec 2026, a pull request; Sam: «what students missed comes back days later»):** a concept fixed by `REVIEW_NEEDED` right answers no longer leaves `state.review`: `noteRight(s, id, now)` schedules spaced checks `SPACING_DAYS` [2, 6, 14] days apart (`step` 1 to 3, `due`, `need` 1, `at` for merges); a right answer on a fresh question once a check is due moves it on, the last one removes it; right answers before `due` do not count; a miss starts it over (`noteMiss` drops `step` and `due`). `dueConcepts(s, now)` lists only what is due (Home's button counts those), `upcomingConcepts` the rest; `#/semak` shows «Coming back later» with the days to each check (`daysUntil`), and Records shows its section while anything waits or is scheduled. `mergeReview` takes the later of `last` and `at`. Tests: `tests/unit/review.test.ts` (schedule, early answers, reset, merge), `tests/e2e/semak.cjs` (screenshots `docs/semak/`).
 
+## More kinds of question (29 Dec 2026, pull requests)
+
+- Drills (`src/core/silap.ts`; the Malay "Jangan Silap!" steps and every English and Japanese drill) ask in three more ways: `judge` (is this sentence right?),
+  `dictate` (hear it, build it from tiles) and `say` (which of three right sentences says this?). The first run of a step keeps the step's own order (`round`);
+  every later run draws one of `TURNS`, so two runs of a step do not feel the same. A dictation never offers a tile that sounds like a right one (`SOUND_SAME`),
+  and shows the meaning on a device with no voice.
+- Malay ⚡ patterns have four sentences each (`content/susun/stretch.json`); none of them has the pattern's decoy as a tile.
+- Reading texts: three deeper questions each (`skill`: main, not, word, refer, order, infer, reason, detail), after the older ones that mostly ask for a detail.
+  A visit asks two of them (`DEEP_ASK`, `visitQuestions`). They hold whatever the slots draw, and the wrong options come from the text or from a likely misreading.
+- `docs/variety.md` opens with a table by kind, and now counts the ⚡ patterns and the English and Japanese patterns, drills and stories too.
+- Five English answer keys were wrong and are corrected (chapters 16b, 17, 17b twice, 18b).
+
 ## Bigger pools (12 Dec 2026, a pull request)
 
 - Measured after fresh rounds (400 seeded runs, back-to-back repeat share): the parts still above 10 % had small pools. Each grew from words placed by its chapter, no ledger rows added.
@@ -647,6 +659,7 @@ Sam: «From the drills to have clearer notation that they are to pick», and «a
 The product spec's «Cerita Tanaka» (5.4), which Home had shown as «coming soon». Sam (24 Dec 2026): «learners can start from 0 and read the equivalent of N2 across the languages».
 
 - `#/cerita` lists the course's stories (📖 Stories on Home, shown when the course has any); `#/cerita/<id>` is a story, also opened from the chapter page. Read (each line has its 🔊; tapping a line shows its meaning) or listen (text hidden, the line being read stands out), then 3 questions or more. Finished stories are saved with the best score (`state.cerita`, an optional field; merged by the better score in `savefile.ts`). The review schedule doesn't change.
+- **A story read again** (29 Dec 2026) asks two more questions, built from its own lines and different each time: «Who says this?» (three speakers or more) and «Which line comes next?» (`againQuestions`). They are practice; the saved score counts the story's own questions only.
 - **To add a story:** one file, `content/cerita/<course>/cNN.json` (`cNNb.json` for a chapter's second), schema `content/schema/cerita.schema.json`. No code. A story uses only words its chapter or an earlier one teaches: `tools/cerita-check.mjs`, part of `content:check`, runs the stage checker (Malay, every finding blocks) or the course's words gate (English, Japanese; Japanese also needs a reading on every kanji and a ‿ at every tile cut, as `gate.cut` puts them). Reword the story; don't add a word for it.
 - Style: something happens and there is a small turn at the end; the cast is the course's own (Encik Tanaka, Puan Aini, Encik Rahman, Cik Mei Ling, Hafiz, Emi, Cikgu Siti; アミン, 木村, ラジ, メイ, さくら, 山田 in the Japanese ones, which follow Amin's first year and look back on it in chapter 18); chapters 1 to 9 have 10 to 16 lines, later ones more. From chapter 19 on: 27 to 36 lines and five questions (19 to 36), growing with the level; the ⚡ words of earlier Malay chapters may be used, as in those chapters' drills. Meanings in the two other languages; Japanese is a draft (`ja_review`).
 - `questionsSection` and `meaning` in `src/views/bacaan.ts` are shared with the readings. An answer no longer redraws the page there, so it stays where the learner is.

@@ -386,6 +386,121 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You left your own things on a bus. Will the insurance pay?",
+          "ja": "スマホをバスに置き忘れました。保険のお金はもらえますか。",
+          "ms": "Barang anda tertinggal dalam bas. Adakah insurans membayar?"
+        }
+      },
+      "options": [
+        {
+          "text": "{自分|じぶん}‿の {過失|かしつ}‿なので、もらえない。",
+          "meaning": {
+            "en": "No, it was your own mistake.",
+            "ms": "Tidak, itu kesilapan sendiri."
+          }
+        },
+        {
+          "text": "{警察|けいさつ}‿に {届|とど}ければ、{全部|ぜんぶ} もらえる。",
+          "meaning": {
+            "en": "Yes, all of it if you tell the police.",
+            "ms": "Ya, semuanya jika lapor polis."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, after thirty days.",
+            "ja": "30日待てばもらえる",
+            "ms": "Ya, selepas tiga puluh hari."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long after you get home can you claim?",
+          "ja": "けがや盗難のあと、いつまでに請求しますか。",
+          "ms": "Berapa lama selepas pulang anda boleh menuntut?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Within thirty days",
+            "ja": "30日以内",
+            "ms": "Dalam tiga puluh hari"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Within a day",
+            "ja": "24時間以内",
+            "ms": "Dalam sehari"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "At any time",
+            "ja": "いつでもいい",
+            "ms": "Bila-bila masa"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“年齢を 問わず” means …",
+          "ja": "「年齢を問わず」の意味は?",
+          "ms": "\"年齢を 問わず\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "at any age",
+            "ja": "何歳でも",
+            "ms": "tidak kira umur"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "if you are asked your age",
+            "ja": "年を聞かれたら",
+            "ms": "jika ditanya umur"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "only for the young",
+            "ja": "若い人だけ",
+            "ms": "untuk orang muda sahaja"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

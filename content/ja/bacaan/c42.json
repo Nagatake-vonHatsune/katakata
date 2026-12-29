@@ -357,6 +357,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do you do after you write the list?",
+          "ja": "紙に書いたあと、何をしますか。",
+          "ms": "Apa yang dibuat selepas menulis senarai?"
+        }
+      },
+      "options": [
+        {
+          "text": "できる こと‿を {一|ひと}つ する。",
+          "meaning": {
+            "en": "Do one thing that you can.",
+            "ms": "Buat satu perkara yang boleh."
+          }
+        },
+        {
+          "text": "{全部|ぜんぶ} {覚|おぼ}える。",
+          "meaning": {
+            "en": "Learn it all by heart.",
+            "ms": "Hafal semuanya."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿に {送|おく}る。",
+          "meaning": {
+            "en": "Send it to a friend.",
+            "ms": "Hantar kepada kawan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the writer link anxiety with caring about the future?",
+          "ja": "「不安がある人は、未来を大切に思っている人」なぜですか。",
+          "ms": "Kenapa kebimbangan dikaitkan dengan masa depan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{大切|たいせつ}‿な ことだから {不安|ふあん}‿に なる。",
+          "meaning": {
+            "en": "We worry about what matters.",
+            "ms": "Kita bimbang tentang perkara penting."
+          }
+        },
+        {
+          "text": "{未来|みらい}‿は {必|かなら}ず {悪|わる}く なる。",
+          "meaning": {
+            "en": "The future is always bad.",
+            "ms": "Masa depan sentiasa buruk."
+          }
+        },
+        {
+          "text": "{不安|ふあん}‿は {病気|びょうき}だから‿だ。",
+          "meaning": {
+            "en": "Anxiety is an illness.",
+            "ms": "Kebimbangan ialah penyakit."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“うなずかずには いられなかった” means the writer …",
+          "ja": "「うなずかずにはいられなかった」の意味は?",
+          "ms": "\"うなずかずには いられなかった\" bermaksud penulis ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "couldn't help nodding",
+            "ja": "自然にうなずいてしまった",
+            "ms": "tidak dapat menahan diri daripada mengangguk"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "didn't want to nod",
+            "ja": "うなずきたくなかった",
+            "ms": "tidak mahu mengangguk"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "forgot to nod",
+            "ja": "うなずくのを忘れた",
+            "ms": "terlupa mengangguk"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

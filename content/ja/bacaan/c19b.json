@@ -290,6 +290,114 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What was the first trouble after the move?",
+          "ja": "引っ越しのあと、最初にこまったことは?",
+          "ms": "Apa masalah pertama selepas berpindah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{夜|よる}、{寝|ね}られませんでした。",
+          "meaning": {
+            "en": "She couldn't sleep at night.",
+            "ms": "Dia tidak dapat tidur."
+          }
+        },
+        {
+          "text": "{荷物|にもつ}‿が ありませんでした。",
+          "meaning": {
+            "en": "Her things were missing.",
+            "ms": "Barangnya hilang."
+          }
+        },
+        {
+          "text": "{道|みち}‿が わかりませんでした。",
+          "meaning": {
+            "en": "She didn't know the way.",
+            "ms": "Dia tidak tahu jalan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Farah thank Mei?",
+          "ja": "ファラさんはなぜメイさんにお礼を言っていますか。",
+          "ms": "Kenapa Farah berterima kasih kepada Mei?"
+        }
+      },
+      "options": [
+        {
+          "text": "{引|ひ}っ{越|こ}し‿を {手伝|てつだ}って くれた‿からです。",
+          "meaning": {
+            "en": "Mei helped with the move.",
+            "ms": "Mei membantunya berpindah."
+          }
+        },
+        {
+          "text": "ケーキ‿を くれた‿からです。",
+          "meaning": {
+            "en": "Mei gave her a cake.",
+            "ms": "Mei memberinya kek."
+          }
+        },
+        {
+          "text": "{部屋|へや}‿を {選|えら}んで くれた‿からです。",
+          "meaning": {
+            "en": "Mei chose the flat.",
+            "ms": "Mei memilih rumah itu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which is NOT a good point of the flat?",
+          "ja": "新しい部屋の「いい点」ではないものは?",
+          "ms": "Yang mana bukan kebaikan rumah itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{広|ひろ}さ",
+          "meaning": {
+            "en": "The size",
+            "ms": "Keluasannya"
+          }
+        },
+        {
+          "text": "{川|かわ}‿の {景色|けしき}",
+          "meaning": {
+            "en": "The view of the river",
+            "ms": "Pemandangan sungai"
+          }
+        },
+        {
+          "text": "{台所|だいどころ}",
+          "meaning": {
+            "en": "The kitchen",
+            "ms": "Dapurnya"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

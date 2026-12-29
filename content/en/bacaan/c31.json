@@ -340,6 +340,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How do we know that the newcomers changed young people's plans?",
+          "ja": "新しい住民が若者の計画を変えたことは、どこからわかりますか。",
+          "ms": "Bagaimana kita tahu pendatang baharu mengubah rancangan orang muda?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "One had bought a ticket, but he stayed",
+            "ja": "切符を買っていた人が残ったから",
+            "ms": "Seorang sudah membeli tiket, tetapi dia tinggal"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "They all learned music",
+            "ja": "みんな音楽を習ったから",
+            "ms": "Mereka semua belajar muzik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "They wrote to the mayor",
+            "ja": "市長に手紙を書いたから",
+            "ms": "Mereka menulis kepada datuk bandar"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Regardless of age” means that age …",
+          "ja": "\"regardless of age\" の意味は?",
+          "ms": "\"Regardless of age\" bermaksud umur ..."
+        }
+      },
+      "options": [
+        {
+          "text": "doesn't matter",
+          "meaning": {
+            "ja": "関係ない",
+            "ms": "tidak penting"
+          }
+        },
+        {
+          "text": "matters most",
+          "meaning": {
+            "ja": "いちばん大切だ",
+            "ms": "paling penting"
+          }
+        },
+        {
+          "text": "is a secret",
+          "meaning": {
+            "ja": "秘密だ",
+            "ms": "adalah rahsia"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What closed first in the town?",
+          "ja": "町で最初になくなったものは何ですか。",
+          "ms": "Apa yang ditutup dulu di pekan itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "The bank",
+          "meaning": {
+            "ja": "銀行",
+            "ms": "Bank"
+          }
+        },
+        {
+          "text": "The cinema",
+          "meaning": {
+            "ja": "映画館",
+            "ms": "Pawagam"
+          }
+        },
+        {
+          "text": "The supermarket",
+          "meaning": {
+            "ja": "スーパー",
+            "ms": "Pasar raya"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

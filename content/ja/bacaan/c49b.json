@@ -403,6 +403,118 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which order is right?",
+          "ja": "正しい順番はどれですか。",
+          "ms": "Urutan mana yang betul?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Sky, Sea, then Sea again",
+            "ja": "空が1点、海が1点、海がもう1点",
+            "ms": "Langit, Laut, kemudian Laut lagi"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Sea twice, then Sky",
+            "ja": "海が2点、空が1点",
+            "ms": "Laut dua kali, kemudian Langit"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Sea, Sky, then Sea",
+            "ja": "海が1点、空が1点、海が1点",
+            "ms": "Laut, Langit, kemudian Laut"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did the fishmonger come to the match?",
+          "ja": "魚屋はなぜ店を閉めて来たのでしょうか。",
+          "ms": "Kenapa penjual ikan itu datang ke perlawanan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{約束|やくそく}‿を {守|まも}る ため",
+          "meaning": {
+            "en": "To keep a promise",
+            "ms": "Untuk menepati janji"
+          }
+        },
+        {
+          "text": "{魚|さかな}‿を {売|う}る ため",
+          "meaning": {
+            "en": "To sell fish",
+            "ms": "Untuk menjual ikan"
+          }
+        },
+        {
+          "text": "「{空|そら}」を {応援|おうえん}する ため",
+          "meaning": {
+            "en": "To support Sky",
+            "ms": "Untuk menyokong Langit"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does the report see the winners and the losers?",
+          "ja": "記事は勝者と敗者をどう見ていますか。",
+          "ms": "Bagaimana laporan itu melihat pemenang dan yang kalah?"
+        }
+      },
+      "options": [
+        {
+          "text": "どちら‿も {全力|ぜんりょく}‿を {出|だ}した。",
+          "meaning": {
+            "en": "Both gave everything.",
+            "ms": "Kedua-duanya berusaha habis-habisan."
+          }
+        },
+        {
+          "text": "{敗者|はいしゃ}‿は {走|はし}らなかった。",
+          "meaning": {
+            "en": "The losers didn't run.",
+            "ms": "Yang kalah tidak berlari."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The winners were only lucky.",
+            "ja": "勝者は運だけだった",
+            "ms": "Pemenang bernasib baik sahaja."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

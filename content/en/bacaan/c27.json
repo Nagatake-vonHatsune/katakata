@@ -311,6 +311,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Your password is stolen. What was the bigger mistake?",
+          "ja": "パスワードがぬすまれました。もっと大きなまちがいは?",
+          "ms": "Kata laluan anda dicuri. Kesilapan mana yang lebih besar?"
+        }
+      },
+      "options": [
+        {
+          "text": "Using it on every website",
+          "meaning": {
+            "ja": "全部のサイトで同じものを使ったこと",
+            "ms": "Menggunakannya di semua laman web"
+          }
+        },
+        {
+          "text": "Writing it on paper",
+          "meaning": {
+            "ja": "紙に書いたこと",
+            "ms": "Menulisnya di atas kertas"
+          }
+        },
+        {
+          "text": "Making it too long",
+          "meaning": {
+            "ja": "長くしすぎたこと",
+            "ms": "Menjadikannya terlalu panjang"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the page suggest tea?",
+          "ja": "なぜお茶をすすめていますか。",
+          "ms": "Kenapa halaman itu mencadangkan teh?"
+        }
+      },
+      "options": [
+        {
+          "text": "You have to wait anyway.",
+          "meaning": {
+            "ja": "どうせ待たなければならないから",
+            "ms": "Anda perlu menunggu juga."
+          }
+        },
+        {
+          "text": "Tea keeps the phone safe.",
+          "meaning": {
+            "ja": "お茶が電話を守るから",
+            "ms": "Teh menjaga telefon."
+          }
+        },
+        {
+          "text": "The shop sells tea.",
+          "meaning": {
+            "ja": "店がお茶を売っているから",
+            "ms": "Kedai itu menjual teh."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the page want you to do?",
+          "ja": "このページは何をしてほしいのですか。",
+          "ms": "Apa yang halaman ini mahu anda buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Protect your account early",
+          "meaning": {
+            "ja": "早めにアカウントを守る",
+            "ms": "Melindungi akaun lebih awal"
+          }
+        },
+        {
+          "text": "Buy a second phone",
+          "meaning": {
+            "ja": "二台目の電話を買う",
+            "ms": "Membeli telefon kedua"
+          }
+        },
+        {
+          "text": "Stop using the internet",
+          "meaning": {
+            "ja": "インターネットをやめる",
+            "ms": "Berhenti menggunakan internet"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

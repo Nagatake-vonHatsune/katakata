@@ -417,6 +417,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the reviewer think of the book overall?",
+          "ja": "書評を書いた人はこの本をどう思っていますか。",
+          "ms": "Apa pendapat keseluruhan pengulas tentang buku itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{弱|よわ}い {点|てん}‿も ある‿が、いい {本|ほん}‿だ。",
+          "meaning": {
+            "en": "Good, with some weak points",
+            "ms": "Bagus, dengan beberapa kelemahan"
+          }
+        },
+        {
+          "text": "{読|よ}む {価値|かち}‿が ない。",
+          "meaning": {
+            "en": "Not worth reading",
+            "ms": "Tidak berbaloi dibaca"
+          }
+        },
+        {
+          "text": "{弱|よわ}い {点|てん}‿は {一|ひと}つ‿も ない。",
+          "meaning": {
+            "en": "It has no weak point.",
+            "ms": "Tiada kelemahan langsung."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why isn't someone who waits really alone?",
+          "ja": "「待つ人は一人きりではない」のはなぜですか。",
+          "ms": "Kenapa orang yang menunggu tidak benar-benar bersendirian?"
+        }
+      },
+      "options": [
+        {
+          "text": "{相手|あいて}‿の こと‿を {考|かんが}えて いる‿から",
+          "meaning": {
+            "en": "They are thinking of the other person.",
+            "ms": "Mereka memikirkan orang itu."
+          }
+        },
+        {
+          "text": "{駅|えき}‿に {人|ひと}‿が {多|おお}い‿から",
+          "meaning": {
+            "en": "The station is full of people.",
+            "ms": "Stesen penuh dengan orang."
+          }
+        },
+        {
+          "text": "{家族|かぞく}‿と {住|す}んで いる‿から",
+          "meaning": {
+            "en": "They live with family.",
+            "ms": "Mereka tinggal dengan keluarga."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "In the story about the son, what shows the mother's feelings?",
+          "ja": "息子を待つ話で、母親の気持ちは何でわかりますか。",
+          "ms": "Dalam cerita anak lelaki itu, apa yang menunjukkan perasaan ibu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{二人|ふたり}‿の {食事|しょくじ}",
+          "meaning": {
+            "en": "The meal for two",
+            "ms": "Makanan untuk dua orang"
+          }
+        },
+        {
+          "text": "{長|なが}い {手紙|てがみ}",
+          "meaning": {
+            "en": "A long letter",
+            "ms": "Surat yang panjang"
+          }
+        },
+        {
+          "text": "{大|おお}きな {声|こえ}",
+          "meaning": {
+            "en": "A loud voice",
+            "ms": "Suara yang kuat"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

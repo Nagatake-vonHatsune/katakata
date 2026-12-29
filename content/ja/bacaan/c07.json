@@ -312,6 +312,118 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the friend do right after getting off?",
+          "ja": "降りて、最初に何をしますか。",
+          "ms": "Apa yang kawan itu buat sebaik turun?"
+        }
+      },
+      "options": [
+        {
+          "text": "{左|ひだり}‿に {曲|ま}がります。",
+          "meaning": {
+            "en": "Turns left.",
+            "ms": "Belok kiri."
+          }
+        },
+        {
+          "text": "まっすぐ {行|い}きます。",
+          "meaning": {
+            "en": "Goes straight.",
+            "ms": "Jalan terus."
+          }
+        },
+        {
+          "text": "{右|みぎ}‿に {曲|ま}がります。",
+          "meaning": {
+            "en": "Turns right.",
+            "ms": "Belok kanan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does the friend probably come?",
+          "ja": "友だちはいつごろ来ますか。",
+          "ms": "Bila kawan itu mungkin datang?"
+        }
+      },
+      "options": [
+        {
+          "text": "{晩|ばん}ごはん‿の {前|まえ}‿です。",
+          "meaning": {
+            "en": "Before dinner.",
+            "ms": "Sebelum makan malam."
+          }
+        },
+        {
+          "text": "{朝|あさ}ごはん‿の {前|まえ}‿です。",
+          "meaning": {
+            "en": "Before breakfast.",
+            "ms": "Sebelum sarapan."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Late at night",
+            "ja": "夜おそく",
+            "ms": "Lewat malam"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many ways are there up to the flat?",
+          "ja": "部屋までの行き方はいくつありますか。",
+          "ms": "Ada berapa cara untuk naik ke rumah?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Two",
+            "ja": "二つ",
+            "ms": "Dua."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "One",
+            "ja": "一つ",
+            "ms": "Satu."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Three",
+            "ja": "三つ",
+            "ms": "Tiga."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

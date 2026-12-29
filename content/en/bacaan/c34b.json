@@ -340,6 +340,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Nora want, and how fast?",
+          "ja": "ノラさんは何を、いつまでに求めていますか。",
+          "ms": "Apa yang Nora mahu, dan secepat mana?"
+        }
+      },
+      "options": [
+        {
+          "text": "All of it, in ten days",
+          "meaning": {
+            "ja": "全額を、十日以内に",
+            "ms": "Semuanya, dalam sepuluh hari"
+          }
+        },
+        {
+          "text": "Half of it, in three months",
+          "meaning": {
+            "ja": "半分を、三か月以内に",
+            "ms": "Separuh, dalam tiga bulan"
+          }
+        },
+        {
+          "text": "A new contract, today",
+          "meaning": {
+            "ja": "新しい契約を、今日",
+            "ms": "Kontrak baharu, hari ini"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does Nora answer the claim about the missing thing?",
+          "ja": "なくなった物について、ノラさんはどう答えましたか。",
+          "ms": "Bagaimana Nora menjawab tuntutan tentang barang itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "It was never there.",
+          "meaning": {
+            "ja": "初めからなかった",
+            "ms": "Ia memang tidak pernah ada."
+          }
+        },
+        {
+          "text": "She has already paid.",
+          "meaning": {
+            "ja": "もう払った",
+            "ms": "Dia sudah membayar."
+          }
+        },
+        {
+          "text": "Her sister broke it.",
+          "meaning": {
+            "ja": "妹がこわした",
+            "ms": "Adiknya merosakkannya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does she mention that his own representative wrote “all good”?",
+          "ja": "代理人が \"all good\" と書いたことに、なぜふれていますか。",
+          "ms": "Kenapa dia menyebut wakilnya menulis \"all good\"?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "It proves the flat was fine",
+            "ja": "部屋に問題がなかった証拠だから",
+            "ms": "Ia bukti rumah itu dalam keadaan baik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "It shows that he writes badly",
+            "ja": "字が下手だと示すため",
+            "ms": "Ia menunjukkan tulisannya buruk"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "It means that she can stay",
+            "ja": "住みつづけられるから",
+            "ms": "Ia bermaksud dia boleh terus tinggal"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -370,6 +370,123 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What happens last?",
+          "ja": "最後に何がありますか。",
+          "ms": "Apa yang berlaku akhir sekali?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "He gets the tickets",
+            "ja": "チケットを受け取る",
+            "ms": "Dia mendapat tiket"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He asks for the tickets",
+            "ja": "チケットをたのむ",
+            "ms": "Dia meminta tiket"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He says how old the child is",
+            "ja": "子どもの年を言う",
+            "ms": "Dia beritahu umur anak itu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does the worker ask about age?",
+          "ja": "係の人はなぜ年を聞きましたか。",
+          "ms": "Kenapa pekerja itu bertanya umur?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Children pay less",
+            "ja": "子どもは安くなるから",
+            "ms": "Kanak-kanak bayar kurang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The film is for adults",
+            "ja": "大人の映画だから",
+            "ms": "Filem itu untuk orang dewasa"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "It is the child's birthday",
+            "ja": "子どもの誕生日だから",
+            "ms": "Hari ini hari jadi anak itu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Here are your tickets.” You say it when you …",
+          "ja": "\"Here are your tickets.\" はどんなときに言いますか。",
+          "ms": "\"Here are your tickets.\" dikatakan apabila anda ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "give them to someone",
+            "ja": "相手にわたすとき",
+            "ms": "memberikannya kepada orang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "look for them",
+            "ja": "さがすとき",
+            "ms": "mencarinya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "ask for them",
+            "ja": "たのむとき",
+            "ms": "memintanya"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -236,6 +236,87 @@
         "ja": "ここから{dist}メートルくらいです。"
       },
       "slot": "dist"
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "What does Hiro do first?",
+        "ja": "ヒロさんは最初に何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Jalan terus",
+          "en": "Go straight on",
+          "ja": "まっすぐ行く"
+        },
+        {
+          "ms": "Belok",
+          "en": "Turn",
+          "ja": "曲がる"
+        },
+        {
+          "ms": "Naik teksi",
+          "en": "Take a taxi",
+          "ja": "タクシーに乗る"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Does Hiro have to take a taxi?",
+        "ja": "ヒロさんはタクシーに乗らなければなりませんか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "No, it's only one choice",
+          "ja": "いいえ、乗ってもいいというだけ"
+        },
+        {
+          "ms": "",
+          "en": "Yes, there's no other way",
+          "ja": "はい、ほかに方法がない"
+        },
+        {
+          "ms": "",
+          "en": "Yes, he is late",
+          "ja": "はい、遅れているから"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "",
+        "en": "«Tumpang tanya» is what you say…",
+        "ja": "「Tumpang tanya」はどんな時に言いますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "before asking a stranger something",
+          "ja": "知らない人に何か聞く前"
+        },
+        {
+          "ms": "",
+          "en": "after someone helps you",
+          "ja": "手伝ってもらった後"
+        },
+        {
+          "ms": "",
+          "en": "when you arrive",
+          "ja": "着いた時"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

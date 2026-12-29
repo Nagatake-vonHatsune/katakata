@@ -30,7 +30,13 @@ export const VARIETY_MIN = 6;
 /** Sentences a Susun Ayat frame needs (its example and its alternatives). */
 export const SUSUN_MIN = 5;
 /** Questions a Bacaan passage needs in its bank. */
-export const BACAAN_MIN = 6;
+export const BACAAN_MIN = 9;
+/** Sentences a ⚡ pattern needs. */
+export const STRETCH_MIN = 3;
+/** Items a step of the English and Japanese drills needs. */
+export const LATIHAN_MIN = 12;
+/** Questions a story needs. */
+export const CERITA_MIN = 3;
 /** Seeded rounds drawn per concept. */
 export const VARIETY_SAMPLES = 160;
 
@@ -88,6 +94,16 @@ function rows(): Row[] {
     const pack = JSON.parse(readFileSync(`content/ms/kelas/${f}`, 'utf8')) as { frames?: Frame[] };
     for (const fr of pack.frames ?? []) add('Susun Ayat', `susun:${fr.id}`, variants(fr).length, SUSUN_MIN);
   }
+  // The ⚡ stages' patterns, and the English and Japanese courses' patterns, drills and stories.
+  const packs = (dir: string) => readdirSync(dir).filter((x) => x.endsWith('.json')).sort().map((f) => ({ f: f.replace('.json', ''), d: JSON.parse(readFileSync(`${dir}/${f}`, 'utf8')) }));
+  for (const { d } of packs('content/ms/stretch')) for (const fr of (d.frames ?? []) as Frame[]) add('Susun Ayat ⚡', `susun:${fr.id}`, variants(fr).length, STRETCH_MIN);
+  for (const [lang, name] of [['en', 'English'], ['ja', 'Japanese']] as const) {
+    for (const [dir, label, min] of [['kelas', '', SUSUN_MIN], ['stretch', ' ⚡', STRETCH_MIN]] as const)
+      for (const { d } of packs(`content/${lang}/${dir}`)) for (const p of (d.patterns ?? []) as Array<{ id: string; sentences: unknown[] }>) add(`Sentences${label} (${name})`, `susun:${p.id}`, p.sentences.length, min);
+    for (const { f, d } of packs(`content/${lang}/latihan`)) for (const st of (d.steps ?? []) as Array<{ id: string; items: unknown[] }>) add(`Drills (${name})`, `${lang}:latihan:${f}:${st.id}`, st.items.length, LATIHAN_MIN);
+  }
+  for (const [lang, name] of [['ms', 'Malay'], ['en', 'English'], ['ja', 'Japanese']] as const)
+    for (const { d } of packs(`content/cerita/${lang}`)) add(`Stories (${name})`, `${lang}:cerita:${d.id}`, d.questions.length, CERITA_MIN);
   // Bacaan: each passage's question bank.
   for (const f of readdirSync('content/bacaan').filter((x) => x.endsWith('.json')).sort()) {
     const p = JSON.parse(readFileSync(`content/bacaan/${f}`, 'utf8')) as { chapter: number; part?: number; questions: unknown[] };
@@ -114,6 +130,17 @@ function doc(all: Row[]): string {
     `${SUSUN_MIN} sentences, Bacaan passages ${BACAAN_MIN} questions). Counts are distinct questions in ${VARIETY_SAMPLES} seeded rounds.`,
     '',
     `Concepts: ${all.length}. Below the floor: ${thin.length}${thin.length ? ' (' + thin.map((r) => r.concept).join(', ') + ')' : ''}.`,
+    '',
+    '## By kind',
+    '',
+    '| Trainer | Concepts | Questions | Fewest in one |',
+    '| --- | ---: | ---: | ---: |',
+    ...[...new Set(all.map((r) => r.trainer))].map((tr) => {
+      const of = all.filter((r) => r.trainer === tr);
+      return `| ${tr} | ${of.length} | ${of.reduce((n, r) => n + r.count, 0)} | ${Math.min(...of.map((r) => r.count))} |`;
+    }),
+    '',
+    '## By concept',
     '',
     '| Trainer | Concept | Questions | Floor |',
     '| --- | --- | ---: | ---: |',

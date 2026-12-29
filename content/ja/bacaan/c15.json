@@ -311,6 +311,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who is this notice for?",
+          "ja": "このお知らせはだれのためですか。",
+          "ms": "Notis ini untuk siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{物|もの}‿を なくした {人|ひと}‿です。",
+          "meaning": {
+            "en": "Someone who lost a thing.",
+            "ms": "Orang yang kehilangan barang."
+          }
+        },
+        {
+          "text": "{日本|にほん}{語|ご}‿の {先生|せんせい}‿です。",
+          "meaning": {
+            "en": "The Japanese teachers.",
+            "ms": "Cikgu bahasa Jepun."
+          }
+        },
+        {
+          "text": "{交番|こうばん}‿の {人|ひと}‿です。",
+          "meaning": {
+            "en": "The police box.",
+            "ms": "Polis."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What could help to prove whose it is?",
+          "ja": "本当の持ち主かどうか、何でわかりそうですか。",
+          "ms": "Apa yang boleh membuktikan pemiliknya?"
+        }
+      },
+      "options": [
+        {
+          "text": "{中|なか}‿の {字|じ}‿です。",
+          "meaning": {
+            "en": "The writing inside.",
+            "ms": "Tulisan di dalamnya."
+          }
+        },
+        {
+          "text": "{鈴木|すずき}さん‿の {眼鏡|めがね}‿です。",
+          "meaning": {
+            "en": "Suzuki-san's glasses.",
+            "ms": "Cermin mata Suzuki-san."
+          }
+        },
+        {
+          "text": "{受付|うけつけ}‿の {時計|とけい}‿です。",
+          "meaning": {
+            "en": "The clock at reception.",
+            "ms": "Jam di kaunter."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Was it taken to the police box at once?",
+          "ja": "見つけたあと、すぐ交番に届けましたか。",
+          "ms": "Adakah ia terus dihantar ke balai polis?"
+        }
+      },
+      "options": [
+        {
+          "text": "いいえ、{金曜日|きんようび}‿まで {待|ま}ちます。",
+          "meaning": {
+            "en": "No, they wait until Friday.",
+            "ms": "Tidak, mereka tunggu hingga Jumaat."
+          }
+        },
+        {
+          "text": "はい、{昨日|きのう} {届|とど}けました。",
+          "meaning": {
+            "en": "Yes, it was taken there yesterday.",
+            "ms": "Ya, sudah dihantar semalam."
+          }
+        },
+        {
+          "text": "いいえ、もう {捨|す}てました。",
+          "meaning": {
+            "en": "No, it was thrown away.",
+            "ms": "Tidak, ia sudah dibuang."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

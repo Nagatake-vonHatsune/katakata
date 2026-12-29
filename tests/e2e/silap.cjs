@@ -67,6 +67,9 @@ const readState = (page) =>
       }),
   );
 
+// «Practise again» in the interface languages: the main button of the end screen is the next exercise.
+const AGAIN = new RegExp(['en', 'ja', 'ms'].map((l) => JSON.parse(fs.readFileSync(path.join(__dirname, `../../i18n/${l}.json`), 'utf8'))['nm.again'].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'));
+
 const STEPS = {
   salam: ['a', 'b', 'c'],
   ganti: ['a', 'b', 'c', 'd'],
@@ -86,7 +89,7 @@ const OPEN_AT_2 = { salam: ['a', 'b', 'c'], ganti: ['a', 'b', 'c', 'd'], susunan
 async function answer(page, wrong = false) {
   const scr = page.locator('.silap-round');
   const dir = await scr.getAttribute('data-dir');
-  if (dir === 'build') {
+  if (dir === 'build' || dir === 'dictate') {
     const want = (await page.locator('.nm-builder').getAttribute('data-answer')).split(' ');
     if (wrong) {
       // The decoy tile (or the words in a wrong order) makes a wrong sentence.
@@ -196,7 +199,7 @@ async function answer(page, wrong = false) {
           shotDirs.add(dir);
           await shot(`06-q-${dir}`);
         }
-        const wrong = !wrongDone && dir !== 'build' && dir !== 'read';
+        const wrong = !wrongDone && (dir === 'gap' || dir === 'fix');
         await answer(page, wrong);
         seen.push(await page.locator('.nm-feedback .nm-reading-main b').innerText());
         if (wrong) {
@@ -225,6 +228,23 @@ async function answer(page, wrong = false) {
         }
         await page.waitForSelector('.summary');
         assert(again.every((s) => !seen.includes(s)), 'tidak A: a repeat run shares no sentence with the run before');
+        // Later runs bring other kinds of question in: is it right?, build what you hear, which sentence says this?
+        const kinds = new Set();
+        for (let run = 0; run < 25 && !['judge', 'dictate', 'say'].every((d) => kinds.has(d)); run++) {
+          await page.locator('.summary button', { hasText: AGAIN }).click();
+          for (let q = 0; q < 5; q++) {
+            await page.waitForSelector('.silap-round');
+            const dir = await page.locator('.silap-round').getAttribute('data-dir');
+            if (!kinds.has(dir) && ['judge', 'dictate', 'say'].includes(dir)) await shot(`06-q-${dir}`);
+            if (dir === 'dictate') assert((await page.locator('.silap-hear .btn-audio').count()) === 1 && (await page.locator('.silap-nosound').count()) === 1, 'a dictation has its Listen button, and the meaning one tap away');
+            await answer(page);
+            assert((await page.locator('.nm-feedback .feedback.ok').count()) === 1, `tidak A, a later run: ${dir} right`);
+            kinds.add(dir);
+            await page.locator('.nm-next').click();
+          }
+          await page.waitForSelector('.summary');
+        }
+        assert(['judge', 'dictate', 'say'].every((d) => kinds.has(d)), `later runs ask in other ways too (${[...kinds].join(', ')})`);
       }
     }
   }

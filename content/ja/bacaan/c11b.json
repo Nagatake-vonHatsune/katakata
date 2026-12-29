@@ -319,6 +319,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What kind of text is this?",
+          "ja": "これはどんな文章ですか。",
+          "ms": "Teks ini jenis apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "An explanation of office rules",
+            "ja": "会社のルールの説明",
+            "ms": "Penerangan peraturan pejabat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A letter to a friend",
+            "ja": "友だちへの手紙",
+            "ms": "Surat kepada kawan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "An advert for a shop",
+            "ja": "お店の広告",
+            "ms": "Iklan kedai"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do you do after lunch?",
+          "ja": "昼休みのあとで何をしますか。",
+          "ms": "Apa yang anda buat selepas rehat tengah hari?"
+        }
+      },
+      "options": [
+        {
+          "text": "{名前|なまえ}‿と {住所|じゅうしょ}‿を {書|か}きます。",
+          "meaning": {
+            "en": "Write your name and address.",
+            "ms": "Tulis nama dan alamat."
+          }
+        },
+        {
+          "text": "カード‿を もらいます。",
+          "meaning": {
+            "en": "Get a card.",
+            "ms": "Ambil kad."
+          }
+        },
+        {
+          "text": "{名刺|めいし}‿を {作|つく}ります。",
+          "meaning": {
+            "en": "Make business cards.",
+            "ms": "Buat kad nama."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Can you give a guest your business card on day one?",
+          "ja": "初日に、お客さんに名刺をわたせますか。",
+          "ms": "Bolehkah anda memberi kad nama pada hari pertama?"
+        }
+      },
+      "options": [
+        {
+          "text": "いいえ、まだ ありません。",
+          "meaning": {
+            "en": "No, there aren't any yet.",
+            "ms": "Tidak, belum ada."
+          }
+        },
+        {
+          "text": "はい、{受付|うけつけ}‿に あります。",
+          "meaning": {
+            "en": "Yes, they are at reception.",
+            "ms": "Ya, ada di kaunter."
+          }
+        },
+        {
+          "text": "はい、{会議室|かいぎしつ}‿に あります。",
+          "meaning": {
+            "en": "Yes, they are in the meeting room.",
+            "ms": "Ya, ada di bilik mesyuarat."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

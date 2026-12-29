@@ -306,6 +306,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What must you do before you put out a big item?",
+          "ja": "大きい物は、出す前に何をしますか。",
+          "ms": "Apa yang perlu dibuat sebelum membuang barang besar?"
+        }
+      },
+      "options": [
+        {
+          "text": "{役所|やくしょ}‿に {電話|でんわ}します。",
+          "meaning": {
+            "en": "Phone the city office.",
+            "ms": "Menelefon pejabat bandar."
+          }
+        },
+        {
+          "text": "{自治会|じちかい}‿に お{金|かね}‿を {払|はら}います。",
+          "meaning": {
+            "en": "Pay the association.",
+            "ms": "Membayar persatuan."
+          }
+        },
+        {
+          "text": "{夜|よる}‿に {出|だ}して おきます。",
+          "meaning": {
+            "en": "Put it out at night.",
+            "ms": "Letakkan di luar pada waktu malam."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which is NOT one of the complaints about rubbish?",
+          "ja": "ごみについて、増えている苦情ではないものは?",
+          "ms": "Yang mana bukan aduan tentang sampah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{値段|ねだん}‿が {高|たか}い こと",
+          "meaning": {
+            "en": "The cost",
+            "ms": "Harganya mahal"
+          }
+        },
+        {
+          "text": "{夜|よる}‿に {出|だ}す こと",
+          "meaning": {
+            "en": "Putting it out at night",
+            "ms": "Membuangnya pada waktu malam"
+          }
+        },
+        {
+          "text": "{鳥|とり}‿が {袋|ふくろ}‿を {破|やぶ}る こと",
+          "meaning": {
+            "en": "Birds tearing the bags",
+            "ms": "Burung mengoyakkan beg"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“休む わけには 行きません” means …",
+          "ja": "「休むわけには行きません」の意味は?",
+          "ms": "\"休む わけには 行きません\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "we really can't stay away",
+            "ja": "休んではいけない理由がある",
+            "ms": "kita memang tidak boleh ponteng"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "it is fine to stay away",
+            "ja": "休んでもいい",
+            "ms": "boleh tidak hadir"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "we want to stay away",
+            "ja": "休みたい",
+            "ms": "kita mahu berehat"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

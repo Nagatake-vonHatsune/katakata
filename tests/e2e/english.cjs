@@ -366,7 +366,7 @@ async function fits(page, what) {
           }
           await fits(page, `drill ${n}${st.id}, a ${dir} question`);
           const wrong = n === 1 && st.id === 'a' && i === 0;
-          if (dir === 'build') {
+          if (dir === 'build' || dir === 'dictate') {
             for (const w of (await page.locator('.nm-builder').getAttribute('data-answer')).split(' ')) {
               const tiles = await page.locator('.nm-bank .tile').allInnerTexts();
               const k = tiles.findIndex((x) => x.toLowerCase() === w);

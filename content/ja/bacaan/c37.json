@@ -393,6 +393,115 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When does the miso go in?",
+          "ja": "味噌はいつ入れますか。",
+          "ms": "Bila miso dimasukkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{火|ひ}‿を {止|と}めた {後|あと}",
+          "meaning": {
+            "en": "After the heat is off",
+            "ms": "Selepas api ditutup"
+          }
+        },
+        {
+          "text": "{野菜|やさい}‿を {炒|いた}める {前|まえ}",
+          "meaning": {
+            "en": "Before frying the vegetables",
+            "ms": "Sebelum menumis sayur"
+          }
+        },
+        {
+          "text": "{出汁|だし}‿と {同|おな}じ {時|じ}",
+          "meaning": {
+            "en": "Together with the stock",
+            "ms": "Bersama air rebusan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What should you NOT do?",
+          "ja": "してはいけないことは何ですか。",
+          "ms": "Apa yang tidak patut dibuat?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Burn the vegetables",
+            "ja": "野菜を焦がすこと",
+            "ms": "Menghanguskan sayur"
+          }
+        },
+        {
+          "text": "{大根|だいこん}‿を {厚|あつ}く {切|き}る こと",
+          "meaning": {
+            "en": "Cut the daikon thick",
+            "ms": "Memotong lobak tebal"
+          }
+        },
+        {
+          "text": "{冷|さ}めて‿から {冷凍|れいとう}する こと",
+          "meaning": {
+            "en": "Freeze it once it has cooled",
+            "ms": "Membekukannya selepas sejuk"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does it never taste quite the same?",
+          "ja": "同じ手順でも同じ味にならないのはなぜでしょうか。",
+          "ms": "Kenapa rasanya tidak pernah sama?"
+        }
+      },
+      "options": [
+        {
+          "text": "{祖母|そぼ}‿が いない‿から",
+          "meaning": {
+            "en": "The grandmother isn't there.",
+            "ms": "Nenek sudah tiada."
+          }
+        },
+        {
+          "text": "{材料|ざいりょう}‿が {違|ちが}う‿から",
+          "meaning": {
+            "en": "The ingredients are different.",
+            "ms": "Bahannya berbeza."
+          }
+        },
+        {
+          "text": "{鍋|なべ}‿が {小|ちい}さい‿から",
+          "meaning": {
+            "en": "The pot is small.",
+            "ms": "Periuknya kecil."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

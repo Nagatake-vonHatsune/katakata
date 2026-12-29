@@ -325,6 +325,123 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is Tan doing?",
+          "ja": "タンさんは何をしていますか。",
+          "ms": "Apa yang Tan buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Inviting Suzuki-san",
+            "ja": "鈴木さんをさそっている",
+            "ms": "Mengajak Suzuki-san"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Asking for help with work",
+            "ja": "仕事をたのんでいる",
+            "ms": "Minta tolong tentang kerja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Asking the way",
+            "ja": "道を聞いている",
+            "ms": "Bertanya jalan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is Suzuki-san's answer to the invitation?",
+          "ja": "鈴木さんの答えはどれですか。",
+          "ms": "Apa jawapan Suzuki-san?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes",
+            "ja": "行く",
+            "ms": "Setuju"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "No",
+            "ja": "行かない",
+            "ms": "Tidak mahu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Not sure yet",
+            "ja": "まだわからない",
+            "ms": "Belum pasti"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Do they meet right after the meeting?",
+          "ja": "会議のあと、二人はすぐ会いますか。",
+          "ms": "Adakah mereka berjumpa sebaik sahaja selepas mesyuarat?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, at another time",
+            "ja": "いいえ、別の時間に会う",
+            "ms": "Tidak, pada masa lain"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, at once",
+            "ja": "はい、すぐ会う",
+            "ms": "Ya, terus berjumpa"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, in the meeting room",
+            "ja": "はい、会議の部屋で会う",
+            "ms": "Ya, di bilik mesyuarat"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

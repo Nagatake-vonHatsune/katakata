@@ -309,6 +309,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the reporter do?",
+          "ja": "記者は何をしましたか。",
+          "ms": "Apa yang wartawan itu buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "{三|みっ}つ‿の {投稿|とうこう}‿を {調|しら}べた。",
+          "meaning": {
+            "en": "Checked three posts",
+            "ms": "Menyemak tiga hantaran"
+          }
+        },
+        {
+          "text": "{動物|どうぶつ}‿を {助|たす}けた。",
+          "meaning": {
+            "en": "Rescued animals",
+            "ms": "Menyelamatkan haiwan"
+          }
+        },
+        {
+          "text": "{地震|じしん}‿を {知|し}らせた。",
+          "meaning": {
+            "en": "Warned of an earthquake",
+            "ms": "Memberi amaran gempa"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Is a post true if it has a photo?",
+          "ja": "写真があれば本当ですか。この文章によると?",
+          "ms": "Adakah hantaran benar kalau ada gambar?"
+        }
+      },
+      "options": [
+        {
+          "text": "{違|ちが}う こと‿も あります。",
+          "meaning": {
+            "en": "Not always.",
+            "ms": "Tidak semestinya."
+          }
+        },
+        {
+          "text": "はい、いつも {本当|ほんとう}‿です。",
+          "meaning": {
+            "en": "Yes, always.",
+            "ms": "Ya, sentiasa."
+          }
+        },
+        {
+          "text": "{写真|しゃしん}‿は {全部|ぜんぶ} {嘘|うそ}‿です。",
+          "meaning": {
+            "en": "No, all photos lie.",
+            "ms": "Tidak, semua gambar palsu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You have checked and still aren't sure. What do you do?",
+          "ja": "わからないときは、最後にどうしますか。",
+          "ms": "Anda sudah semak tetapi masih tidak pasti. Apa yang dibuat?"
+        }
+      },
+      "options": [
+        {
+          "text": "{送|おく}りません。",
+          "meaning": {
+            "en": "Don't send it on.",
+            "ms": "Jangan hantar."
+          }
+        },
+        {
+          "text": "{友|とも}だち‿だけに {送|おく}ります。",
+          "meaning": {
+            "en": "Send it only to friends.",
+            "ms": "Hantar kepada kawan sahaja."
+          }
+        },
+        {
+          "text": "すぐ‿に {警察|けいさつ}‿へ {行|い}きます。",
+          "meaning": {
+            "en": "Go to the police at once.",
+            "ms": "Pergi ke balai polis segera."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

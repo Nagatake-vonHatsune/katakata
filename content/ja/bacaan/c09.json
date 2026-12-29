@@ -311,6 +311,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer want from the friend?",
+          "ja": "書いた人は友だちに何をしてほしいですか。",
+          "ms": "Apa yang penulis mahu daripada kawannya?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "To come along next year",
+            "ja": "来年いっしょに行くこと",
+            "ms": "Ikut bersama tahun depan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To pay back money",
+            "ja": "お金を返すこと",
+            "ms": "Membayar balik wang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To send photos",
+            "ja": "写真を送ること",
+            "ms": "Menghantar gambar"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“どうですか。” What is the question about?",
+          "ja": "「どうですか。」何について聞いていますか。",
+          "ms": "\"どうですか。\" Soalan itu tentang apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{来年|らいねん}‿の {旅行|りょこう}‿です。",
+          "meaning": {
+            "en": "Next year's trip.",
+            "ms": "Percutian tahun depan."
+          }
+        },
+        {
+          "text": "{先週|せんしゅう}‿の {天気|てんき}‿です。",
+          "meaning": {
+            "en": "Last week's weather.",
+            "ms": "Cuaca minggu lepas."
+          }
+        },
+        {
+          "text": "{明日|あした}‿の {仕事|しごと}‿です。",
+          "meaning": {
+            "en": "Tomorrow's work.",
+            "ms": "Kerja esok."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When will the writer give the gift?",
+          "ja": "お土産はいつあげますか。",
+          "ms": "Bila penulis memberi buah tangan itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{明日|あした}‿です。",
+          "meaning": {
+            "en": "Tomorrow.",
+            "ms": "Esok."
+          }
+        },
+        {
+          "text": "{来年|らいねん}‿です。",
+          "meaning": {
+            "en": "Next year.",
+            "ms": "Tahun depan."
+          }
+        },
+        {
+          "text": "{先週|せんしゅう}‿です。",
+          "meaning": {
+            "en": "Last week.",
+            "ms": "Minggu lepas."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

@@ -332,6 +332,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What has Kenji already tried?",
+          "ja": "ケンジさんがもうしてみたことは何ですか。",
+          "ms": "Apa yang Kenji sudah cuba?"
+        }
+      },
+      "options": [
+        {
+          "text": "He asked the management office.",
+          "meaning": {
+            "ja": "管理事務所に聞いた",
+            "ms": "Dia bertanya kepada pejabat pengurusan."
+          }
+        },
+        {
+          "text": "He repaired it himself.",
+          "meaning": {
+            "ja": "自分で直した",
+            "ms": "Dia membaikinya sendiri."
+          }
+        },
+        {
+          "text": "He moved to another flat.",
+          "meaning": {
+            "ja": "ほかの部屋に引っこした",
+            "ms": "Dia berpindah ke flat lain."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Kenji offer about the rent?",
+          "ja": "家賃について、ケンジさんは何を申し出ていますか。",
+          "ms": "Apa tawaran Kenji tentang sewa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "To pay half of the increase",
+            "ja": "値上げの半分を払う",
+            "ms": "Membayar separuh daripada kenaikan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To pay all of it later",
+            "ja": "あとで全部払う",
+            "ms": "Membayar semuanya nanti"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To pay nothing more",
+            "ja": "これ以上は払わない",
+            "ms": "Tidak membayar lebih"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does he say that they always pay on time?",
+          "ja": "いつも期日に払っていると書いたのはなぜですか。",
+          "ms": "Kenapa dia berkata mereka selalu bayar tepat masa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "To show that they are good tenants",
+            "ja": "いい借り手だと示すため",
+            "ms": "Untuk menunjukkan mereka penyewa yang baik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To say that the owner is always late",
+            "ja": "持ち主がおそいと言うため",
+            "ms": "Untuk mengatakan pemilik selalu lewat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "To ask for a longer contract",
+            "ja": "もっと長い契約をたのむため",
+            "ms": "Untuk minta kontrak lebih panjang"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

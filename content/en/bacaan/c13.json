@@ -330,6 +330,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Kenji write to his boss?",
+          "ja": "ケンジさんはなぜ上司に書きましたか。",
+          "ms": "Kenapa Kenji menulis kepada bosnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "To say he can't come to work",
+          "meaning": {
+            "ja": "会社に行けないと伝えるため",
+            "ms": "Untuk memberitahu dia tidak dapat datang kerja"
+          }
+        },
+        {
+          "text": "To ask for a new doctor",
+          "meaning": {
+            "ja": "ほかの医者をたのむため",
+            "ms": "Untuk minta doktor lain"
+          }
+        },
+        {
+          "text": "To send the finished report",
+          "meaning": {
+            "ja": "できたレポートを送るため",
+            "ms": "Untuk menghantar laporan yang siap"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did Kenji do before he wrote this?",
+          "ja": "これを書く前に、ケンジさんは何をしましたか。",
+          "ms": "Apa yang Kenji buat sebelum menulis ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "He went to the clinic.",
+          "meaning": {
+            "ja": "クリニックに行った",
+            "ms": "Dia pergi ke klinik."
+          }
+        },
+        {
+          "text": "He finished the report.",
+          "meaning": {
+            "ja": "レポートを終えた",
+            "ms": "Dia menyiapkan laporan."
+          }
+        },
+        {
+          "text": "He went to the office.",
+          "meaning": {
+            "ja": "会社に行った",
+            "ms": "Dia pergi ke pejabat."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What must Kenji NOT do?",
+          "ja": "ケンジさんがしてはいけないことは何ですか。",
+          "ms": "Apa yang Kenji tidak boleh buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "Drink coffee",
+          "meaning": {
+            "ja": "コーヒーを飲む",
+            "ms": "Minum kopi"
+          }
+        },
+        {
+          "text": "Rest at home",
+          "meaning": {
+            "ja": "家で休む",
+            "ms": "Berehat di rumah"
+          }
+        },
+        {
+          "text": "Take medicine",
+          "meaning": {
+            "ja": "薬を飲む",
+            "ms": "Makan ubat"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

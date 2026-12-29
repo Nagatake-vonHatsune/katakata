@@ -252,6 +252,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "Emi walks from the station. What does she pass before the condo?",
+        "ja": "駅から歩くエミさんは、コンドミニアムの前に何のそばを通りますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "The building on her left",
+          "ja": "左側にある建物"
+        },
+        {
+          "ms": "",
+          "en": "Another station",
+          "ja": "別の駅"
+        },
+        {
+          "ms": "",
+          "en": "A market",
+          "ja": "市場"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Which is the quickest way from the station?",
+        "ja": "駅からいちばん早い行き方はどれですか。"
+      },
+      "options": [
+        {
+          "ms": "naik teksi",
+          "en": "by taxi",
+          "ja": "タクシーで"
+        },
+        {
+          "ms": "jalan kaki",
+          "en": "on foot",
+          "ja": "歩いて"
+        },
+        {
+          "ms": "naik kereta api",
+          "en": "by train",
+          "ja": "電車で"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "Why does Farah send this?",
+        "ja": "ファラさんはなぜこれを送りましたか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "So Emi can find her home",
+          "ja": "エミさんが家に来られるように"
+        },
+        {
+          "ms": "",
+          "en": "To sell her condo",
+          "ja": "家を売るため"
+        },
+        {
+          "ms": "",
+          "en": "To complain about the lift",
+          "ja": "エレベーターの苦情を言うため"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

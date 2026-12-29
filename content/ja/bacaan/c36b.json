@@ -380,6 +380,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the reader find unfair in the editorial?",
+          "ja": "この読者は社説の書き方の何が問題だと思っていますか。",
+          "ms": "Apa yang tidak adil dalam rencana itu bagi pembaca ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{一年|いちねん}{目|め}‿の {結果|けっか}‿だけ {見|み}て いる こと",
+          "meaning": {
+            "en": "It only looks at the first year.",
+            "ms": "Ia melihat tahun pertama sahaja."
+          }
+        },
+        {
+          "text": "{子|こ}ども‿の {声|こえ}‿を {聞|き}いた こと",
+          "meaning": {
+            "en": "It listened to children.",
+            "ms": "Ia mendengar suara kanak-kanak."
+          }
+        },
+        {
+          "text": "{字|じ}‿が {小|ちい}さい こと",
+          "meaning": {
+            "en": "The print is small.",
+            "ms": "Tulisannya kecil."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "reason",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why start small?",
+          "ja": "小さく始めるほうがいいのはなぜですか。",
+          "ms": "Kenapa bermula secara kecil?"
+        }
+      },
+      "options": [
+        {
+          "text": "{失敗|しっぱい}して‿も、{元|もと}‿に {戻|もど}せる‿から",
+          "meaning": {
+            "en": "You can go back if it fails.",
+            "ms": "Boleh kembali jika gagal."
+          }
+        },
+        {
+          "text": "だれ‿も {気|き}づかない‿から",
+          "meaning": {
+            "en": "Nobody notices.",
+            "ms": "Tiada orang perasan."
+          }
+        },
+        {
+          "text": "{費|ひ}{用|よう}‿が {市|し}‿から {出|で}る‿から",
+          "meaning": {
+            "en": "The town pays.",
+            "ms": "Bandar yang membayar."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“わからない ことは ありません” means the writer …",
+          "ja": "「わからないことはありません」はどんな気持ちですか。",
+          "ms": "\"わからない ことは ありません\" bermaksud penulis ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "can understand it to some degree",
+            "ja": "少しは理解できる",
+            "ms": "boleh faham sedikit sebanyak"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "can't understand it at all",
+            "ja": "ぜんぜん理解できない",
+            "ms": "langsung tidak faham"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "doesn't want to understand it",
+            "ja": "理解したくない",
+            "ms": "tidak mahu faham"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

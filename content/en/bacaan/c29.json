@@ -357,6 +357,115 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which came first?",
+          "ja": "最初に起こったのはどれですか。",
+          "ms": "Yang mana berlaku dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "Rain in the evening",
+          "meaning": {
+            "ja": "夕方の雨",
+            "ms": "Hujan pada waktu petang"
+          }
+        },
+        {
+          "text": "Water in a shop",
+          "meaning": {
+            "ja": "店に入った水",
+            "ms": "Air masuk ke kedai"
+          }
+        },
+        {
+          "text": "A warning on the phone",
+          "meaning": {
+            "ja": "電話の警報",
+            "ms": "Amaran di telefon"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“My shoes were floating.” What does it tell us?",
+          "ja": "\"My shoes were floating.\" からわかることは?",
+          "ms": "\"My shoes were floating.\" Apa maksudnya?"
+        }
+      },
+      "options": [
+        {
+          "text": "Water was already in the house",
+          "meaning": {
+            "ja": "もう家に水が入っていた",
+            "ms": "Air sudah masuk ke dalam rumah"
+          }
+        },
+        {
+          "text": "She was in a boat",
+          "meaning": {
+            "ja": "ボートに乗っていた",
+            "ms": "Dia berada dalam bot"
+          }
+        },
+        {
+          "text": "She had lost her shoes at the market",
+          "meaning": {
+            "ja": "市場でくつをなくした",
+            "ms": "Kasutnya hilang di pasar"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“The message might have been sent to the wrong area.” The manager is …",
+          "ja": "\"might have been sent\" と言ったマネージャーは?",
+          "ms": "\"might have been sent\": pengurus itu ..."
+        }
+      },
+      "options": [
+        {
+          "text": "not sure",
+          "meaning": {
+            "ja": "確かではない",
+            "ms": "tidak pasti"
+          }
+        },
+        {
+          "text": "very sure",
+          "meaning": {
+            "ja": "とても確かだ",
+            "ms": "sangat pasti"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "telling a joke",
+            "ja": "冗談を言っている",
+            "ms": "bergurau"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

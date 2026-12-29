@@ -359,6 +359,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Yuki do first?",
+          "ja": "ユキさんは最初に何をしますか。",
+          "ms": "Apa yang Yuki buat dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Says hello",
+            "ja": "あいさつする",
+            "ms": "Dia bertegur sapa"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Asks for help",
+            "ja": "助けをたのむ",
+            "ms": "Dia minta tolong"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Says goodbye",
+            "ja": "別れのあいさつをする",
+            "ms": "Dia mengucapkan selamat tinggal"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "The other person says “Take care!” Why?",
+          "ja": "相手が \"Take care!\" と言ったのはなぜですか。",
+          "ms": "Kenapa orang itu berkata \"Take care!\"?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "It is a kind goodbye",
+            "ja": "親切な別れの言葉だから",
+            "ms": "Itu ucapan selamat tinggal yang baik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yuki is in danger",
+            "ja": "ユキさんが危ないから",
+            "ms": "Yuki dalam bahaya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yuki is late for work",
+            "ja": "ユキさんが仕事におくれたから",
+            "ms": "Yuki lewat ke tempat kerja"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“And you?” means …",
+          "ja": "\"And you?\" の意味は?",
+          "ms": "\"And you?\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "How are you?",
+          "meaning": {
+            "ja": "お元気ですか",
+            "ms": "Apa khabar?"
+          }
+        },
+        {
+          "text": "Good morning.",
+          "meaning": {
+            "ja": "おはようございます",
+            "ms": "Selamat pagi."
+          }
+        },
+        {
+          "text": "See you later.",
+          "meaning": {
+            "ja": "またあとで",
+            "ms": "Jumpa nanti."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

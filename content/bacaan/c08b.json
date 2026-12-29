@@ -263,6 +263,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What does Rina want her husband to do?",
+        "ja": "リナさんはご主人に何をしてほしいですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Go shopping",
+          "ja": "買い物に行く"
+        },
+        {
+          "ms": "",
+          "en": "Cook dinner",
+          "ja": "夕食を作る"
+        },
+        {
+          "ms": "",
+          "en": "Draw a picture",
+          "ja": "絵をかく"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "",
+        "en": "Which of these should he NOT buy?",
+        "ja": "買ってはいけないものはどれですか。"
+      },
+      "options": [
+        {
+          "ms": "bunga",
+          "en": "flowers",
+          "ja": "花"
+        },
+        {
+          "ms": "telur",
+          "en": "eggs",
+          "ja": "卵"
+        },
+        {
+          "ms": "ikan",
+          "en": "fish",
+          "ja": "魚"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "«Kalau ada roti, beli.» What if there is no bread?",
+        "ja": "「Kalau ada roti, beli.」パンがなかったら？"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "He buys nothing for that line",
+          "ja": "それは買わなくていい"
+        },
+        {
+          "ms": "",
+          "en": "He buys two packets",
+          "ja": "二つ買う"
+        },
+        {
+          "ms": "",
+          "en": "He goes to another town",
+          "ja": "別の町へ行く"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

@@ -273,6 +273,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What kind of text is this?",
+        "ja": "これはどんな文章ですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "A short review of a café",
+          "ja": "カフェの感想"
+        },
+        {
+          "ms": "",
+          "en": "A menu",
+          "ja": "メニュー"
+        },
+        {
+          "ms": "",
+          "en": "An invitation",
+          "ja": "招待状"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "What does Rina feel about the café?",
+        "ja": "リナさんはカフェをどう思っていますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "She likes it",
+          "ja": "気に入った"
+        },
+        {
+          "ms": "",
+          "en": "She is angry",
+          "ja": "怒っている"
+        },
+        {
+          "ms": "",
+          "en": "She is bored",
+          "ja": "つまらないと思っている"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "",
+        "en": "What did Rina's friend NOT do?",
+        "ja": "リナさんの友だちがしなかったことは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "makan",
+          "en": "eat",
+          "ja": "食べる"
+        },
+        {
+          "ms": "minum",
+          "en": "drink",
+          "ja": "飲む"
+        },
+        {
+          "ms": "",
+          "en": "go to the café",
+          "ja": "カフェに行く"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

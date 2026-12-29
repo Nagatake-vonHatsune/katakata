@@ -438,6 +438,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How was the company before the phone call?",
+          "ja": "女性の電話の前、会社はどうでしたか。",
+          "ms": "Bagaimana syarikat itu sebelum panggilan telefon?"
+        }
+      },
+      "options": [
+        {
+          "text": "{傘|かさ}‿が {売|う}れなかった。",
+          "meaning": {
+            "en": "The umbrellas didn't sell.",
+            "ms": "Payungnya tidak laku."
+          }
+        },
+        {
+          "text": "{注文|ちゅうもん}‿が {多|おお}すぎた。",
+          "meaning": {
+            "en": "There were too many orders.",
+            "ms": "Pesanan terlalu banyak."
+          }
+        },
+        {
+          "text": "{外国|がいこく}でも {人気|にんき}‿だった。",
+          "meaning": {
+            "en": "It was popular abroad.",
+            "ms": "Ia popular di luar negara."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does this company really sell?",
+          "ja": "この会社が本当に売っているものは何ですか。",
+          "ms": "Apa yang sebenarnya dijual oleh syarikat ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{長|なが}く {使|つか}える {傘|かさ}‿と、その {約束|やくそく}",
+          "meaning": {
+            "en": "Umbrellas that last, and a promise",
+            "ms": "Payung tahan lama dan satu janji"
+          }
+        },
+        {
+          "text": "どこ‿よりも {安|やす}い {傘|かさ}",
+          "meaning": {
+            "en": "The cheapest umbrellas",
+            "ms": "Payung paling murah"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {機械|きかい}",
+          "meaning": {
+            "en": "New machines",
+            "ms": "Mesin baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did the staff think it would never sell?",
+          "ja": "社員が「売れるわけがない」と言ったのはなぜですか。",
+          "ms": "Kenapa pekerja fikir ia tidak akan laku?"
+        }
+      },
+      "options": [
+        {
+          "text": "とても {高|たか}かった‿から",
+          "meaning": {
+            "en": "It cost so much.",
+            "ms": "Harganya terlalu tinggi."
+          }
+        },
+        {
+          "text": "{色|いろ}‿が {一|ひと}つ‿だけだったから",
+          "meaning": {
+            "en": "It had only one colour.",
+            "ms": "Ia ada satu warna sahaja."
+          }
+        },
+        {
+          "text": "{作|つく}る {人|ひと}‿が いなかった‿から",
+          "meaning": {
+            "en": "Nobody could make it.",
+            "ms": "Tiada orang yang boleh membuatnya."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

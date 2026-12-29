@@ -400,6 +400,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which order is right?",
+          "ja": "正しい順番はどれですか。",
+          "ms": "Urutan mana yang betul?"
+        }
+      },
+      "options": [
+        {
+          "text": "{塔|とう}‿が {倒|たお}れて、お{金|かね}‿を {集|あつ}めて、また {建|た}てた。",
+          "meaning": {
+            "en": "It fell, people saved, they built again.",
+            "ms": "Menara runtuh, orang mengumpul wang, dibina semula."
+          }
+        },
+        {
+          "text": "お{金|かね}‿を {集|あつ}めて、{塔|とう}‿が {倒|たお}れて、{港|みなと}‿が できた。",
+          "meaning": {
+            "en": "People saved, it fell, a port was made.",
+            "ms": "Orang mengumpul wang, menara runtuh, pelabuhan dibina."
+          }
+        },
+        {
+          "text": "{港|みなと}‿が できて、{塔|とう}‿を {売|う}って、{祭|まつ}り‿を やめた。",
+          "meaning": {
+            "en": "A port was made, the tower was sold, the festival ended.",
+            "ms": "Pelabuhan dibina, menara dijual, perayaan dihentikan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did the second tower take thirty years?",
+          "ja": "二つ目の塔に三十年かかったのはなぜですか。",
+          "ms": "Kenapa menara kedua mengambil masa tiga puluh tahun?"
+        }
+      },
+      "options": [
+        {
+          "text": "{町|まち}‿に お{金|かね}‿が なかった‿から",
+          "meaning": {
+            "en": "The town was poor.",
+            "ms": "Pekan itu miskin."
+          }
+        },
+        {
+          "text": "{木|き}‿が なかった‿から",
+          "meaning": {
+            "en": "There was no wood.",
+            "ms": "Tiada kayu."
+          }
+        },
+        {
+          "text": "{将軍|しょうぐん}‿が {反対|はんたい}した‿から",
+          "meaning": {
+            "en": "A shogun was against it.",
+            "ms": "Syogun menentangnya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which tower can you see today?",
+          "ja": "今ある塔は何番目の塔ですか。",
+          "ms": "Menara mana yang boleh dilihat hari ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{三|みっ}つ{目|め}",
+          "meaning": {
+            "en": "The third",
+            "ms": "Yang ketiga"
+          }
+        },
+        {
+          "text": "{二|ふた}つ{目|め}",
+          "meaning": {
+            "en": "The second",
+            "ms": "Yang kedua"
+          }
+        },
+        {
+          "text": "{最初|さいしょ}‿の {塔|とう}",
+          "meaning": {
+            "en": "The first",
+            "ms": "Yang pertama"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

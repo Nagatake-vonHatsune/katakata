@@ -292,6 +292,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "",
+        "en": "Which comes first in Emi's week?",
+        "ja": "エミさんの一週間で最初のできごとはどれですか。"
+      },
+      "options": [
+        {
+          "ms": "Bungkusan sampai",
+          "en": "A parcel arrives",
+          "ja": "小包がとどく"
+        },
+        {
+          "ms": "Dompet hilang",
+          "en": "A wallet is lost",
+          "ja": "さいふがなくなる"
+        },
+        {
+          "ms": "Emi sakit",
+          "en": "Emi is ill",
+          "ja": "エミさんが病気になる"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Does Emi get her wallet back?",
+        "ja": "エミさんのさいふはもどってきますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Yes, the café kept it for her",
+          "ja": "はい、カフェで預かっていた"
+        },
+        {
+          "ms": "",
+          "en": "No, somebody took it",
+          "ja": "いいえ、だれかが取った"
+        },
+        {
+          "ms": "",
+          "en": "No, it is still at the clinic",
+          "ja": "いいえ、まだクリニックにある"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What kind of week does Emi have?",
+        "ja": "エミさんはどんな一週間でしたか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Busy, with some small problems",
+          "ja": "いそがしくて、小さなこまったことがあった"
+        },
+        {
+          "ms": "",
+          "en": "Quiet, with nothing to do",
+          "ja": "しずかで、することがなかった"
+        },
+        {
+          "ms": "",
+          "en": "Happy, because she is on leave",
+          "ja": "休みで楽しかった"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

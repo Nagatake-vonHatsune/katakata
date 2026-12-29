@@ -409,6 +409,114 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How did the reason for running change?",
+          "ja": "けがの前とあとで、走る目的はどう変わりましたか。",
+          "ms": "Bagaimana tujuan berlari berubah?"
+        }
+      },
+      "options": [
+        {
+          "text": "{前|まえ}‿は {勝|か}つ ため、{今|いま}‿は {自分|じぶん}‿の ため",
+          "meaning": {
+            "en": "From winning to running for oneself",
+            "ms": "Daripada untuk menang kepada untuk diri sendiri"
+          }
+        },
+        {
+          "text": "{前|まえ}‿は {自分|じぶん}‿の ため、{今|いま}‿は {勝|か}つ ため",
+          "meaning": {
+            "en": "From running for oneself to winning",
+            "ms": "Daripada untuk diri sendiri kepada untuk menang"
+          }
+        },
+        {
+          "text": "{前|まえ}‿は お{金|かね}‿の ため、{今|いま}‿は {友人|ゆうじん}‿の ため",
+          "meaning": {
+            "en": "From money to friends",
+            "ms": "Daripada wang kepada kawan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why was the slow race worth more than the gold medal?",
+          "ja": "金メダルより誇らしかったのはなぜでしょうか。",
+          "ms": "Kenapa perlumbaan perlahan itu lebih membanggakan daripada pingat emas?"
+        }
+      },
+      "options": [
+        {
+          "text": "{諦|あきら}めないで {最後|さいご}‿まで {行|い}った‿から",
+          "meaning": {
+            "en": "Because of not giving up",
+            "ms": "Kerana tidak berputus asa"
+          }
+        },
+        {
+          "text": "いちばん {速|はや}かった‿から",
+          "meaning": {
+            "en": "Because it was the fastest",
+            "ms": "Kerana paling laju"
+          }
+        },
+        {
+          "text": "お{菓子|かし}‿を もらった‿から",
+          "meaning": {
+            "en": "Because of the sweets",
+            "ms": "Kerana mendapat gula-gula"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many runners were behind the writer at the end?",
+          "ja": "最後のレースで、後ろには何人いましたか。",
+          "ms": "Berapa pelari di belakang penulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "{一人|ひとり}",
+          "meaning": {
+            "en": "One",
+            "ms": "Seorang"
+          }
+        },
+        {
+          "text": "{三人|さんにん}",
+          "meaning": {
+            "en": "Three",
+            "ms": "Tiga orang"
+          }
+        },
+        {
+          "text": "だれ‿も いない",
+          "meaning": {
+            "en": "None",
+            "ms": "Tiada"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

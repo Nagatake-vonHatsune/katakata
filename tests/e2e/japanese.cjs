@@ -324,7 +324,7 @@ const said = (loc) =>
           }
           await clean(page, `drill ${n}${st.id}, a ${dir} question`);
           const wrong = n === 1 && st.id === 'a' && i === 0;
-          if (dir === 'build') {
+          if (dir === 'build' || dir === 'dictate') {
             const want = await page.locator('.nm-builder').getAttribute('data-answer');
             const bank = await page.$$eval('.nm-bank .tile', (x) => x.map((el) => { const c = el.cloneNode(true); c.querySelectorAll('rt').forEach((r) => r.remove()); return c.textContent; }));
             // The tiles, in the order that spells the answer (one is a decoy).

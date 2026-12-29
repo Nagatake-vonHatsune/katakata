@@ -1,11 +1,11 @@
 // Jangan Silap! (src/core/silap.ts): the Malay trouble-spot trainers. A hub with the five packs, a screen per pack (its steps),
 // a screen per step (its card: the pattern, an example, notes and the common slips, then Play and a link to more practice), a
-// five-item round (read, fill the gap, build, fix a slip; the pronoun steps start with the gap) and a summary.
+// five-item round (read, fill the gap, build, fix a slip; the pronoun steps start with the gap; later runs bring other kinds in, roundsOf in silap.ts) and a summary.
 // Route #/silap/ms[/<pack>[/<step>]]. Steps open by chapter (a teacher's device sees all). A miss goes to concept review; nothing else is recorded.
 import { classOnlyAnswer } from '../core/classlog';
 import { conceptOf, followUp, recordAnswer, reviewRound } from '../core/review';
 import { getLang, t } from '../core/i18n';
-import { freshRound } from '../core/fresh';
+import { freshRound, recentRuns } from '../core/fresh';
 import type { Course } from '../core/course';
 import { currentChapter } from '../core/progress';
 import {
@@ -38,7 +38,7 @@ export interface SilapTrainer {
   slip: (step: SilapStep, note: string, w: string) => string;
   /** The mistake log's name for an item, where the trainer takes part in concept review; and one answer (said: what was chosen or built). */
   itemOf?: (step: SilapStep, it: SilapItem) => string;
-  answered?: (step: SilapStep, it: SilapItem, ok: boolean, said: string) => void;
+  answered?: (step: SilapStep, it: SilapItem, ok: boolean, said: string | null) => void;
 }
 const SILAP: SilapTrainer = {
   lang: 'ms',
@@ -167,8 +167,10 @@ export function renderStep(root: HTMLElement, go: (r: string) => void, step: Sil
 }
 
 function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep, tr: SilapTrainer): void {
-  const make = () => silapRound(step);
   const key = `${tr.key}:${step.pack}:${step.id}`;
+  // The first run since the app was opened asks in the step's own order; later runs bring the other kinds of question in.
+  const again = recentRuns(key).length > 0;
+  const make = () => silapRound(step, Math.random, again);
   const idOf = (q: SilapQuestion) => itemId(q.item);
   // With concept review, a round steers away from the sentences that were missed.
   const qs = tr.itemOf ? reviewRound(key, make, idOf, (q) => tr.itemOf!(step, q.item)) : freshRound(key, make, idOf);
@@ -181,12 +183,14 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep, 
     const it = q.item;
     const feedback = h('div', { class: 'nm-feedback', 'aria-live': 'polite' });
     const finish = (ok: boolean, chosen?: SilapOption, built?: string) => {
-      tr.answered?.(step, it, ok, built ?? (q.dir === 'gap' ? fillGap(it, chosen!.w!) : chosen!.ms ?? meaningOf(chosen!.meaning!)));
+      // Judge: what was believed is the sentence with the slip. Turning down a right sentence leaves nothing to put right, so it is noted as not known.
+      tr.answered?.(step, it, ok, built ?? (q.dir === 'gap' ? fillGap(it, chosen!.w!) : q.dir === 'judge' ? chosen!.ok || ok ? q.shown!.ms! : null : chosen!.ms ?? meaningOf(chosen!.meaning!)));
       if (ok) right++;
       // A miss brings a different question on the same idea a few questions later (Jangan Silap! saves nothing; a course drill notes the miss above).
       else followUp(qs, i, make, { idOf: (x) => itemId(x.item), kindOf: (x) => x.dir, key });
       const notes: Array<{ w: string; note: string; shown: string }> = [];
       if (q.dir === 'fix') for (const o of q.options) if (o.note) notes.push({ w: o.w!, note: o.note, shown: o.ms! });
+      if (q.shown?.note) notes.push({ w: q.shown.w!, note: q.shown.note, shown: q.shown.ms! });
       if (q.dir === 'gap' && chosen?.note) notes.push({ w: chosen.w!, note: chosen.note, shown: fillGap(it, chosen.w!) });
       feedback.replaceChildren(
         h('div', { class: 'feedback ' + (ok ? 'ok' : 'neutral') }, ok ? t('nm.right') : t('nm.answer')),
@@ -208,13 +212,18 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep, 
         ctxLine(it),
         askLine(tr, it),
         // hear: the sentence is spoken and its text comes with the answer; a device with no voice shows the text instead.
-        q.dir === 'hear' && canSpeak()
+        // dictate: the same, and then the sentence is built; the meaning is one tap away, for a room with no sound.
+        q.dir === 'dictate' && canSpeak()
+          ? h('div', { class: 'stack' }, h('div', { class: 'nm-ms-prompt silap-hear' }, listen(it.ms)), h('details', { class: 'silap-nosound small' }, h('summary', null, t('silap.nosound')), meaningOf(it)))
+          : q.dir === 'judge'
+          ? h('div', null, h('div', { class: 'nm-ms-prompt silap-judge' }, h('b', { lang: tr.lang }, q.shown!.ms!)), meaningLine(it))
+          : q.dir === 'hear' && canSpeak()
           ? h('div', { class: 'nm-ms-prompt silap-hear' }, listen(it.ms))
           : q.dir === 'read' || q.dir === 'hear'
           ? h('div', { class: 'nm-ms-prompt' }, h('b', { lang: tr.lang }, it.ms), listen(it.ms))
           : h('p', { class: 'silap-meaning' }, h('b', null, meaningOf(it))),
         q.dir === 'gap' ? h('p', { class: 'nm-ms-prompt silap-gap', lang: tr.lang }, it.gap.pre, h('span', { class: 'silap-blank' }, '＿＿＿'), it.gap.post) : null,
-        q.dir === 'build' ? builder(q, finish, tr) : options(q, finish, tr),
+        q.tiles ? builder(q, finish, tr) : options(q, finish, tr),
         feedback,
       ),
     );
@@ -252,6 +261,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: SilapStep, 
 
 function optionLabel(q: SilapQuestion, o: SilapOption, tr: SilapTrainer): HTMLElement {
   if (q.dir === 'read' || q.dir === 'hear') return h('span', null, meaningOf(o.meaning!));
+  if (q.dir === 'judge') return h('span', null, t(o.ok ? 'silap.yes' : 'silap.no'));
   if (q.dir === 'gap') return o.w ? h('span', { lang: tr.lang }, q.item.gap.pre ? o.w : o.w[0].toUpperCase() + o.w.slice(1)) : h('span', { class: 'muted' }, t('silap.none'));
   return h('span', { lang: tr.lang }, o.ms!);
 }

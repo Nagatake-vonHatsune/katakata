@@ -312,6 +312,123 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which day does Hiro ask about first?",
+          "ja": "ヒロさんが最初に聞いた日はどうなりましたか。",
+          "ms": "Apa jadi dengan hari pertama yang Hiro tanya?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Farah isn't free that day",
+            "ja": "ファラさんはその日ひまではない",
+            "ms": "Farah tidak lapang hari itu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "They have dinner that day",
+            "ja": "その日に夕食を食べる",
+            "ms": "Mereka makan malam hari itu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Hiro forgets that day",
+            "ja": "ヒロさんがその日を忘れる",
+            "ms": "Hiro lupa hari itu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do they do in these messages?",
+          "ja": "二人はこのメッセージで何をしていますか。",
+          "ms": "Apa yang mereka buat dalam mesej ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Choose a day for dinner",
+            "ja": "夕食の日を決めている",
+            "ms": "Memilih hari untuk makan malam"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Talk about a film",
+            "ja": "映画の話をしている",
+            "ms": "Bercakap tentang filem"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Order food by phone",
+            "ja": "電話で注文している",
+            "ms": "Memesan makanan melalui telefon"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Hiro finishes work, and then …",
+          "ja": "ヒロさんは仕事が終わったら?",
+          "ms": "Hiro habis kerja, kemudian ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "he has time to go home",
+            "ja": "家に帰る時間がある",
+            "ms": "dia sempat balik ke rumah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "he goes to dinner at once",
+            "ja": "すぐ夕食に行く",
+            "ms": "dia terus pergi makan malam"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "he goes to a class",
+            "ja": "クラスに行く",
+            "ms": "dia pergi ke kelas"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

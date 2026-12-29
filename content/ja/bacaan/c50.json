@@ -409,6 +409,114 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is good in the plan for someone in a wheelchair?",
+          "ja": "車いすの人にとって、この計画のいい点は何ですか。",
+          "ms": "Apa kebaikan rancangan itu bagi pengguna kerusi roda?"
+        }
+      },
+      "options": [
+        {
+          "text": "{階段|かいだん}‿が ない {道|みち}",
+          "meaning": {
+            "en": "A way with no steps",
+            "ms": "Laluan tanpa tangga"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {駐車場|ちゅうしゃじょう}",
+          "meaning": {
+            "en": "A new car park",
+            "ms": "Tempat letak kereta baharu"
+          }
+        },
+        {
+          "text": "{夜|よる}‿の {工事|こうじ}",
+          "meaning": {
+            "en": "Work at night",
+            "ms": "Kerja pada waktu malam"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is NOT part of the plan?",
+          "ja": "この計画に入っていないことは何ですか。",
+          "ms": "Apa yang bukan sebahagian daripada rancangan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{桜|さくら}‿を {切|き}る こと",
+          "meaning": {
+            "en": "Cutting down the cherry tree",
+            "ms": "Menebang pokok sakura"
+          }
+        },
+        {
+          "text": "{公園|こうえん}‿を {作|つく}る こと",
+          "meaning": {
+            "en": "Making a park",
+            "ms": "Membina taman"
+          }
+        },
+        {
+          "text": "バス‿の {乗|の}り{場|ば}‿を {移|うつ}す こと",
+          "meaning": {
+            "en": "Moving the bus stops",
+            "ms": "Mengalihkan perhentian bas"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Where will the shops go?",
+          "ja": "駅前の店は、工事の間とそのあと、どこにありますか。",
+          "ms": "Ke mana kedai-kedai itu pergi?"
+        }
+      },
+      "options": [
+        {
+          "text": "{東|ひがし}{側|がわ}‿の {小|ちい}さな {建物|たてもの}、{次|つぎ}に {新|あたら}しい {建物|たてもの}",
+          "meaning": {
+            "en": "A small building first, then a new one",
+            "ms": "Bangunan kecil dulu, kemudian bangunan baharu"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {建物|たてもの}、{次|つぎ}に {東|ひがし}{側|がわ}‿の {小|ちい}さな {建物|たてもの}",
+          "meaning": {
+            "en": "A new building first, then a small one",
+            "ms": "Bangunan baharu dulu, kemudian bangunan kecil"
+          }
+        },
+        {
+          "text": "ずっと {今|いま}‿の {所|ところ}",
+          "meaning": {
+            "en": "They stay where they are.",
+            "ms": "Kekal di tempat sekarang."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

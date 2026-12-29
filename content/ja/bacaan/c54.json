@@ -374,6 +374,114 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Do those who defend anonymity think anything goes?",
+          "ja": "匿名を守りたい人は、何でも書いていいと考えていますか。",
+          "ms": "Adakah penyokong tanpa nama fikir semuanya boleh?"
+        }
+      },
+      "options": [
+        {
+          "text": "いいえ、{脅|おど}す こと‿は {許|ゆる}さない。",
+          "meaning": {
+            "en": "No, threats are not allowed.",
+            "ms": "Tidak, ugutan tidak dibenarkan."
+          }
+        },
+        {
+          "text": "はい、{何|なん}でも いい。",
+          "meaning": {
+            "en": "Yes, anything.",
+            "ms": "Ya, apa-apa sahaja."
+          }
+        },
+        {
+          "text": "いいえ、{書|か}く こと {自体|じたい}‿に {反対|はんたい}‿だ。",
+          "meaning": {
+            "en": "No, they are against writing at all.",
+            "ms": "Tidak, mereka menentang penulisan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“後者が 守りたいのも、…” Who does 後者 want to protect?",
+          "ja": "「後者」が守りたいのはだれですか。",
+          "ms": "\"後者が 守りたいのも、…\" Siapa yang mahu dilindungi oleh 後者?"
+        }
+      },
+      "options": [
+        {
+          "text": "{声|こえ}‿を {奪|うば}われる {人|ひと}",
+          "meaning": {
+            "en": "People who lose their voice",
+            "ms": "Orang yang hilang suara"
+          }
+        },
+        {
+          "text": "{権力|けんりょく}‿の ある {人|ひと}",
+          "meaning": {
+            "en": "People with power",
+            "ms": "Orang yang berkuasa"
+          }
+        },
+        {
+          "text": "{何|なに}‿も {書|か}かない {人|ひと}",
+          "meaning": {
+            "en": "People who write nothing",
+            "ms": "Orang yang tidak menulis"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer ask you to do before you post?",
+          "ja": "筆者は、送る前に何をするように言っていますか。",
+          "ms": "Apa yang penulis suruh buat sebelum menghantar?"
+        }
+      },
+      "options": [
+        {
+          "text": "もう{一度|いちど} {読|よ}む。",
+          "meaning": {
+            "en": "Read it once more",
+            "ms": "Membacanya sekali lagi"
+          }
+        },
+        {
+          "text": "{名前|なまえ}‿を {消|け}す。",
+          "meaning": {
+            "en": "Take your name off",
+            "ms": "Memadam nama"
+          }
+        },
+        {
+          "text": "{裁判所|さいばんしょ}‿に {聞|き}く。",
+          "meaning": {
+            "en": "Ask a court",
+            "ms": "Bertanya kepada mahkamah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

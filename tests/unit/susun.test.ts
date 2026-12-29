@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
 import { STAGE3_FROM } from '../../tools/affix-guard.mjs';
 import { Checker } from '../../tools/stage-rules.mjs';
-import { ALTERNATIVES, pickVariant, variants } from '../../src/core/susun';
+import { ALTERNATIVES, STRETCH_ALTERNATIVES, pickVariant, variants } from '../../src/core/susun';
 import { forgetRecent } from '../../src/core/fresh';
 import { tiles } from '../../src/games/susun-ayat';
 import type { Frame } from '../../src/core/types';
@@ -68,8 +68,31 @@ describe('Susun Ayat alternatives', () => {
     expect(new Set(picks).size).toBe(3);
   });
 
-  it('a ⚡ frame with decoys keeps its one sentence', () => {
-    const f = { ...frames.get('ms-c06-f01')!, decoys: ['paling'] };
-    expect(variants(f).map((v) => v.ms)).toEqual([f.example]);
+  it('every Malay ⚡ frame has three other sentences: words of its stage, no decoy among the tiles', () => {
+    const dir2 = 'content/ms/stretch';
+    const checker = new Checker();
+    const problems: string[] = [];
+    let n = 0;
+    for (const file of readdirSync(dir2).filter((x) => x.endsWith('.json'))) {
+      const pack = JSON.parse(readFileSync(`${dir2}/${file}`, 'utf8')) as { chapter: number; frames: Frame[] };
+      const segs: Array<{ unit: string; chapter: number; source: string; text: string; kind: string; extension: number }> = [];
+      for (const f of pack.frames) {
+        n++;
+        const alts = STRETCH_ALTERNATIVES[f.id] ?? [];
+        if (alts.length < 3) problems.push(`${f.id}: ${alts.length} other sentences`);
+        if (new Set([f.example, ...alts.map((a) => a.ms)]).size !== alts.length + 1) problems.push(`${f.id}: a sentence twice`);
+        expect(variants(f).map((v) => v.ms)).toEqual([f.example, ...alts.map((a) => a.ms)]);
+        for (const a of alts) {
+          if (!a.en?.trim() || !a.ja?.trim() || tiles(a.ms).length < 3) problems.push(`${f.id}: «${a.ms}» lacks a gloss or tiles`);
+          for (const d of f.decoys ?? []) if (tiles(a.ms).some((w) => w.toLowerCase().replace(/[.,?!:]/g, '') === d)) problems.push(`${f.id}: the decoy «${d}» is a tile of «${a.ms}»`);
+          for (const b of BANNED) if (b.test(a.ms)) problems.push(`${f.id}: banned word in «${a.ms}»`);
+          segs.push({ unit: `susun-${f.id}`, chapter: pack.chapter, source: f.id, text: a.ms, kind: 'model', extension: pack.chapter });
+        }
+      }
+      const r = checker.inspect(segs);
+      for (const v of [...Object.values(r.violations), ...Object.values(r.ledger_gaps)] as Array<{ term: string; evidence: Array<{ text: string }> }>) problems.push(`ch ${pack.chapter}: ${v.term} in «${v.evidence[0]?.text}»`);
+    }
+    expect(problems).toEqual([]);
+    expect(Object.keys(STRETCH_ALTERNATIVES).length).toBe(n);
   });
 });

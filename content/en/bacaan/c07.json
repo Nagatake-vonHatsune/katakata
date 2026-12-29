@@ -369,6 +369,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Hiro do right after he leaves the station?",
+          "ja": "駅を出てすぐ、ヒロさんは何をしますか。",
+          "ms": "Apa yang Hiro buat sebaik keluar dari stesen?"
+        }
+      },
+      "options": [
+        {
+          "text": "Go straight",
+          "meaning": {
+            "ja": "まっすぐ行く",
+            "ms": "Jalan terus"
+          }
+        },
+        {
+          "text": "Take the lift",
+          "meaning": {
+            "ja": "エレベーターに乗る",
+            "ms": "Naik lif"
+          }
+        },
+        {
+          "text": "Call Ms Devi",
+          "meaning": {
+            "ja": "デヴィさんに電話する",
+            "ms": "Telefon Cik Devi"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does this message help Hiro do?",
+          "ja": "このメッセージはヒロさんの何の役に立ちますか。",
+          "ms": "Mesej ini membantu Hiro untuk ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "find the office",
+            "ja": "会社を見つける",
+            "ms": "mencari pejabat itu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "buy a ticket",
+            "ja": "切符を買う",
+            "ms": "membeli tiket"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "clean the office",
+            "ja": "会社をそうじする",
+            "ms": "membersihkan pejabat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Hiro is in front of two doors, a white one and a blue one. What now?",
+          "ja": "白いドアと青いドアの前にいます。どうしますか。",
+          "ms": "Hiro di depan pintu putih dan pintu biru. Sekarang?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Open the blue one",
+            "ja": "青いドアを開ける",
+            "ms": "Buka yang biru"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Open the white one",
+            "ja": "白いドアを開ける",
+            "ms": "Buka yang putih"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Go back to the station",
+            "ja": "駅にもどる",
+            "ms": "Balik ke stesen"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

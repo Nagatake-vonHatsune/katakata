@@ -288,7 +288,7 @@
     },
     {
       "kind": "choice",
-      "answer": 2,
+      "answer": 1,
       "q": {
         "text": "",
         "meaning": {
@@ -323,6 +323,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What do they do last?",
+          "ja": "最後に何をしますか。",
+          "ms": "Apa yang mereka buat akhir sekali?"
+        }
+      },
+      "options": [
+        {
+          "text": "They eat out.",
+          "meaning": {
+            "ja": "外で食べる",
+            "ms": "Mereka makan di luar."
+          }
+        },
+        {
+          "text": "They meet at the station.",
+          "meaning": {
+            "ja": "駅で会う",
+            "ms": "Mereka berjumpa di stesen."
+          }
+        },
+        {
+          "text": "They buy the drinks.",
+          "meaning": {
+            "ja": "飲み物を買う",
+            "ms": "Mereka membeli minuman."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“It's my treat” means …",
+          "ja": "\"It's my treat\" の意味は?",
+          "ms": "\"It's my treat\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "I'll pay for you.",
+          "meaning": {
+            "ja": "私が払います",
+            "ms": "Saya belanja."
+          }
+        },
+        {
+          "text": "I'll cook for you.",
+          "meaning": {
+            "ja": "私が作ります",
+            "ms": "Saya masak."
+          }
+        },
+        {
+          "text": "You can pay later.",
+          "meaning": {
+            "ja": "あとで払ってください",
+            "ms": "Bayar kemudian."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When did they last meet?",
+          "ja": "二人が最後に会ったのはいつですか。",
+          "ms": "Bila kali terakhir mereka berjumpa?"
+        }
+      },
+      "options": [
+        {
+          "text": "A long time ago",
+          "meaning": {
+            "ja": "ずっと前",
+            "ms": "Sudah lama"
+          }
+        },
+        {
+          "text": "Last Friday",
+          "meaning": {
+            "ja": "先週の金曜日",
+            "ms": "Jumaat lepas"
+          }
+        },
+        {
+          "text": "This morning",
+          "meaning": {
+            "ja": "今朝",
+            "ms": "Pagi tadi"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

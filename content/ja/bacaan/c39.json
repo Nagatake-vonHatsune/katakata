@@ -365,6 +365,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“Not only food.” What else do they bring?",
+          "ja": "届けているのは食べ物だけではない。では、ほかに何ですか。",
+          "ms": "\"Bukan makanan sahaja.\" Apa lagi yang dihantar?"
+        }
+      },
+      "options": [
+        {
+          "text": "{人|ひと}との つながり",
+          "meaning": {
+            "en": "A link with people",
+            "ms": "Hubungan dengan orang"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {服|ふく}",
+          "meaning": {
+            "en": "New clothes",
+            "ms": "Baju baharu"
+          }
+        },
+        {
+          "text": "{市|し}‿の お{金|かね}",
+          "meaning": {
+            "en": "Money from the city",
+            "ms": "Wang bandar"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How does the city official see the group?",
+          "ja": "市の担当者は、この会をどう思っていますか。",
+          "ms": "Bagaimana pegawai bandar melihat kumpulan itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{必要|ひつよう}‿だと {思|おも}って いる。",
+          "meaning": {
+            "en": "As something the city needs",
+            "ms": "Sebagai sesuatu yang perlu"
+          }
+        },
+        {
+          "text": "いらない‿と {思|おも}って いる。",
+          "meaning": {
+            "en": "As something nobody needs",
+            "ms": "Sebagai sesuatu yang tidak perlu"
+          }
+        },
+        {
+          "text": "{知|し}らない。",
+          "meaning": {
+            "en": "The official doesn't know it.",
+            "ms": "Dia tidak mengenalinya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“善意抜きには … 続かない” means that without goodwill it …",
+          "ja": "「善意抜きには、福祉は続かない」の意味は?",
+          "ms": "\"善意抜きには … 続かない\" bermaksud tanpa niat baik ia ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "can't go on",
+            "ja": "続けられない",
+            "ms": "tidak dapat diteruskan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "gets better",
+            "ja": "もっとよくなる",
+            "ms": "menjadi lebih baik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "is a quick job",
+            "ja": "早く終わる仕事だ",
+            "ms": "ialah kerja yang cepat"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

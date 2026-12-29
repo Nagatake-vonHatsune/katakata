@@ -326,6 +326,123 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What has changed since the beginning?",
+          "ja": "最初と今で、何が変わりましたか。",
+          "ms": "Apa yang berubah sejak mula?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "The writer can do more.",
+            "ja": "できることがふえた",
+            "ms": "Penulis boleh buat lebih banyak."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The writer stopped studying.",
+            "ja": "勉強をやめた",
+            "ms": "Penulis berhenti belajar."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The teacher changed.",
+            "ja": "先生がかわった",
+            "ms": "Cikgunya bertukar."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What helped the writer to keep going?",
+          "ja": "この人が続けられたのはなぜでしょうか。",
+          "ms": "Apa yang membantu penulis untuk terus belajar?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "The teacher's words.",
+            "ja": "先生の言葉",
+            "ms": "Kata-kata cikgu."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Cheap lessons.",
+            "ja": "安い授業",
+            "ms": "Kelas yang murah."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A hard exam.",
+            "ja": "難しい試験",
+            "ms": "Peperiksaan yang susah."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“… ことに しました” tells us that the writer …",
+          "ja": "「〜ことにしました」は何を表しますか。",
+          "ms": "\"… ことに しました\" memberitahu kita bahawa penulis ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "decided it",
+            "ja": "自分で決めた",
+            "ms": "membuat keputusan sendiri"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "was told to do it",
+            "ja": "人に言われた",
+            "ms": "disuruh orang"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "has stopped it",
+            "ja": "もうやめた",
+            "ms": "sudah berhenti"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

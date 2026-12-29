@@ -312,6 +312,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Did the writer cook for the party?",
+          "ja": "書いた人は料理をしましたか。",
+          "ms": "Adakah penulis memasak untuk parti itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "はい、{作|つく}りました。",
+          "meaning": {
+            "en": "Yes.",
+            "ms": "Ya."
+          }
+        },
+        {
+          "text": "いいえ、{買|か}いました。",
+          "meaning": {
+            "en": "No, it was bought.",
+            "ms": "Tidak, dibeli."
+          }
+        },
+        {
+          "text": "いいえ、アイナさん‿が {作|つく}りました。",
+          "meaning": {
+            "en": "No, Aina made it.",
+            "ms": "Tidak, Aina yang membuatnya."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“… の はずです” shows that the writer …",
+          "ja": "「〜のはずです」は、書いた人が?",
+          "ms": "\"… の はずです\" menunjukkan penulis ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "has a good reason to think so",
+            "ja": "たぶん正しいと思っている",
+            "ms": "ada sebab untuk berfikir begitu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "saw it with their own eyes",
+            "ja": "自分で見た",
+            "ms": "melihatnya sendiri"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "thinks it is a lie",
+            "ja": "うそだと思っている",
+            "ms": "fikir ia bohong"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "When was the photo taken?",
+          "ja": "写真はいつのものですか。",
+          "ms": "Bila gambar itu diambil?"
+        }
+      },
+      "options": [
+        {
+          "text": "{先週|せんしゅう}‿です。",
+          "meaning": {
+            "en": "Last week.",
+            "ms": "Minggu lepas."
+          }
+        },
+        {
+          "text": "{昨日|きのう}‿です。",
+          "meaning": {
+            "en": "Yesterday.",
+            "ms": "Semalam."
+          }
+        },
+        {
+          "text": "{去年|きょねん}‿です。",
+          "meaning": {
+            "en": "Last year.",
+            "ms": "Tahun lepas."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

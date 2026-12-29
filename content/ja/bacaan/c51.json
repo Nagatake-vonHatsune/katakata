@@ -395,6 +395,120 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which month brings the fear of frost?",
+          "ja": "霜がいちばん怖いのはどの季節ですか。",
+          "ms": "Bulan mana yang membawa kebimbangan tentang fros?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "April",
+            "ja": "4月",
+            "ms": "April"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "July",
+            "ja": "7月",
+            "ms": "Julai"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "December",
+            "ja": "12月",
+            "ms": "Disember"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why do the farmers share their failures?",
+          "ja": "農家の人たちが失敗を話すのはなぜだと思いますか。",
+          "ms": "Kenapa petani berkongsi kegagalan mereka?"
+        }
+      },
+      "options": [
+        {
+          "text": "{来年|らいねん} もっと {良|よ}く する ため",
+          "meaning": {
+            "en": "To do better next year",
+            "ms": "Supaya lebih baik tahun depan"
+          }
+        },
+        {
+          "text": "{農業|のうぎょう}‿を やめる ため",
+          "meaning": {
+            "en": "To give up farming",
+            "ms": "Untuk berhenti bertani"
+          }
+        },
+        {
+          "text": "{人|ひと}‿を {笑|わら}う ため",
+          "meaning": {
+            "en": "To laugh at others",
+            "ms": "Untuk mentertawakan orang"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“準備は 早いに 越した ことは ない” means …",
+          "ja": "「早いに越したことはない」の意味は?",
+          "ms": "\"準備は 早いに 越した ことは ない\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "the earlier, the better",
+            "ja": "早いほうがいい",
+            "ms": "lebih awal lebih baik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "it mustn't be too early",
+            "ja": "早すぎてはいけない",
+            "ms": "tidak boleh terlalu awal"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "early makes no difference",
+            "ja": "早くなくてもいい",
+            "ms": "awal tidak penting"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

@@ -319,6 +319,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the mother do first?",
+          "ja": "お母さんは最初に何をしましたか。",
+          "ms": "Apa yang ibu itu buat dulu?"
+        }
+      },
+      "options": [
+        {
+          "text": "She counted the hours.",
+          "meaning": {
+            "ja": "時間を数えた",
+            "ms": "Dia mengira masa."
+          }
+        },
+        {
+          "text": "She put the phones away.",
+          "meaning": {
+            "ja": "電話をしまった",
+            "ms": "Dia menyimpan telefon."
+          }
+        },
+        {
+          "text": "She found an old game.",
+          "meaning": {
+            "ja": "古いゲームを見つけた",
+            "ms": "Dia menjumpai permainan lama."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why did they forget to eat?",
+          "ja": "なぜ食べるのを忘れましたか。",
+          "ms": "Kenapa mereka lupa makan?"
+        }
+      },
+      "options": [
+        {
+          "text": "They were having fun together.",
+          "meaning": {
+            "ja": "いっしょに楽しんでいたから",
+            "ms": "Mereka berseronok bersama."
+          }
+        },
+        {
+          "text": "There was no food at home.",
+          "meaning": {
+            "ja": "家に食べ物がなかったから",
+            "ms": "Tiada makanan di rumah."
+          }
+        },
+        {
+          "text": "They were looking for the dog.",
+          "meaning": {
+            "ja": "犬をさがしていたから",
+            "ms": "Mereka mencari anjing."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What did the family learn?",
+          "ja": "家族は何を学びましたか。",
+          "ms": "Apa yang keluarga itu belajar?"
+        }
+      },
+      "options": [
+        {
+          "text": "Less screen time brings them together",
+          "meaning": {
+            "ja": "画面の時間をへらすと家族が近くなる",
+            "ms": "Kurang masa skrin merapatkan mereka"
+          }
+        },
+        {
+          "text": "Screens are bad for work",
+          "meaning": {
+            "ja": "画面は仕事に悪い",
+            "ms": "Skrin tidak baik untuk kerja"
+          }
+        },
+        {
+          "text": "Old games cost less",
+          "meaning": {
+            "ja": "古いゲームは安い",
+            "ms": "Permainan lama lebih murah"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

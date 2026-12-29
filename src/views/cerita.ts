@@ -4,7 +4,7 @@
  * the best score. The review schedule doesn't change.
  */
 import type { ShownLine } from '../core/bacaan';
-import { nextStory, recordStory, shownText, storiesFor, storyFor, storyQuestions, storyRecord, storyWords, type Story } from '../core/cerita';
+import { againQuestions, nextStory, recordStory, shownText, storiesFor, storyFor, storyQuestions, storyRecord, storyWords, type Story } from '../core/cerita';
 import { content, gloss } from '../core/content';
 import { course } from '../core/course';
 import { getLang, t } from '../core/i18n';
@@ -74,7 +74,9 @@ type Mode = 'read' | 'listen';
 
 function renderStory(root: HTMLElement, go: Go, s: Story): void {
   const lines = s.parts.flatMap((p) => p.lines.map(shownText));
-  const quiz = { shown: { questions: storyQuestions(s, Math.random) }, picked: s.questions.map((): number | null => null) };
+  const own = storyQuestions(s, Math.random);
+  const asked = [...own, ...(storyRecord(state, s)?.plays ? againQuestions(s, Math.random) : [])];
+  const quiz = { shown: { questions: asked }, picked: asked.map((): number | null => null) };
   let mode: Mode = 'read';
   let recorded = false;
   const title = shownText(s.title);
@@ -130,10 +132,11 @@ function renderStory(root: HTMLElement, go: Go, s: Story): void {
     }));
     if (recorded || quiz.picked.some((x) => x === null)) return;
     recorded = true;
-    const right = quiz.shown.questions.filter((q, i) => quiz.picked[i] === q.answer).length;
+    // The two questions of a second visit are practice: the story's best score stays out of its own questions.
+    const right = own.filter((q, i) => quiz.picked[i] === q.answer).length;
     // Read together in class: the learner's own list of stories stays as it is.
     if (!lessonOpen()) update((st) => recordStory(st, s, right));
-    classResult({ right, total: quiz.shown.questions.length });
+    classResult({ right, total: own.length });
     drawEnd();
   };
 

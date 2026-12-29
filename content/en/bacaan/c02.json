@@ -376,6 +376,123 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is he doing in this talk?",
+          "ja": "この人は何をしていますか。",
+          "ms": "Apa yang dia buat dalam ucapan ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Telling the team who he is",
+            "ja": "自己紹介をしている",
+            "ms": "Dia memperkenalkan diri"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Asking the way",
+            "ja": "道を聞いている",
+            "ms": "Dia bertanya jalan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Ordering food",
+            "ja": "食べ物を注文している",
+            "ms": "Dia memesan makanan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "refer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“We live in …” Who is “we”?",
+          "ja": "\"We live in …\" の we はだれですか。",
+          "ms": "\"We live in …\" «We» siapa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "He and his wife",
+            "ja": "この人と妻",
+            "ms": "Dia dan isterinya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He and Ms Aini",
+            "ja": "この人とアイニさん",
+            "ms": "Dia dan Cik Aini"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The whole team",
+            "ja": "チームの全員",
+            "ms": "Seluruh pasukan"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does he say about Malaysian food?",
+          "ja": "マレーシア料理について何と言っていますか。",
+          "ms": "Apa katanya tentang makanan Malaysia?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "He likes it",
+            "ja": "好きだ",
+            "ms": "Dia suka"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He can't cook it",
+            "ja": "作れない",
+            "ms": "Dia tidak pandai memasaknya"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He has no time to eat",
+            "ja": "食べる時間がない",
+            "ms": "Dia tiada masa untuk makan"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

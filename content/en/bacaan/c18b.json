@@ -289,7 +289,7 @@
     },
     {
       "kind": "choice",
-      "answer": 2,
+      "answer": 0,
       "q": {
         "text": "",
         "meaning": {
@@ -324,6 +324,114 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What changed after the teacher's advice?",
+          "ja": "先生のアドバイスのあと、何が変わりましたか。",
+          "ms": "Apa yang berubah selepas nasihat cikgu?"
+        }
+      },
+      "options": [
+        {
+          "text": "She practises every day.",
+          "meaning": {
+            "ja": "毎日練習する",
+            "ms": "Dia berlatih setiap hari."
+          }
+        },
+        {
+          "text": "She takes more lessons.",
+          "meaning": {
+            "ja": "レッスンをふやした",
+            "ms": "Dia mengambil lebih banyak kelas."
+          }
+        },
+        {
+          "text": "She has a new teacher.",
+          "meaning": {
+            "ja": "先生が変わった",
+            "ms": "Dia mendapat cikgu baharu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Mei write about the visitor?",
+          "ja": "メイさんはなぜお客さんのことを書きましたか。",
+          "ms": "Kenapa Mei menulis tentang tetamu itu?"
+        }
+      },
+      "options": [
+        {
+          "text": "To show that she is better now",
+          "meaning": {
+            "ja": "上手になったと示すため",
+            "ms": "Untuk menunjukkan dia sudah maju"
+          }
+        },
+        {
+          "text": "To say that visitors are difficult",
+          "meaning": {
+            "ja": "お客さんはむずかしいと言うため",
+            "ms": "Untuk mengatakan tetamu susah dilayan"
+          }
+        },
+        {
+          "text": "To ask for a new job",
+          "meaning": {
+            "ja": "新しい仕事をたのむため",
+            "ms": "Untuk minta kerja baharu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Mei NOT do when she practises?",
+          "ja": "メイさんが練習でしないことは何ですか。",
+          "ms": "Apa yang Mei tidak buat semasa berlatih?"
+        }
+      },
+      "options": [
+        {
+          "text": "Write long letters",
+          "meaning": {
+            "ja": "長い手紙を書く",
+            "ms": "Menulis surat panjang"
+          }
+        },
+        {
+          "text": "Listen",
+          "meaning": {
+            "ja": "聞く",
+            "ms": "Mendengar"
+          }
+        },
+        {
+          "text": "Say something about her day",
+          "meaning": {
+            "ja": "その日のことを話す",
+            "ms": "Bercakap tentang harinya"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

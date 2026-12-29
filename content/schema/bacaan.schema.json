@@ -42,7 +42,8 @@
           "q": { "$ref": "#/definitions/text" },
           "slot": { "type": "string", "pattern": "^\\w+(\\.\\d+)?$" },
           "options": { "type": "array", "items": { "$ref": "#/definitions/text" } },
-          "answer": { "type": "integer", "minimum": 0 }
+          "answer": { "type": "integer", "minimum": 0 },
+          "skill": { "enum": ["main", "not", "word", "refer", "order", "infer", "reason", "detail"], "description": "What a deeper question asks for (main idea, which is not so, a word in its place, who or what a word points to, what comes first, what follows from the text, why, a detail). A visit asks two of these." }
         }
       }
     },

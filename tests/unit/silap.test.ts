@@ -9,7 +9,7 @@ import ja from '../../i18n/ja.json';
 import { indonesianForms } from '../../src/core/nombor';
 import { forgetRecent, freshRound } from '../../src/core/fresh';
 import {
-  SILAP_JA_REVIEW, SILAP_PACKS, SILAP_STEPS, SPELLING_SLIPS, buildMatches, exampleItem, fillGap, itemId, normal, packSteps, silapPool, silapQuestion, silapRound, silapStrings,
+  SILAP_JA_REVIEW, SILAP_PACKS, SILAP_STEPS, SPELLING_SLIPS, buildMatches, exampleItem, fillGap, itemId, normal, packSteps, silapPool, silapQuestion, silapRound, silapStrings, roundsOf, canDictate, tilesOf,
   type Rng, type SilapStep,
 } from '../../src/core/silap';
 
@@ -130,9 +130,48 @@ describe('questions and rounds', () => {
     const rng = seeded(11);
     for (const step of SILAP_STEPS)
       for (let k = 0; k < 20; k++) {
-        const r = silapRound(step, rng);
+        const r = silapRound(step, rng, false);
         expect(r.map((q) => q.dir)).toEqual(step.round);
         expect(new Set(r.map((q) => q.item.ms)).size).toBe(5);
+      }
+  });
+  it('later runs ask in other ways: say, judge and dictate take turns with the step\'s own kinds', () => {
+    const rng = seeded(5);
+    for (const step of SILAP_STEPS) {
+      const seen = new Set<string>();
+      for (let k = 0; k < 60; k++) {
+        const r = silapRound(step, rng);
+        expect(r.length).toBe(5);
+        expect(new Set(r.map((q) => q.item.ms)).size, name(step)).toBe(5);
+        expect(roundsOf(step).some((x) => x.every((d, i) => d === r[i].dir || (d === 'dictate' && r[i].dir === 'build'))), name(step)).toBe(true);
+        r.forEach((q) => seen.add(q.dir));
+      }
+      expect(roundsOf(step).length, name(step)).toBeGreaterThanOrEqual(3);
+      expect(seen.has('judge'), name(step)).toBe(true);
+      // A step that never asks for a meaning has sentences that share one, so it is never asked «which sentence says this?».
+      if (!step.round.includes('read') && !step.round.includes('hear')) expect(seen.has('say') || seen.has('hear'), name(step)).toBe(false);
+    }
+  });
+  it('say, judge and dictate have one right answer each', () => {
+    const rng = seeded(9);
+    for (const step of SILAP_STEPS)
+      for (let k = 0; k < 30; k++) {
+        if (step.round.includes('read')) {
+          const say = silapQuestion(step, 'say', rng);
+          expect(say.options.length, name(step)).toBe(3);
+          expect(say.options[say.answer].ms).toBe(say.item.ms);
+          expect(say.options.filter((o) => [say.item.ms, ...(say.item.alts ?? [])].map(normal).includes(normal(o.ms!))).length, say.item.ms).toBe(1);
+        }
+        const judge = silapQuestion(step, 'judge', rng);
+        expect(judge.options[judge.answer].ok).toBe(!judge.shown!.note);
+        expect([judge.item.ms, ...(judge.item.alts ?? [])].map(normal).includes(normal(judge.shown!.ms!))).toBe(!judge.shown!.note);
+        const it = silapPool(step).find(canDictate);
+        if (it) {
+          const d = silapQuestion(step, 'dictate', rng, it);
+          expect(d.accept).toEqual([normal(it.ms)]);
+          expect(buildMatches(d, tilesOf(it.ms)), it.ms).toBe(true);
+          expect(d.tiles!.length, it.ms).toBeLessThanOrEqual(tilesOf(it.ms).length + 1);
+        }
       }
   });
   it('a repeat run of a step shares no sentence with the run before it', () => {
@@ -153,7 +192,7 @@ describe('questions and rounds', () => {
 describe('interface strings', () => {
   const E = en as Record<string, string>;
   const J = ja as Record<string, string>;
-  const keys = new Set<string>(['mode.silap', 'silap.title', 'silap.lead', 'silap.drill_button', 'silap.none', 'silap.also', 'silap.more', 'silap.back', 'silap.q.read', 'silap.q.gap', 'silap.q.build', 'silap.q.fix']);
+  const keys = new Set<string>(['mode.silap', 'silap.title', 'silap.lead', 'silap.drill_button', 'silap.none', 'silap.also', 'silap.more', 'silap.back', 'silap.q.read', 'silap.q.gap', 'silap.q.build', 'silap.q.fix', 'silap.q.say', 'silap.q.judge', 'silap.q.dictate', 'silap.yes', 'silap.no', 'silap.nosound']);
   for (const p of SILAP_PACKS) keys.add(`silap.pack.${p}`);
   for (const s of SILAP_STEPS) {
     keys.add(`silap.${s.pack}.${s.id}`);

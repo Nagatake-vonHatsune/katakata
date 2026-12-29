@@ -324,6 +324,117 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the leaflet most want you to do?",
+          "ja": "この紙が読む人にいちばんしてほしいことは?",
+          "ms": "Apa yang paling risalah ini mahu anda buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "{切|き}って、{自分|じぶん}‿で {確|たし}かめる こと",
+          "meaning": {
+            "en": "Hang up and check for yourself",
+            "ms": "Letak telefon dan semak sendiri"
+          }
+        },
+        {
+          "text": "すぐ‿に お{金|かね}‿を {送|おく}る こと",
+          "meaning": {
+            "en": "Send the money at once",
+            "ms": "Hantar wang dengan segera"
+          }
+        },
+        {
+          "text": "{電話|でんわ}‿を {使|つか}わない こと",
+          "meaning": {
+            "en": "Stop using the phone",
+            "ms": "Berhenti menggunakan telefon"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“高齢の 人だけの わけでは ありません” means it is …",
+          "ja": "「だれでもだまされるわけではありません」の「わけではない」は?",
+          "ms": "\"高齢の 人だけの わけでは ありません\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "not only older people",
+            "ja": "ほかの人もいる",
+            "ms": "bukan orang tua sahaja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "only older people",
+            "ja": "高齢の人だけ",
+            "ms": "orang tua sahaja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "never older people",
+            "ja": "高齢の人はいない",
+            "ms": "bukan orang tua"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why ring a number you already know?",
+          "ja": "「前から知っている番号」にかけるのはなぜですか。",
+          "ms": "Kenapa telefon nombor yang anda sudah tahu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{電話|でんわ}‿の {人|ひと}‿の {番号|ばんごう}‿は {本当|ほんとう}‿では ない‿かもしれません。",
+          "meaning": {
+            "en": "The caller's number may be false.",
+            "ms": "Nombor pemanggil mungkin palsu."
+          }
+        },
+        {
+          "text": "{早|はや}く {切|き}る こと‿が できます。",
+          "meaning": {
+            "en": "You can hang up sooner.",
+            "ms": "Anda boleh letak telefon lebih cepat."
+          }
+        },
+        {
+          "text": "{早|はや}く {話|はな}せます。",
+          "meaning": {
+            "en": "You get an answer faster.",
+            "ms": "Lebih cepat bercakap."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

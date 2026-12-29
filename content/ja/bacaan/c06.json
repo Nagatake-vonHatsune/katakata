@@ -338,6 +338,121 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which town came first in the writer's life?",
+          "ja": "前に住んでいたのはどちらですか。",
+          "ms": "Bandar mana yang dulu dalam hidup penulis?"
+        }
+      },
+      "options": [
+        {
+          "text": "{小|ちい}さい {町|まち}‿です。",
+          "meaning": {
+            "en": "The small town.",
+            "ms": "Bandar yang kecil."
+          }
+        },
+        {
+          "text": "{大|おお}きい {町|まち}‿です。",
+          "meaning": {
+            "en": "The big town.",
+            "ms": "Bandar yang besar."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "It is the same town",
+            "ja": "同じ町",
+            "ms": "Bandar yang sama"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Does the writer probably go to work by car?",
+          "ja": "書いた人は車で仕事に行きそうですか。",
+          "ms": "Adakah penulis mungkin memandu ke tempat kerja?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, a car isn't convenient",
+            "ja": "いいえ、車は便利ではない",
+            "ms": "Tidak, kereta tidak begitu mudah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, a car is best",
+            "ja": "はい、車がいちばん便利だ",
+            "ms": "Ya, kereta paling mudah"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, because it is near",
+            "ja": "はい、近いから",
+            "ms": "Ya, kerana dekat"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does this text do?",
+          "ja": "この文章は何をしていますか。",
+          "ms": "Apa yang teks ini buat?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Compares two towns",
+            "ja": "二つの町をくらべている",
+            "ms": "Membandingkan dua bandar"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Compares two shops",
+            "ja": "二つの店をくらべている",
+            "ms": "Membandingkan dua kedai"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Plans a trip",
+            "ja": "旅行の計画を話している",
+            "ms": "Merancang percutian"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

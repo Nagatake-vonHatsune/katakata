@@ -249,6 +249,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "ms": "Apa yang Kenji tidak patut minum?",
+        "en": "What should Kenji not drink?",
+        "ja": "ケンジさんが飲まないほうがいいものは何ですか。"
+      },
+      "options": [
+        {
+          "ms": "Kopi",
+          "en": "Coffee",
+          "ja": "コーヒー"
+        },
+        {
+          "ms": "Air kosong",
+          "en": "Plain water",
+          "ja": "水"
+        },
+        {
+          "ms": "Ubat itu",
+          "en": "The medicine",
+          "ja": "その薬"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "Apa yang ahli farmasi tanya dulu?",
+        "en": "What does the pharmacist ask first?",
+        "ja": "薬剤師は最初に何を聞きますか。"
+      },
+      "options": [
+        {
+          "ms": "Alahan Kenji",
+          "en": "About Kenji's allergies",
+          "ja": "アレルギーのこと"
+        },
+        {
+          "ms": "Harga ubat itu",
+          "en": "About the price of the medicine",
+          "ja": "薬の値段のこと"
+        },
+        {
+          "ms": "Nombor telefon Kenji",
+          "en": "About Kenji's phone number",
+          "ja": "電話番号のこと"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What does Kenji get from the pharmacist?",
+        "ja": "ケンジさんは薬剤師から何をもらいますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Medicine and advice",
+          "ja": "薬とアドバイス"
+        },
+        {
+          "ms": "",
+          "en": "A letter for sick leave",
+          "ja": "病気休暇の証明書"
+        },
+        {
+          "ms": "",
+          "en": "An appointment for tomorrow",
+          "ja": "明日の予約"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

@@ -318,6 +318,115 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What comes after Kimura-san reads it?",
+          "ja": "木村さんはもう一度読んだあと、何をしますか。",
+          "ms": "Apa yang dibuat selepas Kimura-san membacanya?"
+        }
+      },
+      "options": [
+        {
+          "text": "{部長|ぶちょう}‿に {出|だ}します。",
+          "meaning": {
+            "en": "Kimura-san hands it to the manager.",
+            "ms": "Kimura-san menyerahkannya kepada pengurus."
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Kimura-san puts it on the desk.",
+            "ja": "机の上に置く",
+            "ms": "Kimura-san meletakkannya di atas meja."
+          }
+        },
+        {
+          "text": "お{客|きゃく}さん‿に {出|だ}します。",
+          "meaning": {
+            "en": "Kimura-san gives it to the guest.",
+            "ms": "Kimura-san memberikannya kepada tetamu."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Raj want it to be read again?",
+          "ja": "ラジさんはなぜもう一度読んでほしいのですか。",
+          "ms": "Kenapa Raj mahu ia dibaca sekali lagi?"
+        }
+      },
+      "options": [
+        {
+          "text": "{漢字|かんじ}‿を {書|か}く‿のが {下手|へた}だから‿です。",
+          "meaning": {
+            "en": "He isn't sure about his kanji.",
+            "ms": "Dia tidak yakin dengan kanjinya."
+          }
+        },
+        {
+          "text": "{木村|きむら}さん‿が {好|す}きだから‿です。",
+          "meaning": {
+            "en": "He likes Kimura-san.",
+            "ms": "Dia suka Kimura-san."
+          }
+        },
+        {
+          "text": "お{客|きゃく}さん‿が {来|く}る‿からです。",
+          "meaning": {
+            "en": "A guest is coming.",
+            "ms": "Tetamu akan datang."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What must not be forgotten?",
+          "ja": "忘れてはいけないものは何ですか。",
+          "ms": "Apa yang tidak boleh dilupakan?"
+        }
+      },
+      "options": [
+        {
+          "text": "お{客|きゃく}さん‿の {名刺|めいし}‿です。",
+          "meaning": {
+            "en": "The guest's business card.",
+            "ms": "Kad nama tetamu."
+          }
+        },
+        {
+          "text": "ラジさん‿の {電話|でんわ}‿です。",
+          "meaning": {
+            "en": "Raj's phone.",
+            "ms": "Telefon Raj."
+          }
+        },
+        {
+          "text": "{部長|ぶちょう}‿の {傘|かさ}‿です。",
+          "meaning": {
+            "en": "The manager's umbrella.",
+            "ms": "Payung pengurus."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

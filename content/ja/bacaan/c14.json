@@ -318,6 +318,117 @@
         }
       ],
       "answer": 1
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“雨が 降るかもしれません” means rain is …",
+          "ja": "「降るかもしれません」の意味は?",
+          "ms": "\"雨が 降るかもしれません\" bermaksud hujan ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "possible",
+            "ja": "可能性がある",
+            "ms": "mungkin turun"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "certain",
+            "ja": "ぜったいに降る",
+            "ms": "pasti turun"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "impossible",
+            "ja": "降らない",
+            "ms": "tidak akan turun"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Who has to phone?",
+          "ja": "電話しなければならないのはどんな人ですか。",
+          "ms": "Siapa yang perlu menelefon?"
+        }
+      },
+      "options": [
+        {
+          "text": "{遅|おく}れる {人|ひと}‿です。",
+          "meaning": {
+            "en": "People who are late.",
+            "ms": "Orang yang lewat."
+          }
+        },
+        {
+          "text": "{肉|にく}‿が {好|す}き‿な {人|ひと}‿です。",
+          "meaning": {
+            "en": "People who like meat.",
+            "ms": "Orang yang suka daging."
+          }
+        },
+        {
+          "text": "{上着|うわぎ}‿が ない {人|ひと}‿です。",
+          "meaning": {
+            "en": "People with no jacket.",
+            "ms": "Orang yang tiada jaket."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does everyone do first on Saturday?",
+          "ja": "土曜日、みんなはまず何をしますか。",
+          "ms": "Apa yang semua orang buat dulu pada hari Sabtu?"
+        }
+      },
+      "options": [
+        {
+          "text": "{駅|えき}‿の {前|まえ}‿に {集|あつ}まります。",
+          "meaning": {
+            "en": "Meet in front of the station.",
+            "ms": "Berkumpul di depan stesen."
+          }
+        },
+        {
+          "text": "{肉|にく}‿を {買|か}います。",
+          "meaning": {
+            "en": "Buy meat.",
+            "ms": "Membeli daging."
+          }
+        },
+        {
+          "text": "{天気予報|てんきよほう}‿を {見|み}ます。",
+          "meaning": {
+            "en": "Watch the forecast.",
+            "ms": "Melihat ramalan cuaca."
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

@@ -237,6 +237,87 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "ms": "",
+        "en": "What is this notice mostly about?",
+        "ja": "このお知らせはおもに何についてですか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "Higher prices and how to save",
+          "ja": "値上げと節約の方法"
+        },
+        {
+          "ms": "",
+          "en": "A new office and its opening hours",
+          "ja": "新しい支店と開店時間"
+        },
+        {
+          "ms": "",
+          "en": "A power cut next week",
+          "ja": "来週の停電"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Your bill is 200 units. What does the notice tell you?",
+        "ja": "あなたの使用量は200ユニットです。お知らせからわかることは?"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "You use less than most homes",
+          "ja": "ふつうの家庭より少ない"
+        },
+        {
+          "ms": "",
+          "en": "You use more than most homes",
+          "ja": "ふつうの家庭より多い"
+        },
+        {
+          "ms": "",
+          "en": "You must pay a fine",
+          "ja": "罰金を払わなければならない"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "",
+        "en": "«Secara ansuran» means paying ...",
+        "ja": "「secara ansuran」の払い方は?"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "a little each time",
+          "ja": "少しずつ何回かに分けて"
+        },
+        {
+          "ms": "",
+          "en": "everything at once",
+          "ja": "全部を一度に"
+        },
+        {
+          "ms": "",
+          "en": "before the bill comes",
+          "ja": "請求書が来る前に"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",

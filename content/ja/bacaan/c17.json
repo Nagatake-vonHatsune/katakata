@@ -318,6 +318,117 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is the party for?",
+          "ja": "何のためのパーティーですか。",
+          "ms": "Parti itu untuk apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "{新|あたら}しい {人|ひと}‿が {来|く}る‿からです。",
+          "meaning": {
+            "en": "To welcome new people.",
+            "ms": "Untuk menyambut orang baharu."
+          }
+        },
+        {
+          "text": "{会社|かいしゃ}‿を やめる {人|ひと}‿が いる‿からです。",
+          "meaning": {
+            "en": "For someone who is leaving.",
+            "ms": "Untuk orang yang berhenti."
+          }
+        },
+        {
+          "text": "{木村|きむら}さん‿の {誕生日|たんじょうび}だから‿です。",
+          "meaning": {
+            "en": "Kimura-san's birthday.",
+            "ms": "Hari jadi Kimura-san."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does the writer want Kimura-san to do this year?",
+          "ja": "木村さんに今年何をしてほしいですか。",
+          "ms": "Apa yang penulis mahu Kimura-san buat tahun ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{会場|かいじょう}‿を {飾|かざ}って ほしい‿です。",
+          "meaning": {
+            "en": "Decorate the place.",
+            "ms": "Menghias tempat itu."
+          }
+        },
+        {
+          "text": "お{酒|さけ}‿を {買|か}って ほしい‿です。",
+          "meaning": {
+            "en": "Buy drinks.",
+            "ms": "Membeli minuman."
+          }
+        },
+        {
+          "text": "{返事|へんじ}‿を {書|か}いて ほしい‿です。",
+          "meaning": {
+            "en": "Write a reply.",
+            "ms": "Menulis balasan."
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“遠慮しないで 来て ください” means …",
+          "ja": "「遠慮しないで」の意味は?",
+          "ms": "\"遠慮しないで 来て ください\" bermaksud ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "please feel free to come",
+            "ja": "気にしないで来て",
+            "ms": "datanglah tanpa segan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "don't come from far away",
+            "ja": "遠くから来ないで",
+            "ms": "jangan datang dari jauh"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "come early",
+            "ja": "早く来て",
+            "ms": "datang awal"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

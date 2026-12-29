@@ -362,6 +362,121 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Kenji NOT like there?",
+          "ja": "ケンジさんが好きではないものは何ですか。",
+          "ms": "Apa yang Kenji tidak suka di situ?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Too much sugar in his drink",
+            "ja": "飲み物の砂糖が多すぎること",
+            "ms": "Terlalu banyak gula dalam minuman"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The food he orders",
+            "ja": "注文する料理",
+            "ms": "Makanan yang dia pesan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The price",
+            "ja": "値段",
+            "ms": "Harganya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Can Kenji walk to the restaurant from work?",
+          "ja": "会社から歩いて行けそうですか。",
+          "ms": "Boleh Kenji berjalan kaki dari pejabat?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Yes, it's near",
+            "ja": "はい、近いです",
+            "ms": "Boleh, dekat sahaja"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, it's far",
+            "ja": "いいえ、遠いです",
+            "ms": "Tidak, jauh"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "No, it's closed",
+            "ja": "いいえ、しまっています",
+            "ms": "Tidak, kedai itu tutup"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“It's only ten ringgit.” “Only” shows he thinks it is …",
+          "ja": "\"It's only … ringgit.\" の only からわかる気持ちは?",
+          "ms": "\"It's only … ringgit.\" «Only» bermaksud dia rasa harganya ..."
+        }
+      },
+      "options": [
+        {
+          "text": "cheap",
+          "meaning": {
+            "ja": "安い",
+            "ms": "murah"
+          }
+        },
+        {
+          "text": "expensive",
+          "meaning": {
+            "ja": "高い",
+            "ms": "mahal"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "strange",
+            "ja": "変だ",
+            "ms": "pelik"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

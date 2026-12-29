@@ -319,6 +319,117 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What does Ali want to do after university?",
+          "ja": "アリさんは大学のあと何をしたいですか。",
+          "ms": "Apa yang Ali mahu buat selepas universiti?"
+        }
+      },
+      "options": [
+        {
+          "text": "Teach",
+          "meaning": {
+            "ja": "教える",
+            "ms": "Mengajar"
+          }
+        },
+        {
+          "text": "Drive a taxi",
+          "meaning": {
+            "ja": "タクシーを運転する",
+            "ms": "Memandu teksi"
+          }
+        },
+        {
+          "text": "Work at weekends",
+          "meaning": {
+            "ja": "週末に働く",
+            "ms": "Bekerja pada hujung minggu"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Why does Ali write about his weakness?",
+          "ja": "アリさんはなぜ弱点を書きましたか。",
+          "ms": "Kenapa Ali menulis tentang kelemahannya?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "It shows honesty, and a good side of being slow",
+            "ja": "正直さと、ゆっくりなことのよい面を示すため",
+            "ms": "Untuk menunjukkan kejujuran dan kebaikan menjadi perlahan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He doesn't want the money",
+            "ja": "お金がほしくないから",
+            "ms": "Dia tidak mahu wang itu"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "He is asking for easier tests",
+            "ja": "やさしいテストをたのむため",
+            "ms": "Dia minta ujian yang lebih mudah"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How many children are in Ali's family?",
+          "ja": "アリさんは何人きょうだいですか。",
+          "ms": "Berapa orang adik-beradik Ali?"
+        }
+      },
+      "options": [
+        {
+          "text": "Four",
+          "meaning": {
+            "ja": "四人",
+            "ms": "Empat"
+          }
+        },
+        {
+          "text": "Five",
+          "meaning": {
+            "ja": "五人",
+            "ms": "Lima"
+          }
+        },
+        {
+          "text": "One",
+          "meaning": {
+            "ja": "一人",
+            "ms": "Seorang"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

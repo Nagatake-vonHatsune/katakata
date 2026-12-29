@@ -315,6 +315,120 @@
           }
         }
       ]
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "You want to go to the airport. What do you do first?",
+          "ja": "空港に行きたいです。まずどうしますか。",
+          "ms": "Anda mahu ke lapangan terbang. Mula-mula buat apa?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "Go to the station",
+            "ja": "駅に行く",
+            "ms": "Pergi ke stesen"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Go to the car park",
+            "ja": "駐車場に行く",
+            "ms": "Pergi ke tempat letak kereta"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "Wait at the bus stop",
+            "ja": "バス停で待つ",
+            "ms": "Tunggu di perhentian bas"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "not",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What is NOT on this card?",
+          "ja": "このカードに書いていないことは何ですか。",
+          "ms": "Apa yang tiada pada kad ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "The price of a room",
+            "ja": "部屋の値段",
+            "ms": "Harga bilik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "The time of breakfast",
+            "ja": "朝食の時間",
+            "ms": "Waktu sarapan"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A number to call",
+            "ja": "電話番号",
+            "ms": "Nombor untuk ditelefon"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "detail",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "How long can you have breakfast?",
+          "ja": "朝食は何時間食べられますか。",
+          "ms": "Sarapan disediakan berapa jam?"
+        }
+      },
+      "options": [
+        {
+          "text": "For three hours",
+          "meaning": {
+            "ja": "三時間",
+            "ms": "Tiga jam"
+          }
+        },
+        {
+          "text": "For two hours",
+          "meaning": {
+            "ja": "二時間",
+            "ms": "Dua jam"
+          }
+        },
+        {
+          "text": "For one hour",
+          "meaning": {
+            "ja": "一時間",
+            "ms": "Satu jam"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 5,

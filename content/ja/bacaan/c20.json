@@ -315,6 +315,118 @@
         }
       ],
       "answer": 2
+    },
+    {
+      "kind": "choice",
+      "skill": "main",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "What two things does this notice tell people?",
+          "ja": "このお知らせは二つのことを伝えています。何ですか。",
+          "ms": "Apa dua perkara yang diberitahu notis ini?"
+        }
+      },
+      "options": [
+        {
+          "text": "{値上|ねあ}げ‿と {節約|せつやく}‿の {方法|ほうほう}",
+          "meaning": {
+            "en": "A higher price and ways to save",
+            "ms": "Kenaikan harga dan cara berjimat"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "A power cut and a day for repairs",
+            "ja": "停電と工事の日",
+            "ms": "Gangguan elektrik dan hari kerja"
+          }
+        },
+        {
+          "text": "{新|あたら}しい {窓口|まどぐち}‿と {時間|じかん}",
+          "meaning": {
+            "en": "A new counter and its hours",
+            "ms": "Kaunter baharu dan waktunya"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "Which change would probably save the most in winter?",
+          "ja": "冬、電気代をいちばん減らせそうなのはどれですか。",
+          "ms": "Perubahan mana yang mungkin paling menjimatkan?"
+        }
+      },
+      "options": [
+        {
+          "text": "{暖房|だんぼう}‿の {温度|おんど}‿を {下|さ}げる こと",
+          "meaning": {
+            "en": "Turning the heating down",
+            "ms": "Menurunkan suhu pemanas"
+          }
+        },
+        {
+          "text": "{部屋|へや}‿の {電気|でんき}‿を {一|ひと}つ {消|け}す こと",
+          "meaning": {
+            "en": "Turning off one light",
+            "ms": "Menutup satu lampu"
+          }
+        },
+        {
+          "text": "{冷蔵庫|れいぞうこ}‿を {開|あ}けない こと",
+          "meaning": {
+            "en": "Keeping the fridge shut",
+            "ms": "Tidak membuka peti sejuk"
+          }
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "text": "",
+        "meaning": {
+          "en": "“… せいで” is used for the cause of …",
+          "ja": "「石油の値段が上がったせいで」の「せいで」は?",
+          "ms": "\"… せいで\" digunakan untuk sebab bagi ..."
+        }
+      },
+      "options": [
+        {
+          "text": "",
+          "meaning": {
+            "en": "a bad result",
+            "ja": "悪い結果",
+            "ms": "akibat yang buruk"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "a good result",
+            "ja": "いい結果",
+            "ms": "akibat yang baik"
+          }
+        },
+        {
+          "text": "",
+          "meaning": {
+            "en": "a result nobody knows yet",
+            "ja": "まだわからない結果",
+            "ms": "akibat yang belum diketahui"
+          }
+        }
+      ],
+      "answer": 0
     }
   ],
   "ask": 6,

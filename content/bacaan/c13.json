@@ -250,6 +250,87 @@
         }
       ],
       "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "order",
+      "q": {
+        "ms": "Apa yang dia buat dulu di klinik?",
+        "en": "What does the patient do first at the clinic?",
+        "ja": "患者はクリニックで最初に何をしますか。"
+      },
+      "options": [
+        {
+          "ms": "Dia mengisi borang",
+          "en": "Fills in a form",
+          "ja": "用紙に記入する"
+        },
+        {
+          "ms": "Dia makan ubat",
+          "en": "Takes medicine",
+          "ja": "薬を飲む"
+        },
+        {
+          "ms": "Dia pergi kerja",
+          "en": "Goes to work",
+          "ja": "仕事に行く"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "word",
+      "q": {
+        "ms": "«Borang ini wajib diisi.» «Wajib» sama dengan ...",
+        "en": "«Borang ini wajib diisi.» «Wajib» means the same as ...",
+        "ja": "「Borang ini wajib diisi.」の wajib と同じ意味は?"
+      },
+      "options": [
+        {
+          "ms": "mesti",
+          "en": "must",
+          "ja": "〜しなければならない"
+        },
+        {
+          "ms": "boleh",
+          "en": "can",
+          "ja": "〜してもいい"
+        },
+        {
+          "ms": "mahu",
+          "en": "want to",
+          "ja": "〜したい"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "kind": "choice",
+      "skill": "infer",
+      "q": {
+        "ms": "",
+        "en": "Who does the patient speak to?",
+        "ja": "患者はだれと話しますか。"
+      },
+      "options": [
+        {
+          "ms": "",
+          "en": "First the receptionist, then the doctor",
+          "ja": "先に受付の人、それから医者"
+        },
+        {
+          "ms": "",
+          "en": "Only the doctor",
+          "ja": "医者だけ"
+        },
+        {
+          "ms": "",
+          "en": "Only the receptionist",
+          "ja": "受付の人だけ"
+        }
+      ],
+      "answer": 0
     }
   ],
   "ja_review": "pending",
