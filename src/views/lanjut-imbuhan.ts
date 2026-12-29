@@ -9,6 +9,7 @@ import { IMB, IMB_PARTS, IMB_PART_MS, imbMeaning, imbRound, meaningOf, type ImbI
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { ladderLinks } from './konsep';
+import { againClass, homeButton, leads, partButton } from './next';
 import { topBar } from './widgets';
 import { actionLine } from './action';
 
@@ -165,6 +166,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, p: ImbPart): void
   };
   const summary = () => {
     const nx = IMB_PARTS[IMB_PARTS.indexOf(p) + 1];
+    const main = leads(right, qs.length);
     mount(
       root,
       h(
@@ -175,9 +177,10 @@ function playRound(root: HTMLElement, go: (r: string) => void, p: ImbPart): void
         h(
           'div',
           { class: 'stack' },
-          button(t('nm.again'), () => playRound(root, go, p), 'btn btn-primary btn-wide'),
-          nx ? button(t('imb.next', { s: IMB_PART_MS[nx] }), () => go(`lanjut/imbuhan/${nx}`), 'btn btn-ghost btn-wide imb-next-part') : null,
+          partButton(nx ? t('imb.next', { s: IMB_PART_MS[nx] }) : t('next.on_to', { s: 'Kata majmuk' }), () => go(nx ? `lanjut/imbuhan/${nx}` : 'lanjut/majmuk'), main, nx ? 'imb-next-part' : 'next-on'),
+          button(t('nm.again'), () => playRound(root, go, p), againClass(!main)),
           button(t('imb.back'), () => go('lanjut/imbuhan'), 'btn btn-ghost btn-wide'),
+          homeButton(go),
         ),
       ),
     );

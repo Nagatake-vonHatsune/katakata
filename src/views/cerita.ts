@@ -14,6 +14,7 @@ import { speak, speakLines, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { actionLine } from './action';
 import { meaning, questionsSection } from './bacaan';
+import { nextCard } from './next';
 import { askTeacher, topBar } from './widgets';
 
 type Go = (r: string) => void;
@@ -134,9 +135,12 @@ function renderStory(root: HTMLElement, go: Go, s: Story): void {
 
   const drawEnd = (): void => {
     const after = nextStory(s);
+    const onward = recorded ? nextCard(go, { kind: 'story', id: `story:${s.id}`, chapter: s.chapter }) : null;
     end.replaceChildren(
       ...(recorded ? [h('p', { class: 'cerita-finished', role: 'status' }, '🎉 ' + t('cerita.finished'))] : []),
-      ...(recorded && after ? [button(`${after.emoji} ${t('cerita.next')} ›`, () => go(`cerita/${after.id}`), 'btn btn-primary btn-wide cerita-after')] : []),
+      // Another exercise of the chapter first; the next story stays one tap away.
+      ...(onward ? [onward] : []),
+      ...(recorded && after ? [button(`${after.emoji} ${t('cerita.next')} ›`, () => go(`cerita/${after.id}`), `btn ${onward ? '' : 'btn-primary '}btn-wide cerita-after`)] : []),
       button('📚 ' + t('cerita.all'), () => go('cerita'), 'btn btn-ghost btn-wide'),
       button('🙋 ' + t('tanya.title'), () => void askTeacher({ kind: 'general', text: `📖 ${s.title.text}`, chapter: s.chapter }), 'btn btn-ghost btn-wide'),
     );

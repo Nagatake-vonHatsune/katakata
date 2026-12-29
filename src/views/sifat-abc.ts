@@ -16,6 +16,7 @@ import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { readingBox } from './nombor';
 import { abcPicture } from './sifat-pictures';
+import { againClass, homeButton, leads, nextCard, partButton, passOn } from './next';
 import { topBar } from './widgets';
 import { actionFor, actionLine } from './action';
 
@@ -138,7 +139,11 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: AbcStep): v
       ),
     );
   };
-  const summary = () =>
+  const summary = () => {
+    const at = ABC_STEPS[ABC_STEPS.indexOf(step) + 1];
+    const nx = at && abcOpen(at) ? at : undefined;
+    const onward = nx ? null : nextCard(go, { kind: 'abc', id: `abc:${step}`, chapter: ABC_STEP_CHAPTER[step] }, { quiet: !passOn(right, qs.length) });
+    const main = leads(right, qs.length);
     mount(
       root,
       h(
@@ -146,18 +151,18 @@ function playRound(root: HTMLElement, go: (r: string) => void, step: AbcStep): v
         { class: 'screen summary nm kala sifat abc' },
         h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
         h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: qs.length })),
+        onward,
         h(
           'div',
           { class: 'stack' },
-          button(t('nm.again'), () => playRound(root, go, step), 'btn btn-primary btn-wide'),
-          ...(() => {
-            const nx = ABC_STEPS[ABC_STEPS.indexOf(step) + 1];
-            return nx && abcOpen(nx) ? [button(t('abc.next', { s: nx.toUpperCase() }), () => go(`sifat/ms/abc/${nx}`), 'btn btn-ghost btn-wide abc-next-step')] : [];
-          })(),
+          nx ? partButton(t('abc.next', { s: nx.toUpperCase() }), () => go(`sifat/ms/abc/${nx}`), main, 'abc-next-step') : null,
+          button(t('nm.again'), () => playRound(root, go, step), againClass(!main || !(nx || onward))),
           button(t('abc.back'), () => go('sifat/ms/abc'), 'btn btn-ghost btn-wide'),
+          homeButton(go),
         ),
       ),
     );
+  };
   next();
 }
 

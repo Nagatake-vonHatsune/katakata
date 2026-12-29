@@ -13,6 +13,7 @@ import { isTeacherMode } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
 import { button, h, mount } from '../core/ui';
 import { ladderLinks } from './konsep';
+import { againClass, homeButton, leads, partButton } from './next';
 import { topBar } from './widgets';
 import { renderImbuhan } from './lanjut-imbuhan';
 import { renderMajmuk } from './lanjut-majmuk';
@@ -178,6 +179,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, set: SimpulanSet)
   };
   const summary = () => {
     const nx = SIMPULAN_SETS[SIMPULAN_SETS.indexOf(set) + 1];
+    const main = leads(right, qs.length);
     mount(
       root,
       h(
@@ -188,9 +190,10 @@ function playRound(root: HTMLElement, go: (r: string) => void, set: SimpulanSet)
         h(
           'div',
           { class: 'stack' },
-          button(t('nm.again'), () => playRound(root, go, set), 'btn btn-primary btn-wide'),
-          nx ? button(t('simp.next', { s: setName(nx) }), () => go(`lanjut/simpulan/${nx}`), 'btn btn-ghost btn-wide simp-next-set') : null,
+          partButton(nx ? t('simp.next', { s: setName(nx) }) : t('next.on_to', { s: 'Imbuhan' }), () => go(nx ? `lanjut/simpulan/${nx}` : 'lanjut/imbuhan'), main, nx ? 'simp-next-set' : 'next-on'),
+          button(t('nm.again'), () => playRound(root, go, set), againClass(!main)),
           button(t('simp.back'), () => go('lanjut/simpulan'), 'btn btn-ghost btn-wide'),
+          homeButton(go),
         ),
       ),
     );

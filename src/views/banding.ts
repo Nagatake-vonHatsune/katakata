@@ -25,6 +25,7 @@ import { speak, stopSpeech, voiceKind } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
 import { readingBox } from './nombor';
 import { chartContent, itemLabel, shownPicture, type BandingChart } from './banding-charts';
+import { againClass, homeButton, nextCard, ofIdea, passOn } from './next';
 import { topBar } from './widgets';
 import { ladderLinks } from './konsep';
 import { actionFor, actionLine } from './action';
@@ -439,6 +440,7 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: AnyPart, l2
       r.total = qs.length;
       r.last = new Date().toISOString();
     });
+    const onward = nextCard(go, ofIdea(`banding:${l2 ? 'ms2' : 'ms'}:${part}`), { quiet: !passOn(right, qs.length) });
     mount(
       root,
       h(
@@ -446,7 +448,8 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: AnyPart, l2
         { class: 'screen summary nm kala banding' },
         h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
         h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: qs.length })),
-        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part, l2), 'btn btn-primary btn-wide'), button('📊 ' + t('banding.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part], l2), 'btn btn-ghost btn-wide'), button(t('banding.back'), () => go('banding/ms'), 'btn btn-ghost btn-wide')),
+        onward,
+        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part, l2), againClass(!onward || !passOn(right, qs.length))), button('📊 ' + t('banding.chart.' + PART_CHART[part]), () => openChart(PART_CHART[part], l2), 'btn btn-ghost btn-wide'), button(t('banding.back'), () => go('banding/ms'), 'btn btn-ghost btn-wide'), homeButton(go)),
         hanashishou(part, l2),
       ),
     );

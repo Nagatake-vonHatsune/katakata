@@ -16,6 +16,7 @@ import { update } from '../core/state';
 import { hasEnglishVoice, speak, stopSpeech } from '../core/tts';
 import { button, h, mount, sheet } from '../core/ui';
 import { shownPicture, timeline, weekPicture } from './kala-charts';
+import { againClass, homeButton, leads, nextCard, partButton, passOn } from './next';
 import { topBar } from './widgets';
 import { actionFor, actionLine } from './action';
 
@@ -376,6 +377,9 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: EnPart): vo
       r.total = qs.length;
       r.last = new Date().toISOString();
     });
+    const nx = EN_PARTS[EN_PARTS.indexOf(part) + 1];
+    const main = leads(right, qs.length);
+    const onward = nx ? null : nextCard(go, { kind: 'kala-en' }, { quiet: !passOn(right, qs.length) });
     mount(
       root,
       h(
@@ -383,7 +387,15 @@ function playRound(root: HTMLElement, go: (r: string) => void, part: EnPart): vo
         { class: 'screen summary nm kala kala-en' },
         h('h1', { class: 'center' }, '🎉 ' + t('nm.done')),
         h('p', { class: 'center nm-score' }, t('nm.score', { a: right, b: qs.length })),
-        h('div', { class: 'stack' }, button(t('nm.again'), () => playRound(root, go, part), 'btn btn-primary btn-wide'), button(t('kala.en.back'), () => go('kala/en'), 'btn btn-ghost btn-wide')),
+        onward,
+        h(
+          'div',
+          { class: 'stack' },
+          nx ? partButton(t('imb.next', { s: EN_PART_TITLE[nx] }), () => go(`kala/en/${nx}`), main, 'kala-en-next') : null,
+          button(t('nm.again'), () => playRound(root, go, part), againClass(!main || !(nx || onward))),
+          button(t('kala.en.back'), () => go('kala/en'), 'btn btn-ghost btn-wide'),
+          homeButton(go),
+        ),
         hanashishou(part),
       ),
     );

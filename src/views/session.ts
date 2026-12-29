@@ -6,6 +6,7 @@ import { addStudySeconds, awardStamps, dialogueNeeded, isReady, nextChapter, rec
 import { estimateMinutes, gameOf, requeue, type Session, type Step } from '../core/session';
 import { foldRecords, Scorer } from '../core/score';
 import { newSrs, Rating, review, weakness } from '../core/srs';
+import type { Finished } from '../core/next';
 import { saveNow, state, update } from '../core/state';
 import { stopSpeech } from '../core/tts';
 import type { ItemContext } from '../core/types';
@@ -17,6 +18,7 @@ import { susunAyat } from '../games/susun-ayat';
 import { reply } from '../games/reply';
 import { askTeacher, howTo, reportContent } from './widgets';
 import { setFlagItem } from './flag';
+import { nextCard } from './next';
 import { stampEl } from './stamps';
 import { langButton } from './langswitch';
 import { pointsBadge, scorePill, scoreStats } from './points';
@@ -71,11 +73,11 @@ function applyResult(step: Step, res: StepResult, learned: Set<string>, missed: 
   return wrong;
 }
 
-export async function runSession(root: HTMLElement, session: Session, onExit: () => void): Promise<void> {
+export async function runSession(root: HTMLElement, session: Session, onExit: (to?: string) => void): Promise<void> {
   setFlagItem(null);
   let steps = session.steps.slice();
   if (!steps.length) {
-    mount(root, h('div', { class: 'screen center' }, h('p', { class: 'lead' }, t('sess.empty')), button(t('sum.home'), onExit, 'btn btn-primary btn-wide')));
+    mount(root, h('div', { class: 'screen center' }, h('p', { class: 'lead' }, t('sess.empty')), button(t('sum.home'), () => onExit(), 'btn btn-primary btn-wide sum-home')));
     return;
   }
   const learned = new Set<string>();
@@ -210,7 +212,7 @@ function showSummary(
     opened: number[];
     dialogue: { right: number; total: number; needed: number; best: number } | null;
   },
-  onExit: () => void,
+  onExit: (to?: string) => void,
 ): void {
   const lang = getLang();
   const hardest = [...r.missed]
@@ -221,6 +223,8 @@ function showSummary(
   const ready = session.kind === 'sedia' && session.chapter && isReady(session.chapter);
   const tip = hardest.length ? t('sum.tip_hard') : session.kind !== 'sedia' && !isReady(nextChapter()) ? t('sum.tip_sedia') : t('sum.tip_daily');
   const mins = Math.max(1, Math.round(r.seconds / 60));
+  // One related exercise to go on with (Sam, 29 Dec 2026). A revision session goes back to its page, where the test waits.
+  const card = session.back ? null : nextCard(onExit, finishedOf(session));
   mount(
     root,
     h(
@@ -250,9 +254,18 @@ function showSummary(
         ? h('section', { class: 'card-box stamps-new' }, h('h2', null, t('sum.stamp')), h('div', { class: 'stamp-row' }, r.stamps.map((s) => stampEl(s))))
         : null,
       r.opened.map((n) => h('p', { class: 'stretch-open', role: 'status' }, t('stretch.open', { n }))),
-      button(t(session.back ? 'kaji.back' : 'sum.home'), onExit, 'btn btn-primary btn-wide'),
+      card,
+      button(t(session.back ? 'kaji.back' : 'sum.home'), () => onExit(), `btn ${card ? '' : 'btn-primary '}btn-wide sum-home`),
     ),
   );
+}
+
+/** What the session was, for «What's next». */
+function finishedOf(s: Session): Finished {
+  const n = s.chapter;
+  if (n === undefined) return { kind: s.kind };
+  const kind = s.kind === 'sedia' ? 'prep' : s.kind === 'kata' ? 'words' : s.kind === 'stretch' && s.dialogue ? 'stretch-dialogue' : s.kind;
+  return { kind, id: `${kind}:${n}`, chapter: n };
 }
 
 /** The summary's dialogue card: this play-through's score, how many were needed, and whether the 🔥 (or the ⚡ dialogue) passed. */

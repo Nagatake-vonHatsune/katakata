@@ -17,7 +17,7 @@ export type Step =
   /** Hear a dialogue line, choose the best reply of three (the reply is line `lineId`; the prompt is the line before it). */
   | { kind: 'reply'; lineId: string; retry?: boolean };
 
-export type SessionKind = 'today' | 'sedia' | 'ulang' | 'kad' | 'cari' | 'susun' | 'dialogue' | 'stretch' | 'kaji';
+export type SessionKind = 'today' | 'sedia' | 'kata' | 'ulang' | 'kad' | 'cari' | 'susun' | 'dialogue' | 'stretch' | 'kaji';
 
 export interface Session {
   kind: SessionKind;
@@ -147,6 +147,22 @@ export function buildSedia(chapter: number, s: AppState = state, now = new Date(
   const scene = ch.sedia_kelas.scene;
   if (scene && content.scenes.some((x) => x.id === scene) && cariCards(scene).length >= 4) steps.push(...cariRounds(scene, 3, s, unseen));
   return { kind: 'sedia', chapter, steps };
+}
+
+/**
+ * The chapter's words that are not known yet, beyond the class words: weak and due ones first, then up to 8 new ones, and two of the
+ * chapter's patterns. What lights its last 🔥.
+ */
+export function buildKata(chapter: number, s: AppState = state, now = new Date()): Session {
+  const ch = content.chapters.find((c) => c.chapter === chapter);
+  if (!ch) return { kind: 'kata', chapter, steps: [] };
+  const all = [...new Set(ch.cards.map((c) => srsKey(c.id)))];
+  const weak = all.filter((id) => s.srs[id] && (!isKnown(s.srs[id]) || isDue(s.srs[id], now))).slice(0, 8);
+  const unseen = all.filter((id) => !s.srs[id]).slice(0, 8);
+  const steps: Step[] = [...weak.map((id) => reviewStep(id, s)), ...newWordBlock(unseen)];
+  if (!steps.length) steps.push(...shuffle(all).slice(0, 8).map((id) => reviewStep(id, s)));
+  steps.push(...framePick(chapter, 2, s).map((frameId) => ({ kind: 'susun' as const, frameId })));
+  return { kind: 'kata', chapter, steps };
 }
 
 /** 復習: reviews only. When nothing is due, the weakest words. */

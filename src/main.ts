@@ -3,7 +3,8 @@ import { content, courseContent, setCourse } from './core/content';
 import { chapterOpen, course, courseAvailable, DEFAULT_COURSE, readRoute, routeChapter, routeIn, savedCourse } from './core/course';
 import { loadShared } from './core/shared';
 import { isLang, setLang, t } from './core/i18n';
-import { buildToday, buildUlang, type Session } from './core/session';
+import { buildDialogue, buildKata, buildSedia, buildStretch, buildStretchDialogue, buildToday, buildUlang, type Session } from './core/session';
+import { dialogueReplyIds, stretchUnlocked } from './core/progress';
 import { loadState, saveNow, state, update } from './core/state';
 import { setRate } from './core/tts';
 import { renderHome } from './views/home';
@@ -66,11 +67,30 @@ function go(route: string): void {
 
 function run(session: Session): void {
   inSession = true;
-  void runSession(root, session, () => {
+  void runSession(root, session, (to?: string) => {
     inSession = false;
-    go(session.back ?? '');
+    go(to ?? session.back ?? '');
     render();
   });
+}
+
+/** An address that starts a session of a chapter (the end screens' «What's next»): the chapter's own page stays in the address bar. */
+function runAt(session: Session, page: string): void {
+  history.replaceState(null, '', '#/' + routeIn(course, page));
+  run(session);
+}
+/** `sedia/N/mula`, `/bual`, `/kata`, `/x/mula`, `/x/bual`: class prep, the dialogue, the other words, ⚡, the ⚡ dialogue. */
+function chapterSession(n: number, sub: string | undefined, extra: string | undefined): (() => void) | null {
+  if (!content.chapters.some((c) => c.chapter === n)) return null;
+  const page = `sedia/${n}`;
+  if (sub === 'mula') return () => runAt(buildSedia(n), page);
+  if (sub === 'bual' && dialogueReplyIds(n).length) return () => runAt(buildDialogue(n), page);
+  if (sub === 'kata') return () => runAt(buildKata(n), page);
+  if (sub === 'x' && extra && stretchUnlocked(n)) {
+    if (extra === 'mula') return () => runAt(buildStretch(n), `${page}/x`);
+    if (extra === 'bual') return () => runAt(buildStretchDialogue(n), `${page}/x`);
+  }
+  return null;
 }
 
 /** A class run from the teacher-mode launcher: like a session, the hash router waits until it ends. */
@@ -164,9 +184,12 @@ function renderRoute(): void {
     return renderChapterClosed(root, go, inChapter, at.route);
   const [route, arg, sub, extra] = at.route.split('/');
   switch (route) {
-    case 'sedia':
+    case 'sedia': {
+      const start = arg ? chapterSession(Number(arg), sub, extra) : null;
+      if (start) return start();
       if (arg && sub === 'x') return renderStretch(root, Number(arg), nav);
       return arg ? renderSediaChapter(root, Number(arg), nav) : renderSediaList(root, nav);
+    }
     case 'ulang':
       history.replaceState(null, '', '#/' + routeIn(course, ''));
       return run(buildUlang());

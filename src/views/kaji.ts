@@ -214,6 +214,7 @@ function startTest(root: HTMLElement, nav: KajiNav, x: Stretch, level: KajiLevel
     label: (c) => sourceLabel(c) ?? conceptLabel(c),
     practise: (c) => sourceRoute(c) ?? conceptRoute(c),
     finished: (right, total) => verdict(root, nav, x, level, right, total),
+    at: { kind: 'revise', id: `revise:${x.id}`, chapter: x.chapters[x.chapters.length - 1] },
     again: () => startTest(root, nav, x, level),
   });
 }

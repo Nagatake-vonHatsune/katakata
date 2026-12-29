@@ -9,6 +9,7 @@ import { speak, stopSpeech } from '../core/tts';
 import type { Card } from '../core/types';
 import { button, h, mount, progressBar } from '../core/ui';
 import { actionLine } from './action';
+import { againClass, homeButton, nextCard, passOn } from './next';
 import { chips, topBar } from './widgets';
 
 type Go = (r: string) => void;
@@ -120,7 +121,9 @@ function play(root: HTMLElement, go: Go, chapter: number): void {
     void speak(hub.term, { cardId: hub.id });
   };
 
-  const done = (): void =>
+  const done = (): void => {
+    const good = passOn(clean, qs.length);
+    const onward = nextCard(go, { kind: 'jaring', chapter }, { quiet: !good });
     mount(
       root,
       h(
@@ -134,9 +137,11 @@ function play(root: HTMLElement, go: Go, chapter: number): void {
           h('h2', { class: 'h3' }, t('jaring.webs')),
           h('ul', { class: 'word-list compact' }, qs.map((q) => h('li', null, h('b', { lang: course }, cardOf(q.web.hub).term), ' · ', h('span', { lang: course }, q.web.links.map((x) => cardOf(x).term).join(', '))))),
         ),
-        h('div', { class: 'stack' }, button(t('jaring.again'), () => play(root, go, chapter), 'btn btn-primary btn-wide jaring-again'), button('🕸️ ' + t('jaring.title'), () => go('jaring'), 'btn btn-wide'), button(t('common.home'), () => go(''), 'btn btn-ghost btn-wide')),
+        onward,
+        h('div', { class: 'stack' }, button(t('jaring.again'), () => play(root, go, chapter), againClass(!onward || !good, 'jaring-again')), button('🕸️ ' + t('jaring.title'), () => go('jaring'), 'btn btn-wide'), homeButton(go)),
         h('p', { class: 'small muted' }, t('bacaan.practice_only')),
       ),
     );
+  };
   step();
 }

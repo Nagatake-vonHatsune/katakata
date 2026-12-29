@@ -18,6 +18,8 @@ import { drillLevel2 as sambungL2 } from './sambung';
 import { conceptLabel } from './semak';
 import { drillLevel as sifatL1, drillLevel2 as sifatL2 } from './sifat';
 import { silapChapter } from './silap';
+import type { Finished } from '../core/next';
+import { againClass, homeButton, nextCard, passOn } from './next';
 import { topBar } from './widgets';
 import { actionLine, type ActionKind } from './action';
 
@@ -104,6 +106,8 @@ export interface TestRun {
   practise?: (concept: string) => string | null;
   /** Called once, when the test ends; what it returns stands under the score. */
   finished?: (right: number, total: number) => HTMLElement | null;
+  /** What this test was, for «What's next» (a test on its own belongs to no chapter). */
+  at?: Finished;
   again: () => void;
 }
 
@@ -215,6 +219,11 @@ function results(root: HTMLElement, go: (r: string) => void, run: TestRun, answe
     return b;
   };
   const meaningOf = (q: UjianQuestion) => (q.meaning ? (lang === 'ja' ? q.meaning.ja : q.meaning.en) : '');
+  // One way on: the level a passed revision opened, else the ideas that wait for another try, else the next exercise.
+  const up = !!verdict?.querySelector('.kaji-up');
+  const due = dueConcepts().some(inCourse);
+  const good = passOn(score, qs.length);
+  const onward = up || due ? null : nextCard(go, run.at ?? { kind: 'ujian' }, { quiet: !good });
   mount(
     root,
     h(
@@ -256,12 +265,13 @@ function results(root: HTMLElement, go: (r: string) => void, run: TestRun, answe
             ),
           )
         : null,
+      onward,
       h(
         'div',
         { class: 'stack' },
-        dueConcepts().some(inCourse) ? button('🔁 ' + t('rekod.semak'), () => go('semak'), 'btn btn-primary btn-wide ujian-semak') : null,
-        button(t('ujian.again'), run.again, 'btn btn-wide ujian-again'),
-        button(t('common.home'), () => go(''), 'btn btn-ghost btn-wide'),
+        due ? button('🔁 ' + t('rekod.semak'), () => go('semak'), `btn ${up ? '' : 'btn-primary '}btn-wide ujian-semak`) : null,
+        button(t('ujian.again'), run.again, againClass(!up && !due && (!onward || !good), 'ujian-again')),
+        homeButton(go),
       ),
       h('p', { class: 'small muted' }, t('ujian.not_official')),
     ),

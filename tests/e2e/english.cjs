@@ -203,7 +203,7 @@ async function fits(page, what) {
     }
 
     // The reading: all questions, right answers. (The summary is left by its button: an address typed over a session is ignored.)
-    await page.click('.summary .btn-primary');
+    await page.click('.summary .sum-home');
     await page.waitForSelector('.home');
     await hashIs(page, '#/en');
     await page.goto(BASE + '#/en/bacaan/1');
@@ -238,7 +238,7 @@ async function fits(page, what) {
         await page.locator('.btn-next').click();
       }
       await page.waitForSelector('.summary .dialogue-result.passed');
-      await page.click('.summary .btn-primary');
+      await page.click('.summary .sum-home');
       await page.waitForSelector('.home');
       await page.goto(BASE + `#/en/bacaan/${n}`);
       await page.waitForSelector(`.screen.bacaan[data-chapter="${n}"] .bacaan-q`);
@@ -316,7 +316,7 @@ async function fits(page, what) {
     await page.waitForTimeout(500);
     const ran = await readState(page);
     assert(Object.keys(ran.srs).filter((id) => id.startsWith('en-x03-')).length >= 8, 'its new words are scheduled for the English course');
-    await page.click('.summary .btn-primary');
+    await page.click('.summary .sum-home');
     await page.waitForSelector('.home');
     await page.goto(BASE + '#/en/sedia/3/x');
     await page.click('.stretch-outline');
@@ -327,7 +327,7 @@ async function fits(page, what) {
     await page.waitForSelector('.summary .dialogue-result.passed');
     await page.waitForTimeout(500);
     assert((await readState(page)).dialogues['en:x03'].plays === 1, 'the ⚡ dialogue is kept for the English chapter 3');
-    await page.click('.summary .btn-primary');
+    await page.click('.summary .sum-home');
     await page.waitForSelector('.home');
     await seed(page, 'ms', TEACHER);
 
