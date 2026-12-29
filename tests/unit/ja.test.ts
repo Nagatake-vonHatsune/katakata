@@ -95,6 +95,7 @@ describe('the Japanese course', () => {
     expect(Object.keys(raw)).toHaveLength(45);
     for (const [f, text] of Object.entries(raw)) {
       expect(text, f).not.toContain('{一日|ついたち}');
+      expect(text, f).not.toMatch(/お\{(兄\|あに|姉\|あね)\}/); // お兄さん is おにいさん, お姉さん is おねえさん
       expect(text, f).not.toMatch(/\{(雨|雪)\|[^}]+\}[^。"]{0,6}\{降\|お\}/);
       if (/latihan\/c1[48]/.test(f)) expect(text, f).not.toContain('{降|お}');
       // 日 is にち only in a date or a count of days (___日); «休みの日», «その日» read ひ.
