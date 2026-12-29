@@ -215,14 +215,22 @@ async function playRound(page) {
   assert(benLive.settings.lang === 'en', "the device keeps its own language (Sam's English) in Ben's slot");
 
   // ---- save both cards, make a report ----
-  const aikoFile = await download(page, () => page.click(`.slot-row[data-slot="${ids['Aiko Test']}"] .slot-card`));
-  const benFile = await download(page, () => page.click(`.slot-row[data-slot="${ids['Ben Test']}"] .slot-card`));
+  // Each student's own page has their card and their report (29 Dec 2026).
+  const openStudent = async (p, name) => {
+    await p.goto(BASE + `#/students/${ids[name]}`);
+    await p.waitForSelector('.student-page .slot-card');
+  };
+  await openStudent(page, 'Aiko Test');
+  const aikoFile = await download(page, () => page.click('.slot-card'));
+  await openStudent(page, 'Ben Test');
+  const benFile = await download(page, () => page.click('.slot-card'));
+  await openStudent(page, 'Aiko Test');
   assert(/^katakata-card_Aiko-Test_\d{4}-\d\d-\d\d\.json$/.test(path.basename(aikoFile)), `card filename ${path.basename(aikoFile)}`);
   const aikoJson = JSON.parse(fs.readFileSync(aikoFile, 'utf8'));
   assert(aikoJson.kind === 'katakata-savefile' && aikoJson.state.profile.name === 'Aiko Test' && aikoJson.state.settings.lang === 'ja', "Aiko's card has her progress and her own settings");
   assert(aikoJson.checksum === crypto.createHash('sha256').update(stable(aikoJson.state)).digest('hex'), "Aiko's card checksum is right");
   assert(JSON.parse(fs.readFileSync(benFile, 'utf8')).state.profile.name === 'Ben Test', "Ben's card is saved");
-  const reportFile = await download(page, () => page.click(`.slot-row[data-slot="${ids['Aiko Test']}"] .slot-report`));
+  const reportFile = await download(page, () => page.click('.slot-report'));
   assert(/^katakata-report_Aiko-Test_\d{4}-\d\d-\d\d\.html$/.test(path.basename(reportFile)), `report filename ${path.basename(reportFile)}`);
   const reportHtml = fs.readFileSync(reportFile, 'utf8');
   assert(!/<link|src=|https?:\/\//.test(reportHtml) && reportHtml.includes('id="katakata-report"'), 'the report is self-contained and embeds its JSON');
@@ -249,9 +257,8 @@ async function playRound(page) {
     await p.goto(BASE + '#/settings');
     await p.waitForSelector('.seg-lang');
     await p.evaluate((l) => document.querySelector(`.seg-lang [lang="${l}"]`).click(), lang);
-    await p.goto(BASE + '#/students');
-    await p.waitForSelector('.students');
-    const f = await download(p, () => p.click(`.slot-row[data-slot="${ids['Aiko Test']}"] .slot-report`));
+    await openStudent(p, 'Aiko Test');
+    const f = await download(p, () => p.click('.slot-report'));
     const html = fs.readFileSync(f, 'utf8');
     assert(html.includes(`<html lang="${lang}">`) && html.includes(lang === 'ja' ? '見直す間違い' : 'Mistakes to review'), `the report follows the app language (${lang})`);
     const local = write(`report-${lang}.html`, html);
@@ -282,14 +289,18 @@ async function playRound(page) {
   await desk.$eval('.desk-student-view', (el) => el.scrollIntoView());
   await desk.screenshot({ path: path.join(OUT, '390x844-desk-student.png') });
 
-  // ---- turning teacher mode off returns to Sam's own slot ----
+  // ---- turning teacher mode off keeps the student in use (29 Dec 2026); Sam's own learner is one switch away, unchanged ----
   await page.goto(BASE + '#/');
   await page.waitForSelector('#teacher-strip .teacher-badge');
   await page.click('#teacher-strip .teacher-badge');
   await page.waitForFunction(() => !document.getElementById('teacher-strip'));
   await page.waitForTimeout(300);
+  assert((await readKey(page, 'state')).profile.name === 'Ben Test' && (await page.textContent('.home-who')).includes('Ben Test'), 'teacher mode off: the student stays, and Home says whose turn it is');
+  await page.goto(BASE + '#/students');
+  await page.click('.slot-row[data-slot="me"] .slot-switch');
+  await page.waitForSelector('.slot-row.active[data-slot="me"]');
   const back = await readKey(page, 'state');
-  assert(back.profile.name === 'Sam' && JSON.stringify(back.srs) === JSON.stringify(sam.srs), "teacher mode off: Sam's own learner is back, unchanged");
+  assert(back.profile.name === 'Sam' && JSON.stringify(back.srs) === JSON.stringify(sam.srs), "Sam's own learner is back, unchanged");
 
   // ---- learner mode: Rekod's memory card, and a different student's card is never merged silently ----
   await page.goto(BASE + '#/rekod');

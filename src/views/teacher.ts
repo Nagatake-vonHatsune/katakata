@@ -20,7 +20,8 @@ import { setTeacher, teacher } from '../core/teacher';
 import { warmVoices } from '../core/tts';
 import { button, h, toast } from '../core/ui';
 import { cariCards } from '../core/session';
-import { loadSlots, ME, slots, switchSlot } from '../core/slots';
+import { loadSlots } from '../core/slots';
+import { classOn } from '../core/classlog';
 import { PART_ICON, PART_MS, numberLevel } from './nombor';
 
 export interface TeacherNav {
@@ -29,7 +30,7 @@ export interface TeacherNav {
 }
 
 /** Extra items for the strip and the menu (Part 3 adds the student slot banner and the Students link). */
-export const teacherHooks: { banner?: () => HTMLElement | null; menu?: (nav: TeacherNav) => HTMLElement[] } = {};
+export const teacherHooks: { banner?: () => HTMLElement | null; menu?: (nav: TeacherNav) => HTMLElement[]; classBar?: () => void } = {};
 
 /** Set the projector layout, the wake lock and the strip from the current preference. Call after every change. */
 export function applyTeacher(): void {
@@ -43,9 +44,7 @@ export function applyTeacher(): void {
 }
 
 export async function setTeacherMode(on: boolean): Promise<void> {
-  // Turning teacher mode off puts Sam's own learner back (the student slot in use is saved first), so the phone flow is
-  // never on a student's slot.
-  if (!on && slots().active !== ME) await switchSlot(ME);
+  // The student in use stays in use: since 29 Dec 2026 students do not need teacher mode (Home shows whose turn it is).
   await setTeacher({ on });
   if (on) await loadSlots();
   applyTeacher();
@@ -55,7 +54,7 @@ export async function setTeacherMode(on: boolean): Promise<void> {
 /** The strip at the top of every screen in teacher mode: the 先生モード badge (one tap turns it off) and the slot banner. */
 export function renderStrip(): void {
   document.getElementById('teacher-strip')?.remove();
-  if (!teacher.on) return;
+  if (!teacher.on) return teacherHooks.classBar?.();
   const strip = h(
     'div',
     { id: 'teacher-strip', class: 'teacher-strip', role: 'region', 'aria-label': t('teach.mode') },
@@ -66,13 +65,15 @@ export function renderStrip(): void {
       t('teach.mode'),
       h('span', { class: 'badge-x', 'aria-hidden': 'true' }, ' ✕'),
     ),
-    teacherHooks.banner?.() ?? null,
+    // While a class is on, the class bar says whose it is.
+    classOn() ? null : teacherHooks.banner?.() ?? null,
     h('span', { class: 'strip-gap' }),
     fullscreenSupported() ? h('button', { class: 'icon-btn strip-fs', type: 'button', 'aria-label': t('teach.fullscreen'), title: t('teach.fullscreen'), onclick: () => void toggleFullscreen() }, '⛶') : null,
   );
   const hint = h('p', { class: 'rotate-hint', role: 'note' }, '📱↻ ', t('teach.rotate'));
   strip.append(hint);
   document.body.prepend(strip);
+  teacherHooks.classBar?.();
 }
 
 // ---------------------------------------------------------------- the class launcher (Home, teacher mode)

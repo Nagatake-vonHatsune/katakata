@@ -5,6 +5,7 @@ import { getLang, t } from '../core/i18n';
 import { addStudySeconds, awardStamps, dialogueNeeded, isReady, nextChapter, recordDialogue, unseenStretchOpen } from '../core/progress';
 import { estimateMinutes, gameOf, requeue, type Session, type Step } from '../core/session';
 import { foldRecords, Scorer } from '../core/score';
+import { coverItem } from '../core/classlog';
 import { newSrs, Rating, review, weakness } from '../core/srs';
 import { saveNow, state, update } from '../core/state';
 import { stopSpeech } from '../core/tts';
@@ -17,6 +18,7 @@ import { susunAyat } from '../games/susun-ayat';
 import { reply } from '../games/reply';
 import { askTeacher, howTo, reportContent } from './widgets';
 import { setFlagItem } from './flag';
+import { classSession } from './classlog';
 import { stampEl } from './stamps';
 import { langButton } from './langswitch';
 import { pointsBadge, scorePill, scoreStats } from './points';
@@ -33,6 +35,8 @@ export function sessionMeta(steps: Step[]): string {
 }
 
 function applyResult(step: Step, res: StepResult, learned: Set<string>, missed: Set<string>, reviewed: Set<string>): boolean {
+  if (step.kind === 'intro') coverItem(step.cardId);
+  else if (step.kind === 'susun') coverItem(step.frameId);
   let wrong = false;
   update((s) => {
     if (step.kind === 'intro') {
@@ -73,6 +77,7 @@ function applyResult(step: Step, res: StepResult, learned: Set<string>, missed: 
 
 export async function runSession(root: HTMLElement, session: Session, onExit: () => void): Promise<void> {
   setFlagItem(null);
+  classSession(session);
   let steps = session.steps.slice();
   if (!steps.length) {
     mount(root, h('div', { class: 'screen center' }, h('p', { class: 'lead' }, t('sess.empty')), button(t('sum.home'), onExit, 'btn btn-primary btn-wide')));

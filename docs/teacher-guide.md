@@ -41,7 +41,7 @@ parts along the top (warm-up, reading and listening, new words, grammar point, s
 exit check), each with its minutes. The part you are on shows a clock (it only counts; nothing beeps), a tip on how to run it,
 and its steps. Press a step (or its number key) to put it on screen; when a class run ends, «Back to the lesson» brings you
 back. Reading, Guru, Jangan Silap and Imbuhan open as their own screens with a green chip in the corner back to the lesson.
-→ or the clicker moves to the next part. 🖨 prints the plan, a student booklet (the whole lesson as worksheets, no answers) or a teacher booklet (answers marked and a key), on A4 in versions A, B and C: print the same version for the class and for yourself so the key matches. As with every class run, nobody's data changes.
+→ or the clicker moves to the next part. 🖨 prints the plan, a student booklet (the whole lesson as worksheets, no answers) or a teacher booklet (answers marked and a key), on A4 in versions A, B and C: print the same version for the class and for yourself so the key matches. A class run changes nobody's data, unless you are recording a class with a student ([CLASS-REPORTS.md](CLASS-REPORTS.md)).
 
 ## 2. One-to-one lessons: the memory-card routine
 
@@ -51,21 +51,22 @@ student's phone and on your device alike.
 **At the start of the lesson**
 
 1. The student taps 📒 Records → 💾 **Save memory card** on their phone and sends you the file (AirDrop, LINE, email).
-2. On your device (teacher mode on): Home → 🎓 Teacher menu → 👥 **Students** → **Plug in a memory card**.
+2. On your device: Home → 👥 **Students** → **Plug in a memory card**. (A student who has no card yet: **Add a student**.)
    - A new student becomes a new slot.
    - A student you already have: you see both dates (your slot's last practice, the card's save date) and choose
      **Update** (the card is merged in) or **Keep both**. The slot is auto-saved first, so nothing is lost.
 3. Tap **Switch** on their slot. The top bar now says **👤 Playing as …**: ordinary practice (Today's practice, Review,
-   Class prep, mini-games) now counts for that student. Class runs from the launcher still count for no one.
+   Class prep, mini-games) now counts for that student. Press **Start class** instead to keep a record of the lesson as well: what was
+   covered, what they got right and wrong, and a report as PDF or Excel. See [CLASS-REPORTS.md](CLASS-REPORTS.md).
 
 **At the end of the lesson**
 
-4. Students → 💾 **Save memory card** on their slot, and send the file back to the student. They load it on their phone
+4. Students → **Classes and reports** on their row → 💾 **Save memory card**, and send the file back to the student. They load it on their phone
    (📒 Records → 💾 **Load memory card** → Merge). A card with another student's name can never be merged into theirs.
 5. 📄 **Progress report** on their slot makes one HTML page: progress per chapter, weakest words, every mistake with what
    they answered, the right answer and the note, their questions, and next steps. It opens on a phone and prints on A4.
    It follows the app language (English or Japanese), always with the Malay.
-6. Switch back to your own slot, or simply turn teacher mode off: that always returns to your own learner.
+6. Switch back to your own learner in 👥 Students. Turning teacher mode off no longer does that by itself (since 29 Dec 2026): Home shows whose turn it is.
 
 Students can also make their own progress report in 📒 Records → 📄 **Progress report**.
 

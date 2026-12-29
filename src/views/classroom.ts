@@ -14,7 +14,9 @@ import { BANDING_PART_ICON2, BANDING_PART_MS2, type BandingPart2, type Shown2 } 
 import { SIFAT_PART_ICON, SIFAT_PART_MS, buildMatches as sifatBuildMatches, type SifatShown } from '../core/sifat';
 import { buildMatches } from '../core/nombor';
 import { fullscreenSupported, toggleFullscreen } from '../core/screen';
+import { flushClassMistakes } from '../core/classlog';
 import { beginClassRun, endClassRun } from '../core/state';
+import { classRevealed, classRunActivity, classSlide } from './classlog';
 import { setTeacher, teacher } from '../core/teacher';
 import { speak, stopSpeech } from '../core/tts';
 import type { Card, ScenarioLine } from '../core/types';
@@ -138,6 +140,7 @@ export interface ClassRunOptions {
 
 export async function runClass(root: HTMLElement, src: ClassSource, activity: ClassActivity, handlers: ClassHandlers, opts: ClassRunOptions = {}): Promise<void> {
   beginClassRun();
+  classRunActivity(src, activity);
   document.body.dataset.classRun = '1';
   const slides = () => {
     const all = buildSlides(src, activity, numberLevel());
@@ -152,6 +155,8 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
   const title = runTitle(src, activity);
   const timerEl = h('span', { class: 'cl-timer', 'aria-live': 'off' });
   const keep = new Map<Slide, HTMLElement>();
+  /** Slides whose answer has gone into the class record: once each. */
+  const noted = new Set<Slide>();
 
   const startClock = () => {
     if (activity !== 'laju' || !teacher.lajuTimer || clock) return;
@@ -176,6 +181,8 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
     stopSpeech();
     delete document.body.dataset.classRun;
     endClassRun();
+    // What the class got wrong joins the student's own mistakes, when a class with a student is on (src/core/classlog.ts).
+    flushClassMistakes();
     then();
   };
 
@@ -701,6 +708,11 @@ export async function runClass(root: HTMLElement, src: ClassSource, activity: Cl
 
   function draw(): void {
     const s = run.slide;
+    classSlide(s);
+    if (s && run.revealed && !noted.has(s)) {
+      noted.add(s);
+      classRevealed(run);
+    }
     const hasAnswer = run.hasAnswer();
     timerEl.textContent = activity === 'laju' && teacher.lajuTimer ? `⏱️ ${remaining}` : '';
     const stage = h('div', { class: 'cl-stage', 'data-kind': s?.kind ?? 'done' }, h('p', { class: 'rotate-hint', role: 'note' }, '📱↻ ', t('teach.rotate')), slideBody(s));

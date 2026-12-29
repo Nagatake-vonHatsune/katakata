@@ -10,6 +10,7 @@ import { dueConcepts, inCourse, missedItems, recordAnswer } from '../core/review
 import { srsKey } from '../core/content';
 import { Rating, review } from '../core/srs';
 import { saveNow, update } from '../core/state';
+import { classAnswer, classResult } from '../core/classlog';
 import { button, h, mount } from '../core/ui';
 import { buildUjian, byConcept, courseSources, ujianScore, ujianSources, UJIAN_SIZE_LIST, UJIAN_SIZES, type UjianLevels, type UjianQuestion, type UjianSize } from '../core/ujian';
 import { drillLevel2 as bandingL2 } from './banding';
@@ -120,8 +121,8 @@ function startTest(root: HTMLElement, go: (r: string) => void, size: UjianSize):
 
 /** An answer, as it counts for the learner: an idea goes to concept review, a word missed comes back for review soon, a text's question nowhere. */
 function noteAnswer(q: UjianQuestion, k: number): void {
-  if (q.kind === 'baca') return;
   const ok = k === q.answer;
+  if (q.kind === 'baca') return classAnswer({ id: q.item, ok, text: q.prompt.ask ?? '', answer: q.options[k], right: q.right });
   recordAnswer(ok, { id: q.item, game: q.game, answer: q.whole?.[k] ?? q.options[k], right: q.right });
   if (!ok && (q.kind === 'gloss' || q.kind === 'word'))
     update((s) => {
@@ -202,6 +203,7 @@ function results(root: HTMLElement, go: (r: string) => void, run: TestRun, answe
   const label = run.label ?? conceptLabel;
   const score = ujianScore(qs, answers);
   const verdict = run.finished?.(score, qs.length) ?? null;
+  classResult({ right: score, total: qs.length });
   void saveNow();
   const rows = byConcept(qs, answers);
   const misses = qs.map((q, k) => ({ q, a: answers[k] })).filter((x) => x.a !== x.q.answer);

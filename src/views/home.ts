@@ -16,7 +16,9 @@ import { sessionMeta } from './session';
 import { checkpointBar, flamesLine } from './stretch';
 import { teacher } from '../core/teacher';
 import { launcher, teacherMenu, type TeacherNav } from './teacher';
-import { activeSlot, ME } from '../core/slots';
+import { activeSlot, ME, slots } from '../core/slots';
+import { tr } from '../classrecord/strings';
+import { slotBanner } from './memorycard';
 import { dueConcepts, inCourse } from '../core/review';
 import { kajiRecord, stageStretches, unfinished } from '../core/kaji';
 
@@ -82,6 +84,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
           'div',
           { class: 'head-actions' },
           langButton(),
+          h('button', { class: 'icon-btn home-students', type: 'button', 'aria-label': tr(lang, 's.title'), title: tr(lang, 's.title'), onclick: () => nav.go('students') }, '👥'),
           h('button', { class: 'icon-btn', type: 'button', 'aria-label': t('rekod.settings'), title: t('rekod.settings'), onclick: () => nav.go('settings') }, '⚙️'),
         ),
         h(
@@ -91,6 +94,8 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
           h('span', { class: 'pill' }, t('home.week', { n: minutesThisWeek() })),
         ),
       ),
+      // Whose turn it is, once there is more than one learner on this device (teacher mode has it in its strip).
+      !teacher.on && slots().list.length > 1 ? h('div', { class: 'home-who' }, slotBanner((r) => nav.go(r))) : null,
       courseSwitch((r) => nav.go(r)),
       banners(nav),
       h(

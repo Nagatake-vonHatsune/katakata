@@ -4216,3 +4216,130 @@ html[data-course='ja'] .tile { line-height: 1.7; }
 .cakap-turn { display: grid; gap: 2px; max-width: 85%; padding: 8px 14px; border: 1px solid var(--line); border-radius: 16px 16px 16px 4px; background: var(--surface); justify-self: start; }
 .cakap-turn.is-me { justify-self: end; border-radius: 16px 16px 4px 16px; background: var(--brand-soft); }
 .cakap-bravo { font-size: 1.4rem; font-weight: 700; }
+
+/* ---- Students, classes and reports (29 Dec 2026) ---- */
+.class-bar {
+  position: sticky;
+  top: 0;
+  z-index: 39;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: calc(0.35rem + env(safe-area-inset-top)) 0.9rem 0.35rem;
+  background: var(--surface-2);
+  border-bottom: 2px solid var(--accent);
+}
+.teacher-strip .class-bar {
+  position: static;
+  padding: 0.1rem 0.3rem 0.1rem 0.8rem;
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+}
+.class-bar b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 40vw;
+}
+.class-bar-dot {
+  color: var(--accent);
+}
+.class-bar-time {
+  font-variant-numeric: tabular-nums;
+}
+.class-bar-end {
+  margin-left: auto;
+}
+body[data-class-run] > .class-bar {
+  display: none;
+}
+.home-who {
+  display: flex;
+}
+.class-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.class-item {
+  width: 100%;
+  text-align: left;
+}
+.report-view {
+  overflow: hidden;
+}
+.cr-report {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.cr-title {
+  margin: 0;
+  font-weight: 700;
+  color: var(--brand);
+}
+.cr-h {
+  margin: 10px 0 0;
+  font-size: 1.05rem;
+}
+.cr-report p {
+  margin: 0;
+}
+.cr-muted {
+  color: var(--muted);
+}
+.cr-facts {
+  margin: 0;
+  display: grid;
+  gap: 4px;
+}
+.cr-facts > div {
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) 2fr;
+  gap: 10px;
+}
+.cr-facts dt {
+  color: var(--muted);
+}
+.cr-facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+.cr-list {
+  margin: 0;
+  padding-left: 1.3rem;
+}
+.cr-scroll {
+  overflow-x: auto;
+}
+.cr-scroll:focus-visible {
+  outline: 3px solid var(--neutral);
+  outline-offset: 2px;
+}
+.cr-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.cr-table th,
+.cr-table td {
+  padding: 6px 8px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+.cr-table .cr-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+@media print {
+  .class-bar,
+  .report-bar,
+  .class-notes,
+  .class-send {
+    display: none !important;
+  }
+}

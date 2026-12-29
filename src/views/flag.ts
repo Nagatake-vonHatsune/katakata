@@ -49,7 +49,9 @@ export async function openFlag(opts: { item?: ItemContext; kind?: FlagKind } = {
   if (open) return;
   open = true;
   const nm = names();
-  const snap = { screen: redactNames(screenText(), nm), typed: redactNames(typedText(), nm) };
+  // A screen of student records never goes to the form, not even in part: only that it was one.
+  const records = !!document.querySelector('.screen.students');
+  const snap = records ? { screen: '(students)', typed: '' } : { screen: redactNames(screenText(), nm), typed: redactNames(typedText(), nm) };
   const item = opts.item ?? current ?? undefined;
   let who: Who = lastWho() ?? (isTeacherMode() || inClassRun() ? 'Teacher' : 'Student');
   let kind: FlagKind = opts.kind ?? 'error';
