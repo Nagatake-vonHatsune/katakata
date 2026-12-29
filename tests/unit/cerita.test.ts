@@ -30,6 +30,7 @@ describe('cerita content', () => {
     }
     expect(storiesFor('ms').length).toBeGreaterThanOrEqual(18);
     expect(storiesFor('en').length).toBeGreaterThanOrEqual(18);
+    expect(storiesFor('ja').length).toBeGreaterThanOrEqual(18);
   });
 
   it('is long enough to be a story', () => {

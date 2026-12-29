@@ -32,5 +32,5 @@ the Hanashishou mapping of L-0592 to L-0330, and the Kamus Dewan check of L-0983
 
 ## Phase 2 (1.x), from spec section 12
 
-Laju, Jaring, Cakap, Kedai Tanaka and Cerita games; Cerita Tanaka stories (Laju and the word web are in; stories from 29 Dec 2026). Phase 3: Bual scenarios, the
+Laju, Jaring, Cakap, Kedai Tanaka and Cerita games; Cerita Tanaka stories (all in from 29 Dec 2026). Phase 3: Bual (playing a role in the chapter's conversation is in Cakap, 29 Dec 2026), the
 answers pack (cikgu-answers.json), learner-made cards with images.

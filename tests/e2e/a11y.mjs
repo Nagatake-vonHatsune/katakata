@@ -112,7 +112,7 @@ const TRAINERS = [
 const CORE = [
   ['home', '#/'], ['sedia', '#/sedia'], ['chapter', '#/sedia/1'], ['chapter-stretch', '#/sedia/1/x'], ['chapter-2', '#/sedia/2'],
   ['today', '#/', 'session'], ['dialogue', '#/sedia/1', 'dialogue'], ['main', '#/main'], ['cari-list', '#/main/cari'], ['cari', '#/main/cari', 'cari'], ['susun', '#/main/susun', 'susun'],
-  ['jaring', '#/jaring', 'chip'], ['laju', '#/laju', 'laju'], ['bacaan', '#/bacaan/1', 'bacaan'], ['cerita', '#/cerita'], ['cerita-story', '#/cerita/c05', 'cerita'], ['ujian', '#/ujian'], ['ujian-run', '#/ujian/20', 'ujian'],
+  ['jaring', '#/jaring', 'chip'], ['laju', '#/laju', 'laju'], ['bacaan', '#/bacaan/1', 'bacaan'], ['cerita', '#/cerita'], ['jaring-game', '#/jaring/main'], ['jaring-play', '#/jaring/main/5', 'jaring'], ['kedai', '#/kedai'], ['kedai-play', '#/kedai', 'kedai'], ['cakap', '#/cakap'], ['cakap-chapter', '#/cakap/3'], ['cakap-say', '#/cakap/3/ayat', 'cakap'], ['cakap-role', '#/cakap/3/bual', 'cakapRole'], ['cerita-story', '#/cerita/c05', 'cerita'], ['ujian', '#/ujian'], ['ujian-run', '#/ujian/20', 'ujian'],
   ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['semak', '#/semak'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
   ['konsep', '#/konsep'], ['konsep-one', '#/konsep/tense-aspect'], ['flag', '#/', 'flag'], ['lang', '#/', 'lang'], ['quit', '#/', 'quit'], ['howto', '#/', 'howto'], ['course-closed', '#/ja'],
   ...TRAINERS.filter(([n]) => /^(nombor-masa|kala-sudah|kala-bila-2|banding-lebih|sambung-sebab|sifat|sifat-warna|silap-step|lanjut-majmuk-eja|tahap3-laras)$/.test(n)),
@@ -122,7 +122,7 @@ const ALL = [...CORE.filter(([n]) => !TRAINERS.some(([x]) => x === n)), ...TRAIN
 /** A course that is content only (English, Japanese). */
 const course = (c) => [
   ['home', `#/${c}`], ['sedia', `#/${c}/sedia`], ['chapter', `#/${c}/sedia/1`], ['today', `#/${c}`, 'session'], ['dialogue', `#/${c}/sedia/1`, 'dialogue'], ['main', `#/${c}/main`], ['susun', `#/${c}/main/susun`, 'susun'],
-  ['jaring', `#/${c}/jaring`, 'chip'], ['bacaan', `#/${c}/bacaan/1`, 'bacaan'], ...(c === 'en' ? [['cerita', `#/${c}/cerita`], ['cerita-story', `#/${c}/cerita/c05`, 'cerita']] : []), ['latihan', `#/${c}/latihan`], ['latihan-pack', `#/${c}/latihan/c03`], ['latihan-step', `#/${c}/latihan/c03/a`, 'round'],
+  ['jaring', `#/${c}/jaring`, 'chip'], ['bacaan', `#/${c}/bacaan/1`, 'bacaan'], ['cerita', `#/${c}/cerita`], ['cerita-story', `#/${c}/cerita/c05`, 'cerita'], ['jaring-play', `#/${c}/jaring/main/5`, 'jaring'], ['kedai-play', `#/${c}/kedai`, 'kedai'], ['cakap-say', `#/${c}/cakap/3/ayat`, 'cakap'], ['cakap-role', `#/${c}/cakap/3/bual`, 'cakapRole'], ['latihan', `#/${c}/latihan`], ['latihan-pack', `#/${c}/latihan/c03`], ['latihan-step', `#/${c}/latihan/c03/a`, 'round'],
   ['ujian-run', `#/${c}/ujian/20`, 'ujian'], ['rekod', `#/${c}/rekod`],
 ];
 
@@ -306,6 +306,60 @@ const ACTS = {
     await audit(page, where(`${name}-answered`));
     await tap(page, '[data-mode=listen].bacaan-tab');
     await audit(page, where(`${name}-listen`));
+  },
+  async jaring(page, name, where) {
+    await audit(page, where(name));
+    await page.locator('.jaring-node[data-right=false]').first().click();
+    await page.locator('.jaring-node[data-right=true]').first().click();
+    await audit(page, where(`${name}-slip`));
+    for (let i = 0; i < 12 && !(await shown(page, '.jaring-end')); i++) {
+      while (await page.locator('.jaring-node[data-right=true]:enabled').count()) await page.locator('.jaring-node[data-right=true]:enabled').first().click();
+      if (!i) await audit(page, where(`${name}-done`));
+      await tap(page, '.jaring-next');
+    }
+    await audit(page, where(`${name}-end`));
+  },
+  async kedai(page, name, where) {
+    await tap(page, '.kedai-start');
+    for (let i = 0; i < 5; i++) {
+      if (!i) {
+        await page.locator('.opt[data-right=false]').first().click();
+        await audit(page, where(name));
+      }
+      await tap(page, '.opt[data-right=true]');
+      await tap(page, '.kedai-next');
+      if (!i) {
+        await tap(page, '.kedai-purse .kedai-money:last-child'); // the smallest coin: no price is that low
+        await tap(page, '.kedai-pay');
+        await audit(page, where(`${name}-money`));
+      }
+      await tap(page, '.kedai-help');
+      await tap(page, '.kedai-pay');
+      if (!i) await audit(page, where(`${name}-paid`));
+      await tap(page, '.kedai-next');
+    }
+    await audit(page, where(`${name}-end`));
+  },
+  async cakap(page, name, where) {
+    await audit(page, where(name));
+    await tap(page, '.cakap-said');
+    await audit(page, where(`${name}-said`));
+    for (let i = 0; i < 9 && !(await shown(page, '.cakap-end')); i++) {
+      if (await shown(page, '.cakap-said') && !(await shown(page, '.cakap-next'))) await tap(page, '.cakap-said');
+      await tap(page, '.cakap-next');
+    }
+    await audit(page, where(`${name}-end`));
+  },
+  async cakapRole(page, name, where) {
+    await audit(page, where(name));
+    await tap(page, '.cakap-as');
+    await audit(page, where(`${name}-turn`));
+    for (let i = 0; i < 40 && !(await shown(page, '.cakap-end')); i++) {
+      if (!(await shown(page, '.cakap-next'))) await tap(page, '.cakap-said');
+      if (i === 2) await audit(page, where(`${name}-log`));
+      await tap(page, '.cakap-next');
+    }
+    await audit(page, where(`${name}-end`));
   },
   async cerita(page, name, where) {
     await tap(page, '.cerita-words summary');
