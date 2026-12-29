@@ -2,8 +2,9 @@
 // The file is read by Hanashishou's "Bring words from Kata-Kata" screen (hanashishou/src/bridge/katakata.ts).
 // Card state is SM-2 in both apps, so progress carries over as-is.
 import hanashishou from '../../content/bridge/hanashishou-ms.json';
-import { content, srsKey } from './content';
-import type { Course } from './course';
+import { contentFor } from './content';
+import { courseAvailable, type Course } from './course';
+import { plain } from './ja';
 import type { AppState, SrsState } from './types';
 
 export const HANASHISHOU_URL = 'https://hanashishou.vonhatsune.workers.dev/';
@@ -119,6 +120,14 @@ export interface WordLibrary {
   /** Hanashishou band to start Malay at: always 1 (Sam, 14 Nov 2026). Hanashishou's own adaptive rule moves a learner to band 2. */
   suggestedBand: 1;
   words: WordLibraryEntry[];
+  /** The words of the English and Japanese courses (since 29 Dec 2026): Hanashishou puts them in the decks of those languages. Only
+   *  where the learner has met some; Hanashishou finds «a / b» terms by each side. */
+  courses?: Partial<Record<'en' | 'ja', CourseWord[]>>;
+}
+export interface CourseWord {
+  word: string;
+  chapter: number;
+  srs: Omit<SrsState, 'last'>;
 }
 
 // Sam, 14 Nov 2026: suggest Hanashishou band 1 after Stage 1 (chapters 1 to 9) and band 1 after Stage 2 (chapters 10 to 18);
@@ -127,12 +136,30 @@ export function suggestedBand(_s: AppState): 1 {
   return 1;
 }
 
+/** The words met in another course, one entry per spelling, as Hanashishou writes them (kanji without the small kana). */
+function courseWords(c: 'en' | 'ja', s: AppState): CourseWord[] {
+  if (!courseAvailable(c)) return [];
+  const seen = new Set<string>();
+  const out: CourseWord[] = [];
+  for (const card of contentFor(c).cards.values()) {
+    const st = s.srs[card.id];
+    const word = plain(card.term);
+    if (!st || seen.has(word.toLowerCase())) continue;
+    seen.add(word.toLowerCase());
+    const { ease, interval, reps, due, lapses } = st;
+    out.push({ word, chapter: card.chapter, srs: { ease, interval, reps, due, lapses } });
+  }
+  return out;
+}
+
 /** Every word the learner has met (has a schedule for), with its SM-2 state. */
 export function buildWordLibrary(s: AppState, now = new Date()): WordLibrary {
   const words: WordLibraryEntry[] = [];
   const seen = new Set<string>();
-  for (const card of content.cards.values()) {
-    const key = srsKey(card.id);
+  // The Malay course, whichever course is on screen.
+  const ms = contentFor('ms');
+  for (const card of ms.cards.values()) {
+    const key = ms.alias.get(card.id) ?? card.id;
     const st = s.srs[key];
     if (!st || seen.has(card.term.toLowerCase())) continue;
     seen.add(card.term.toLowerCase());
@@ -151,6 +178,7 @@ export function buildWordLibrary(s: AppState, now = new Date()): WordLibrary {
       });
     }
   }
+  const courses = Object.fromEntries((['en', 'ja'] as const).map((c) => [c, courseWords(c, s)] as const).filter(([, w]) => w.length));
   return {
     app: 'katakata',
     kind: WORD_LIBRARY_KIND,
@@ -160,5 +188,6 @@ export function buildWordLibrary(s: AppState, now = new Date()): WordLibrary {
     uiLang: s.settings.lang,
     suggestedBand: suggestedBand(s),
     words,
+    ...(Object.keys(courses).length ? { courses } : {}),
   };
 }

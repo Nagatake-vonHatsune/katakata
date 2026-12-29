@@ -31,6 +31,7 @@ import { renderKonsep } from './views/konsep';
 import { renderLanjut } from './views/lanjut';
 import { renderTahap3 } from './views/tahap3';
 import { deepLink } from './core/route';
+import { readHsLink } from './core/hslist';
 import { renderChapterClosed, renderCourseClosed } from './views/course';
 import { renderStretch } from './views/stretch';
 import { LANG_EVENT } from './views/langswitch';
@@ -134,6 +135,13 @@ function renderRoute(): void {
   if (!state.profile.onboarded) {
     const asked = deepLink(location.hash);
     return renderOnboarding(root, () => go(asked));
+  }
+  // Hanashishou's link with its weak ideas: kept with the learner, then the plain address, so a reload doesn't take it again.
+  const hs = readHsLink(location.hash);
+  if (hs) {
+    update((s) => void (s.hs = hs));
+    void saveNow();
+    history.replaceState(null, '', '#/semak');
   }
   // The address says which course: its content goes on screen before anything is drawn. Opening another course's screen moves the
   // learner to it; a Malay trainer opened from the English course only borrows the Malay content.

@@ -12,12 +12,13 @@ import { topBar } from './widgets';
 
 export function renderJambatan(root: HTMLElement, go: (r: string) => void): void {
   const lib = buildWordLibrary(state);
+  const others = (['en', 'ja'] as const).flatMap((c) => (lib.courses?.[c]?.length ? [{ c, n: lib.courses[c]!.length }] : []));
   const carry = lib.words.filter((w) => w.inHanashishou).length;
   const bridgeScenes = content.scenes.filter((s) => s.world.id === 'jambatan');
   const bridgeTotal = bridgeScenes.reduce((n, s) => n + s.cards.length, 0);
   const bridgeKnown = bridgeScenes.reduce((n, s) => n + s.cards.filter((c) => isKnown(state.srs[srsKey(c.id)])).length, 0);
   const exportFile = async () => {
-    if (!lib.words.length) return toast(t('jambatan.nothing'));
+    if (!lib.words.length && !others.length) return toast(t('jambatan.nothing'));
     const name = `katakata-words_${safeName(state.profile.name)}_${dayKey()}.json`;
     const res = await shareOrDownload(name, JSON.stringify(lib, null, 1));
     if (res === 'downloaded') toast(t('jambatan.saved'));
@@ -37,6 +38,7 @@ export function renderJambatan(root: HTMLElement, go: (r: string) => void): void
         h('div', { class: 'stat' }, h('b', null, String(carry)), h('span', null, t('jambatan.carry'))),
         h('div', { class: 'stat' }, h('b', null, String(lib.suggestedBand)), h('span', null, t('jambatan.band'))),
       ),
+      others.length ? h('p', { class: 'small jambatan-courses' }, t('jambatan.courses'), ' ', others.map(({ c, n }) => t('jambatan.course_n', { lang: t(`konsep.lang.${c}`), n })).join(' · ')) : null,
       h('p', { class: 'muted small' }, t('jambatan.band_note')),
       h(
         'section',

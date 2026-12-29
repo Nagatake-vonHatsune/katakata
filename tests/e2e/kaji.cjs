@@ -201,6 +201,35 @@ const fits = (page) => page.evaluate(() => document.documentElement.scrollWidth 
     await page.waitForSelector('.kaji-all');
     assert(true, 'a block that is not finished shows the list');
 
+    // The concept ladders show how it is going.
+    await page.goto(BASE + '#/konsep/greetings-self');
+    await page.waitForSelector('.konsep-block');
+    assert((await page.$$('.konsep-how')).length > 0 && (await page.$$('.konsep-block[data-lang="ms"] .konsep-progress')).length === 1, 'the ladder marks the lines that were begun and has a bar');
+    assert(await fits(page), 'the ladder is no wider than the phone');
+    await shot('ladder');
+    await page.goto(BASE + '#/konsep');
+    await page.waitForSelector('.konsep-strong');
+    assert(/\d+ of \d+ are strong/.test(await page.locator('.konsep-strong').first().textContent()), 'the list counts the strong lines');
+    await shot('ladder-list');
+
+    // One list of weak ideas: Hanashishou's link puts what waits there on «Practise again», drops what it does not know, and can be taken off.
+    await page.goto(BASE + '#/semak');
+    await page.waitForSelector('.semak-hs-how');
+    await page.goto(BASE + '#/semak?hs=en.tenses.pp_ps,ms.ms-change.pairs,en.nope.x&more=2');
+    await page.waitForSelector('.semak-hs');
+    assert(page.url().endsWith('#/semak'), 'the address is plain again');
+    assert((await page.$$('.semak-hs [data-hs]')).length === 2 && /3 more/.test(await page.textContent('.semak-hs')), 'two ideas have their names, the rest are counted');
+    assert((await page.getAttribute('.semak-hs [data-hs="ms.ms-change.pairs"] a', 'href')).startsWith('https://hanashishou.vonhatsune.workers.dev/#/focus/ms-change?mode=mix&topic=pairs&target=ms&from=katakata&back='), 'each opens a round on its topic');
+    assert(!(await page.$('.semak-hs-how')) && (await page.$$('.semak-list [data-concept]')).length > 0, 'the ideas missed here are on the same page');
+    assert(await fits(page), 'the list is no wider than the phone');
+    await shot('one-list');
+    assert((await readState(page)).hs.ideas.length === 2, 'the list is kept with the learner');
+    await page.reload();
+    await page.waitForSelector('.semak-hs');
+    await page.click('.semak-hs-off');
+    await page.waitForSelector('.semak-hs-how');
+    assert(!(await readState(page)).hs, 'the list can be taken off');
+
     // The other interfaces and the English course.
     for (const [lang, course] of [['ja'], ['ms'], ['ja', 'en'], ['en', 'en']]) {
       await seed(page, learner(lang, [1, 2, 3], course));

@@ -4,6 +4,7 @@ import { migrate } from './state';
 import { mergeMistakes } from './mistakes';
 import { mergeIdeas, mergeReview } from './review';
 import { stampCourse } from './course';
+import { mergeHs } from './hslist';
 import type { AppState, SrsState } from './types';
 
 export const SAVEFILE_KIND = 'katakata-savefile';
@@ -183,6 +184,7 @@ export function mergeStates(local: AppState, incoming: AppState): AppState {
     ...reviewField(mergeReview(local.review, incoming.review)),
     ...storiesField(mergeStories(local.cerita, incoming.cerita)),
     ...given('ideas', mergeIdeas(local.ideas, incoming.ideas)),
+    ...given('hs', mergeHs(local.hs, incoming.hs)),
     ...given('kaji', mergeKaji(local.kaji, incoming.kaji)),
     lastBackupAt: later(incoming.lastBackupAt, local.lastBackupAt) ? incoming.lastBackupAt : local.lastBackupAt,
   };
@@ -217,7 +219,7 @@ function mergeKaji(a: AppState['kaji'], b: AppState['kaji']): AppState['kaji'] {
 }
 
 /** An optional field, only when there is something in it. */
-const given = <K extends 'ideas' | 'kaji'>(key: K, v: AppState[K]): Partial<AppState> => (v ? { [key]: v } : {});
+const given = <K extends 'ideas' | 'kaji' | 'hs'>(key: K, v: AppState[K]): Partial<AppState> => (v ? { [key]: v } : {});
 
 /** The stories read, only when there are some (as for the review field). */
 const storiesField = (c: AppState['cerita']): Pick<AppState, 'cerita'> => (c ? { cerita: c } : {});
