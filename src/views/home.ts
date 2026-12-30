@@ -7,7 +7,6 @@ import { getLang, t } from '../core/i18n';
 import { inIOSBrowserTab } from '../core/platform';
 import { knownCount, minutesThisWeek, nextChapter, streak } from '../core/progress';
 import { buildToday } from '../core/session';
-import { state } from '../core/state';
 import { button, h, mount, sheet } from '../core/ui';
 import { langButton } from './langswitch';
 import { hasStories } from './cerita';
@@ -22,10 +21,15 @@ import { tr } from '../classrecord/strings';
 import { slotBanner } from './memorycard';
 import { dueConcepts, inCourse } from '../core/review';
 import { kajiRecord, stageStretches, unfinished } from '../core/kaji';
+import { buildFirst, newcomer } from '../core/firstvisit';
+import { saveNow, state, update } from '../core/state';
+import { funCard, helpButton } from './firstvisit';
+import type { Session } from '../core/session';
 
 export interface Nav extends TeacherNav {
   go(route: string): void;
   startToday(): void;
+  run(session: Session): void;
 }
 
 function banners(nav: Nav): HTMLElement[] {
@@ -62,18 +66,23 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
   const ch = nextChapter();
   const chPack = content.chapters.find((c) => c.chapter === ch);
   const st = streak();
+  // Every tile says in a few words what is behind it: several names are Malay, or names only this app uses.
   const tile = (key: string, route: string, icon: string) =>
     h(
       'button',
       { class: 'mode', type: 'button', onclick: () => nav.go(route) },
       h('span', { class: 'mode-icon', 'aria-hidden': 'true' }, icon),
       h('span', { class: 'mode-label' }, t(key)),
+      h('span', { class: 'mode-sub' }, t('mode.sub.' + route.split('/')[0])),
     );
+  // A first visit starts short: one way in, something for fun, and the rest one tap away (src/core/firstvisit.ts).
+  const short = !teacher.on && slots().list.length < 2 && newcomer();
+  const untouched = short && !Object.keys(state.srs).length;
   mount(
     root,
     h(
       'div',
-      { class: 'screen home' + (teacher.on ? ' home-teacher' : '') },
+      { class: 'screen home' + (teacher.on ? ' home-teacher' : short ? ' home-first' : '') },
       // Teacher mode (Sam, 17 Nov 2026): the class launcher comes first, then the teacher menu, then ordinary practice.
       teacher.on ? launcher(nav) : null,
       teacher.on ? teacherMenu(nav) : null,
@@ -102,18 +111,27 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
       !teacher.on && slots().list.length > 1 ? h('div', { class: 'home-who' }, slotBanner((r) => nav.go(r))) : null,
       courseSwitch((r) => nav.go(r)),
       banners(nav),
-      h(
+      untouched
+        ? h(
+            'button',
+            { class: 'today', type: 'button', onclick: () => nav.run(buildFirst()) },
+            h('span', { class: 'today-title' }, t('first.words')),
+            h('span', { class: 'today-meta' }, t('first.words_sub')),
+            h('span', { class: 'today-cta' }, t('home.start') + ' ›'),
+          )
+        : h(
         'button',
         { class: 'today', type: 'button', onclick: () => nav.startToday() },
         h('span', { class: 'today-title' }, t('home.today')),
         h('span', { class: 'today-meta' }, today.steps.length ? sessionMeta(today.steps) : t('home.today_empty')),
         h('span', { class: 'today-cta' }, t('home.start') + ' ›'),
       ),
+      short ? funCard((r) => nav.go(r)) : null,
       chPack
         ? h(
             'button',
             { class: 'next-class', type: 'button', onclick: () => nav.go(`sedia/${ch}`) },
-            h('span', null, t('home.next_class', { title: `${t('common.chapter', { n: ch })} ${chPack.title.ms}` })),
+            h('span', null, t(short ? 'first.chapter' : 'home.next_class', { title: `${t('common.chapter', { n: ch })} ${chPack.title.ms}` })),
             h('span', { class: 'muted small' }, support(chPack.title, lang)),
             checkpointBar(ch),
             h('span', { class: 'small cp-status' }, flamesLine(ch)),
@@ -124,7 +142,9 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
       dueConcepts().some(inCourse)
         ? h('button', { class: 'semak-cta', type: 'button', onclick: () => nav.go('semak') }, '🔁 ' + t('home.semak', { n: dueConcepts().filter(inCourse).length }))
         : null,
-      h(
+      short
+        ? h('nav', { class: 'modes', 'aria-label': t('home.modes') }, tile('mode.sedia', 'sedia', '🎒'), hasStories() ? tile('mode.cerita', 'cerita', '📖') : null, tile('mode.main', 'main', '🎲'))
+        : h(
         'nav',
         { class: 'modes', 'aria-label': t('home.modes') },
         tile('mode.sedia', 'sedia', '🎒'),
@@ -135,7 +155,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         tile('mode.main', 'main', '🎲'),
         tile('mode.laju', 'laju', '⏱️'),
         // The trainers below are Malay drills: another course gets its own (src/core/latihan.ts).
-        ...(course !== 'ms' ? (drillPacks().length ? [tile('mode.latihan', 'latihan', '🎯'), tile('mode.ujian', 'ujian', '⏱️')] : []) : [
+        ...(course !== 'ms' ? (drillPacks().length ? [tile('mode.latihan', 'latihan', '🎯'), tile('mode.ujian', 'ujian', '📝')] : []) : [
         tile('mode.nombor', 'nombor', '🔢'),
         tile('mode.kala', 'kala/ms', '⏳'),
         tile('mode.banding', 'banding/ms', '⚖️'),
@@ -144,7 +164,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         tile('mode.lanjut', 'lanjut', '🧩'),
         tile('mode.tahap3', 'tahap3', '🎓'),
         tile('mode.silap', 'silap/ms', '🛟'),
-        tile('mode.ujian', 'ujian', '⏱️'),
+        tile('mode.ujian', 'ujian', '📝'),
         ]),
         tile('mode.tanya', 'tanya', '🙋'),
         tile('mode.jaring', 'jaring', '🕸️'),
@@ -152,6 +172,19 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         course === 'ms' ? tile('mode.jambatan', 'jambatan', '🌉') : null,
         tile('mode.settings', 'settings', '⚙️'),
       ),
+      short
+        ? button(
+            t('first.all'),
+            () => {
+              update((x) => (x.howToSeen['home-all'] = true));
+              void saveNow();
+              renderHome(root, nav);
+              root.querySelector<HTMLElement>('.modes .mode')?.focus();
+            },
+            'btn btn-wide home-all',
+          )
+        : null,
+      teacher.on ? null : helpButton(),
       h('p', { class: 'muted small center' }, t('rekod.known_total', { n: knownCount() })),
     ),
   );

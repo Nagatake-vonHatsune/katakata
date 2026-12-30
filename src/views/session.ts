@@ -20,6 +20,7 @@ import { reply } from '../games/reply';
 import { askTeacher, howTo, reportContent } from './widgets';
 import { setFlagItem } from './flag';
 import { classSession } from './classlog';
+import { another } from './firstvisit';
 import { nextCard } from './next';
 import { stampEl } from './stamps';
 import { langButton } from './langswitch';
@@ -108,7 +109,9 @@ export async function runSession(root: HTMLElement, session: Session, onExit: (t
   for (let i = 0; i < steps.length && !quit; i++) {
     const step = steps[i];
     const gameId = gameOf(step);
-    await howTo(gameId);
+    // The first practice explains itself step by step and «Just for fun» needs no rules, so the games' own cards wait for the next session.
+    const tip = session.kind === 'first' ? firstTip(steps, i) : null;
+    if (session.kind !== 'first' && session.kind !== 'cuba') await howTo(gameId);
     const body = h('div', { class: 'step-body' });
     const header = h(
       'header',
@@ -138,7 +141,7 @@ export async function runSession(root: HTMLElement, session: Session, onExit: (t
       h('button', { class: 'icon-btn', type: 'button', 'aria-label': t('common.help'), onclick: () => void howTo(gameId, true) }, '?'),
       langButton(t('lang.next_question')),
     );
-    mount(root, h('div', { class: 'screen session' }, header, body));
+    mount(root, h('div', { class: 'screen session' }, header, tip, body));
     const shownAt = performance.now();
     const firstTry = !!session.dialogue && step.kind === 'reply' && !step.retry;
     const scoreEl = session.dialogue ? h('p', { class: 'small dialogue-score', 'aria-label': scoreAria() }, scoreText()) : undefined;
@@ -204,6 +207,14 @@ export async function runSession(root: HTMLElement, session: Session, onExit: (t
   if (opened.length) toast(t('stretch.open', { n: opened[0] }));
 }
 
+/** The guided first practice: a tip the first time each kind of step comes up. */
+function firstTip(steps: Step[], i: number): HTMLElement | null {
+  const like = (s: Step) => s.kind + ('dir' in s ? s.dir : '');
+  if (steps.slice(0, i).some((s) => like(s) === like(steps[i]))) return null;
+  const key = steps[i].kind === 'intro' ? 'first.tip.1' : like(steps[i]) === 'mcx2ms' ? 'first.tip.3' : 'first.tip.2';
+  return h('p', { class: 'note first-tip' }, '🦌 ', t(key, { btn: t('sess.got_it') }));
+}
+
 function showSummary(
   root: HTMLElement,
   session: Session,
@@ -259,6 +270,7 @@ function showSummary(
         ? h('section', { class: 'card-box stamps-new' }, h('h2', null, t('sum.stamp')), h('div', { class: 'stamp-row' }, r.stamps.map((s) => stampEl(s))))
         : null,
       r.opened.map((n) => h('p', { class: 'stretch-open', role: 'status' }, t('stretch.open', { n }))),
+      session.kind === 'cuba' ? button('🎲 ' + t('first.more_fun'), () => onExit(another()?.route ?? ''), `btn ${card ? '' : 'btn-primary '}btn-wide more-fun`) : null,
       card,
       button(t(session.back ? 'kaji.back' : 'sum.home'), () => onExit(), `btn ${card ? '' : 'btn-primary '}btn-wide sum-home`),
     ),

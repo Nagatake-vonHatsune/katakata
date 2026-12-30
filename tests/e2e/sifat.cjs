@@ -1067,10 +1067,8 @@ const BANNED = /\b(nol|persen|enak|baju|kasut|kereta|cantik|sangat|kurang|buku|p
     await p.goto(BASE + '#/sifat/ms/rasa');
     await p.waitForSelector('.onboarding');
     await p.locator('.lang-pick .btn', { hasText: 'English' }).click();
-    for (let k = 0; k < 2; k++) await p.getByRole('button', { name: 'Next' }).click();
     await p.getByRole('button', { name: "I can't hear it" }).click();
     await p.getByRole('button', { name: 'Next' }).click();
-    await p.getByRole('button', { name: "Let's start" }).click();
     await p.waitForSelector('.screen[data-part="rasa"] .sifat-explore');
     assert(p.url().endsWith('#/sifat/ms/rasa'), 'after onboarding a first-run deep link opens its route (#/sifat/ms/rasa)');
     await c.close();

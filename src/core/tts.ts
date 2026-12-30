@@ -65,6 +65,12 @@ export async function voiceKind(): Promise<VoiceKind> {
   return pick().kind;
 }
 
+/** Is there a voice for a course on this device? For Malay an Indonesian one counts. */
+export async function hasVoice(c: Course): Promise<boolean> {
+  await loadVoices();
+  return voiceFor(c, '').voice !== null;
+}
+
 let rate = 0.9;
 export function setRate(r: number): void {
   rate = r;

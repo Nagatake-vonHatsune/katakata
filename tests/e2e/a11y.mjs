@@ -595,18 +595,28 @@ async function onboarding(page, cfg, where) {
   await page.locator('.onboarding').waitFor();
   await audit(page, where('language'));
   await page.locator('.lang-pick .btn').nth(['ja', 'en', 'ms'].indexOf(cfg.lang)).click();
-  for (let i = 1; i < 8 && (await shown(page, '.onboarding')); i++) {
-    await audit(page, where(`panel-${i}`));
-    if (await shown(page, '.onboarding .btn-audio')) {
-      await page.locator('.onboarding .row .btn-ghost').click();
-      await page.locator('.onboarding .note').waitFor();
-      await audit(page, where(`panel-${i}-voice`));
-    }
-    await page.locator('.onboarding .btn-primary.btn-wide').last().click();
-    await page.waitForTimeout(200); // the last panel leaves through the address, a moment later
-  }
-  await page.locator('.home').waitFor({ timeout: 5000 });
+  await page.locator('.course-pick').waitFor();
+  await audit(page, where('course'));
+  await page.locator('.course-ms').click();
+  await page.locator('.onboarding .btn-audio').waitFor();
+  await audit(page, where('voice'));
+  await page.locator('.onboarding .row .btn-ghost').click();
+  await page.locator('.onboarding .note').waitFor();
+  await audit(page, where('no-voice'));
+  await page.locator('.onboarding .btn-primary.btn-wide').last().click();
+  await page.locator('.start-first').waitFor();
+  await audit(page, where('start'));
+  await page.locator('.start-look').click();
+  await page.locator('.home-first').waitFor({ timeout: 5000 });
   await audit(page, where('first-home'));
+  await page.locator('.today').click();
+  await page.locator('.first-tip').waitFor();
+  await audit(page, where('first-practice'));
+  await page.goto(BASE + '#/');
+  await page.reload();
+  await page.locator('.home-help').click();
+  await page.locator('.sheet').waitFor();
+  await audit(page, where('help'));
 }
 
 /** A learner who pauses: the tip and the outline round the options. The page's clock is turned on, so nothing really waits. */

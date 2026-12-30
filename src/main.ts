@@ -9,7 +9,9 @@ import { loadState, saveNow, state, update } from './core/state';
 import { setRate } from './core/tts';
 import { renderHome } from './views/home';
 import { renderJaring, renderMain, renderSediaChapter, renderSediaList } from './views/modes';
-import { renderOnboarding } from './views/onboarding';
+import { renderOnboarding, type StartWith } from './views/onboarding';
+import { buildFirst, buildTaste, tasteOf } from './core/firstvisit';
+import { suggested } from './views/firstvisit';
 import { applyTheme, renderRekod } from './views/rekod';
 import { runSession } from './views/session';
 import { renderTanya } from './views/tanya';
@@ -162,7 +164,15 @@ function renderRoute(): void {
   // A first-run deep link (a shared #/banding/ms, a Guru drill link) waits through onboarding, then opens.
   if (!state.profile.onboarded) {
     const asked = deepLink(location.hash);
-    return renderOnboarding(root, () => go(asked));
+    // The link says which course it is; with no link the learner chooses, and how to start.
+    if (asked) setCourse(readRoute(asked, savedCourse(state)).course);
+    return renderOnboarding(root, !!asked, (how: StartWith) => {
+      if (asked || how === 'home') return go(asked);
+      history.replaceState(null, '', '#/' + routeIn(course, ''));
+      nameTab();
+      if (how === 'first') run(buildFirst());
+      else go('cuba');
+    });
   }
   // Hanashishou's link with its weak ideas: kept with the learner, then the plain address, so a reload doesn't take it again.
   const hs = readHsLink(location.hash);
@@ -212,6 +222,14 @@ function renderRoute(): void {
       return run(buildUlang());
     case 'main':
       return renderMain(root, nav, arg);
+    // Something short to try for fun: «cuba/pasar» a picture scene, «cuba» today's suggestion (an address to share).
+    case 'cuba': {
+      const taste = arg ? tasteOf(arg) : undefined;
+      if (taste) return runAt(buildTaste(taste), '');
+      const pick = suggested();
+      history.replaceState(null, '', '#/' + routeIn(course, ''));
+      return pick && !arg ? go(pick.route) : renderHome(root, nav);
+    }
     case 'jaring':
       return arg === 'main' ? renderJaringGame(root, go, sub) : renderJaring(root, nav);
     case 'kedai':
@@ -276,6 +294,7 @@ function renderRoute(): void {
 // Language changed from a 🌐 button: redraw the current screen (a running session picks it up on the next step).
 window.addEventListener(LANG_EVENT, () => {
   renderStrip();
+  nameTab();
   if (!inSession && state.profile.onboarded) render();
 });
 

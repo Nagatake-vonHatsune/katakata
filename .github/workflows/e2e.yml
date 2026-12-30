@@ -52,6 +52,7 @@ jobs:
       JAPANESE_SHOT_DIR: e2e-shots/japanese
       C19_SHOT_DIR: e2e-shots/chapter19
       STUDENTS_SHOT_DIR: e2e-shots/students
+      FIRST_SHOT_DIR: e2e-shots/firstvisit
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -77,7 +78,7 @@ jobs:
       - name: Run the e2e scripts
         run: |
           failed=""
-          for s in half-update smoke fun nombor kala kala-en stretch teacher cards students guru guru-print banding sambung konsep sifat bacaan cerita games lanjut majmuk silap lesson kilat semak tahap3 ujian kaji next nudge english japanese chapter19 flag; do
+          for s in half-update smoke firstvisit fun nombor kala kala-en stretch teacher cards students guru guru-print banding sambung konsep sifat bacaan cerita games lanjut majmuk silap lesson kilat semak tahap3 ujian kaji next nudge english japanese chapter19 flag; do
             echo "::group::$s"
             start=$(date +%s)
             if node "tests/e2e/$s.cjs"; then echo "passed: $s ($(( $(date +%s) - start )) s)"; else echo "::error::e2e failed: $s"; failed="$failed $s"; fi
@@ -85,6 +86,14 @@ jobs:
           done
           if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
           echo "All the e2e scripts passed."
+      # What a new learner sees, kept on every run so it can be looked at before a merge.
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: first-visit
+          path: e2e-shots/firstvisit/
+          retention-days: 7
+          if-no-files-found: ignore
       - if: failure()
         uses: actions/upload-artifact@v4
         with:

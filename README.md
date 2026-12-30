@@ -19,7 +19,7 @@ and Japanese glosses). Katakana hints only appear in the Japanese interface.
 
 | Spec item | Where |
 |---|---|
-| Onboarding: name, voice check, iOS "Add to Home Screen" step | `src/views/onboarding.ts` |
+| First visit: language of the screens, language to learn, sound check, how to start (first 3 words, something fun, look around) | `src/views/onboarding.ts`, `src/core/firstvisit.ts` |
 | Kelas chapters 1 to 18 (Stage 1 and Stage 2; chapter 18 is a review pack), 22 Dunia scenes (20 Stage 1, the chapter 10 picture scene, the practice pool), 9 Jambatan scenes and 18 ⚡ stages (67 packs, 1995 cards) | `content/ms/` (packs with `"status": "live"`) |
 | 今日の練習: due reviews, then 5–8 new words, one frame drill, one Cari Benda round | `src/core/session.ts` |
 | Kad Kata, Cari Benda, Susun Ayat | `src/games/<id>/` (common `Game` interface) |
