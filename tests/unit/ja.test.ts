@@ -92,6 +92,17 @@ describe('the Japanese course', () => {
     for (const id of [...japanese.cards.keys(), ...japanese.frames.keys(), ...japanese.lines.keys()]) expect(id.startsWith('ja-'), id).toBe(true);
   });
 
+  it('reads 上, 日 and 人 by their other sound when they end a longer word: 法律上 じょう, 給料日 び, 日本人 じん, 五階建て だて', () => {
+    const raw = import.meta.glob(['../../content/ja/{kelas,bacaan,latihan,guru}/*.json', '../../content/cerita/ja/*.json'], { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
+    expect(Object.keys(raw).length).toBeGreaterThan(200);
+    for (const [f, text] of Object.entries(raw)) {
+      expect(text, f).not.toMatch(/\{(法律|安全|仕事|健康|制度|規則)\|[^}]+\}(",\s*")?\{上\|うえ\}/); // the second part of a drill sentence is a tile of its own
+      expect(text, f).not.toMatch(/\{(給料|誕生|記念)\|[^}]+\}\{日\|ひ\}/);
+      expect(text, f).not.toMatch(/\{(日本|外国)\|[^}]+\}\{人\|ひと\}/);
+      expect(text, f).not.toMatch(/階\|[^}]+\}\{建\|た\}て/);
+    }
+  });
+
   it('reads 一日 as «one day» after chapter 9, 降 as ふ for rain and snow, and 日 as ひ in «休みの日»', () => {
     // Two chapters teach two readings of the same kanji: 一日 (ついたち, the 1st; いちにち, a day) and 降 (おります, get off; ふります, fall).
     const raw = import.meta.glob('../../content/ja/{kelas,bacaan,latihan,guru}/c[1-9]*.json', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;

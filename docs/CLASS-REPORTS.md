@@ -161,7 +161,7 @@ The Japanese and Malay below are drafts until a native speaker has read them.
 | `k.check` | Level check | レベルチェック | Semakan tahap |
 | `k.review` | Review | 復習 | Ulang kaji |
 | `k.practice` | Practice | 練習 | Latihan |
-| `k.quick` | Quick class | クイック授業 | Kelas pantas |
+| `k.quick` | Quick class | クイック授業 | Kelas kilat |
 | `k.other` | Other | その他 | Lain-lain |
 | `l.en` | English | 英語 | Bahasa Inggeris |
 | `l.ja` | Japanese | 日本語 | Bahasa Jepun |
