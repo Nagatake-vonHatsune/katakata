@@ -4,6 +4,7 @@ import { inflateRawSync } from 'node:zlib';
 import { beforeEach, describe, expect, it } from 'vitest';
 import * as db from '../../src/core/db';
 import { addAnswer, addCovered, cleanRecords, closeRecord, isEmptyRecord, mergeRecords, newRecord, setResult, startActivity, totals, type ClassRecord } from '../../src/classrecord/format';
+import { fingerprint, markOf, notCopied, withLoaded } from '../../src/classrecord/copied';
 import { bundle, packRecords, readBundle, unpackRecords } from '../../src/classrecord/link';
 import { classDoc, progressDoc, reportFilename } from '../../src/classrecord/report';
 import { STRINGS } from '../../src/classrecord/strings';
@@ -18,7 +19,7 @@ import { currentChapter } from '../../src/core/progress';
 import { buildToday } from '../../src/core/session';
 import { addSlot, createSlot, loadSlots, ME, renameSlot, resetSlotsCache, setSid, sidOf, slots, slotState, switchSlot } from '../../src/core/slots';
 import * as st from '../../src/core/state';
-import { loadCopy, makeCopy, readCopy } from '../../src/core/studentscopy';
+import { classesNotCopied, copyMark, loadCopy, loadCopyMark, makeCopy, noteCopied, readCopy } from '../../src/core/studentscopy';
 import { studentProgress } from '../../src/core/studentreport';
 
 const MIN = 60_000;
@@ -356,5 +357,50 @@ describe('a quick class (Kelas kilat)', () => {
     expect(r.activities.map((a) => [a.kind, a.ref])).toEqual([['words', 'ms:mix:say'], ['talk', 'ms:kilat:own']]);
     expect(r.activities[0].covered).toMatchObject([{ id: w1, type: 'word' }]);
     expect(r.activities[1]).toMatchObject({ asked: 1, right: 0, mistakes: [{ id: frame }] });
+  });
+});
+
+describe('the reminder to save a copy', () => {
+  const rec = (id: string, app: ClassRecord['app'] = 'katakata', note?: string): ClassRecord => ({ ...newRecord({ app, lang: 'ms', sid: 'p1' }, T0), id, ...(note ? { note } : {}) });
+  it('counts the classes of this app that no copy holds as they are now', () => {
+    const mark = markOf([{ id: 'a', classes: [rec('1'), rec('2')] }], '2026-12-30T00:00:00.000Z');
+    expect(notCopied(undefined, [{ id: 'a', classes: [rec('1'), rec('x', 'hanashishou')] }], 'katakata')).toBe(1);
+    expect(notCopied(mark, [{ id: 'a', classes: [rec('1'), rec('2')] }], 'katakata')).toBe(0);
+    expect(notCopied(mark, [{ id: 'a', classes: [rec('1', 'katakata', 'A note'), rec('2'), rec('3')] }], 'katakata')).toBe(2);
+  });
+  it('knows a class again whatever the order of its fields, and one loaded from a file', () => {
+    const r = rec('1', 'katakata', 'A note');
+    const turned = Object.fromEntries(Object.entries(r).reverse()) as unknown as ClassRecord;
+    expect(fingerprint(turned)).toBe(fingerprint(r));
+    expect(notCopied(withLoaded(undefined, [{ id: 'a', classes: [turned] }]), [{ id: 'a', classes: [r] }], 'katakata')).toBe(0);
+  });
+  it('shows after a class with a student, goes with a saved copy, and comes back with a new note; without students there is none', async () => {
+    await db.del('slots');
+    await db.del('students-copied');
+    resetSlotsCache();
+    await loadSlots();
+    await loadCopyMark();
+    await db.set(`classes:${ME}`, [rec('me')]);
+    expect(await classesNotCopied()).toBe(0);
+    const a = await createSlot('Student A', 'ms', 1);
+    await db.set(`classes:${ME}`, []);
+    await db.set(`classes:${a.id}`, [rec('1')]);
+    expect(await classesNotCopied()).toBe(1);
+    const copy = await makeCopy();
+    expect(await classesNotCopied()).toBe(1); // made is not saved
+    await noteCopied(copy);
+    expect(await classesNotCopied()).toBe(0);
+    await loadCopyMark(); // a reload
+    expect([await classesNotCopied(), copyMark()?.at]).toEqual([0, copy.savedAt]);
+    await db.set(`classes:${a.id}`, [rec('1', 'katakata', 'More')]);
+    expect(await classesNotCopied()).toBe(1);
+    // Loaded on another device: what came from the file is in a file.
+    await Promise.all(['slots', 'students-copied', `classes:${a.id}`].map((k) => db.del(k)));
+    resetSlotsCache();
+    await loadSlots();
+    await loadCopyMark();
+    await loadCopy(readCopy(JSON.stringify(copy))!);
+    expect((await classesOf(a.id)).length).toBe(1);
+    expect(await classesNotCopied()).toBe(0);
   });
 });

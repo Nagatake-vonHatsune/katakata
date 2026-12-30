@@ -4477,3 +4477,41 @@ body[data-class-run] > .class-bar {
 .kilat-mark.on { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
 .cl-say-gloss { font-size: 2.6rem; }
 .cl-say-pic { font-size: 4rem; line-height: 1.1; }
+
+/* ---- The reminder to save a copy of all students (src/classrecord/copied.ts): the same rules in both apps ---- */
+.copy-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.copy-slot:empty {
+  display: none;
+}
+.copy-card:focus {
+  outline: none;
+}
+.copy-card.done {
+  border-left-width: 1px;
+}
+.copy-card p {
+  margin: 0;
+}
+.copy-words {
+  flex: 1 1 240px;
+}
+.copy-card .copy-why {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+@media print {
+  .copy-card {
+    display: none !important;
+  }
+}

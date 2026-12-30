@@ -17,6 +17,7 @@ import { checkpointBar, flamesLine } from './stretch';
 import { teacher } from '../core/teacher';
 import { launcher, teacherMenu, type TeacherNav } from './teacher';
 import { activeSlot, ME, slots } from '../core/slots';
+import { copyMark, hasStudents } from '../core/studentscopy';
 import { tr } from '../classrecord/strings';
 import { slotBanner } from './memorycard';
 import { dueConcepts, inCourse } from '../core/review';
@@ -39,9 +40,12 @@ function banners(nav: Nav): HTMLElement[] {
       ),
     );
   const hasProgress = Object.keys(state.srs).length > 0;
-  const last = state.lastBackupAt?.slice(0, 10) ?? dayKey(new Date(state.createdAt));
+  // A copy of all students holds this learner too.
+  const many = hasStudents();
+  const saved = [state.lastBackupAt, many ? copyMark()?.at : undefined].filter((x) => x !== undefined).sort().pop();
+  const last = saved?.slice(0, 10) ?? dayKey(new Date(state.createdAt));
   if (state.settings.backupReminder && hasProgress && daysBetween(last, dayKey()) >= 7)
-    out.push(h('div', { class: 'banner' }, h('p', null, t('home.backup_banner')), button(t('home.backup_now'), () => nav.go('rekod'), 'btn btn-small')));
+    out.push(h('div', { class: 'banner' }, h('p', null, t('home.backup_banner')), button(t('home.backup_now'), () => nav.go(many ? 'students' : 'rekod'), 'btn btn-small')));
   return out;
 }
 
