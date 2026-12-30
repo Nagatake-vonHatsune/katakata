@@ -122,7 +122,7 @@ const CORE = [
   ['today', '#/', 'session'], ['dialogue', '#/sedia/1', 'dialogue'], ['main', '#/main'], ['cari-list', '#/main/cari'], ['cari', '#/main/cari', 'cari'], ['susun', '#/main/susun', 'susun'],
   ['jaring', '#/jaring', 'chip'], ['laju', '#/laju', 'laju'], ['bacaan', '#/bacaan/1', 'bacaan'], ['cerita', '#/cerita'], ['jaring-game', '#/jaring/main'], ['jaring-play', '#/jaring/main/5', 'jaring'], ['kedai', '#/kedai'], ['kedai-play', '#/kedai', 'kedai'], ['cakap', '#/cakap'], ['cakap-chapter', '#/cakap/3'], ['cakap-say', '#/cakap/3/ayat', 'cakap'], ['cakap-role', '#/cakap/3/bual', 'cakapRole'], ['cerita-story', '#/cerita/c05', 'cerita'], ['ujian', '#/ujian'], ['ujian-run', '#/ujian/20', 'ujian'],
   ['kaji', '#/kaji'], ['kaji-all', '#/kaji/all', 'kaji'], ['kaji-test', '#/kaji/all', 'kajiTest'],
-  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['students', '#/students'], ['student', '#/students/me'], ['class', '#/students/me/a11y-1'], ['homework-choose', HOMEWORK(0)], ['homework-order', HOMEWORK(1)], ['homework-recall', HOMEWORK(2)], ['semak', '#/semak'], ['semak-hs', '#/semak?hs=en.tenses.pp_ps,ms.ms-change.pairs&more=2'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
+  ['tanya', '#/tanya'], ['tanya-ask', '#/tanya', 'ask'], ['tanya-send', '#/tanya', 'send'], ['tanya-delete', '#/tanya', 'delete'], ['rekod', '#/rekod'], ['home-switch', '#/', 'switch'], ['students', '#/students'], ['student', '#/students/me'], ['class', '#/students/me/a11y-1'], ['homework-choose', HOMEWORK(0)], ['homework-order', HOMEWORK(1)], ['homework-recall', HOMEWORK(2)], ['semak', '#/semak'], ['semak-hs', '#/semak?hs=en.tenses.pp_ps,ms.ms-change.pairs&more=2'], ['settings', '#/settings'], ['jambatan', '#/jambatan'],
   ['konsep', '#/konsep'], ['konsep-one', '#/konsep/tense-aspect'], ['flag', '#/', 'flag'], ['lang', '#/', 'lang'], ['quit', '#/', 'quit'], ['howto', '#/', 'howto'], ['course-closed', '#/ja'],
   ...TRAINERS.filter(([n]) => /^(nombor-masa|kala-sudah|kala-bila-2|banding-lebih|sambung-sebab|sifat|sifat-warna|silap-step|lanjut-majmuk-eja|tahap3-laras)$/.test(n)),
 ];
@@ -420,6 +420,12 @@ const ACTS = {
   async kajiTest(page, name, where) {
     await tap(page, '.kaji-test');
     await ACTS.ujian(page, name, where);
+  },
+  /** The students on Home, one tap away. */
+  async switch(page, name, where) {
+    await tap(page, '.home-who .slot-banner');
+    await page.locator('.switch-list').waitFor();
+    await audit(page, where(name));
   },
   async ask(page, name, where) {
     await page.locator('.screen > .row .btn').first().click();

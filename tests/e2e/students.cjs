@@ -257,6 +257,58 @@ async function add(page, name, lang, chapter) {
   const copy = JSON.parse(fs.readFileSync(await download(page, () => page.click('.students-copy')), 'utf8'));
   assert(copy.students.length === 3 && copy.students.some((s) => s.classes.length === 2), 'the copy has every student with their classes');
 
+  // ---- the switch on Home: with a class on, the class ends first and stays with its own student ----
+  await page.goto(BASE + '#/');
+  await page.waitForSelector('#teacher-strip .slot-banner');
+  await page.click('.teacher-badge');
+  await page.waitForSelector('.home-who .slot-banner');
+  const active = async () => (await readKey(page, 'slots')).active;
+  const pick = async (n) => {
+    await page.click('.home-who .slot-banner');
+    await page.click(`.switch-to[data-slot="${ids[n]}"]`);
+  };
+  const now = (n) => page.waitForFunction((x) => document.querySelector('.home-who .slot-banner')?.textContent.includes(x) && !document.querySelector('.sheet'), n);
+  if ((await active()) !== ids['Student A']) await pick('Student A');
+  await now('Student A');
+  await page.click('.home-who .slot-banner');
+  await page.waitForSelector('.switch-list');
+  assert((await page.$$('.switch-to')).length === 3 && (await page.getAttribute(`.switch-to[data-slot="${ids['Student A']}"]`, 'aria-current')) === 'true', 'a tap on the name on Home opens the students, with the one in use marked');
+  await page.screenshot({ path: path.join(OUT, '390x844-switch.png') });
+  await page.keyboard.press('Escape');
+  await pick('Student B');
+  await now('Student B');
+  assert((await active()) === ids['Student B'] && (await page.$('.home')), 'one more tap switches to Student B, and Home stays');
+  await pick('Student A');
+  await now('Student A');
+  const had = { a: (await readKey(page, `classes:${ids['Student A']}`)).length, b: (await readKey(page, `classes:${ids['Student B']}`)).length };
+  await page.goto(BASE + '#/students');
+  await page.click(`${row('Student A')} .slot-class`);
+  await page.waitForSelector('#class-bar');
+  // One answer, so there is something to keep (the round is drawn: go in again until its first question is one to choose).
+  for (let i = 0, done = false; i < 10 && !done; i++) {
+    await page.goto(BASE + '#/');
+    await page.waitForSelector('.home-who');
+    await page.goto(BASE + '#/nombor/nombor');
+    await page.click('.nm-play');
+    const opt = await page.waitForSelector('.nm-opt[data-right="true"]:not([disabled])', { timeout: 1500 }).catch(() => null);
+    if (!opt) continue;
+    await opt.click();
+    await page.waitForSelector('.nm-next');
+    done = true;
+  }
+  await page.waitForTimeout(600);
+  await page.goto(BASE + '#/');
+  await page.waitForSelector('.home-who');
+  await pick('Student B');
+  await page.waitForSelector('.sheet .sheet-text');
+  assert((await active()) === ids['Student A'] && (await page.$('#class-bar')), 'with a class on, the switch asks first and nothing has changed yet');
+  await page.click('.sheet .btn-primary');
+  await now('Student B');
+  const has = { a: (await readKey(page, `classes:${ids['Student A']}`)).length, b: (await readKey(page, `classes:${ids['Student B']}`)).length };
+  assert(!(await page.$('#class-bar')) && (await active()) === ids['Student B'] && has.a === had.a + 1 && has.b === had.b, 'then the class ends, its record stays with Student A, and Student B is in use');
+  await pick('Student A');
+  await now('Student A');
+
   // ---- delete Student B ----
   await page.goto(BASE + `#/students/${ids['Student B']}`);
   await page.click('.slot-delete');
