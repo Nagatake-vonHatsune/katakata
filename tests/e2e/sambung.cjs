@@ -296,10 +296,8 @@ const LATER_FOR_4 = /\b(kemudian|kalau|sebab|kerana|tetapi|tapi|naik|jalan|lapar
     await p.goto(BASE + '#/sambung/ms/kalau');
     await p.waitForSelector('.onboarding');
     await p.locator('.lang-pick .btn', { hasText: 'English' }).click();
-    for (let k = 0; k < 2; k++) await p.getByRole('button', { name: 'Next' }).click();
     await p.getByRole('button', { name: "I can't hear it" }).click();
     await p.getByRole('button', { name: 'Next' }).click();
-    await p.getByRole('button', { name: "Let's start" }).click();
     await p.waitForSelector('.screen[data-part="kalau"] .sambung-explore');
     assert(p.url().endsWith('#/sambung/ms/kalau'), 'after onboarding a first-run deep link opens its route (#/sambung/ms/kalau), not Home');
     const saved = await readState(p);

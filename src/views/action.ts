@@ -67,6 +67,9 @@ const TIP: Partial<Record<ActionKind, string>> = { pic: 'nudge.pic', reply: 'nud
 
 /** Where the student should act now, found from the screen itself. Never the right answer: the whole set of options. */
 export function nextStep(root: ParentNode = document): NudgeStep | null {
+  // The first visit's Home: the way in.
+  const start = [...root.querySelectorAll<HTMLElement>('.home-first .today')].filter(onScreen)[0];
+  if (start) return { els: [start], text: t('nudge.start'), chars: 0 };
   const line = [...root.querySelectorAll<HTMLElement>('[data-action]')].filter(onScreen).pop();
   if (!line) return null;
   const kind = line.dataset.action as ActionKind;

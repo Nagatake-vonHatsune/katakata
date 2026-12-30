@@ -17,7 +17,7 @@ export type Step =
   /** Hear a dialogue line, choose the best reply of three (the reply is line `lineId`; the prompt is the line before it). */
   | { kind: 'reply'; lineId: string; retry?: boolean };
 
-export type SessionKind = 'today' | 'sedia' | 'kata' | 'ulang' | 'kad' | 'cari' | 'susun' | 'dialogue' | 'stretch' | 'kaji';
+export type SessionKind = 'today' | 'sedia' | 'kata' | 'ulang' | 'kad' | 'cari' | 'susun' | 'dialogue' | 'stretch' | 'kaji' | 'first' | 'cuba';
 
 export interface Session {
   kind: SessionKind;

@@ -275,10 +275,8 @@ const BANNED = /\b(nol|persen|kereta|bintang|darjah|berbanding|perbandingan|kedu
     await p.goto(BASE + '#/banding/ms/paling');
     await p.waitForSelector('.onboarding');
     await p.locator('.lang-pick .btn', { hasText: 'English' }).click();
-    for (let k = 0; k < 2; k++) await p.getByRole('button', { name: 'Next' }).click();
     await p.getByRole('button', { name: "I can't hear it" }).click();
     await p.getByRole('button', { name: 'Next' }).click();
-    await p.getByRole('button', { name: "Let's start" }).click();
     await p.waitForSelector('.screen[data-part="paling"] .banding-explore');
     assert(p.url().endsWith('#/banding/ms/paling'), 'after onboarding a first-run deep link opens its route (#/banding/ms/paling), not Home');
     const saved = await readState(p);
@@ -292,10 +290,10 @@ const BANNED = /\b(nol|persen|kereta|bintang|darjah|berbanding|perbandingan|kedu
     await p.goto(BASE);
     await p.waitForSelector('.onboarding');
     await p.locator('.lang-pick .btn', { hasText: 'English' }).click();
-    for (let k = 0; k < 2; k++) await p.getByRole('button', { name: 'Next' }).click();
+    await p.locator('.course-ms').click();
     await p.getByRole('button', { name: "I can't hear it" }).click();
     await p.getByRole('button', { name: 'Next' }).click();
-    await p.getByRole('button', { name: "Let's start" }).click();
+    await p.locator('.start-look').click();
     await p.waitForSelector('.today');
     assert(!/#\/./.test(p.url()), `with no deep link, onboarding ends on Home (${p.url()})`);
     await c.close();

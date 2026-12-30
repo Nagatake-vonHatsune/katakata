@@ -18,6 +18,7 @@ import { button, h, mount, progressBar } from '../core/ui';
 import { sessionMeta } from './session';
 import { chips, editHook, topBar } from './widgets';
 import { checkpointBar, flamesLine, stretchChip } from './stretch';
+import { funCard } from './firstvisit';
 
 export interface ModeNav {
   go(route: string): void;
@@ -257,6 +258,7 @@ export function renderMain(root: HTMLElement, nav: ModeNav, sub?: string): void 
       'div',
       { class: 'screen' },
       topBar(t('main.title'), () => nav.go('')),
+      funCard((r) => nav.go(r)),
       h(
         'div',
         { class: 'list' },

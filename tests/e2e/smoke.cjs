@@ -19,13 +19,13 @@ fs.mkdirSync(OUT, { recursive: true });
 
   await page.goto(BASE);
   await page.getByRole('button', { name: '日本語' }).click();
-  await page.getByRole('button', { name: '次へ' }).click();
-  await page.getByRole('textbox').fill('Tanaka');
-  await page.getByRole('button', { name: '次へ' }).click();
+  await page.locator('.course-ms').click();
   await page.getByRole('button', { name: '聞こえない' }).click();
   await page.getByRole('button', { name: '次へ' }).click();
-  await page.getByRole('button', { name: 'はじめる' }).click();
-  await page.waitForSelector('.today');
+  await page.locator('.start-look').click();
+  await page.waitForSelector('.home-first .today');
+  await page.locator('.home-all').click();
+  await page.waitForFunction(() => document.querySelectorAll('.modes .mode').length > 15);
   await shot('01-home');
 
   await page.click('.today');
@@ -71,6 +71,7 @@ fs.mkdirSync(OUT, { recursive: true });
   await page.waitForSelector('.q-item');
   await shot('07-tanya');
   await page.getByRole('button', { name: /先生に送る/ }).click();
+  await page.locator('.sheet input[type=text]').fill('Tanaka');
   await shot('08-send');
   const [download] = await Promise.all([page.waitForEvent('download'), page.locator('.sheet').getByRole('button', { name: '送る' }).click()]);
   const reportPath = path.join(OUT, download.suggestedFilename());
