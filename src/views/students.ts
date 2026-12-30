@@ -210,7 +210,11 @@ function addStudent(done: () => void, then?: (m: SlotMeta) => Promise<void>): Pr
   fill();
   return sheet((close) => {
     const save = button(T('s.save'), () => (name.value.trim() ? close('ok') : name.focus()), 'btn btn-primary btn-wide new-student-save');
-    name.addEventListener('keydown', (e) => e.key === 'Enter' && save.click());
+    name.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return;
+      e.preventDefault(); // or the same key would press «Add a student», which has the focus again once the sheet is gone
+      save.click();
+    });
     const seg = h('div', { class: 'seg', role: 'radiogroup', 'aria-label': T('s.learning') });
     const draw = (): void =>
       seg.replaceChildren(

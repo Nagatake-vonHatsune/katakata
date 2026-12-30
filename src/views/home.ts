@@ -109,7 +109,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         ),
       ),
       // Whose turn it is, once there is more than one learner on this device (teacher mode has it in its strip).
-      !teacher.on && slots().list.length > 1 ? h('div', { class: 'home-who' }, slotBanner(() => quickSwitch((r) => nav.go(r)))) : null,
+      !teacher.on && slots().list.length > 1 ? h('div', { class: 'home-who' }, slotBanner(() => quickSwitch((r) => nav.go(r)), true)) : null,
       courseSwitch((r) => nav.go(r)),
       banners(nav),
       untouched
