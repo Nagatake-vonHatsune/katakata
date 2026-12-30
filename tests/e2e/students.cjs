@@ -84,6 +84,16 @@ async function add(page, name, lang, chapter) {
   await page.waitForSelector('.students');
   await add(page, 'Student A', 'ms', 4);
   await add(page, 'Student B', 'en', 1);
+  await page.click('.slot-new');
+  await page.fill('#new-student-name', 'Student C');
+  await page.press('#new-student-name', 'Enter');
+  await page.waitForFunction(() => document.querySelectorAll('.slot-row').length === 4);
+  await page.waitForTimeout(300);
+  assert(!(await page.$('.sheet')), 'Enter after the name saves the student and closes the form');
+  await page.locator('.slot-row', { hasText: 'Student C' }).locator('.slot-records').click();
+  await page.click('.slot-delete');
+  await page.click('.sheet .btn-danger');
+  await page.waitForFunction(() => document.querySelectorAll('.slot-row').length === 3);
   assert((await page.$$('.slot-row')).length === 3, 'two students are added beside the device’s own learner');
   assert(!(await page.$('.copy-card')), 'no class yet, so no reminder to save a copy');
   await page.screenshot({ path: path.join(OUT, '390x844-students.png'), fullPage: true });

@@ -139,13 +139,15 @@ export async function plugIn(file: Savefile, redraw: () => void): Promise<void> 
 }
 
 /** The banner: whose slot is active (teacher mode). Sam's own slot is quiet; a student's is bright. */
-export function slotBanner(tap: () => void): HTMLElement {
+/** `opens`: the tap opens the list there and then, which a small arrow says. */
+export function slotBanner(tap: () => void, opens = false): HTMLElement {
   const a = activeSlot();
   const student = a.id !== ME;
   return h(
     'button',
     { class: 'slot-banner' + (student ? ' student' : ''), type: 'button', 'data-slot': a.id, title: t('slots.title'), onclick: tap },
     student ? `👤 ${t('slots.playing_as', { name: a.name })}` : `👤 ${a.name}`,
+    opens ? h('span', { 'aria-hidden': 'true' }, ' ▾') : null,
   );
 }
 
