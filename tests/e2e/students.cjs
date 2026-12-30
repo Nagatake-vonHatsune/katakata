@@ -85,6 +85,7 @@ async function add(page, name, lang, chapter) {
   await add(page, 'Student A', 'ms', 4);
   await add(page, 'Student B', 'en', 1);
   assert((await page.$$('.slot-row')).length === 3, 'two students are added beside the device’s own learner');
+  assert(!(await page.$('.copy-card')), 'no class yet, so no reminder to save a copy');
   await page.screenshot({ path: path.join(OUT, '390x844-students.png'), fullPage: true });
   const ids = await page.$$eval('.slot-row', (els) => Object.fromEntries(els.map((e) => [e.querySelector('.slot-name').firstChild.textContent, e.getAttribute('data-slot')])));
   const row = (n) => `.slot-row[data-slot="${ids[n]}"]`;
@@ -144,6 +145,20 @@ async function add(page, name, lang, chapter) {
   await page.fill('#class-next', 'Chapter 4 dialogue');
   await page.locator('#class-next').blur();
   await page.waitForFunction(() => document.querySelector('.report-view').textContent.includes('Chapter 4 dialogue'));
+  // ---- the reminder to save a copy ----
+  await page.waitForSelector('.class-page .copy-card');
+  assert((await page.textContent('.copy-card')).includes('yet: 1'), 'the class is in no saved copy yet, and its page says so');
+  await page.screenshot({ path: path.join(OUT, '1280x720-copy-reminder.png') });
+  const first = JSON.parse(fs.readFileSync(await download(page, () => page.click('.copy-save')), 'utf8'));
+  await page.waitForSelector('.copy-card.done');
+  assert(first.students.some((s) => s.classes.some((r) => r.next === 'Chapter 4 dialogue')) && !(await page.$('.copy-save')), 'one press saves the copy of everyone, and the reminder is over');
+  await page.fill('#class-next', 'Chapter 4 dialogue again');
+  await page.locator('#class-next').blur();
+  await page.waitForSelector('.copy-save');
+  await download(page, () => page.click('.copy-save'));
+  await page.waitForSelector('.copy-card.done');
+  assert(true, 'a note added later is not in that copy: the reminder is back until it is saved');
+  await page.waitForFunction(() => document.querySelector('.report-view').textContent.includes('dialogue again'));
   const brief = await page.textContent('.report-view');
   assert(brief.includes('Good start') && brief.includes('What we did'), 'the brief report has the note and what was done');
   await page.click('.report-size [data-v="detailed"]');
@@ -238,6 +253,7 @@ async function add(page, name, lang, chapter) {
   // ---- a copy of everyone ----
   await page.goto(BASE + '#/students');
   await page.waitForSelector('.students-copy');
+  assert(!(await page.$('.copy-card')) && (await page.textContent('.students-copied')).includes('Last copy'), 'every class taught here is in a copy, so the list only says when it was saved');
   const copy = JSON.parse(fs.readFileSync(await download(page, () => page.click('.students-copy')), 'utf8'));
   assert(copy.students.length === 3 && copy.students.some((s) => s.classes.length === 2), 'the copy has every student with their classes');
 
