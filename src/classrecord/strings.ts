@@ -124,6 +124,11 @@ const S = {
   's.backup_note': ['A browser can clear its storage. Save a copy now and then.', 'ブラウザーは保存内容を消すことがあります。ときどきコピーを保存してください。', 'Pelayar boleh memadam storannya. Simpan salinan dari semasa ke semasa.'],
   's.restored': ['{n} students loaded', '生徒{n}人を読みこみました', '{n} pelajar dimuatkan'],
   's.bad_file': ['That file can’t be read here.', 'このファイルは読みこめません。', 'Fail itu tidak dapat dibaca di sini.'],
+  // ---- the reminder to save a copy
+  'b.unsaved': ['Classes not in a saved copy yet: {n}', 'まだコピーに入っていない授業：{n}件', 'Kelas yang belum ada dalam salinan: {n}'],
+  'b.why': ['They are only in this browser. If its data is cleared, they are lost.', '記録はこのブラウザーの中にしかありません。ブラウザーのデータを消すと、記録もなくなります。', 'Rekodnya hanya ada dalam pelayar ini. Jika data pelayar dipadam, rekod itu akan hilang.'],
+  'b.done': ['Copy saved. All your classes are in it.', 'コピーを保存しました。すべての授業が入っています。', 'Salinan disimpan. Semua kelas anda ada di dalamnya.'],
+  'b.last': ['Last copy: {date}', '前回のコピー：{date}', 'Salinan terakhir: {date}'],
   // ---- a class
   'c.start': ['Start class', '授業を始める', 'Mulakan kelas'],
   'c.start_for': ['Start a class with {name}', '{name}の授業を始める', 'Mulakan kelas dengan {name}'],

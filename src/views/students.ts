@@ -2,6 +2,7 @@
 // The list of students on this device, open to everyone (no teacher mode needed); a student's page with their classes and their progress
 // report; and one class, with the teacher's note and its report. A student is one of the slots of src/core/slots.ts (since 17 Nov 2026), so
 // memory cards work as before. Nothing here leaves the device but the files and the link the teacher makes.
+import { copyCard, lastCopy } from '../classrecord/copied';
 import { bundle, packRecords, readBundle } from '../classrecord/link';
 import { classDoc, fmtDay, reportFilename, type ReportDoc } from '../classrecord/report';
 import { reportEl, reportFile } from '../classrecord/screen';
@@ -17,7 +18,7 @@ import { getLang, LANGS, t, type Lang } from '../core/i18n';
 import { pickFile, safeName, shareOrDownload } from '../core/share';
 import { createSlot, deleteSlot, loadSlots, ME, renameSlot, setSid, slots, slotState, switchSlot, type SlotMeta } from '../core/slots';
 import { studentProgress } from '../core/studentreport';
-import { loadCopy, makeCopy, readCopy } from '../core/studentscopy';
+import { classesNotCopied, copyMark, loadCopy, makeCopy, noteCopied, readCopy } from '../core/studentscopy';
 import { button, confirmDialog, h, mount, sheet, toast } from '../core/ui';
 import { finishClass, studentName } from './classlog';
 import { speak } from '../core/tts';
@@ -70,6 +71,8 @@ async function renderList(root: HTMLElement, go: Go): Promise<void> {
     renderStrip();
     void renderStudents(root, go);
   };
+  const note = h('p', { class: 'muted small students-copied' }, copyNote());
+  const reminder = await copyReminder(() => void (note.textContent = copyNote()));
   const on = classNow();
   const row = (x: SlotMeta): HTMLElement => {
     const active = x.id === store.active;
@@ -109,6 +112,7 @@ async function renderList(root: HTMLElement, go: Go): Promise<void> {
       { class: 'screen students' },
       topBar('👥 ' + T('s.title'), () => go('')),
       h('p', { class: 'lead' }, T('s.lead')),
+      reminder,
       h('ul', { class: 'slot-list' }, store.list.map(row)),
       button('＋ ' + T('s.add'), () => void addStudent(redraw), 'btn btn-primary btn-wide slot-new'),
       h(
@@ -122,19 +126,29 @@ async function renderList(root: HTMLElement, go: Go): Promise<void> {
             if (file) await plugIn(file, redraw);
           }, 'btn btn-small slot-plug'),
           button('📥 ' + T('x.open_file'), () => void openClassFile(root, go), 'btn btn-small class-file-in'),
-          button('⬇️ ' + T('s.backup'), () => void saveCopy(), 'btn btn-small students-copy'),
+          button('⬇️ ' + T('s.backup'), () => void saveCopy().then((ok) => ok && redraw()), 'btn btn-small students-copy'),
           button('⬆️ ' + T('s.restore'), () => void openCopy(redraw), 'btn btn-small students-load'),
         ),
-        h('p', { class: 'muted small' }, T('s.backup_note')),
+        note,
       ),
     ),
   );
 }
 
-async function saveCopy(): Promise<void> {
+/** Save the copy of everyone. False: the share sheet was closed, so there is no copy. */
+async function saveCopy(): Promise<boolean> {
   const c = await makeCopy();
   const res = await shareOrDownload(`katakata-students_${c.savedAt.slice(0, 10)}.json`, JSON.stringify(c), 'application/json');
+  if (res === 'cancelled') return false;
+  await noteCopied(c);
   if (res === 'downloaded') toast(t('card.saved'));
+  return true;
+}
+const copyNote = (): string => [T('s.backup_note'), lastCopy(copyMark(), getLang())].filter(Boolean).join(' ');
+/** The reminder that some classes are in no saved copy yet; nothing when all are, or on a device without students. */
+async function copyReminder(saved?: () => void): Promise<HTMLElement | null> {
+  const n = await classesNotCopied();
+  return n ? copyCard({ n, ui: getLang(), save: () => saveCopy().then((ok) => (ok && saved?.(), ok)) }) : null;
 }
 async function openCopy(redraw: () => void): Promise<void> {
   const [f] = await pickFile('.json,application/json');
@@ -291,6 +305,13 @@ async function rename(x: SlotMeta, done: () => void): Promise<void> {
 async function renderClassPage(root: HTMLElement, go: Go, x: SlotMeta, id: string): Promise<void> {
   const r = (await classesOf(x.id)).find((y) => y.id === id);
   if (!r) return go(`students/${x.id}`);
+  let saving: Promise<void> = Promise.resolve();
+  const reminder = h('div', { class: 'copy-slot' });
+  const remind = async (): Promise<void> => {
+    await saving;
+    reminder.replaceChildren(...[await copyReminder()].filter((e) => e !== null));
+  };
+  await remind();
   const area = (key: 'note' | 'next', label: StringKey, ph: StringKey): HTMLElement => {
     const box = h('textarea', { class: 'input', rows: 2, maxlength: 1000, placeholder: T(ph), id: `class-${key}` }) as HTMLTextAreaElement;
     box.value = r[key] ?? '';
@@ -299,9 +320,12 @@ async function renderClassPage(root: HTMLElement, go: Go, x: SlotMeta, id: strin
       const v = box.value.trim();
       if (v) r[key] = v;
       else delete r[key];
-      void saveClass(x.id, r);
+      saving = saveClass(x.id, r);
     });
-    box.addEventListener('change', () => redrawReport());
+    box.addEventListener('change', () => {
+      redrawReport();
+      void remind(); // a note added after the copy is not in it
+    });
     return h('label', { class: 'field', for: `class-${key}` }, h('span', null, T(label)), box);
   };
   const make = (lang: Lang, detail: boolean): ReportDoc => classDoc({ record: r, student: x.name, lang, detail });
@@ -316,6 +340,7 @@ async function renderClassPage(root: HTMLElement, go: Go, x: SlotMeta, id: strin
       { class: 'screen students class-page' },
       topBar(`${x.name} · ${fmtDay(r.startedAt, getLang())}`, () => go(`students/${x.id}`)),
       h('div', { class: 'card-box stack class-notes' }, area('note', 'r.note', 'c.note_ph'), area('next', 'r.next', 'c.next_ph')),
+      reminder,
       holder,
       totals([r]).asked ? homework(x, [r], r.startedAt) : null,
       r.app === 'katakata'

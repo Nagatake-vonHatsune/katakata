@@ -45,6 +45,7 @@ import type { ClassActivity, ClassSource } from './core/classroom';
 import { loadSlots } from './core/slots';
 import { receive, renderHomework, renderStudents } from './views/students';
 import { classAutoStart, loadClass } from './core/classlog';
+import { loadCopyMark } from './core/studentscopy';
 import { unpackRecords } from './classrecord/link';
 import { classScreen, installClassBar } from './views/classlog';
 import { renderCourseGuru } from './views/course-guru';
@@ -316,6 +317,7 @@ async function start(): Promise<void> {
   await loadTeacher();
   await loadSlots();
   await loadClass();
+  await loadCopyMark();
   installSlotHooks(go, () => {
     renderStrip();
     render();

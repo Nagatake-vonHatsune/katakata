@@ -12,7 +12,8 @@ and the profiles can generate a progress report and it also tracks what was done
 4. The student's page (**Classes and reports**) has every class and the progress report.
 5. A class in the other app too? On its record press **Add to Kata-Kata / Hanashishou**. The first time you say whose it is; after that it finds the student by itself.
 
-Records live in the browser of this device. **Save a copy of all students** now and then: clearing the browser's data clears them.
+Records live in the browser of this device: clearing the browser's data clears them. After a class, its page says when it is in no saved copy yet, with a button that saves
+**a copy of all students** there and then.
 
 ## What counts
 
@@ -26,6 +27,17 @@ Records live in the browser of this device. **Save a copy of all students** now 
 
 A class lesson or a quick class starts recording by itself when a student is in use; on the device's own profile («Me») nothing is recorded unless you press Start class.
 A class nobody ended closes itself at the last thing done in it, after 90 minutes. A class in which nothing was done is not kept.
+
+## The reminder to save a copy
+
+Sam, 30 Dec 2026: «Add the backup reminder».
+
+- A card on a class's page and on the list of students says how many classes are in no saved copy yet, with **Save a copy of all students** on it. Saving (or sharing) the copy ends it;
+  closing the share sheet does not. A class whose note is changed after the copy counts again. It never stands in the way of ending a class, the note or the report.
+- Only the classes taught in this app count: one that came over from the other app is in that app's own copy. A device without students never sees it.
+- The list says when the last copy was saved. Whether the file is still where it was put, the app cannot know.
+- `src/classrecord/copied.ts` (the same in both apps): what the last copy held is kept on the device as a fingerprint of each class (`students-copied`). The weekly
+  backup banner on Home counts a copy of all students as a backup too, and on a device with students it leads to that page.
 
 ## Homework sets
 
@@ -178,6 +190,10 @@ The Japanese and Malay below are drafts until a native speaker has read them.
 | `s.backup_note` | A browser can clear its storage. Save a copy now and then. | ブラウザーは保存内容を消すことがあります。ときどきコピーを保存してください。 | Pelayar boleh memadam storannya. Simpan salinan dari semasa ke semasa. |
 | `s.restored` | {n} students loaded | 生徒{n}人を読みこみました | {n} pelajar dimuatkan |
 | `s.bad_file` | That file can’t be read here. | このファイルは読みこめません。 | Fail itu tidak dapat dibaca di sini. |
+| `b.unsaved` | Classes not in a saved copy yet: {n} | まだコピーに入っていない授業：{n}件 | Kelas yang belum ada dalam salinan: {n} |
+| `b.why` | They are only in this browser. If its data is cleared, they are lost. | 記録はこのブラウザーの中にしかありません。ブラウザーのデータを消すと、記録もなくなります。 | Rekodnya hanya ada dalam pelayar ini. Jika data pelayar dipadam, rekod itu akan hilang. |
+| `b.done` | Copy saved. All your classes are in it. | コピーを保存しました。すべての授業が入っています。 | Salinan disimpan. Semua kelas anda ada di dalamnya. |
+| `b.last` | Last copy: {date} | 前回のコピー：{date} | Salinan terakhir: {date} |
 | `c.start` | Start class | 授業を始める | Mulakan kelas |
 | `c.start_for` | Start a class with {name} | {name}の授業を始める | Mulakan kelas dengan {name} |
 | `c.end` | End class | 授業を終える | Tamatkan kelas |

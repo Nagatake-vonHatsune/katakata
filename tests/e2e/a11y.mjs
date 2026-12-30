@@ -232,6 +232,9 @@ const put = (page, state, teacher) =>
           tx.objectStore('kv').put(s, 'state');
           tx.objectStore('kv').put(tp, 'teacher');
           tx.objectStore('kv').put(cs, 'classes:me');
+          // A second student, so the class above brings the reminder to save a copy.
+          const at = '2026-12-01T00:00:00.000Z';
+          tx.objectStore('kv').put({ active: 'me', list: ['me', 'a11y-2'].map((id) => ({ id, name: id, createdAt: at, chapter: 1, words: 0 })) }, 'slots');
           tx.oncomplete = () => (req.result.close(), resolve());
           tx.onerror = () => reject(tx.error);
         };

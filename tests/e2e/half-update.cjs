@@ -58,23 +58,22 @@ const learner = async (browser) => {
   const page = await ctx.newPage();
   await page.goto(BASE);
   await page.getByRole('button', { name: '日本語' }).click();
-  await page.getByRole('button', { name: '次へ' }).click();
-  await page.getByRole('textbox').fill('Tanaka');
-  await page.getByRole('button', { name: '次へ' }).click();
+  await page.locator('.course-ms').click();
   await page.getByRole('button', { name: '聞こえない' }).click();
   await page.getByRole('button', { name: '次へ' }).click();
-  await page.getByRole('button', { name: 'はじめる' }).click();
+  await page.locator('.start-look').click();
   await page.waitForSelector('.today');
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.waitForFunction(() => !!navigator.serviceWorker.controller);
   return { ctx, page };
 };
+/** The learner made above is still the one on the phone: a lost one would start from the welcome again. */
 const stored = (page) => page.evaluate(() => new Promise((resolve, reject) => {
   const open = indexedDB.open('katakata', 1);
   open.onerror = () => reject(open.error);
   open.onsuccess = () => {
     const all = open.result.transaction('kv').objectStore('kv').getAll();
-    all.onsuccess = () => (open.result.close(), resolve(JSON.stringify(all.result).includes('Tanaka')));
+    all.onsuccess = () => (open.result.close(), resolve(/onboarded\\*":true/.test(JSON.stringify(all.result))));
   };
 }));
 /** Puts `body` in place of the kept copy of `url` (or of the page's style sheets). */
