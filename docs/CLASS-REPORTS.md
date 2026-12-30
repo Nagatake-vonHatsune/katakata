@@ -6,7 +6,8 @@ and the profiles can generate a progress report and it also tracks what was done
 
 ## For the teacher
 
-1. Home → 👥 **Students** → **Add a student**: name, language, first chapter. No teacher mode needed.
+1. Home → 👥 **Students** → **Add a student**: name, language, first chapter. No teacher mode needed. After that 👤 on Home says whose turn it is: tap it, then tap another
+   student, and Home is theirs (Sam, 30 Dec 2026: «Add the quick switch»). If a class is on, it asks to end it first, so the record stays with its own student.
 2. **Start class** on the student's row. A bar at the top shows whose class it is and for how long. Teach as usual: every screen and class run counts by itself.
 3. **End class** on the bar. Add a note and what to do next time, choose Brief or Detailed and the report's language, then PDF or Excel.
 4. The student's page (**Classes and reports**) has every class and the progress report.

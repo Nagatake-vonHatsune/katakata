@@ -358,8 +358,8 @@ export function ordinaryKeys(e: KeyboardEvent): void {
 export { chapterBoard };
 
 /** Part 3: the slot banner in the strip, and Students and memory cards in the teacher menu. */
-export function installSlotHooks(go: (r: string) => void, redraw: () => void, banner: (go: (r: string) => void) => HTMLElement, items: { saveCard: () => Promise<void>; loadCard: (redraw: () => void) => Promise<void> }): void {
-  teacherHooks.banner = () => banner(go);
+export function installSlotHooks(go: (r: string) => void, redraw: () => void, banner: () => HTMLElement, items: { saveCard: () => Promise<void>; loadCard: (redraw: () => void) => Promise<void> }): void {
+  teacherHooks.banner = banner;
   teacherHooks.menu = () => [
     button('👥 ' + t('slots.title'), () => go('students'), 'btn btn-primary teacher-students'),
     button('💾 ' + t('card.save'), () => void items.saveCard(), 'btn teacher-card-save'),

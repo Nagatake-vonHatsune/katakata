@@ -19,6 +19,7 @@ import { activeSlot, ME, slots } from '../core/slots';
 import { copyMark, hasStudents } from '../core/studentscopy';
 import { tr } from '../classrecord/strings';
 import { slotBanner } from './memorycard';
+import { quickSwitch } from './students';
 import { dueConcepts, inCourse } from '../core/review';
 import { kajiRecord, stageStretches, unfinished } from '../core/kaji';
 import { buildFirst, newcomer } from '../core/firstvisit';
@@ -108,7 +109,7 @@ export function renderHome(root: HTMLElement, nav: Nav): void {
         ),
       ),
       // Whose turn it is, once there is more than one learner on this device (teacher mode has it in its strip).
-      !teacher.on && slots().list.length > 1 ? h('div', { class: 'home-who' }, slotBanner((r) => nav.go(r))) : null,
+      !teacher.on && slots().list.length > 1 ? h('div', { class: 'home-who' }, slotBanner(() => quickSwitch((r) => nav.go(r)))) : null,
       courseSwitch((r) => nav.go(r)),
       banners(nav),
       untouched

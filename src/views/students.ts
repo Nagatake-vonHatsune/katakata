@@ -61,6 +61,44 @@ async function startFor(go: Go, x: SlotMeta): Promise<void> {
   go('');
 }
 
+/**
+ * A tap on 👤 at the top (Sam, 30 Dec 2026: «Add the quick switch»). On Home the students open in a sheet, and a tap on one switches there and
+ * then. A class that is on is ended first, on the teacher's word, so its record stays with its own student. On any other screen, where a switch
+ * would put one student's answers into another's progress, and with nobody to switch to, it leads to the Students page as before.
+ */
+export function quickSwitch(go: Go): void {
+  const { active, list } = slots();
+  if (list.length < 2 || !document.querySelector('.screen.home')) return go('students');
+  void sheet((close) => [
+    h('h2', { class: 'h3' }, '👤 ' + T('s.title')),
+    h(
+      'ul',
+      { class: 'slot-list switch-list' },
+      list.map((x) =>
+        h(
+          'li',
+          null,
+          h(
+            'button',
+            { class: 'btn btn-wide switch-to' + (x.id === active ? ' active' : ''), type: 'button', 'data-slot': x.id, 'aria-current': x.id === active ? 'true' : undefined, onclick: () => close(x.id) },
+            h('span', { class: 'switch-name' }, x.name, x.id === ME ? h('span', { class: 'muted small' }, ` (${t('slots.me')})`) : null),
+            x.id === active ? h('span', { class: 'chip chip-class slot-active' }, T('s.on_now')) : null,
+          ),
+        ),
+      ),
+    ),
+    button('👥 ' + T('s.records'), () => close('students'), 'btn btn-wide switch-all'),
+    button(T('s.close'), () => close(), 'btn btn-ghost btn-wide'),
+  ]).then(async (v) => {
+    if (v === 'students') return go('students');
+    const x = list.find((y) => y.id === v);
+    if (!x || x.id === active || !(await switchTo(x.id))) return;
+    toast(T('s.switched', { name: x.name }));
+    go('');
+    document.querySelector<HTMLElement>('.home-who .slot-banner, #teacher-strip .slot-banner')?.focus();
+  });
+}
+
 // ---------------------------------------------------------------- the list
 
 async function renderList(root: HTMLElement, go: Go): Promise<void> {

@@ -43,7 +43,7 @@ import { applyTeacher, ordinaryKeys, renderStrip, setTeacherMode } from './views
 import { runClass } from './views/classroom';
 import type { ClassActivity, ClassSource } from './core/classroom';
 import { loadSlots } from './core/slots';
-import { receive, renderHomework, renderStudents } from './views/students';
+import { quickSwitch, receive, renderHomework, renderStudents } from './views/students';
 import { classAutoStart, loadClass } from './core/classlog';
 import { loadCopyMark } from './core/studentscopy';
 import { unpackRecords } from './classrecord/link';
@@ -321,7 +321,7 @@ async function start(): Promise<void> {
   installSlotHooks(go, () => {
     renderStrip();
     render();
-  }, slotBanner, { saveCard: () => saveCard(), loadCard });
+  }, () => slotBanner(() => quickSwitch(go)), { saveCard: () => saveCard(), loadCard });
   // Shareable language links: /?lang=en or /?lang=ms (or ja).
   const fromUrl = new URLSearchParams(location.search).get('lang');
   if (isLang(fromUrl) && fromUrl !== state.settings.lang) {

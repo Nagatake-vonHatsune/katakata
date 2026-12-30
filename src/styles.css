@@ -3305,6 +3305,20 @@ body[data-class-run] .teacher-strip {
 .slot-row.active {
   border: 2.5px solid var(--brand);
 }
+.switch-to {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+}
+.switch-to.active {
+  border: 2.5px solid var(--brand);
+}
+.switch-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
 .slot-name {
   font-size: 1.1rem;
   margin-right: 8px;
